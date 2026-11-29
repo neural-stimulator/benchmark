@@ -367,6 +367,11 @@ function getFabricationBadge(c) {
   return `<span class="tag-neo tag-yellow" style="font-size: 0.72rem;" title="Fabricated silicon tested with electronic dummy load / oscilloscope">✓ Fabricated: Bench</span>`;
 }
 
+function getResidualChargeAfterBalancing(c) {
+  // Prefer residual charge error (nC/pC); fall back to residual DC current error (nA).
+  return c.residual_charge_after_charge_balancing || c.residual_dc_current_error_after_charge_balancing || '—';
+}
+
 function toggleCompareItem(circuit, isChecked) {
   if (isChecked) {
     if (compareList.length >= 4) {
@@ -473,6 +478,7 @@ function renderCompareMatrix() {
     { label: 'Die / Channel Area', key: 'area_per_channel', fn: c => c.area_per_channel || '—' },
     { label: 'Power Efficiency', key: 'efficiency', fn: c => c.efficiency || '—' },
     { label: 'Charge Balancing Strategy', key: 'charge_balancing', fn: c => c.charge_balancing || 'Passive' },
+    { label: 'Residual Charge After Balancing', key: 'residual_charge_after_charge_balancing', fn: c => getResidualChargeAfterBalancing(c) },
     { label: 'Artifact Recovery & Blanking', key: 'artifact_recovery', fn: c => c.artifact_tolerance || '—' },
     { label: 'Fabrication & Validation', key: 'validation_model', fn: c => `${getFabricationBadge(c)} <span style="font-size:0.8rem; margin-left:6px;">(${escapeHtml(c.validation_model || 'Bench')})</span>` },
     { label: 'Publication Venue', key: 'publication', fn: c => c.publication || '—' },
@@ -610,6 +616,7 @@ function openCircuitDetail(c) {
         <div><strong>Die / Channel Area:</strong> ${escapeHtml(c.area_per_channel || 'Not reported')}</div>
         <div><strong>Power Efficiency:</strong> ${escapeHtml(c.efficiency || 'Not reported')}</div>
         <div><strong>Charge Balancing:</strong> ${escapeHtml(c.charge_balancing || 'Passive shorting')}</div>
+        <div><strong>Residual Charge After Balancing:</strong> ${escapeHtml(getResidualChargeAfterBalancing(c))}</div>
         <div><strong>Artifact Suppression:</strong> ${escapeHtml(c.artifact_tolerance || 'N/A (Stimulator Only)')}</div>
         <div><strong>Fabrication &amp; Validation:</strong> ${getFabricationBadge(c)} <span style="font-size:0.8rem; margin-left:4px;">(${escapeHtml(c.validation_model || 'Bench testing')})</span></div>
       </div>
