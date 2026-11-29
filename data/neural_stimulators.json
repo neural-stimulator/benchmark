@@ -5931,7 +5931,7 @@
       "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
     },
     "technology": "0.35 µm HVCMOS",
-    "voltage_compliance": "N/A",
+    "voltage_compliance": "Not reported",
     "supply_voltage": "15 V",
     "max_current": "1 mA",
     "efficiency": "Not reported",
@@ -7071,7 +7071,7 @@
       "description": "High-voltage BCD, DMOS, or stacked CMOS drivers providing >12V to 100V compliance for high-impedance microelectrodes and deep neural tissue."
     },
     "technology": "TSMC 0.18 µm 1P6M high-voltage CMOS process",
-    "voltage_compliance": "> 10",
+    "voltage_compliance": "> 10 V",
     "supply_voltage": "Not reported",
     "max_current": "25 / 10",
     "efficiency": "Not reported",
@@ -10453,7 +10453,7 @@
       "description": "Direct voltage-pulse stimulation, active pulse-clamp discharge, or H-bridge switched stimulus drivers."
     },
     "technology": "180 nm HV",
-    "voltage_compliance": "15",
+    "voltage_compliance": "15 V",
     "supply_voltage": "Not reported",
     "max_current": "Not reported",
     "efficiency": "Not reported",
@@ -10704,7 +10704,7 @@
     },
     "technology": "Standard TSMC 0.13 µm 1P8M CMOS process",
     "voltage_compliance": "Not reported",
-    "supply_voltage": "N/A",
+    "supply_voltage": "Not reported",
     "max_current": "Not reported",
     "efficiency": "Not reported",
     "num_channels": "1",
@@ -11376,7 +11376,7 @@
       "description": "High-voltage BCD, DMOS, or stacked CMOS drivers providing >12V to 100V compliance for high-impedance microelectrodes and deep neural tissue."
     },
     "technology": "Standard 180 nm BCD/HV CMOS process with high-voltage LDMOS devices",
-    "voltage_compliance": "N/A",
+    "voltage_compliance": "Not reported",
     "supply_voltage": "49 V",
     "max_current": "0.775",
     "efficiency": "Not reported",
@@ -11683,7 +11683,7 @@
     },
     "technology": "55nm / 1.2",
     "voltage_compliance": "Not reported",
-    "supply_voltage": "55nm / 1.2 V",
+    "supply_voltage": "/ 1.2 V",
     "max_current": "Not reported",
     "efficiency": "Not reported",
     "num_channels": "16",
@@ -12754,7 +12754,7 @@
       "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
     },
     "technology": "& Die Area: HV 180 nm CMOS",
-    "voltage_compliance": "12",
+    "voltage_compliance": "12 V",
     "supply_voltage": "1.8 V",
     "max_current": "12.75 mA",
     "efficiency": "Not reported",
@@ -13427,7 +13427,7 @@
     },
     "technology": "TSMC standard 130 nm CMOS process",
     "voltage_compliance": "Not reported",
-    "supply_voltage": "N/A",
+    "supply_voltage": "Not reported",
     "max_current": "Not reported",
     "efficiency": "Not reported",
     "num_channels": "1",
@@ -14960,7 +14960,7 @@
       "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
     },
     "technology": "a standard 0.18 µm BCD (Bipolar-CMOS-DMOS) process with ±5 V dual supplies",
-    "voltage_compliance": "4",
+    "voltage_compliance": "4 V",
     "supply_voltage": "±5 V",
     "max_current": "2 mA",
     "efficiency": "Not reported",
@@ -15403,7 +15403,7 @@
       "description": "Current-DAC or current-source output stages delivering programmable biphasic/monophasic rectangular current pulses with active or passive charge balancing."
     },
     "technology": "Standard 0.18 µm 1P6M CMOS process",
-    "voltage_compliance": "±3",
+    "voltage_compliance": "±3 V",
     "supply_voltage": "±6 V",
     "max_current": "3 mA",
     "efficiency": "Not reported",
@@ -15492,7 +15492,7 @@
       "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
     },
     "technology": "180 nm high-voltage (HV) CMOS",
-    "voltage_compliance": "±5",
+    "voltage_compliance": "±5 V",
     "supply_voltage": "0.6 V/1.2 V/1.8 V/45 V",
     "max_current": "5.1",
     "efficiency": "Not reported",
@@ -17459,7 +17459,7 @@
       "description": "Dynamic voltage scaling, inductive boost/buck tracking, or resonant switched-capacitor supplies tracking electrode polarization to minimize transistor dropout."
     },
     "technology": "0.18-μm BCD",
-    "voltage_compliance": "4.6",
+    "voltage_compliance": "4.6 V",
     "supply_voltage": "Not reported",
     "max_current": "2.5 mA",
     "efficiency": "68",
@@ -18690,7 +18690,7 @@
       "description": "High-voltage BCD, DMOS, or stacked CMOS drivers providing >12V to 100V compliance for high-impedance microelectrodes and deep neural tissue."
     },
     "technology": "180nm CMOS",
-    "voltage_compliance": "4.5",
+    "voltage_compliance": "4.5 V",
     "supply_voltage": "Not reported",
     "max_current": "Separated source and sink",
     "efficiency": "Not reported",
@@ -19017,7 +19017,7 @@
       "description": "High-voltage BCD, DMOS, or stacked CMOS drivers providing >12V to 100V compliance for high-impedance microelectrodes and deep neural tissue."
     },
     "technology": "a standard 0.18 µm BCD process with high-voltage drain-extended MOSFETs.",
-    "voltage_compliance": "4",
+    "voltage_compliance": "4 V",
     "supply_voltage": "38V",
     "max_current": "2 mA",
     "efficiency": "Not reported",
@@ -19794,7 +19794,7 @@
       "description": "High-voltage BCD, DMOS, or stacked CMOS drivers providing >12V to 100V compliance for high-impedance microelectrodes and deep neural tissue."
     },
     "technology": "180nm BCD",
-    "voltage_compliance": "±11",
+    "voltage_compliance": "±11 V",
     "supply_voltage": "6 V",
     "max_current": "10 mA",
     "efficiency": "25022",
@@ -21429,7 +21429,7 @@
       "description": "Flying-capacitor charge redistribution, charge-metering packets, and multi-phase capacitive pumps ensuring inherent charge neutrality."
     },
     "technology": "0.18μm CMOS",
-    "voltage_compliance": "Yes",
+    "voltage_compliance": "Not reported",
     "supply_voltage": "Not reported",
     "max_current": "Not reported",
     "efficiency": "3.63",
@@ -23258,7 +23258,7 @@
       "description": "Dynamic voltage scaling, inductive boost/buck tracking, or resonant switched-capacitor supplies tracking electrode polarization to minimize transistor dropout."
     },
     "technology": "180 nm CMOS",
-    "voltage_compliance": "±3",
+    "voltage_compliance": "±3 V",
     "supply_voltage": "1.8 V; 3.3 V",
     "max_current": "500 µA",
     "efficiency": "Not reported",
@@ -23677,7 +23677,7 @@
       "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
     },
     "technology": "130 nm BCD CMOS",
-    "voltage_compliance": "22",
+    "voltage_compliance": "22 V",
     "supply_voltage": "38 V",
     "max_current": "4 mA",
     "efficiency": "99.96% reduction",
@@ -23929,7 +23929,7 @@
       "description": "High-voltage BCD, DMOS, or stacked CMOS drivers providing >12V to 100V compliance for high-impedance microelectrodes and deep neural tissue."
     },
     "technology": "180 nm LV CMOS",
-    "voltage_compliance": "11.5",
+    "voltage_compliance": "11.5 V",
     "supply_voltage": "0.6 V; 1.2 V; 3.3 V",
     "max_current": "3 mA",
     "efficiency": "Not reported",
@@ -24065,7 +24065,7 @@
       "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
     },
     "technology": "180 nm standard CMOS process.",
-    "voltage_compliance": "± 10.4^",
+    "voltage_compliance": "± 10.4 V^",
     "supply_voltage": "3.3 V / 13.2 V",
     "max_current": "2.8",
     "efficiency": "Not reported",
@@ -24214,7 +24214,7 @@
       "description": "High-voltage BCD, DMOS, or stacked CMOS drivers providing >12V to 100V compliance for high-impedance microelectrodes and deep neural tissue."
     },
     "technology": "180nm BCD",
-    "voltage_compliance": "23",
+    "voltage_compliance": "23 V",
     "supply_voltage": "24 V",
     "max_current": "1.77 mA",
     "efficiency": "Not reported",
@@ -25293,7 +25293,7 @@
       "description": "Current-DAC or current-source output stages delivering programmable biphasic/monophasic rectangular current pulses with active or passive charge balancing."
     },
     "technology": "standard 180 nm CMOS",
-    "voltage_compliance": "6.6",
+    "voltage_compliance": "6.6 V",
     "supply_voltage": "Not reported",
     "max_current": "Not reported",
     "efficiency": "Not reported",
