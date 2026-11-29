@@ -422,6 +422,74 @@ function getSupplyVoltageDisplay(c) {
   return `${info.count} ${railWord} (${info.raw})`;
 }
 
+function getMetricConfidence(rawValue, kind) {
+  const v = String(rawValue || '').trim();
+  if (!v || v === 'Not reported' || v === 'N/A' || v === '—') {
+    return { level: 'strict', label: 'strict-withheld' };
+  }
+
+  const low = v.toLowerCase();
+  const hasNum = /[0-9]/.test(v);
+
+  if (kind === 'supply' || kind === 'compliance') {
+    if (/(?:^|[\s(])[±+\-]?\d+(?:\.\d+)?\s*V\b/i.test(v)) {
+      return { level: 'verified', label: 'verified' };
+    }
+    if (hasNum || low.includes('bounded by supply')) {
+      return { level: 'inferred', label: 'inferred' };
+    }
+    return { level: 'strict', label: 'strict-withheld' };
+  }
+
+  if (kind === 'current') {
+    if (/(?:^|[\s(])\d+(?:\.\d+)?\s*(?:mA|µA|uA|nA|pA|A)\b/.test(v)) {
+      return { level: 'verified', label: 'verified' };
+    }
+    if (hasNum) {
+      return { level: 'inferred', label: 'inferred' };
+    }
+    return { level: 'strict', label: 'strict-withheld' };
+  }
+
+  if (kind === 'area') {
+    if (/(?:^|[\s(])\d+(?:\.\d+)?\s*(?:mm2|mm²|µm2|µm²|um2|um²)\b/i.test(v) || /mm\s*[×x]\s*\d/i.test(v)) {
+      return { level: 'verified', label: 'verified' };
+    }
+    if (hasNum) {
+      return { level: 'inferred', label: 'inferred' };
+    }
+    return { level: 'strict', label: 'strict-withheld' };
+  }
+
+  if (kind === 'residual') {
+    if (/(?:^|[\s(])\d+(?:\.\d+)?\s*(?:nA|pA|µA|uA|A|pC|nC|µC|uC)\b/i.test(v)) {
+      return { level: 'verified', label: 'verified' };
+    }
+    if (hasNum) {
+      return { level: 'inferred', label: 'inferred' };
+    }
+    return { level: 'strict', label: 'strict-withheld' };
+  }
+
+  return { level: 'inferred', label: 'inferred' };
+}
+
+function renderConfidenceBadge(level) {
+  if (level === 'verified') {
+    return `<span class="tag-neo tag-lime" style="font-size:0.68rem; padding:1px 6px; margin-left:6px;">verified</span>`;
+  }
+  if (level === 'inferred') {
+    return `<span class="tag-neo tag-cyan" style="font-size:0.68rem; padding:1px 6px; margin-left:6px;">inferred</span>`;
+  }
+  return `<span class="tag-neo tag-coral" style="font-size:0.68rem; padding:1px 6px; margin-left:6px;">strict-withheld</span>`;
+}
+
+function renderMetricWithConfidence(value, kind) {
+  const confidence = getMetricConfidence(value, kind);
+  const show = value && value !== 'N/A' ? value : 'Not reported';
+  return `${escapeHtml(show)} ${renderConfidenceBadge(confidence.level)}`;
+}
+
 function toggleCompareItem(circuit, isChecked) {
   if (isChecked) {
     if (compareList.length >= 4) {
@@ -520,15 +588,15 @@ function renderCompareMatrix() {
   const rows = [
     { label: 'Circuit Archetype', key: 'archetype', fn: c => c.archetype ? c.archetype.name : 'CCS' },
     { label: 'Technology / Process Node', key: 'technology', fn: c => c.technology || 'CMOS' },
-    { label: 'Supply Voltage', key: 'supply_voltage', fn: c => getSupplyVoltageDisplay(c) },
-    { label: 'Voltage Compliance Range', key: 'voltage_compliance', fn: c => c.voltage_compliance || '—' },
-    { label: 'Maximum Current / Step', key: 'current_range', fn: c => c.max_current || c.current_range || '—' },
+    { label: 'Supply Voltage', key: 'supply_voltage', fn: c => renderMetricWithConfidence(getSupplyVoltageDisplay(c), 'supply') },
+    { label: 'Voltage Compliance Range', key: 'voltage_compliance', fn: c => renderMetricWithConfidence(c.voltage_compliance || 'Not reported', 'compliance') },
+    { label: 'Maximum Current / Step', key: 'current_range', fn: c => renderMetricWithConfidence(c.max_current || c.current_range || 'Not reported', 'current') },
     { label: 'Channels / Integration', key: 'channels', fn: c => c.num_channels || c.channels || '1' },
     { label: 'Power Consumption', key: 'standby_power', fn: c => c.standby_power || '—' },
-    { label: 'Die / Channel Area', key: 'area_per_channel', fn: c => c.area_per_channel || '—' },
+    { label: 'Die / Channel Area', key: 'area_per_channel', fn: c => renderMetricWithConfidence(c.area_per_channel || 'Not reported', 'area') },
     { label: 'Power Efficiency', key: 'efficiency', fn: c => c.efficiency || '—' },
     { label: 'Charge Balancing Strategy', key: 'charge_balancing', fn: c => c.charge_balancing || 'Passive' },
-    { label: 'Residual Charge After Balancing', key: 'residual_charge_after_charge_balancing', fn: c => getResidualChargeAfterBalancing(c) },
+    { label: 'Residual Charge After Balancing', key: 'residual_charge_after_charge_balancing', fn: c => renderMetricWithConfidence(getResidualChargeAfterBalancing(c), 'residual') },
     { label: 'Artifact Recovery & Blanking', key: 'artifact_recovery', fn: c => c.artifact_tolerance || '—' },
     { label: 'Fabrication & Validation', key: 'validation_model', fn: c => `${getFabricationBadge(c)} <span style="font-size:0.8rem; margin-left:6px;">(${escapeHtml(c.validation_model || 'Bench')})</span>` },
     { label: 'Publication Venue', key: 'publication', fn: c => c.publication || '—' },
@@ -661,12 +729,14 @@ function openCircuitDetail(c) {
     <div style="margin-top:16px;">
       <h4 style="font-size:0.95rem; font-weight:800; text-transform:uppercase; margin-bottom:6px;">Hardware Specifications</h4>
       <div style="font-size:0.90rem; line-height:1.6; color:var(--ink-light); background:var(--white); padding:14px; border:var(--border-ink); border-radius:var(--radius-sm); box-shadow:var(--hard-shadow-sm); display:grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 8px 16px;">
-        <div><strong>Supply Voltage:</strong> ${escapeHtml(getSupplyVoltageDisplay(c))}</div>
+        <div><strong>Supply Voltage:</strong> ${renderMetricWithConfidence(getSupplyVoltageDisplay(c), 'supply')}</div>
         <div><strong>Power Dissipation:</strong> ${escapeHtml(c.standby_power || 'Not reported')}</div>
-        <div><strong>Die / Channel Area:</strong> ${escapeHtml(c.area_per_channel || 'Not reported')}</div>
+        <div><strong>Die / Channel Area:</strong> ${renderMetricWithConfidence(c.area_per_channel || 'Not reported', 'area')}</div>
         <div><strong>Power Efficiency:</strong> ${escapeHtml(c.efficiency || 'Not reported')}</div>
         <div><strong>Charge Balancing:</strong> ${escapeHtml(c.charge_balancing || 'Passive shorting')}</div>
-        <div><strong>Residual Charge After Balancing:</strong> ${escapeHtml(getResidualChargeAfterBalancing(c))}</div>
+        <div><strong>Residual Charge After Balancing:</strong> ${renderMetricWithConfidence(getResidualChargeAfterBalancing(c), 'residual')}</div>
+        <div><strong>Voltage Compliance:</strong> ${renderMetricWithConfidence(c.voltage_compliance || 'Not reported', 'compliance')}</div>
+        <div><strong>Max Current:</strong> ${renderMetricWithConfidence(c.max_current || c.current_range || 'Not reported', 'current')}</div>
         <div><strong>Artifact Suppression:</strong> ${escapeHtml(c.artifact_tolerance || 'N/A (Stimulator Only)')}</div>
         <div><strong>Fabrication &amp; Validation:</strong> ${getFabricationBadge(c)} <span style="font-size:0.8rem; margin-left:4px;">(${escapeHtml(c.validation_model || 'Bench testing')})</span></div>
       </div>
