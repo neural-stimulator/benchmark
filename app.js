@@ -425,12 +425,16 @@ function renderCompareMatrix() {
   const rows = [
     { label: 'Circuit Archetype', key: 'archetype', fn: c => c.archetype ? c.archetype.name : 'CCS' },
     { label: 'Technology / Process Node', key: 'technology', fn: c => c.technology || 'CMOS' },
+    { label: 'Supply Voltage', key: 'supply_voltage', fn: c => c.supply_voltage || '—' },
     { label: 'Voltage Compliance Range', key: 'voltage_compliance', fn: c => c.voltage_compliance || '—' },
     { label: 'Maximum Current / Step', key: 'current_range', fn: c => c.max_current || c.current_range || '—' },
     { label: 'Channels / Integration', key: 'channels', fn: c => c.num_channels || c.channels || '1' },
-    { label: 'Validation Model', key: 'validation_model', fn: c => c.validation_model || 'Bench' },
+    { label: 'Power Consumption', key: 'standby_power', fn: c => c.standby_power || '—' },
+    { label: 'Die / Channel Area', key: 'area_per_channel', fn: c => c.area_per_channel || '—' },
+    { label: 'Power Efficiency', key: 'efficiency', fn: c => c.efficiency || '—' },
     { label: 'Charge Balancing Strategy', key: 'charge_balancing', fn: c => c.charge_balancing || 'Passive' },
     { label: 'Artifact Recovery & Blanking', key: 'artifact_recovery', fn: c => c.artifact_tolerance || '—' },
+    { label: 'Validation Model', key: 'validation_model', fn: c => c.validation_model || 'Bench' },
     { label: 'Publication Venue', key: 'publication', fn: c => c.publication || '—' },
     { 
       label: 'Key Innovation & Highlights', 
@@ -560,11 +564,15 @@ function openCircuitDetail(c) {
 
     <div style="margin-top:16px;">
       <h4 style="font-size:0.95rem; font-weight:800; text-transform:uppercase; margin-bottom:6px;">Hardware Specifications</h4>
-      <p style="font-size:0.92rem; line-height:1.6; color:var(--ink-light); background:var(--white); padding:14px; border:var(--border-ink); border-radius:var(--radius-sm); box-shadow:var(--hard-shadow-sm);">
-        <strong>Charge Balancing:</strong> ${escapeHtml(c.charge_balancing || 'Passive discharge')}<br>
-        <strong>Artifact Suppression:</strong> ${escapeHtml(c.artifact_tolerance || 'Standard blanking')}<br>
-        <strong>Validation Model:</strong> ${escapeHtml(c.validation_model || 'Bench testing')}
-      </p>
+      <div style="font-size:0.90rem; line-height:1.6; color:var(--ink-light); background:var(--white); padding:14px; border:var(--border-ink); border-radius:var(--radius-sm); box-shadow:var(--hard-shadow-sm); display:grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 8px 16px;">
+        <div><strong>Supply Voltage:</strong> ${escapeHtml(c.supply_voltage || 'Not reported')}</div>
+        <div><strong>Power Dissipation:</strong> ${escapeHtml(c.standby_power || 'Not reported')}</div>
+        <div><strong>Die / Channel Area:</strong> ${escapeHtml(c.area_per_channel || 'Not reported')}</div>
+        <div><strong>Power Efficiency:</strong> ${escapeHtml(c.efficiency || 'Not reported')}</div>
+        <div><strong>Charge Balancing:</strong> ${escapeHtml(c.charge_balancing || 'Passive shorting')}</div>
+        <div><strong>Artifact Suppression:</strong> ${escapeHtml(c.artifact_tolerance || 'N/A (Stimulator Only)')}</div>
+        <div><strong>Validation Model:</strong> ${escapeHtml(c.validation_model || 'Bench testing')}</div>
+      </div>
     </div>
 
     <div style="margin-top:20px; display:flex; gap:10px;">
