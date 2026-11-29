@@ -11,6 +11,8 @@
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js" onload="if (window.renderMathInElement) renderMathInElement(document.body, {delimiters: [{left: '$$', right: '$$', display: true}, {left: '$', right: '$', display: false}], throwOnError: false});"></script>
   <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/hammerjs@2.0.8/hammer.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-zoom@2.0.1/dist/chartjs-plugin-zoom.min.js"></script>
   <link rel="stylesheet" href="styles.css?v=20261129">
 </head>
 <body>
@@ -217,8 +219,16 @@
           <h2 style="font-size: 1.35rem; font-weight: 900; margin: 0;">The 7 Archetypes Silicon Landscape (224 Circuits)</h2>
           <p style="font-size: 0.85rem; color: var(--ink-muted); margin: 4px 0 0;">Interactive 2D map comparing Compliance Voltage ($V_{\text{comp}}$) against Active Channel Count across all 224 circuits. Click any circuit point to view its grounded truth.</p>
         </div>
-        <div style="display: flex; gap: 8px; align-items: center;">
+        <div style="display: flex; gap: 8px; align-items: center; flex-wrap: wrap;">
           <span class="tag-neo tag-cyan" style="font-size: 0.8rem;">Double-Logarithmic Scale</span>
+          <div class="chart-toolbar">
+            <button class="btn-mini" onclick="zoomChart('chart-global-landscape', 0.8)" title="Zoom Out Both Scales">Zoom -</button>
+            <span id="chart-global-landscape-zoom-lbl" class="zoom-label">100%</span>
+            <button class="btn-mini" onclick="zoomChart('chart-global-landscape', 1.25)" title="Zoom In Both Scales">Zoom +</button>
+            <button class="btn-mini" onclick="resetChartZoom('chart-global-landscape')" title="Reset Both Scales">Reset</button>
+            <button class="btn-mini" onclick="downloadChartPng('chart-global-landscape', 'ns_bench_7_archetypes_landscape.png')" title="Download PNG (High-Res)">Download PNG</button>
+            <button class="btn-mini btn-mini-lime" onclick="exportChartSvg('chart-global-landscape', 'ns_bench_7_archetypes_landscape.svg')" title="Export SVG">Export SVG</button>
+          </div>
         </div>
       </div>
       <div class="global-chart-wrapper">
@@ -233,9 +243,17 @@
           <h2 style="font-size: 1.35rem; font-weight: 900; margin: 0;">Silicon Scaling Laws &amp; Channel Density Roadmap (2006–2026)</h2>
           <p style="font-size: 0.85rem; color: var(--ink-muted); margin: 4px 0 0;">Empirical progression of active channel count across 20 years of published silicon against physical, lithographic, electrochemical, and thermal boundaries.</p>
         </div>
-        <div style="display: flex; gap: 8px; align-items: center;">
+        <div style="display: flex; gap: 8px; align-items: center; flex-wrap: wrap;">
           <span class="tag-neo tag-yellow" style="font-size: 0.8rem;">Frontier Doubling ~3.2 Yrs</span>
           <span class="tag-neo tag-cyan" style="font-size: 0.8rem;">Log Scale</span>
+          <div class="chart-toolbar">
+            <button class="btn-mini" onclick="zoomChart('chart-scaling-law', 0.8)" title="Zoom Out Both Scales">Zoom -</button>
+            <span id="chart-scaling-law-zoom-lbl" class="zoom-label">100%</span>
+            <button class="btn-mini" onclick="zoomChart('chart-scaling-law', 1.25)" title="Zoom In Both Scales">Zoom +</button>
+            <button class="btn-mini" onclick="resetChartZoom('chart-scaling-law')" title="Reset Both Scales">Reset</button>
+            <button class="btn-mini" onclick="downloadChartPng('chart-scaling-law', 'ns_bench_channel_scaling_roadmap.png')" title="Download PNG (High-Res)">Download PNG</button>
+            <button class="btn-mini btn-mini-lime" onclick="exportChartSvg('chart-scaling-law', 'ns_bench_channel_scaling_roadmap.svg')" title="Export SVG">Export SVG</button>
+          </div>
         </div>
       </div>
       <div class="global-chart-wrapper">
@@ -444,8 +462,18 @@
           </div>
           <div class="plot-card">
             <div class="plot-header">
-              <h4>Silicon Benchmark: Compliance vs. Current</h4>
-              <span style="font-size:0.75rem; color:var(--ink-muted);">Click points to compare in Leaderboard</span>
+              <div>
+                <h4>Silicon Benchmark: Compliance vs. Current</h4>
+                <span style="font-size:0.75rem; color:var(--ink-muted);">Click points to compare in Leaderboard</span>
+              </div>
+              <div class="chart-toolbar">
+                <button class="btn-mini" onclick="zoomChart('chart-ccs', 0.8)" title="Zoom Out Both Scales">Zoom -</button>
+                <span id="chart-ccs-zoom-lbl" class="zoom-label">100%</span>
+                <button class="btn-mini" onclick="zoomChart('chart-ccs', 1.25)" title="Zoom In Both Scales">Zoom +</button>
+                <button class="btn-mini" onclick="resetChartZoom('chart-ccs')" title="Reset Both Scales">Reset</button>
+                <button class="btn-mini" onclick="downloadChartPng('chart-ccs', 'ns_bench_archetype1_ccs.png')" title="Download PNG">PNG</button>
+                <button class="btn-mini btn-mini-lime" onclick="exportChartSvg('chart-ccs', 'ns_bench_archetype1_ccs.svg')" title="Export SVG">SVG</button>
+              </div>
             </div>
             <div class="chart-wrapper">
               <canvas id="chart-ccs"></canvas>
@@ -551,8 +579,18 @@
           </div>
           <div class="plot-card">
             <div class="plot-header">
-              <h4>Silicon Benchmark: Compliance vs. Peak Efficiency</h4>
-              <span style="font-size:0.75rem; color:var(--ink-muted);">Click points to compare in Leaderboard</span>
+              <div>
+                <h4>Silicon Benchmark: Compliance vs. Peak Efficiency</h4>
+                <span style="font-size:0.75rem; color:var(--ink-muted);">Click points to compare in Leaderboard</span>
+              </div>
+              <div class="chart-toolbar">
+                <button class="btn-mini" onclick="zoomChart('chart-dvs', 0.8)" title="Zoom Out Both Scales">Zoom -</button>
+                <span id="chart-dvs-zoom-lbl" class="zoom-label">100%</span>
+                <button class="btn-mini" onclick="zoomChart('chart-dvs', 1.25)" title="Zoom In Both Scales">Zoom +</button>
+                <button class="btn-mini" onclick="resetChartZoom('chart-dvs')" title="Reset Both Scales">Reset</button>
+                <button class="btn-mini" onclick="downloadChartPng('chart-dvs', 'ns_bench_archetype2_dvs.png')" title="Download PNG">PNG</button>
+                <button class="btn-mini btn-mini-lime" onclick="exportChartSvg('chart-dvs', 'ns_bench_archetype2_dvs.svg')" title="Export SVG">SVG</button>
+              </div>
             </div>
             <div class="chart-wrapper">
               <canvas id="chart-dvs"></canvas>
@@ -658,8 +696,18 @@
           </div>
           <div class="plot-card">
             <div class="plot-header">
-              <h4>Silicon Benchmark: Channels vs. Compliance Voltage</h4>
-              <span style="font-size:0.75rem; color:var(--ink-muted);">Click points to compare in Leaderboard</span>
+              <div>
+                <h4>Silicon Benchmark: Channels vs. Compliance Voltage</h4>
+                <span style="font-size:0.75rem; color:var(--ink-muted);">Click points to compare in Leaderboard</span>
+              </div>
+              <div class="chart-toolbar">
+                <button class="btn-mini" onclick="zoomChart('chart-hv', 0.8)" title="Zoom Out Both Scales">Zoom -</button>
+                <span id="chart-hv-zoom-lbl" class="zoom-label">100%</span>
+                <button class="btn-mini" onclick="zoomChart('chart-hv', 1.25)" title="Zoom In Both Scales">Zoom +</button>
+                <button class="btn-mini" onclick="resetChartZoom('chart-hv')" title="Reset Both Scales">Reset</button>
+                <button class="btn-mini" onclick="downloadChartPng('chart-hv', 'ns_bench_archetype3_hv_bcd.png')" title="Download PNG">PNG</button>
+                <button class="btn-mini btn-mini-lime" onclick="exportChartSvg('chart-hv', 'ns_bench_archetype3_hv_bcd.svg')" title="Export SVG">SVG</button>
+              </div>
             </div>
             <div class="chart-wrapper">
               <canvas id="chart-hv"></canvas>
@@ -758,8 +806,18 @@
           </div>
           <div class="plot-card">
             <div class="plot-header">
-              <h4>Silicon Benchmark: Channels vs. Voltage Swing</h4>
-              <span style="font-size:0.75rem; color:var(--ink-muted);">Click points to compare in Leaderboard</span>
+              <div>
+                <h4>Silicon Benchmark: Channels vs. Voltage Swing</h4>
+                <span style="font-size:0.75rem; color:var(--ink-muted);">Click points to compare in Leaderboard</span>
+              </div>
+              <div class="chart-toolbar">
+                <button class="btn-mini" onclick="zoomChart('chart-vcs', 0.8)" title="Zoom Out Both Scales">Zoom -</button>
+                <span id="chart-vcs-zoom-lbl" class="zoom-label">100%</span>
+                <button class="btn-mini" onclick="zoomChart('chart-vcs', 1.25)" title="Zoom In Both Scales">Zoom +</button>
+                <button class="btn-mini" onclick="resetChartZoom('chart-vcs')" title="Reset Both Scales">Reset</button>
+                <button class="btn-mini" onclick="downloadChartPng('chart-vcs', 'ns_bench_archetype4_vcs.png')" title="Download PNG">PNG</button>
+                <button class="btn-mini btn-mini-lime" onclick="exportChartSvg('chart-vcs', 'ns_bench_archetype4_vcs.svg')" title="Export SVG">SVG</button>
+              </div>
             </div>
             <div class="chart-wrapper">
               <canvas id="chart-vcs"></canvas>
@@ -858,8 +916,18 @@
           </div>
           <div class="plot-card">
             <div class="plot-header">
-              <h4>Silicon Benchmark: Compliance vs. Injected Current</h4>
-              <span style="font-size:0.75rem; color:var(--ink-muted);">Click points to compare in Leaderboard</span>
+              <div>
+                <h4>Silicon Benchmark: Compliance vs. Injected Current</h4>
+                <span style="font-size:0.75rem; color:var(--ink-muted);">Click points to compare in Leaderboard</span>
+              </div>
+              <div class="chart-toolbar">
+                <button class="btn-mini" onclick="zoomChart('chart-qcs', 0.8)" title="Zoom Out Both Scales">Zoom -</button>
+                <span id="chart-qcs-zoom-lbl" class="zoom-label">100%</span>
+                <button class="btn-mini" onclick="zoomChart('chart-qcs', 1.25)" title="Zoom In Both Scales">Zoom +</button>
+                <button class="btn-mini" onclick="resetChartZoom('chart-qcs')" title="Reset Both Scales">Reset</button>
+                <button class="btn-mini" onclick="downloadChartPng('chart-qcs', 'ns_bench_archetype5_qcs.png')" title="Download PNG">PNG</button>
+                <button class="btn-mini btn-mini-lime" onclick="exportChartSvg('chart-qcs', 'ns_bench_archetype5_qcs.svg')" title="Export SVG">SVG</button>
+              </div>
             </div>
             <div class="chart-wrapper">
               <canvas id="chart-qcs"></canvas>
@@ -951,8 +1019,18 @@
           </div>
           <div class="plot-card">
             <div class="plot-header">
-              <h4>Silicon Benchmark: Channel Count vs. Compliance</h4>
-              <span style="font-size:0.75rem; color:var(--ink-muted);">Click points to compare in Leaderboard</span>
+              <div>
+                <h4>Silicon Benchmark: Channel Count vs. Compliance</h4>
+                <span style="font-size:0.75rem; color:var(--ink-muted);">Click points to compare in Leaderboard</span>
+              </div>
+              <div class="chart-toolbar">
+                <button class="btn-mini" onclick="zoomChart('chart-density', 0.8)" title="Zoom Out Both Scales">Zoom -</button>
+                <span id="chart-density-zoom-lbl" class="zoom-label">100%</span>
+                <button class="btn-mini" onclick="zoomChart('chart-density', 1.25)" title="Zoom In Both Scales">Zoom +</button>
+                <button class="btn-mini" onclick="resetChartZoom('chart-density')" title="Reset Both Scales">Reset</button>
+                <button class="btn-mini" onclick="downloadChartPng('chart-density', 'ns_bench_archetype6_modular_density.png')" title="Download PNG">PNG</button>
+                <button class="btn-mini btn-mini-lime" onclick="exportChartSvg('chart-density', 'ns_bench_archetype6_modular_density.svg')" title="Export SVG">SVG</button>
+              </div>
             </div>
             <div class="chart-wrapper">
               <canvas id="chart-density"></canvas>
@@ -1058,8 +1136,18 @@
           </div>
           <div class="plot-card">
             <div class="plot-header">
-              <h4>Silicon Benchmark: Compliance vs. Recovery Latency</h4>
-              <span style="font-size:0.75rem; color:var(--ink-muted);">Click points to compare in Leaderboard</span>
+              <div>
+                <h4>Silicon Benchmark: Compliance vs. Recovery Latency</h4>
+                <span style="font-size:0.75rem; color:var(--ink-muted);">Click points to compare in Leaderboard</span>
+              </div>
+              <div class="chart-toolbar">
+                <button class="btn-mini" onclick="zoomChart('chart-closedloop', 0.8)" title="Zoom Out Both Scales">Zoom -</button>
+                <span id="chart-closedloop-zoom-lbl" class="zoom-label">100%</span>
+                <button class="btn-mini" onclick="zoomChart('chart-closedloop', 1.25)" title="Zoom In Both Scales">Zoom +</button>
+                <button class="btn-mini" onclick="resetChartZoom('chart-closedloop')" title="Reset Both Scales">Reset</button>
+                <button class="btn-mini" onclick="downloadChartPng('chart-closedloop', 'ns_bench_archetype7_closed_loop.png')" title="Download PNG">PNG</button>
+                <button class="btn-mini btn-mini-lime" onclick="exportChartSvg('chart-closedloop', 'ns_bench_archetype7_closed_loop.svg')" title="Export SVG">SVG</button>
+              </div>
             </div>
             <div class="chart-wrapper">
               <canvas id="chart-closedloop"></canvas>

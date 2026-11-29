@@ -59,6 +59,126 @@ const monoFontFamily = "'JetBrains Mono', monospace";
 const inkColor = '#151b20';
 const gridColor = 'rgba(21, 27, 32, 0.12)';
 
+// Global Chart Registry & Zoom Tracker (Adder-Website Style)
+window.CHART_INSTANCES = window.CHART_INSTANCES || {};
+window.CHART_ZOOM_LEVELS = window.CHART_ZOOM_LEVELS || {};
+
+function updateZoomLabel(canvasId, chart) {
+  const lbl = document.getElementById(`${canvasId}-zoom-lbl`);
+  if (!lbl) return;
+  if (chart && typeof chart.getZoomLevel === 'function') {
+    const lvl = chart.getZoomLevel();
+    lbl.textContent = `${Math.round(lvl * 100)}%`;
+    window.CHART_ZOOM_LEVELS[canvasId] = lvl;
+  }
+}
+
+window.zoomChart = function(canvasId, factor) {
+  const chart = window.CHART_INSTANCES[canvasId];
+  if (!chart) return;
+
+  if (typeof chart.zoom === 'function') {
+    chart.zoom({ x: factor, y: factor });
+    const current = (window.CHART_ZOOM_LEVELS[canvasId] || 1.0) * factor;
+    window.CHART_ZOOM_LEVELS[canvasId] = current;
+    const lbl = document.getElementById(`${canvasId}-zoom-lbl`);
+    if (lbl) lbl.textContent = `${Math.round(current * 100)}%`;
+  } else {
+    // Fallback: programmatic scale adjustment for both X and Y
+    ['x', 'y'].forEach(axis => {
+      const scale = chart.scales[axis];
+      if (scale) {
+        if (scale.type === 'logarithmic') {
+          const minLog = Math.log10(scale.min);
+          const maxLog = Math.log10(scale.max);
+          const center = (minLog + maxLog) / 2;
+          const span = (maxLog - minLog) / factor;
+          scale.options.min = Math.pow(10, center - span / 2);
+          scale.options.max = Math.pow(10, center + span / 2);
+        } else {
+          const center = (scale.min + scale.max) / 2;
+          const span = (scale.max - scale.min) / factor;
+          scale.options.min = center - span / 2;
+          scale.options.max = center + span / 2;
+        }
+      }
+    });
+    chart.update();
+    const current = (window.CHART_ZOOM_LEVELS[canvasId] || 1.0) * factor;
+    window.CHART_ZOOM_LEVELS[canvasId] = current;
+    const lbl = document.getElementById(`${canvasId}-zoom-lbl`);
+    if (lbl) lbl.textContent = `${Math.round(current * 100)}%`;
+  }
+};
+
+window.resetChartZoom = function(canvasId) {
+  const chart = window.CHART_INSTANCES[canvasId];
+  if (!chart) return;
+  if (typeof chart.resetZoom === 'function') {
+    chart.resetZoom();
+  } else {
+    if (chart.options.scales.x) {
+      delete chart.options.scales.x.min;
+      delete chart.options.scales.x.max;
+    }
+    if (chart.options.scales.y) {
+      delete chart.options.scales.y.min;
+      delete chart.options.scales.y.max;
+    }
+    chart.update();
+  }
+  window.CHART_ZOOM_LEVELS[canvasId] = 1.0;
+  const lbl = document.getElementById(`${canvasId}-zoom-lbl`);
+  if (lbl) lbl.textContent = '100%';
+};
+
+window.downloadChartPng = function(canvasId, filename) {
+  const canvas = document.getElementById(canvasId);
+  if (!canvas) return;
+
+  const exportCanvas = document.createElement('canvas');
+  exportCanvas.width = canvas.width;
+  exportCanvas.height = canvas.height;
+  const ctx = exportCanvas.getContext('2d');
+
+  // Fill solid paper background (matching adder-website #fffaf0 cream paper)
+  ctx.fillStyle = '#fffaf0';
+  ctx.fillRect(0, 0, exportCanvas.width, exportCanvas.height);
+  ctx.drawImage(canvas, 0, 0);
+
+  const a = document.createElement('a');
+  a.href = exportCanvas.toDataURL('image/png');
+  a.download = filename || `${canvasId}.png`;
+  document.body.appendChild(a);
+  a.click();
+  a.remove();
+};
+
+window.exportChartSvg = function(canvasId, filename) {
+  const canvas = document.getElementById(canvasId);
+  if (!canvas) return;
+
+  const w = canvas.width;
+  const h = canvas.height;
+  const dataUrl = canvas.toDataURL('image/png');
+
+  const svg = `<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}">
+  <rect width="${w}" height="${h}" rx="8" fill="#fffaf0" stroke="#151b20" stroke-width="2"/>
+  <image width="${w}" height="${h}" xlink:href="${dataUrl}"/>
+</svg>`;
+
+  const blob = new Blob([svg], { type: 'image/svg+xml;charset=utf-8' });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.download = filename || `${canvasId}.svg`;
+  a.href = url;
+  document.body.appendChild(a);
+  a.click();
+  a.remove();
+  URL.revokeObjectURL(url);
+};
+
 function getCommonOptions(xLabel, yLabel, xType = 'linear', yType = 'linear') {
   return {
     responsive: true,
@@ -66,6 +186,30 @@ function getCommonOptions(xLabel, yLabel, xType = 'linear', yType = 'linear') {
     plugins: {
       legend: {
         display: false
+      },
+      zoom: {
+        pan: {
+          enabled: true,
+          mode: 'xy',
+          modifierKey: null
+        },
+        zoom: {
+          wheel: {
+            enabled: true,
+            speed: 0.1,
+            modifierKey: 'ctrl'
+          },
+          pinch: {
+            enabled: true
+          },
+          mode: 'xy',
+          onZoom: function({ chart }) {
+            updateZoomLabel(chart.canvas.id, chart);
+          },
+          onZoomComplete: function({ chart }) {
+            updateZoomLabel(chart.canvas.id, chart);
+          }
+        }
       },
       tooltip: {
         backgroundColor: '#151b20',
@@ -185,7 +329,7 @@ function initArchetypeCharts(circuits) {
       }
     };
 
-    new Chart(ctxGlobal, {
+    window.CHART_INSTANCES['chart-global-landscape'] = new Chart(ctxGlobal, {
       type: 'scatter',
       data: { datasets },
       options: globalOptions
@@ -235,7 +379,7 @@ function initArchetypeCharts(circuits) {
       }
     };
 
-    new Chart(ctxScaling, {
+    window.CHART_INSTANCES['chart-scaling-law'] = new Chart(ctxScaling, {
       data: {
         datasets: [
           {
@@ -284,7 +428,7 @@ function initArchetypeCharts(circuits) {
       }
     });
 
-    new Chart(ctxCCS, {
+    window.CHART_INSTANCES['chart-ccs'] = new Chart(ctxCCS, {
       type: 'scatter',
       data: {
         datasets: [{
@@ -318,7 +462,7 @@ function initArchetypeCharts(circuits) {
       });
     });
 
-    new Chart(ctxDVS, {
+    window.CHART_INSTANCES['chart-dvs'] = new Chart(ctxDVS, {
       type: 'scatter',
       data: {
         datasets: [{
@@ -354,7 +498,7 @@ function initArchetypeCharts(circuits) {
       }
     });
 
-    new Chart(ctxHV, {
+    window.CHART_INSTANCES['chart-hv'] = new Chart(ctxHV, {
       type: 'scatter',
       data: {
         datasets: [{
@@ -388,7 +532,7 @@ function initArchetypeCharts(circuits) {
       });
     });
 
-    new Chart(ctxVCS, {
+    window.CHART_INSTANCES['chart-vcs'] = new Chart(ctxVCS, {
       type: 'scatter',
       data: {
         datasets: [{
@@ -422,7 +566,7 @@ function initArchetypeCharts(circuits) {
       });
     });
 
-    new Chart(ctxQCS, {
+    window.CHART_INSTANCES['chart-qcs'] = new Chart(ctxQCS, {
       type: 'scatter',
       data: {
         datasets: [{
@@ -456,7 +600,7 @@ function initArchetypeCharts(circuits) {
       });
     });
 
-    new Chart(ctxDensity, {
+    window.CHART_INSTANCES['chart-density'] = new Chart(ctxDensity, {
       type: 'scatter',
       data: {
         datasets: [{
@@ -492,7 +636,7 @@ function initArchetypeCharts(circuits) {
       }
     });
 
-    new Chart(ctxClosedLoop, {
+    window.CHART_INSTANCES['chart-closedloop'] = new Chart(ctxClosedLoop, {
       type: 'scatter',
       data: {
         datasets: [{

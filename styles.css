@@ -1122,3 +1122,59 @@ a {
   height: 380px;
 }
 
+/* Chart Toolbars & Zoom Controls (Adder-Website Style) */
+.chart-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+}
+
+.btn-mini {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.74rem;
+  font-weight: 700;
+  padding: 4px 8px;
+  border: 1.5px solid var(--ink);
+  border-radius: 6px;
+  background: var(--cyan-soft);
+  color: var(--ink);
+  cursor: pointer;
+  box-shadow: 1px 1px 0px var(--ink);
+  transition: all 0.15s ease;
+  line-height: 1.2;
+  text-decoration: none;
+}
+
+.btn-mini:hover {
+  transform: translate(-1px, -1px);
+  box-shadow: 2px 2px 0px var(--ink);
+  background: var(--yellow);
+}
+
+.btn-mini:active {
+  transform: translate(1px, 1px);
+  box-shadow: 0px 0px 0px var(--ink);
+}
+
+.btn-mini-lime {
+  background: var(--lime-soft);
+}
+.btn-mini-lime:hover {
+  background: var(--lime);
+}
+
+.zoom-label {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.78rem;
+  font-weight: 700;
+  min-width: 44px;
+  text-align: center;
+  color: var(--ink);
+  background: var(--paper-deep);
+  padding: 3px 6px;
+  border: 1.5px solid var(--ink);
+  border-radius: 4px;
+}
+
+
