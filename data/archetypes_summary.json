@@ -1,0 +1,71 @@
+{
+  "total_circuits": 223,
+  "archetypes": [
+    {
+      "id": "ccs",
+      "name": "Current-Controlled Stimulator (CCS)",
+      "badge": "Current-Mode",
+      "color": "#3b82f6",
+      "description": "Current-DAC or current-source output stages delivering programmable biphasic/monophasic rectangular current pulses with active or passive charge balancing."
+    },
+    {
+      "id": "dvs",
+      "name": "Dynamic Voltage Supply & Adiabatic (DVS)",
+      "badge": "Adiabatic / DVS",
+      "color": "#10b981",
+      "description": "Dynamic voltage scaling, inductive boost/buck tracking, or resonant switched-capacitor supplies tracking electrode polarization to minimize transistor dropout."
+    },
+    {
+      "id": "hv_bcd",
+      "name": "High-Voltage BCD & Output Drivers",
+      "badge": "High-Voltage",
+      "color": "#f59e0b",
+      "description": "High-voltage BCD, DMOS, or stacked CMOS drivers providing >12V to 100V compliance for high-impedance microelectrodes and deep neural tissue."
+    },
+    {
+      "id": "vcs",
+      "name": "Voltage-Controlled Stimulator (VCS)",
+      "badge": "Voltage-Mode",
+      "color": "#8b5cf6",
+      "description": "Direct voltage-pulse stimulation, active pulse-clamp discharge, or H-bridge switched stimulus drivers."
+    },
+    {
+      "id": "qcs",
+      "name": "Charge-Controlled & Switched-Capacitor",
+      "badge": "Charge-Metering",
+      "color": "#06b6d4",
+      "description": "Flying-capacitor charge redistribution, charge-metering packets, and multi-phase capacitive pumps ensuring inherent charge neutrality."
+    },
+    {
+      "id": "modular",
+      "name": "High-Density & Distributed Modular",
+      "badge": "High-Density",
+      "color": "#ec4899",
+      "description": "Pad-pitch matched output stages (<0.05 mm²/ch), wireless micro-implants (ultrasound/RF/optical), and scalable 64-1024+ channel stimulators."
+    },
+    {
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
+    },
+    {
+      "id": "emerging",
+      "name": "Emerging Neuromorphic & Synaptic",
+      "badge": "Neuromorphic",
+      "color": "#14b8a6",
+      "description": "Memristive/ferroelectric synaptic plasticity emulators, 2D material interfaces, and optogenetic micro-LED drivers."
+    }
+  ],
+  "counts": {
+    "ccs": 31,
+    "dvs": 15,
+    "hv_bcd": 31,
+    "vcs": 7,
+    "qcs": 7,
+    "modular": 4,
+    "closed_loop": 105,
+    "emerging": 23
+  }
+}

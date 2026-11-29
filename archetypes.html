@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Circuit Archetypes — NS-BENCH</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .archetype-card {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-lg);
+      padding: 2rem;
+      margin-bottom: 2rem;
+    }
+    .archetype-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      margin-bottom: 1rem;
+    }
+    .archetype-title {
+      font-size: 1.5rem;
+      font-weight: 800;
+      color: var(--text-main);
+    }
+    .archetype-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.5rem;
+      margin-top: 1.5rem;
+    }
+    .archetype-subbox {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+      padding: 1.25rem;
+    }
+    .archetype-subbox-title {
+      font-size: 0.85rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--accent-cyan);
+      margin-bottom: 0.5rem;
+    }
+    .equation-box {
+      background: #06090e;
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-sm);
+      padding: 0.75rem 1rem;
+      font-family: var(--font-mono);
+      font-size: 0.85rem;
+      color: #38bdf8;
+      margin: 0.75rem 0;
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand-group">
+        <a class="brand-badge" href="index.html">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 14H9v-2h2v2zm0-4H9V7h2v5zm4 4h-2v-2h2v2zm0-4h-2V7h2v5z"/></svg>
+          <span>NS-BENCH</span>
+        </a>
+        <div class="brand-meta">
+          <span class="brand-name">Neural Stimulator Circuits</span>
+          <span class="brand-sub">Open Archetypes & Silicon Benchmarks</span>
+        </div>
+      </div>
+
+      <nav class="header-nav">
+        <a class="nav-link" href="index.html">Leaderboard</a>
+        <a class="nav-link active" href="archetypes.html">Circuit Archetypes</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn-neo" href="https://github.com/neural-stimulator/benchmark" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 16 16" width="16" height="16" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+          <span>GitHub</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="hero-section" style="padding-top: 2.5rem;">
+    <h1 class="hero-title">Neural Stimulation Circuit Archetypes</h1>
+    <p class="hero-desc">
+      A comprehensive circuit taxonomy categorizing neural stimulation topologies by their physical driving mode, supply regulation, safety charge balancing, and closed-loop integration.
+    </p>
+
+    <!-- Archetype 1 -->
+    <div class="archetype-card">
+      <div class="archetype-header">
+        <div>
+          <span class="badge-tag" style="background: rgba(59, 130, 246, 0.2); color: #3b82f6; margin-bottom: 0.5rem;">Archetype 1</span>
+          <h2 class="archetype-title">Current-Controlled Stimulators (CCS / Current-Mode)</h2>
+        </div>
+      </div>
+      <p style="color: var(--text-muted); line-height: 1.6;">
+        The dominant stimulation topology in biomedical implants. A high-output-impedance current DAC (IDAC) drives the electrode interface, delivering rectangular biphasic current pulses invariant to biological tissue impedance variations.
+      </p>
+      <div class="equation-box">
+        I_stim = (V_ref / R_bias) &times; &sum; (b_i &times; 2^i) &emsp;|&emsp; V_ele(t) = I_stim &times; R_s + (I_stim / C_dl) &times; t
+      </div>
+      <div class="archetype-grid">
+        <div class="archetype-subbox">
+          <div class="archetype-subbox-title">Key Advantages</div>
+          <ul style="padding-left: 1.25rem; font-size: 0.85rem; color: var(--text-muted); line-height: 1.6;">
+            <li>Exact charge delivery: Q = I_stim &times; T_pulse regardless of electrode polarization.</li>
+            <li>Direct control of neuronal firing threshold and action potential recruitment.</li>
+            <li>Amenable to multi-channel current steering and monopolar/bipolar configurations.</li>
+          </ul>
+        </div>
+        <div class="archetype-subbox">
+          <div class="archetype-subbox-title">Circuit Challenges</div>
+          <ul style="padding-left: 1.25rem; font-size: 0.85rem; color: var(--text-muted); line-height: 1.6;">
+            <li>High power dissipation: P_wasted = (VDD - V_ele(t)) &times; I_stim during initial pulse onset.</li>
+            <li>Channel-length modulation requires cascode or active regulated-cascode structures, limiting headroom.</li>
+            <li>Requires active or passive charge balancing to prevent residual DC tissue damage.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- Archetype 2 -->
+    <div class="archetype-card">
+      <div class="archetype-header">
+        <div>
+          <span class="badge-tag" style="background: rgba(16, 185, 129, 0.2); color: #10b981; margin-bottom: 0.5rem;">Archetype 2</span>
+          <h2 class="archetype-title">Dynamic Voltage Supply & Adiabatic Stimulators (DVS)</h2>
+        </div>
+      </div>
+      <p style="color: var(--text-muted); line-height: 1.6;">
+        Replaces fixed high-voltage supply rails with dynamically regulated power converters (inductive boost/buck, resonant switched-capacitor) that track the ramping electrode polarization voltage V_ele(t), keeping current-source voltage dropout V_drop minimal.
+      </p>
+      <div class="equation-box">
+        VDDH(t) = V_ele(t) + V_HR &emsp;|&emsp; &eta;_stim = E_tissue / E_battery &approx; 80%–90% (vs. 20%–40% fixed-rail)
+      </div>
+      <div class="archetype-grid">
+        <div class="archetype-subbox">
+          <div class="archetype-subbox-title">Key Innovations</div>
+          <ul style="padding-left: 1.25rem; font-size: 0.85rem; color: var(--text-muted); line-height: 1.6;">
+            <li>Near-adiabatic energy transfer: slashes heat dissipation by 50% to 70%.</li>
+            <li>Digital zero-current switching (ZCS) in DCM using capacitive voltage-ratio quantizers.</li>
+            <li>Fast dynamic tracking (>100 mV/&mu;s) matching rapid microelectrode polarization.</li>
+          </ul>
+        </div>
+        <div class="archetype-subbox">
+          <div class="archetype-subbox-title">Trade-Offs</div>
+          <ul style="padding-left: 1.25rem; font-size: 0.85rem; color: var(--text-muted); line-height: 1.6;">
+            <li>Requires external inductors or multi-phase flying capacitor banks.</li>
+            <li>Complex multi-electrode sharing (Single-Inductor Multiple-Output control).</li>
+            <li>Ripple at switching node can couple into adjacent sensitive recording front-ends.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- Archetype 3 -->
+    <div class="archetype-card">
+      <div class="archetype-header">
+        <div>
+          <span class="badge-tag" style="background: rgba(245, 158, 11, 0.2); color: #f59e0b; margin-bottom: 0.5rem;">Archetype 3</span>
+          <h2 class="archetype-title">High-Voltage BCD & Output Drivers (>12V)</h2>
+        </div>
+      </div>
+      <p style="color: var(--text-muted); line-height: 1.6;">
+        Leverages specialized Bipolar-CMOS-DMOS (BCD) silicon processes, high-voltage LDMOS transistors, or stacked low-voltage transistors to provide voltage compliances from 15 V up to 100 V for deep brain stimulation, epiretinal prostheses, and transcutaneous nerve stimulation.
+      </p>
+      <div class="archetype-grid">
+        <div class="archetype-subbox">
+          <div class="archetype-subbox-title">Design Highlights</div>
+          <ul style="padding-left: 1.25rem; font-size: 0.85rem; color: var(--text-muted); line-height: 1.6;">
+            <li>Prevents transistor breakdown using active voltage monitoring and cascode stacking.</li>
+            <li>Ultra-fast level shifters and gate drivers (sub-10 ns) minimizing shoot-through currents.</li>
+            <li>Direct driving of small-geometry penetrating microelectrodes (Z > 100 k&Omega;).</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- Archetype 4 -->
+    <div class="archetype-card">
+      <div class="archetype-header">
+        <div>
+          <span class="badge-tag" style="background: rgba(99, 102, 241, 0.2); color: #6366f1; margin-bottom: 0.5rem;">Archetype 4</span>
+          <h2 class="archetype-title">Bidirectional Closed-Loop & Artifact-Tolerant Interfaces</h2>
+        </div>
+      </div>
+      <p style="color: var(--text-muted); line-height: 1.6;">
+        Combines multi-channel stimulation with high-gain, low-noise neural recording on the same silicon die. Integrates hardware artifact suppression (input blanking switches, automatic threshold-triggered recovery, or phase-cancellation loops) to enable sub-millisecond post-stimulus neural recording.
+      </p>
+      <div class="equation-box">
+        T_recovery &lt; 1 ms &emsp;|&emsp; V_artifact &le; 6 V_pp &emsp;|&emsp; Input Noise &le; 6 &mu;V_rms (AP band)
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p><strong>NS-BENCH</strong> &mdash; Open Neural Stimulation Benchmark & Circuit Archetype Discovery Platform</p>
+    <p style="margin-top: 0.5rem; color: var(--text-dim);">
+      Maintained by Neural Stimulation Lab &bull; Sourced directly from grounded-truth IEEE publications &bull; Open-source on GitHub
+    </p>
+  </footer>
+</body>
+</html>
