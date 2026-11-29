@@ -341,12 +341,12 @@ function renderLeaderboard() {
         <span class="tag-neo ${tagClass}">${archName}</span>
       </td>
       <td class="mono">${escapeHtml(c.technology || 'CMOS')}</td>
-      <td class="mono" style="font-weight: 700; color: ${parseFloat(c.voltage_compliance) > 10 ? 'var(--coral)' : 'inherit'};">
-        ${escapeHtml(c.voltage_compliance || '—')}
-      </td>
       <td class="mono">${escapeHtml(c.area_per_channel || '—')}</td>
       <td class="mono">${getSupplyVoltageSummary(c).count || '—'}</td>
       <td class="mono">${escapeHtml(getSupplyVoltageDisplay(c))}</td>
+      <td class="mono" style="font-weight: 700; color: ${parseFloat(c.voltage_compliance) > 10 ? 'var(--coral)' : 'inherit'};">
+        ${escapeHtml(c.voltage_compliance || '—')}
+      </td>
       <td class="mono">${escapeHtml(c.max_current || c.current_range || '—')}</td>
       <td class="mono">${escapeHtml(c.num_channels || c.channels || '1')}</td>
       <td>
