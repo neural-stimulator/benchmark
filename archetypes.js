@@ -4,6 +4,7 @@
  */
 
 document.addEventListener('DOMContentLoaded', async () => {
+  fetchGitHubStars();
   try {
     const res = await fetch('data/neural_stimulators.json');
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
@@ -13,6 +14,18 @@ document.addEventListener('DOMContentLoaded', async () => {
     console.error('Failed to load neural stimulator benchmark data:', err);
   }
 });
+
+async function fetchGitHubStars() {
+  try {
+    const res = await fetch('https://api.github.com/repos/neural-stimulator/benchmark');
+    if (!res.ok) return;
+    const info = await res.json();
+    const el = document.getElementById('github-star-count');
+    if (el && typeof info.stargazers_count === 'number') {
+      el.textContent = String(info.stargazers_count);
+    }
+  } catch (_) { }
+}
 
 // Utility parsers for grounded metrics
 function parseCompliance(item) {

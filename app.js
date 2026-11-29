@@ -11,11 +11,24 @@ let currentSort = { field: 'year', dir: 'desc' };
 let diffHighlightEnabled = false;
 
 document.addEventListener('DOMContentLoaded', async () => {
+  fetchGitHubStars();
   await loadCircuitsData();
   setupEventListeners();
   checkUrlParams();
   renderLeaderboard();
 });
+
+async function fetchGitHubStars() {
+  try {
+    const res = await fetch('https://api.github.com/repos/neural-stimulator/benchmark');
+    if (!res.ok) return;
+    const info = await res.json();
+    const el = document.getElementById('github-star-count');
+    if (el && typeof info.stargazers_count === 'number') {
+      el.textContent = String(info.stargazers_count);
+    }
+  } catch (_) { }
+}
 
 async function loadCircuitsData() {
   try {
