@@ -1,6 +1,6 @@
 /**
- * Neural Stimulator Benchmark Platform
- * Interactive client-side application logic
+ * NS-BENCH: Neural Stimulator Benchmark Platform
+ * Neo-Brutalist Client-Side Application Logic (adder-website & score-circuits design)
  */
 
 let circuitsData = [];
@@ -8,10 +8,12 @@ let filteredData = [];
 let compareList = [];
 let currentFilter = 'all';
 let currentSort = { field: 'year', dir: 'desc' };
+let diffHighlightEnabled = false;
 
 document.addEventListener('DOMContentLoaded', async () => {
   await loadCircuitsData();
   setupEventListeners();
+  checkUrlParams();
   renderLeaderboard();
 });
 
@@ -20,30 +22,57 @@ async function loadCircuitsData() {
     const res = await fetch('data/neural_stimulators.json');
     circuitsData = await res.json();
     filteredData = [...circuitsData];
-    updateStats();
+    updateStatsAndCounts();
   } catch (err) {
     console.error('Failed to load neural_stimulators.json:', err);
   }
 }
 
-function updateStats() {
+function updateStatsAndCounts() {
   const total = circuitsData.length;
-  document.getElementById('stat-total-circuits').textContent = total;
-  
-  // High compliance count (> 10V)
-  const highComp = circuitsData.filter(c => {
-    const num = parseFloat(c.voltage_compliance.replace(/[^0-9\.]/g, ''));
-    return !isNaN(num) && num >= 10.0;
-  }).length;
-  document.getElementById('stat-high-comp').textContent = highComp;
+  const statTotal = document.getElementById('stat-total-circuits');
+  if (statTotal) statTotal.textContent = total;
 
-  // Closed loop count
-  const closedLoop = circuitsData.filter(c => c.archetype.id === 'closed_loop').length;
-  document.getElementById('stat-closed-loop').textContent = closedLoop;
+  // Archetype counts
+  const counts = {
+    all: total,
+    ccs: 0,
+    dvs: 0,
+    hv_bcd: 0,
+    vcs: 0,
+    qcs: 0,
+    modular: 0,
+    closed_loop: 0
+  };
 
-  // In-vivo count
-  const inVivo = circuitsData.filter(c => c.validation_model.includes('In-Vivo')).length;
-  document.getElementById('stat-in-vivo').textContent = inVivo;
+  let highComp = 0;
+  let inVivo = 0;
+
+  circuitsData.forEach(c => {
+    const arch = c.archetype ? c.archetype.id : 'ccs';
+    if (counts[arch] !== undefined) counts[arch]++;
+
+    const compNum = parseFloat((c.voltage_compliance || '').replace(/[^0-9\.]/g, ''));
+    if (!isNaN(compNum) && compNum >= 10.0) highComp++;
+
+    if ((c.validation_model || '').toLowerCase().includes('in-vivo')) inVivo++;
+  });
+
+  // Update hero stats
+  const statHighComp = document.getElementById('stat-high-comp');
+  if (statHighComp) statHighComp.textContent = `${highComp}+`;
+
+  const statClosedLoop = document.getElementById('stat-closed-loop');
+  if (statClosedLoop) statClosedLoop.textContent = counts.closed_loop;
+
+  const statInVivo = document.getElementById('stat-in-vivo');
+  if (statInVivo) statInVivo.textContent = `${inVivo}+`;
+
+  // Update filter pill counts
+  Object.keys(counts).forEach(key => {
+    const el = document.getElementById(`count-${key}`);
+    if (el) el.textContent = counts[key];
+  });
 }
 
 function setupEventListeners() {
@@ -63,12 +92,13 @@ function setupEventListeners() {
       pills.forEach(p => p.classList.remove('active'));
       pill.classList.add('active');
       currentFilter = pill.getAttribute('data-archetype');
-      applyFilters(document.getElementById('search-input').value.toLowerCase().trim());
+      const q = searchInput ? searchInput.value.toLowerCase().trim() : '';
+      applyFilters(q);
     });
   });
 
   // Table header sorting
-  document.querySelectorAll('.benchmark-table th.sortable').forEach(th => {
+  document.querySelectorAll('.neo-table th.sortable').forEach(th => {
     th.addEventListener('click', () => {
       const field = th.getAttribute('data-sort');
       if (currentSort.field === field) {
@@ -78,291 +108,428 @@ function setupEventListeners() {
         currentSort.dir = 'desc';
       }
       sortData();
+      updateSortHeaderClasses();
       renderLeaderboard();
     });
   });
 
-  // Compare clear button
-  const clearBtn = document.getElementById('tray-clear-btn');
-  if (clearBtn) {
-    clearBtn.addEventListener('click', () => {
-      compareList = [];
-      updateCompareTray();
-    });
-  }
-
-  // Open compare modal
-  const openCompareBtn = document.getElementById('tray-compare-btn');
-  if (openCompareBtn) {
-    openCompareBtn.addEventListener('click', openCompareModal);
-  }
-
-  // Close modals
-  document.querySelectorAll('.modal-close').forEach(btn => {
-    btn.addEventListener('click', () => {
-      document.querySelectorAll('.modal-overlay').forEach(m => m.classList.remove('open'));
-    });
+  // Keyboard shortcut: 'C' to open compare modal
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'c' || e.key === 'C') {
+      if (!['INPUT', 'TEXTAREA'].includes(document.activeElement.tagName)) {
+        if (compareList.length > 0) {
+          openCompareModal();
+        }
+      }
+    } else if (e.key === 'Escape') {
+      closeAllModals();
+    }
   });
+
+  // Compare buttons
+  const openCompareBtn = document.getElementById('open-compare-btn');
+  if (openCompareBtn) openCompareBtn.addEventListener('click', openCompareModal);
+
+  const drawerOpenBtn = document.getElementById('drawer-open-btn');
+  if (drawerOpenBtn) drawerOpenBtn.addEventListener('click', openCompareModal);
+
+  const drawerClearBtn = document.getElementById('drawer-clear-btn');
+  if (drawerClearBtn) drawerClearBtn.addEventListener('click', clearCompareList);
+
+  const compareCloseBtn = document.getElementById('compare-close-btn');
+  if (compareCloseBtn) compareCloseBtn.addEventListener('click', () => {
+    document.getElementById('compare-modal').classList.remove('active');
+  });
+
+  const detailCloseBtn = document.getElementById('detail-close-btn');
+  if (detailCloseBtn) detailCloseBtn.addEventListener('click', () => {
+    document.getElementById('detail-modal').classList.remove('active');
+  });
+
+  // Highlight differences toggle
+  const diffToggleBtn = document.getElementById('diff-toggle-btn');
+  if (diffToggleBtn) {
+    diffToggleBtn.addEventListener('click', () => {
+      diffHighlightEnabled = !diffHighlightEnabled;
+      diffToggleBtn.style.background = diffHighlightEnabled ? 'var(--yellow)' : 'var(--lime)';
+      diffToggleBtn.textContent = diffHighlightEnabled ? 'Differences Highlighted' : 'Highlight Differences';
+      renderCompareMatrix();
+    });
+  }
+
+  // Close modals on overlay click
+  ['compare-modal', 'detail-modal'].forEach(id => {
+    const el = document.getElementById(id);
+    if (el) {
+      el.addEventListener('click', (e) => {
+        if (e.target === el) el.classList.remove('active');
+      });
+    }
+  });
+
+  // Nav link for comparator
+  const tabCompare = document.getElementById('tab-open-compare');
+  if (tabCompare) {
+    tabCompare.addEventListener('click', (e) => {
+      e.preventDefault();
+      openCompareModal();
+    });
+  }
+}
+
+function checkUrlParams() {
+  try {
+    const params = new URLSearchParams(window.location.search);
+    const comp = params.get('compare');
+    if (comp) {
+      const slugs = comp.split(',');
+      slugs.forEach(s => {
+        const item = circuitsData.find(c => c.slug === s);
+        if (item && !compareList.some(x => x.slug === item.slug) && compareList.length < 4) {
+          compareList.push(item);
+        }
+      });
+      updateCompareDrawer();
+      if (compareList.length > 0) {
+        openCompareModal();
+      }
+    }
+  } catch (e) {}
 }
 
 function applyFilters(query) {
-  filteredData = circuitsData.filter(item => {
-    const matchesArch = currentFilter === 'all' || item.archetype.id === currentFilter;
-    const matchesQuery = !query || 
-      item.title.toLowerCase().includes(query) ||
-      item.authors.toLowerCase().includes(query) ||
-      item.technology.toLowerCase().includes(query) ||
-      item.publication.toLowerCase().includes(query) ||
-      item.tldr.toLowerCase().includes(query);
-    return matchesArch && matchesQuery;
+  filteredData = circuitsData.filter(c => {
+    const matchesArchetype = currentFilter === 'all' || (c.archetype && c.archetype.id === currentFilter);
+    const titleMatch = (c.title || '').toLowerCase().includes(query);
+    const authMatch = (c.authors || '').toLowerCase().includes(query);
+    const techMatch = (c.technology || '').toLowerCase().includes(query);
+    const pubMatch = (c.publication || '').toLowerCase().includes(query);
+    const archMatch = (c.archetype ? c.archetype.name : '').toLowerCase().includes(query);
+    const matchesSearch = !query || titleMatch || authMatch || techMatch || pubMatch || archMatch;
+    return matchesArchetype && matchesSearch;
   });
 
   sortData();
   renderLeaderboard();
+
+  const countBadge = document.getElementById('table-count-badge');
+  if (countBadge) {
+    countBadge.textContent = `Showing ${filteredData.length} Circuits`;
+  }
 }
 
 function sortData() {
   const { field, dir } = currentSort;
-  filteredData.sort((a, b) => {
-    let valA = a[field];
-    let valB = b[field];
+  const factor = dir === 'asc' ? 1 : -1;
 
-    if (field === 'year') {
-      valA = parseInt(valA) || 0;
-      valB = parseInt(valB) || 0;
-    } else if (field === 'voltage_compliance' || field === 'max_current') {
-      valA = parseFloat(String(valA).replace(/[^0-9\.]/g, '')) || 0;
-      valB = parseFloat(String(valB).replace(/[^0-9\.]/g, '')) || 0;
-    } else {
-      valA = String(valA).toLowerCase();
-      valB = String(valB).toLowerCase();
+  filteredData.sort((a, b) => {
+    let va = a[field] || '';
+    let vb = b[field] || '';
+
+    if (field === 'archetype') {
+      va = a.archetype ? a.archetype.name : '';
+      vb = b.archetype ? b.archetype.name : '';
+    } else if (field === 'voltage') {
+      va = parseFloat((a.voltage_compliance || '0').replace(/[^0-9\.]/g, '')) || 0;
+      vb = parseFloat((b.voltage_compliance || '0').replace(/[^0-9\.]/g, '')) || 0;
+      return (va - vb) * factor;
+    } else if (field === 'year') {
+      va = parseInt(a.year, 10) || 0;
+      vb = parseInt(b.year, 10) || 0;
+      return (va - vb) * factor;
+    } else if (field === 'channels') {
+      va = parseInt((a.channels || '0').replace(/[^0-9]/g, ''), 10) || 0;
+      vb = parseInt((b.channels || '0').replace(/[^0-9]/g, ''), 10) || 0;
+      return (va - vb) * factor;
     }
 
-    if (valA < valB) return dir === 'asc' ? -1 : 1;
-    if (valA > valB) return dir === 'asc' ? 1 : -1;
-    return 0;
+    return va.toString().localeCompare(vb.toString()) * factor;
   });
 }
 
+function updateSortHeaderClasses() {
+  document.querySelectorAll('.neo-table th.sortable').forEach(th => {
+    th.classList.remove('sorted-asc', 'sorted-desc');
+    if (th.getAttribute('data-sort') === currentSort.field) {
+      th.classList.add(currentSort.dir === 'asc' ? 'sorted-asc' : 'sorted-desc');
+    }
+  });
+}
+
+function getArchetypeBadgeClass(archId) {
+  switch (archId) {
+    case 'ccs': return 'tag-yellow';
+    case 'dvs': return 'tag-lime';
+    case 'hv_bcd': return 'tag-coral';
+    case 'vcs': return 'tag-cyan';
+    case 'qcs': return 'tag-purple';
+    case 'modular': case 'high_density': return 'tag-teal';
+    case 'closed_loop': return 'tag-blue';
+    default: return 'tag-yellow';
+  }
+}
+
 function renderLeaderboard() {
-  const tbody = document.getElementById('circuits-tbody');
+  const tbody = document.getElementById('table-body');
   if (!tbody) return;
+
   tbody.innerHTML = '';
 
   if (filteredData.length === 0) {
-    tbody.innerHTML = `<tr><td colspan="9" style="text-align: center; padding: 2rem; color: var(--text-dim);">No matching circuit benchmarks found.</td></tr>`;
+    tbody.innerHTML = `<tr><td colspan="9" style="text-align:center; padding: 32px; color: var(--ink-muted); font-weight:700;">No circuits matching your search criteria.</td></tr>`;
     return;
   }
 
   filteredData.forEach(c => {
-    const isCompared = compareList.some(item => item.slug === c.slug);
     const tr = document.createElement('tr');
+    const isCompared = compareList.some(item => item.slug === c.slug);
+    if (isCompared) tr.classList.add('row-selected');
+
+    const archId = c.archetype ? c.archetype.id : 'ccs';
+    const archName = c.archetype ? c.archetype.name : 'CCS';
+    const tagClass = getArchetypeBadgeClass(archId);
+
     tr.innerHTML = `
+      <td style="text-align: center;" onclick="event.stopPropagation();">
+        <input type="checkbox" class="compare-checkbox" ${isCompared ? 'checked' : ''} data-slug="${c.slug}" title="Add to comparison">
+      </td>
+      <td class="mono" style="font-weight: 700;">${c.year || '—'}</td>
       <td>
-        <button class="btn-neo btn-sm ${isCompared ? 'btn-primary' : ''}" onclick="toggleCompare('${c.slug}')">
-          ${isCompared ? '✓ Added' : '+ Compare'}
-        </button>
-      </td>
-      <td class="circuit-title-cell">
-        <a class="circuit-title" onclick="openDetailModal('${c.slug}')">${escapeHtml(c.title)}</a>
-        <span class="circuit-meta">${escapeHtml(c.publication)} (${c.year}) &bull; ${escapeHtml(c.authors.split(',')[0])} et al.</span>
-      </td>
-      <td>
-        <span class="badge-tag" style="background: ${c.archetype.color}22; color: ${c.archetype.color}; border: 1px solid ${c.archetype.color}44;">
-          ${escapeHtml(c.archetype.badge)}
-        </span>
-      </td>
-      <td style="font-family: var(--font-mono); font-size: 0.8rem;">${escapeHtml(c.technology)}</td>
-      <td style="font-family: var(--font-mono); font-weight: 700; color: ${c.voltage_compliance !== 'N/A' ? 'var(--accent-cyan)' : 'var(--text-dim)'};">
-        ${escapeHtml(c.voltage_compliance)}
-      </td>
-      <td style="font-family: var(--font-mono); font-weight: 600;">${escapeHtml(c.max_current)}</td>
-      <td style="font-family: var(--font-mono); color: var(--accent-emerald);">${escapeHtml(c.efficiency)}</td>
-      <td>
-        <span class="badge-tag" style="background: rgba(255,255,255,0.06); color: var(--text-muted);">
-          ${escapeHtml(c.validation_model)}
-        </span>
+        <div class="circuit-title">${escapeHtml(c.title || c.slug)}</div>
+        <div class="circuit-authors">${escapeHtml((c.authors || '').slice(0, 60))} &bull; <em>${escapeHtml(c.publication || '')}</em></div>
       </td>
       <td>
-        <button class="btn-neo btn-sm" onclick="openDetailModal('${c.slug}')">Details &rarr;</button>
+        <span class="tag-neo ${tagClass}">${archName}</span>
+      </td>
+      <td class="mono">${escapeHtml(c.technology || 'CMOS')}</td>
+      <td class="mono" style="font-weight: 700; color: ${parseFloat(c.voltage_compliance) > 10 ? 'var(--coral)' : 'inherit'};">
+        ${escapeHtml(c.voltage_compliance || '—')}
+      </td>
+      <td class="mono">${escapeHtml(c.current_range || '—')}</td>
+      <td class="mono">${escapeHtml(c.channels || '1')}</td>
+      <td>
+        <span class="tag-neo" style="background: var(--paper-deep);">${escapeHtml(c.validation_model || 'Bench')}</span>
       </td>
     `;
+
+    // Click row to view details
+    tr.addEventListener('click', () => openCircuitDetail(c));
+
+    // Checkbox toggle
+    const chk = tr.querySelector('.compare-checkbox');
+    chk.addEventListener('change', (e) => {
+      e.stopPropagation();
+      toggleCompareItem(c, chk.checked);
+    });
+
     tbody.appendChild(tr);
   });
 }
 
-function toggleCompare(slug) {
-  const existingIdx = compareList.findIndex(c => c.slug === slug);
-  if (existingIdx >= 0) {
-    compareList.splice(existingIdx, 1);
-  } else {
+function toggleCompareItem(circuit, isChecked) {
+  if (isChecked) {
     if (compareList.length >= 4) {
       alert('You can compare at most 4 circuits simultaneously.');
+      renderLeaderboard();
       return;
     }
-    const circuit = circuitsData.find(c => c.slug === slug);
-    if (circuit) compareList.push(circuit);
+    if (!compareList.some(item => item.slug === circuit.slug)) {
+      compareList.push(circuit);
+    }
+  } else {
+    compareList = compareList.filter(item => item.slug !== circuit.slug);
   }
-  updateCompareTray();
+  updateCompareDrawer();
   renderLeaderboard();
 }
 
-function updateCompareTray() {
-  const tray = document.getElementById('compare-tray');
-  const chipsContainer = document.getElementById('tray-chips');
-  const countBadge = document.getElementById('tray-count');
-  
-  if (!tray || !chipsContainer) return;
+function updateCompareDrawer() {
+  const drawer = document.getElementById('compare-drawer');
+  const countBadge = document.getElementById('compare-count-badge');
+  const drawerCount = document.getElementById('drawer-count');
+  const chipsContainer = document.getElementById('compare-drawer-chips');
 
-  if (compareList.length === 0) {
-    tray.classList.remove('visible');
-    return;
+  const count = compareList.length;
+  if (countBadge) countBadge.textContent = count;
+  if (drawerCount) drawerCount.textContent = count;
+
+  if (count > 0) {
+    drawer.classList.add('visible');
+  } else {
+    drawer.classList.remove('visible');
   }
 
-  tray.classList.add('visible');
-  if (countBadge) countBadge.textContent = compareList.length;
+  if (chipsContainer) {
+    chipsContainer.innerHTML = compareList.map(c => `
+      <div class="drawer-chip">
+        <span>${escapeHtml((c.title || c.slug).slice(0, 18))}...</span>
+        <span class="drawer-chip-remove" onclick="removeCompareSlug('${c.slug}')">&times;</span>
+      </div>
+    `).join('');
+  }
+}
 
-  chipsContainer.innerHTML = compareList.map(c => `
-    <div class="tray-chip">
-      <span style="max-width: 150px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;">${escapeHtml(c.title)}</span>
-      <span class="chip-remove" onclick="toggleCompare('${c.slug}')">&times;</span>
-    </div>
-  `).join('');
+window.removeCompareSlug = function(slug) {
+  compareList = compareList.filter(c => c.slug !== slug);
+  updateCompareDrawer();
+  renderLeaderboard();
+  renderCompareMatrix();
+};
+
+function clearCompareList() {
+  compareList = [];
+  updateCompareDrawer();
+  renderLeaderboard();
+  document.getElementById('compare-modal').classList.remove('active');
 }
 
 function openCompareModal() {
-  if (compareList.length === 0) return;
-  const modal = document.getElementById('compare-modal');
-  const content = document.getElementById('compare-modal-content');
-  if (!modal || !content) return;
-
-  let headerHtml = compareList.map(c => `
-    <th style="min-width: 200px;">
-      <div style="font-weight: 700; color: var(--text-main); margin-bottom: 0.3rem;">${escapeHtml(c.title)}</div>
-      <div style="font-size: 0.75rem; color: var(--text-muted);">${escapeHtml(c.publication)} (${c.year})</div>
-      <span class="badge-tag" style="margin-top: 0.4rem; background: ${c.archetype.color}22; color: ${c.archetype.color};">
-        ${escapeHtml(c.archetype.badge)}
-      </span>
-    </th>
-  `).join('');
-
-  const specs = [
-    { label: 'Primary Archetype', key: c => c.archetype.name },
-    { label: 'Technology Node', key: c => c.technology },
-    { label: 'Voltage Compliance', key: c => c.voltage_compliance },
-    { label: 'Supply Voltage', key: c => c.supply_voltage },
-    { label: 'Maximum Current', key: c => c.max_current },
-    { label: 'Energy / Conversion Efficiency', key: c => c.efficiency },
-    { label: 'Channels', key: c => c.num_channels },
-    { label: 'Charge Balancing', key: c => c.charge_balancing },
-    { label: 'Area per Channel', key: c => c.area_per_channel },
-    { label: 'Standby / Quiescent Power', key: c => c.standby_power },
-    { label: 'Artifact Tolerance', key: c => c.artifact_tolerance },
-    { label: 'Biological Validation', key: c => c.validation_model }
-  ];
-
-  let rowsHtml = specs.map(s => `
-    <tr>
-      <td style="font-weight: 600; color: var(--text-muted); background: var(--bg-card); width: 220px;">${s.label}</td>
-      ${compareList.map(c => `<td style="font-family: var(--font-mono);">${escapeHtml(s.key(c))}</td>`).join('')}
-    </tr>
-  `).join('');
-
-  content.innerHTML = `
-    <h2 style="font-size: 1.5rem; font-weight: 800; margin-bottom: 1.5rem; color: var(--text-main);">
-      Architecture & Specification Comparison
-    </h2>
-    <div style="overflow-x: auto;">
-      <table class="benchmark-table" style="width: 100%;">
-        <thead>
-          <tr>
-            <th style="background: var(--bg-card);">Specification</th>
-            ${headerHtml}
-          </tr>
-        </thead>
-        <tbody>
-          ${rowsHtml}
-        </tbody>
-      </table>
-    </div>
-  `;
-
-  modal.classList.add('open');
+  if (compareList.length === 0) {
+    // Select top 3 as initial default if empty (like adder-website)
+    compareList = filteredData.slice(0, 3);
+    updateCompareDrawer();
+    renderLeaderboard();
+  }
+  renderCompareMatrix();
+  document.getElementById('compare-modal').classList.add('active');
 }
 
-function openDetailModal(slug) {
-  const circuit = circuitsData.find(c => c.slug === slug);
-  if (!circuit) return;
+function renderCompareMatrix() {
+  const thead = document.getElementById('compare-matrix-head');
+  const tbody = document.getElementById('compare-matrix-body');
+  if (!thead || !tbody) return;
 
-  const modal = document.getElementById('detail-modal');
-  const body = document.getElementById('detail-modal-body');
-  if (!modal || !body) return;
+  if (compareList.length === 0) {
+    tbody.innerHTML = `<tr><td colspan="5" style="text-align:center; padding: 30px;">Select at least one circuit to compare.</td></tr>`;
+    return;
+  }
 
-  const figsHtml = circuit.figures && circuit.figures.length > 0 ? `
-    <h3 style="font-size: 1.1rem; font-weight: 700; margin: 1.5rem 0 0.75rem; color: var(--text-main);">Schematic & Visual Evidence</h3>
-    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1rem;">
-      ${circuit.figures.slice(0, 3).map(f => `
-        <div style="background: var(--bg-card); border: 1px solid var(--border-color); border-radius: var(--radius-sm); padding: 0.75rem;">
-          <img src="../${f.file}" alt="${escapeHtml(f.caption)}" style="max-width: 100%; height: auto; border-radius: 4px; display: block; margin-bottom: 0.5rem;" onerror="this.style.display='none';">
-          <div style="font-size: 0.75rem; color: var(--text-muted); line-height: 1.4;">${escapeHtml(f.caption)}</div>
-        </div>
+  // Header row
+  thead.innerHTML = `
+    <tr>
+      <th class="param-col">Specification / Metric</th>
+      ${compareList.map(c => `
+        <th style="min-width: 220px;">
+          <div style="display:flex; justify-content:space-between; align-items:flex-start;">
+            <div style="font-size:0.9rem; font-weight:800; line-height:1.2;">${escapeHtml(c.title)}</div>
+            <button onclick="removeCompareSlug('${c.slug}')" style="background:none; border:none; color:var(--coral); font-weight:900; font-size:1.1rem; cursor:pointer;" title="Remove">&times;</button>
+          </div>
+          <div style="font-size:0.75rem; color:var(--ink-muted); margin-top:4px;">${escapeHtml(c.authors.slice(0, 35))} &bull; ${c.year}</div>
+        </th>
       `).join('')}
-    </div>
-  ` : '';
-
-  body.innerHTML = `
-    <div style="margin-bottom: 1.5rem;">
-      <span class="badge-tag" style="background: ${circuit.archetype.color}22; color: ${circuit.archetype.color}; margin-bottom: 0.5rem;">
-        ${escapeHtml(circuit.archetype.name)}
-      </span>
-      <h2 style="font-size: 1.4rem; font-weight: 800; margin-bottom: 0.5rem; color: var(--text-main);">${escapeHtml(circuit.title)}</h2>
-      <div style="font-size: 0.85rem; color: var(--text-muted);">
-        ${escapeHtml(circuit.authors)} &bull; <strong>${escapeHtml(circuit.publication)}</strong> (${circuit.year})
-      </div>
-      ${circuit.doi ? `<div style="font-size: 0.8rem; margin-top: 0.25rem;"><a href="https://doi.org/${circuit.doi}" target="_blank" style="color: var(--accent-cyan); text-decoration: underline;">DOI: ${circuit.doi}</a></div>` : ''}
-    </div>
-
-    <div style="background: var(--bg-card); border-left: 4px solid var(--accent-primary); border-radius: 4px; padding: 1rem; margin-bottom: 1.5rem;">
-      <div style="font-size: 0.75rem; font-weight: 700; text-transform: uppercase; color: var(--accent-primary); margin-bottom: 0.25rem;">TL;DR Summary</div>
-      <div style="font-size: 0.9rem; color: var(--text-main); line-height: 1.6;">${escapeHtml(circuit.tldr)}</div>
-    </div>
-
-    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 0.75rem; margin-bottom: 1.5rem;">
-      <div class="stat-card" style="padding: 0.75rem;">
-        <div class="stat-label">Technology</div>
-        <div style="font-family: var(--font-mono); font-size: 0.95rem; font-weight: 700;">${escapeHtml(circuit.technology)}</div>
-      </div>
-      <div class="stat-card" style="padding: 0.75rem;">
-        <div class="stat-label">Voltage Compliance</div>
-        <div style="font-family: var(--font-mono); font-size: 0.95rem; font-weight: 700; color: var(--accent-cyan);">${escapeHtml(circuit.voltage_compliance)}</div>
-      </div>
-      <div class="stat-card" style="padding: 0.75rem;">
-        <div class="stat-label">Max Current</div>
-        <div style="font-family: var(--font-mono); font-size: 0.95rem; font-weight: 700;">${escapeHtml(circuit.max_current)}</div>
-      </div>
-      <div class="stat-card" style="padding: 0.75rem;">
-        <div class="stat-label">Efficiency</div>
-        <div style="font-family: var(--font-mono); font-size: 0.95rem; font-weight: 700; color: var(--accent-emerald);">${escapeHtml(circuit.efficiency)}</div>
-      </div>
-      <div class="stat-card" style="padding: 0.75rem;">
-        <div class="stat-label">Charge Balancing</div>
-        <div style="font-family: var(--font-mono); font-size: 0.95rem; font-weight: 700;">${escapeHtml(circuit.charge_balancing)}</div>
-      </div>
-      <div class="stat-card" style="padding: 0.75rem;">
-        <div class="stat-label">Biological Model</div>
-        <div style="font-family: var(--font-mono); font-size: 0.95rem; font-weight: 700;">${escapeHtml(circuit.validation_model)}</div>
-      </div>
-    </div>
-
-    ${figsHtml}
+    </tr>
   `;
 
-  modal.classList.add('open');
+  // Specs rows
+  const rows = [
+    { label: 'Circuit Archetype', key: 'archetype', fn: c => c.archetype ? c.archetype.name : 'CCS' },
+    { label: 'Technology / Process Node', key: 'technology', fn: c => c.technology || 'CMOS' },
+    { label: 'Voltage Compliance Range', key: 'voltage_compliance', fn: c => c.voltage_compliance || '—' },
+    { label: 'Maximum Current / Step', key: 'current_range', fn: c => c.current_range || '—' },
+    { label: 'Channels / Integration', key: 'channels', fn: c => c.channels || '1' },
+    { label: 'Validation Model', key: 'validation_model', fn: c => c.validation_model || 'Bench' },
+    { label: 'Charge Balancing Strategy', key: 'charge_balancing', fn: c => c.charge_balancing || 'Passive' },
+    { label: 'Artifact Recovery & Blanking', key: 'artifact_recovery', fn: c => c.artifact_recovery || '—' },
+    { label: 'Publication Venue', key: 'publication', fn: c => c.publication || '—' },
+    { label: 'Key Innovation', key: 'tldr', fn: c => c.tldr || '—' }
+  ];
+
+  tbody.innerHTML = rows.map(r => {
+    const vals = compareList.map(c => r.fn(c));
+    const isDifferent = new Set(vals).size > 1;
+    const diffClass = (diffHighlightEnabled && isDifferent) ? 'diff-highlight' : '';
+
+    return `
+      <tr>
+        <th class="param-col">${r.label}</th>
+        ${vals.map(v => `<td class="${diffClass}">${escapeHtml(v)}</td>`).join('')}
+      </tr>
+    `;
+  }).join('');
+}
+
+function openCircuitDetail(c) {
+  const modal = document.getElementById('detail-modal');
+  const title = document.getElementById('detail-title');
+  const badge = document.getElementById('detail-archetype-badge');
+  const body = document.getElementById('detail-body');
+
+  title.textContent = c.title;
+  const archId = c.archetype ? c.archetype.id : 'ccs';
+  badge.className = `tag-neo ${getArchetypeBadgeClass(archId)}`;
+  badge.textContent = c.archetype ? c.archetype.name : 'CCS';
+
+  body.innerHTML = `
+    <div style="font-size:0.85rem; color:var(--ink-muted); margin-bottom:12px;">
+      <strong>Authors:</strong> ${escapeHtml(c.authors || '—')}<br>
+      <strong>Publication:</strong> ${escapeHtml(c.publication || '—')} (${c.year}) &bull; 
+      ${c.doi ? `<strong>DOI:</strong> <a href="https://doi.org/${c.doi}" target="_blank" rel="noopener noreferrer" style="color:var(--blue); font-weight:700;">${c.doi}</a>` : ''}
+    </div>
+
+    <div class="detail-grid-metrics">
+      <div class="detail-metric-card">
+        <div class="label">Process Node</div>
+        <div class="value">${escapeHtml(c.technology || 'CMOS')}</div>
+      </div>
+      <div class="detail-metric-card">
+        <div class="label">Voltage Compliance</div>
+        <div class="value" style="color: var(--coral);">${escapeHtml(c.voltage_compliance || '—')}</div>
+      </div>
+      <div class="detail-metric-card">
+        <div class="label">Max Current</div>
+        <div class="value">${escapeHtml(c.current_range || '—')}</div>
+      </div>
+      <div class="detail-metric-card">
+        <div class="label">Channels</div>
+        <div class="value">${escapeHtml(c.channels || '1')}</div>
+      </div>
+    </div>
+
+    <div style="margin-top:20px;">
+      <h4 style="font-size:0.95rem; font-weight:800; text-transform:uppercase; margin-bottom:6px;">Summary &amp; Architecture Digest</h4>
+      <p style="font-size:0.92rem; line-height:1.6; color:var(--ink-light); background:var(--white); padding:14px; border:var(--border-ink); border-radius:var(--radius-sm); box-shadow:var(--hard-shadow-sm);">
+        ${escapeHtml(c.tldr || 'No analytical summary available.')}
+      </p>
+    </div>
+
+    <div style="margin-top:16px;">
+      <h4 style="font-size:0.95rem; font-weight:800; text-transform:uppercase; margin-bottom:6px;">Circuit Details &amp; Charge Balancing</h4>
+      <p style="font-size:0.92rem; line-height:1.6; color:var(--ink-light); background:var(--white); padding:14px; border:var(--border-ink); border-radius:var(--radius-sm); box-shadow:var(--hard-shadow-sm);">
+        <strong>Charge Balancing:</strong> ${escapeHtml(c.charge_balancing || 'Passive discharge')}<br>
+        <strong>Artifact Suppression:</strong> ${escapeHtml(c.artifact_recovery || 'Standard blanking')}<br>
+        <strong>Validation:</strong> ${escapeHtml(c.validation_model || 'Bench testing')}
+      </p>
+    </div>
+
+    <div style="margin-top:20px; display:flex; gap:10px;">
+      <button class="btn-neo btn-yellow" onclick="toggleCompareItemFromDetail('${c.slug}')">
+        &#9878; ${compareList.some(x => x.slug === c.slug) ? 'Remove from Compare' : 'Add to Compare'}
+      </button>
+      <a class="btn-neo btn-cyan" href="https://github.com/neural-stimulator/benchmark/tree/main" target="_blank" rel="noopener noreferrer">
+        View Grounded Truth Digest
+      </a>
+    </div>
+  `;
+
+  modal.classList.add('active');
+}
+
+window.toggleCompareItemFromDetail = function(slug) {
+  const item = circuitsData.find(x => x.slug === slug);
+  if (!item) return;
+  const isCurrentlyIn = compareList.some(x => x.slug === slug);
+  toggleCompareItem(item, !isCurrentlyIn);
+  openCircuitDetail(item);
+};
+
+function closeAllModals() {
+  document.getElementById('compare-modal').classList.remove('active');
+  document.getElementById('detail-modal').classList.remove('active');
 }
 
 function escapeHtml(str) {
   if (!str) return '';
-  return String(str)
+  return str.toString()
     .replace(/&/g, '&amp;')
     .replace(/</g, '&lt;')
     .replace(/>/g, '&gt;')

@@ -6,151 +6,221 @@
   <title>NS-BENCH — Open Neural Stimulation Benchmark & Circuit Archetype Platform</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js" onload="if (window.renderMathInElement) renderMathInElement(document.body, {delimiters: [{left: '$$', right: '$$', display: true}, {left: '$', right: '$', display: false}], throwOnError: false});"></script>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <!-- Header Top Bar -->
   <header class="site-header">
     <div class="header-inner">
-      <div class="brand-group">
+      <a class="brand-group" href="index.html">
         <div class="brand-badge">
-          <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 14H9v-2h2v2zm0-4H9V7h2v5zm4 4h-2v-2h2v2zm0-4h-2V7h2v5z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 14H9v-2h2v2zm0-4H9V7h2v5zm4 4h-2v-2h2v2zm0-4h-2V7h2v5z"/></svg>
           <span>NS-BENCH</span>
         </div>
         <div class="brand-meta">
           <span class="brand-name">Neural Stimulator Circuits</span>
-          <span class="brand-sub">Open Archetypes & Silicon Benchmarks</span>
+          <span class="brand-sub">Open Archetypes &amp; Grounded Silicon Benchmarks</span>
         </div>
-      </div>
-
-      <nav class="header-nav">
-        <a class="nav-link active" href="index.html">Leaderboard</a>
-        <a class="nav-link" href="archetypes.html">Circuit Archetypes (7)</a>
-      </nav>
+      </a>
 
       <div class="header-actions">
-        <a class="btn-neo" href="https://github.com/neural-stimulator/benchmark" target="_blank" rel="noopener noreferrer">
-          <svg viewBox="0 0 16 16" width="16" height="16" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
-          <span>GitHub</span>
+        <button id="open-compare-btn" class="btn-neo btn-yellow" title="Compare up to 4 circuits side-by-side (Keyboard: C)">
+          <span>&#9878; Compare</span>
+          <span id="compare-count-badge" class="badge-count">0</span>
+        </button>
+        <a class="btn-neo btn-cyan" href="https://github.com/neural-stimulator/benchmark" target="_blank" rel="noopener noreferrer" title="Star on GitHub" aria-label="Star on GitHub">
+          <svg viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+          <span>&#9733; Star</span>
+          <span id="github-star-count" class="badge-count">0</span>
         </a>
       </div>
     </div>
   </header>
 
-  <!-- Hero Section -->
-  <section class="hero-section">
-    <h1 class="hero-title">Open Neural Stimulation Benchmark Platform</h1>
-    <p class="hero-desc">
-      A systematic, grounded-truth circuit analysis and benchmark dataset evaluating <strong>223+ verified silicon and biomedical neural interface designs</strong> across the <strong>7 foundational circuit archetypes of neural stimulators</strong>. Sourced directly from IEEE solid-state, circuits and systems, and neuroengineering literature.
-    </p>
+  <!-- Navigation Tabs Bar -->
+  <nav class="tabs-bar" aria-label="Primary Navigation">
+    <div class="tabs-inner">
+      <a class="tab-btn active" href="index.html">Circuit Leaderboard</a>
+      <a class="tab-btn" href="archetypes.html">7 Stimulator Archetypes</a>
+      <a class="tab-btn" href="#comparator" id="tab-open-compare">Interactive Comparator</a>
+    </div>
+  </nav>
 
-    <!-- Stats KPI Grid -->
-    <div class="hero-stats-grid">
-      <div class="stat-card">
-        <div id="stat-total-circuits" class="stat-val">223</div>
-        <div class="stat-label">Verified Circuits</div>
+  <main class="container">
+    <!-- Hero Card -->
+    <section class="hero-card">
+      <div class="hero-header">
+        <div>
+          <h1 class="hero-title">
+            Open Neural Stimulation Benchmark: <span class="score-highlight">224 Circuits Across 7 Archetypes</span>
+          </h1>
+          <p class="hero-desc">
+            A grounded-truth open benchmark platform systematically extracting, classifying, and comparing <strong>224 silicon-verified neural stimulator and bio-interface ASICs</strong>. Built directly from IEEE solid-state, bio-circuits, and neural engineering publications with 100% verified analytical digests.
+          </p>
+        </div>
       </div>
-      <div class="stat-card">
-        <div class="stat-val">7</div>
-        <div class="stat-label">Stimulator Archetypes</div>
-      </div>
-      <div class="stat-card">
-        <div id="stat-high-comp" class="stat-val">60+</div>
-        <div class="stat-label">High Compliance (>10V)</div>
-      </div>
-      <div class="stat-card">
-        <div id="stat-closed-loop" class="stat-val">120</div>
-        <div class="stat-label">Closed-Loop Interfaces</div>
-      </div>
-      <div class="stat-card">
-        <div id="stat-in-vivo" class="stat-val">90+</div>
-        <div class="stat-label">In-Vivo Validated</div>
-      </div>
-    </div>
-  </section>
 
-  <!-- Controls & Filters Section -->
-  <section class="filter-section">
-    <div class="search-bar-wrap">
-      <input type="text" id="search-input" class="search-input" placeholder="Search by circuit title, author, technology (BCD, 55nm, FDSOI), publication, or application...">
-    </div>
+      <!-- Stats KPI Grid -->
+      <div class="stats-grid">
+        <div class="stat-card">
+          <div id="stat-total-circuits" class="stat-val">224</div>
+          <div class="stat-label">Verified Circuits</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-val" style="color: var(--teal);">7</div>
+          <div class="stat-label">Circuit Archetypes</div>
+        </div>
+        <div class="stat-card">
+          <div id="stat-high-comp" class="stat-val" style="color: var(--coral);">60+</div>
+          <div class="stat-label">High Compliance (&gt;10V)</div>
+        </div>
+        <div class="stat-card">
+          <div id="stat-closed-loop" class="stat-val" style="color: var(--blue);">120</div>
+          <div class="stat-label">Closed-Loop Interfaces</div>
+        </div>
+        <div class="stat-card">
+          <div id="stat-in-vivo" class="stat-val" style="color: var(--lime);">90+</div>
+          <div class="stat-label">In-Vivo Validated</div>
+        </div>
+      </div>
+    </section>
 
-    <!-- Archetype Pills (7 Archetypes) -->
-    <div class="archetype-pills">
-      <button class="pill-btn active" data-archetype="all">All Archetypes</button>
-      <button class="pill-btn" data-archetype="ccs">Current-Mode (CCS)</button>
-      <button class="pill-btn" data-archetype="dvs">Adiabatic / DVS</button>
-      <button class="pill-btn" data-archetype="hv_bcd">High-Voltage BCD</button>
-      <button class="pill-btn" data-archetype="vcs">Voltage-Mode (VCS)</button>
-      <button class="pill-btn" data-archetype="qcs">Charge-Metering (QCS)</button>
-      <button class="pill-btn" data-archetype="modular">High-Density Modular</button>
-      <button class="pill-btn" data-archetype="closed_loop">Closed-Loop & Artifact</button>
-    </div>
-  </section>
+    <!-- Main Section Card: Benchmark Leaderboard -->
+    <section class="section-card">
+      <div class="section-title-wrap">
+        <h2 class="section-title">Verified Circuit Leaderboard</h2>
+        <span class="tag-neo tag-yellow" id="table-count-badge">Showing 224 Circuits</span>
+      </div>
 
-  <!-- Table View -->
-  <section class="table-container">
-    <table class="benchmark-table">
-      <thead>
-        <tr>
-          <th>Compare</th>
-          <th class="sortable" data-sort="title">Circuit & Publication</th>
-          <th>Archetype</th>
-          <th class="sortable" data-sort="technology">Technology</th>
-          <th class="sortable" data-sort="voltage_compliance">Compliance [V]</th>
-          <th class="sortable" data-sort="max_current">Max Current</th>
-          <th class="sortable" data-sort="efficiency">Efficiency</th>
-          <th>Validation</th>
-          <th>Action</th>
-        </tr>
-      </thead>
-      <tbody id="circuits-tbody">
-        <!-- Injected via app.js -->
-      </tbody>
-    </table>
-  </section>
+      <!-- Toolbar & Filters -->
+      <div class="toolbar-wrap">
+        <input type="text" id="search-input" class="search-box" placeholder="Search by circuit name, author, process (e.g., 22nm FDSOI, BCD, 180nm), publication (ISSCC, JSSC, BioCAS), or compliance...">
+        
+        <!-- 7 Archetype Filter Pills -->
+        <div class="archetype-pills">
+          <button class="pill-btn active" data-archetype="all">
+            <span>All Circuits</span>
+            <span class="pill-count" id="count-all">224</span>
+          </button>
+          <button class="pill-btn" data-archetype="ccs">
+            <span class="dot dot-ccs"></span>
+            <span>CCS (Current-Controlled)</span>
+            <span class="pill-count" id="count-ccs">38</span>
+          </button>
+          <button class="pill-btn" data-archetype="dvs">
+            <span class="dot dot-dvs"></span>
+            <span>DVS &amp; Adiabatic</span>
+            <span class="pill-count" id="count-dvs">15</span>
+          </button>
+          <button class="pill-btn" data-archetype="hv_bcd">
+            <span class="dot dot-hv"></span>
+            <span>High-Voltage BCD</span>
+            <span class="pill-count" id="count-hv">39</span>
+          </button>
+          <button class="pill-btn" data-archetype="vcs">
+            <span class="dot dot-vcs"></span>
+            <span>VCS (Voltage-Controlled)</span>
+            <span class="pill-count" id="count-vcs">4</span>
+          </button>
+          <button class="pill-btn" data-archetype="qcs">
+            <span class="dot dot-qcs"></span>
+            <span>QCS (Charge-Controlled)</span>
+            <span class="pill-count" id="count-qcs">6</span>
+          </button>
+          <button class="pill-btn" data-archetype="modular">
+            <span class="dot dot-density"></span>
+            <span>High-Density Modular</span>
+            <span class="pill-count" id="count-modular">2</span>
+          </button>
+          <button class="pill-btn" data-archetype="closed_loop">
+            <span class="dot dot-closedloop"></span>
+            <span>Bidirectional Closed-Loop</span>
+            <span class="pill-count" id="count-closedloop">120</span>
+          </button>
+        </div>
+      </div>
 
-  <!-- Floating Compare Tray -->
-  <div id="compare-tray" class="compare-tray">
-    <div style="font-size: 0.85rem; font-weight: 700; color: var(--text-muted); display: flex; align-items: center; gap: 0.5rem;">
-      <span>Compare</span>
-      <span id="tray-count" class="badge-count">0</span>
+      <!-- Leaderboard Table -->
+      <div class="table-wrap">
+        <table class="neo-table" id="benchmark-table">
+          <thead>
+            <tr>
+              <th style="width: 48px; text-align: center;">&#9878;</th>
+              <th class="sortable sorted-desc" data-sort="year">Year</th>
+              <th class="sortable" data-sort="title">Circuit &amp; Architecture</th>
+              <th class="sortable" data-sort="archetype">Archetype</th>
+              <th class="sortable" data-sort="technology">Process</th>
+              <th class="sortable" data-sort="voltage">Compliance</th>
+              <th class="sortable" data-sort="current">Max Current</th>
+              <th class="sortable" data-sort="channels">Channels</th>
+              <th class="sortable" data-sort="validation">Validation</th>
+            </tr>
+          </thead>
+          <tbody id="table-body">
+            <!-- Dynamically populated by app.js -->
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <!-- Floating Neo Compare Drawer -->
+  <div id="compare-drawer" class="compare-drawer">
+    <div class="compare-drawer-text">
+      <span>&#9878; Selected for Comparison:</span>
+      <span id="drawer-count" class="badge-count">0</span>
     </div>
-    <div id="tray-chips" class="tray-chips">
-      <!-- Injected chips -->
-    </div>
-    <div style="display: flex; gap: 0.5rem;">
-      <button id="tray-clear-btn" class="btn-neo btn-sm">Clear</button>
-      <button id="tray-compare-btn" class="btn-neo btn-primary btn-sm">Compare Now &rarr;</button>
-    </div>
+    <div id="compare-drawer-chips" class="compare-drawer-chips"></div>
+    <button id="drawer-open-btn" class="btn-neo btn-yellow">Open Matrix (C)</button>
+    <button id="drawer-clear-btn" class="btn-neo btn-coral">Clear</button>
   </div>
 
-  <!-- Comparison Modal -->
+  <!-- Multi-Circuit Side-by-Side Comparison Modal -->
   <div id="compare-modal" class="modal-overlay">
-    <div class="modal-content" style="max-width: 1100px;">
-      <button class="modal-close">&times;</button>
-      <div id="compare-modal-content">
-        <!-- Injected comparison table -->
+    <div class="modal-window">
+      <div class="modal-header">
+        <div class="modal-title-group">
+          <span style="font-size: 1.5rem;">&#9878;</span>
+          <h3 class="modal-title">Side-by-Side Circuit Comparison Matrix</h3>
+          <button id="diff-toggle-btn" class="btn-neo btn-lime" style="font-size: 0.75rem; padding: 4px 10px;">Highlight Differences</button>
+        </div>
+        <button id="compare-close-btn" class="modal-close-btn" title="Close modal">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div class="table-wrap">
+          <table class="compare-matrix-table" id="compare-matrix-table">
+            <thead id="compare-matrix-head"></thead>
+            <tbody id="compare-matrix-body"></tbody>
+          </table>
+        </div>
       </div>
     </div>
   </div>
 
-  <!-- Detail Modal -->
+  <!-- Single Circuit Detail Modal -->
   <div id="detail-modal" class="modal-overlay">
-    <div class="modal-content">
-      <button class="modal-close">&times;</button>
-      <div id="detail-modal-body">
-        <!-- Injected circuit details -->
+    <div class="modal-window">
+      <div class="modal-header">
+        <div class="modal-title-group">
+          <span id="detail-archetype-badge" class="tag-neo tag-yellow">CCS</span>
+          <h3 id="detail-title" class="modal-title" style="font-size: 1.15rem;">Circuit Details</h3>
+        </div>
+        <button id="detail-close-btn" class="modal-close-btn">&times;</button>
+      </div>
+      <div class="modal-body" id="detail-body">
+        <!-- Rendered by app.js -->
       </div>
     </div>
   </div>
 
   <!-- Footer -->
   <footer class="site-footer">
-    <p><strong>NS-BENCH</strong> &mdash; Open Neural Stimulation Benchmark & Circuit Archetype Discovery Platform</p>
-    <p style="margin-top: 0.5rem; color: var(--text-dim);">
-      Maintained by Neural Stimulation Lab &bull; Sourced directly from grounded-truth IEEE publications &bull; Open-source on GitHub
+    <p>
+      <strong>NS-BENCH</strong> — Open Neural Stimulation Benchmark Platform &bull; Developed by <a href="https://github.com/neural-stimulator" target="_blank" rel="noopener noreferrer">neural-stimulator</a> &bull; Grounded on 224+ Silicon Implementations.
     </p>
   </footer>
 

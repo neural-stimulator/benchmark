@@ -12767,6 +12767,97 @@
     "pdf_path": "papers/2023-a-15-7-v-compliant-86-peak-efficiency-current-mode-stimulator-with-dynamic-voltage-supply-for-implantable-medical-devices/paper.pdf"
   },
   {
+    "slug": "2023-a-3-3v-saturation-aware-neurostimulator-with-reset-functionality-in-22-nm-fdsoi",
+    "title": "A 3.3 V Saturation-Aware Neurostimulator with Reset Functionality in 22 nm FDSOI",
+    "authors": "Franz Marcus Schüffny, Stefan Hänzsche, Stephan Henker, Seyed Mohammad Ali Zeinolabedin, Stefan Scholze, Sebastian Höppner, Richard Miru George, Christian Mayr",
+    "affiliations": "Faculty of Electrical and Computer Engineering, Technische Universität Dresden (TU Dresden), Dresden, Germany",
+    "publication": "2023 21st IEEE Interregional NEWCAS Conference (NEWCAS)",
+    "year": 2023,
+    "doi": "10.1109/NEWCAS57931.2023.10198056",
+    "tldr": "A 22 nm FDSOI neural stimulator delivering up to $\\pm 186\\ \\mu\\text{A}$ across 63 discrete current settings with $3.3\\text{ V}$ output voltage compliance in a tiny $0.0128\\ \\text{mm}^2/\\text{channel}$ silicon area ($147\\times 87\\ \\mu\\text{m}^2$), overcoming the $1.8\\text{ V}$ breakdown limitation of core/IO devices via PMOS/NMOS transistor stacking, back-gate threshold engineering, real-time clocked saturation detection, and an active/passive reset-to-$V_{\\text{DD}}/2$ charge-balancing switch.",
+    "archetype": {
+      "id": "ccs",
+      "name": "Current-Controlled Stimulator (CCS)",
+      "badge": "Current-Mode",
+      "color": "#3b82f6",
+      "description": "Current-DAC or current-source output stages delivering programmable biphasic/monophasic rectangular current pulses with active or passive charge balancing."
+    },
+    "technology": "GlobalFoundries 22 nm FDSOI CMOS",
+    "voltage_compliance": "3.1V",
+    "supply_voltage": "V_{\\text{DD}} [V",
+    "max_current": "N/A",
+    "efficiency": "N/A",
+    "num_channels": "1",
+    "charge_balancing": "Active",
+    "area_per_channel": "N/A",
+    "standby_power": "N/A",
+    "validation_model": "In-Vivo Biological",
+    "artifact_tolerance": "N/A",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "a) Overview: 3.3 V current stimulator with binaryweighted currents Ip[4:0] and In[4:0] enabled by switchesSp[4:0] and Sn[4:0], reset switch to vmid and clocked satu-ration detection. b) transient waveform c) electrode...",
+        "file": "papers/2023-a-3-3v-saturation-aware-neurostimulator-with-reset-functionality-in-22-nm-fdsoi/figures/figure_01.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "One of eight output current DACs with current mirror-ing from reference source",
+        "file": "papers/2023-a-3-3v-saturation-aware-neurostimulator-with-reset-functionality-in-22-nm-fdsoi/figures/figure_03.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "3.3 V compliant current reference in 22 nm",
+        "file": "papers/2023-a-3-3v-saturation-aware-neurostimulator-with-reset-functionality-in-22-nm-fdsoi/figures/figure_02.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Saturation voltage reference generators",
+        "file": "papers/2023-a-3-3v-saturation-aware-neurostimulator-with-reset-functionality-in-22-nm-fdsoi/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "3.3 V compliant reset switch in 22 nm FDSOI",
+        "file": "papers/2023-a-3-3v-saturation-aware-neurostimulator-with-reset-functionality-in-22-nm-fdsoi/figures/figure_05.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Chip photo with stimulators marked, other on chipcomponents are recording analogue front end (AFE) andcorresponding PVT-Monitors as well as digital core, controland IO block [7]",
+        "file": "papers/2023-a-3-3v-saturation-aware-neurostimulator-with-reset-functionality-in-22-nm-fdsoi/figures/figure_07.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "NMOS/PMOS current vs. output voltage includingsaturation for negative maximum current (31/-31) and halfcurrent (15/-15)",
+        "file": "papers/2023-a-3-3v-saturation-aware-neurostimulator-with-reset-functionality-in-22-nm-fdsoi/figures/figure_08.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Layout of the stimulator with subcomponents in 22 nm",
+        "file": "papers/2023-a-3-3v-saturation-aware-neurostimulator-with-reset-functionality-in-22-nm-fdsoi/figures/figure_06.png"
+      },
+      {
+        "figure_number": "9",
+        "caption": "Differential and integral non-linearity (DNL/INL) atVDD/2",
+        "file": "papers/2023-a-3-3v-saturation-aware-neurostimulator-with-reset-functionality-in-22-nm-fdsoi/figures/figure_09.png"
+      },
+      {
+        "figure_number": "10",
+        "caption": "Stimulator characterisation",
+        "file": "papers/2023-a-3-3v-saturation-aware-neurostimulator-with-reset-functionality-in-22-nm-fdsoi/figures/figure_10.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": 1,
+        "caption": "TABLE I: Comparison of state of the art neural stimulators",
+        "image": "papers/2023-a-3-3v-saturation-aware-neurostimulator-with-reset-functionality-in-22-nm-fdsoi/tables/table_01.png",
+        "md_file": "papers/2023-a-3-3v-saturation-aware-neurostimulator-with-reset-functionality-in-22-nm-fdsoi/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2023-a-3-3v-saturation-aware-neurostimulator-with-reset-functionality-in-22-nm-fdsoi/analysis.md",
+    "paper_md_path": "papers/2023-a-3-3v-saturation-aware-neurostimulator-with-reset-functionality-in-22-nm-fdsoi/paper.md",
+    "pdf_path": "papers/2023-a-3-3v-saturation-aware-neurostimulator-with-reset-functionality-in-22-nm-fdsoi/paper.pdf"
+  },
+  {
     "slug": "2023-a-4-channel-neural-stimulation-ic-design-with-charge-balancing-and-multiple-current-output-modes",
     "title": "A 4-Channel Neural Stimulation IC Design With Charge Balancing and Multiple Current Output Modes",
     "authors": "Juzhe Li, Weijian Chen, Xu Liu, Peiyuan Wan, and Zhijie Chen",
