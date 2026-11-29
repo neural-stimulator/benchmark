@@ -10,6 +10,7 @@
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js" onload="if (window.renderMathInElement) renderMathInElement(document.body, {delimiters: [{left: '$$', right: '$$', display: true}, {left: '$', right: '$', display: false}], throwOnError: false});"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
   <link rel="stylesheet" href="styles.css?v=20261129">
 </head>
 <body>
@@ -206,6 +207,22 @@
       </div>
     </section>
 
+    <!-- Global Silicon Landscape Chart Card -->
+    <section class="neo-card" style="margin-bottom: 32px;">
+      <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; flex-wrap: wrap; gap: 8px;">
+        <div>
+          <h2 style="font-size: 1.35rem; font-weight: 900; margin: 0;">The 7 Archetypes Silicon Landscape (224 Circuits)</h2>
+          <p style="font-size: 0.85rem; color: var(--ink-muted); margin: 4px 0 0;">Interactive 2D map comparing Compliance Voltage ($V_{\text{comp}}$) against Active Channel Count across all 224 circuits. Click any circuit point to view its grounded truth.</p>
+        </div>
+        <div style="display: flex; gap: 8px; align-items: center;">
+          <span class="tag-neo tag-cyan" style="font-size: 0.8rem;">Double-Logarithmic Scale</span>
+        </div>
+      </div>
+      <div class="global-chart-wrapper">
+        <canvas id="chart-global-landscape"></canvas>
+      </div>
+    </section>
+
     <!-- 7 Archetype In-Depth Deep Dives -->
     <div class="archetype-section">
 
@@ -286,6 +303,31 @@
                   </tr>
                 </tbody>
               </table>
+            </div>
+          </div>
+        </div>
+
+        <!-- Dedicated FoM & Interactive Plot Section -->
+        <div class="archetype-bench-section">
+          <div class="fom-card">
+            <div class="fom-header">
+              <span class="tag-neo tag-yellow">Figure of Merit</span>
+              <h4>CCS Figure of Merit: $\text{FoM}_{\text{CCS}}$</h4>
+            </div>
+            <div class="equation-box">
+              $$\text{FoM}_{\text{CCS}} = \frac{I_{\text{stim,max}} \cdot V_{\text{compliance}}}{P_{\text{quiescent}} \cdot A_{\text{ch}}} \quad \left[\frac{\text{mA} \cdot \text{V}}{\text{mW} \cdot \text{mm}^2}\right]$$
+            </div>
+            <p class="fom-desc">
+              Normalizes current drive capability and voltage compliance against static quiescent power dissipation and channel silicon footprint. Higher values quantify superior electrical charge delivery per unit silicon area and static power.
+            </p>
+          </div>
+          <div class="plot-card">
+            <div class="plot-header">
+              <h4>Silicon Benchmark: Compliance vs. Current</h4>
+              <span style="font-size:0.75rem; color:var(--ink-muted);">Click points to compare in Leaderboard</span>
+            </div>
+            <div class="chart-wrapper">
+              <canvas id="chart-ccs"></canvas>
             </div>
           </div>
         </div>
@@ -371,6 +413,31 @@
             </div>
           </div>
         </div>
+
+        <!-- Dedicated FoM & Interactive Plot Section -->
+        <div class="archetype-bench-section">
+          <div class="fom-card">
+            <div class="fom-header">
+              <span class="tag-neo tag-lime">Figure of Merit</span>
+              <h4>DVS Figure of Merit: $\text{FoM}_{\text{DVS}}$</h4>
+            </div>
+            <div class="equation-box">
+              $$\text{FoM}_{\text{DVS}} = \eta_{\text{peak}} \times \left(1 - \frac{V_{\text{ds,sat}}}{V_{\text{DD,max}}}\right) \cdot \frac{E_{\text{recovered}}}{E_{\text{delivered}}} \quad [\%]$$
+            </div>
+            <p class="fom-desc">
+              Quantifies end-to-end stimulation power efficiency factored by dynamic headroom tracking precision and adiabatic energy recovery fraction.
+            </p>
+          </div>
+          <div class="plot-card">
+            <div class="plot-header">
+              <h4>Silicon Benchmark: Compliance vs. Peak Efficiency</h4>
+              <span style="font-size:0.75rem; color:var(--ink-muted);">Click points to compare in Leaderboard</span>
+            </div>
+            <div class="chart-wrapper">
+              <canvas id="chart-dvs"></canvas>
+            </div>
+          </div>
+        </div>
       </article>
 
       <!-- Archetype 3: High-Voltage BCD -->
@@ -453,6 +520,31 @@
             </div>
           </div>
         </div>
+
+        <!-- Dedicated FoM & Interactive Plot Section -->
+        <div class="archetype-bench-section">
+          <div class="fom-card">
+            <div class="fom-header">
+              <span class="tag-neo tag-coral">Figure of Merit</span>
+              <h4>HV Figure of Merit: $\text{FoM}_{\text{HV}}$</h4>
+            </div>
+            <div class="equation-box">
+              $$\text{FoM}_{\text{HV}} = \frac{V_{\text{compliance}}^2 \cdot I_{\text{stim,max}}}{A_{\text{ch}} \cdot V_{\text{breakdown}}} \quad \left[\frac{\text{V} \cdot \text{mA}}{\text{mm}^2}\right]$$
+            </div>
+            <p class="fom-desc">
+              Measures high-voltage driving power density normalized by the transistor dielectric breakdown limit and channel layout area.
+            </p>
+          </div>
+          <div class="plot-card">
+            <div class="plot-header">
+              <h4>Silicon Benchmark: Channels vs. Compliance Voltage</h4>
+              <span style="font-size:0.75rem; color:var(--ink-muted);">Click points to compare in Leaderboard</span>
+            </div>
+            <div class="chart-wrapper">
+              <canvas id="chart-hv"></canvas>
+            </div>
+          </div>
+        </div>
       </article>
 
       <!-- Archetype 4: VCS -->
@@ -525,6 +617,31 @@
                   </tr>
                 </tbody>
               </table>
+            </div>
+          </div>
+        </div>
+
+        <!-- Dedicated FoM & Interactive Plot Section -->
+        <div class="archetype-bench-section">
+          <div class="fom-card">
+            <div class="fom-header">
+              <span class="tag-neo tag-cyan">Figure of Merit</span>
+              <h4>VCS Figure of Merit: $\text{FoM}_{\text{VCS}}$</h4>
+            </div>
+            <div class="equation-box">
+              $$\text{FoM}_{\text{VCS}} = \frac{V_{\text{swing}}}{T_{\text{clamp}} \cdot P_{\text{quiescent}}} \quad \left[\frac{\text{V}}{\mu\text{s} \cdot \mu\text{W}}\right]$$
+            </div>
+            <p class="fom-desc">
+              Measures voltage swing delivery and pulse-clamp recovery speed normalized against quiescent power dissipation.
+            </p>
+          </div>
+          <div class="plot-card">
+            <div class="plot-header">
+              <h4>Silicon Benchmark: Channels vs. Voltage Swing</h4>
+              <span style="font-size:0.75rem; color:var(--ink-muted);">Click points to compare in Leaderboard</span>
+            </div>
+            <div class="chart-wrapper">
+              <canvas id="chart-vcs"></canvas>
             </div>
           </div>
         </div>
@@ -603,6 +720,31 @@
             </div>
           </div>
         </div>
+
+        <!-- Dedicated FoM & Interactive Plot Section -->
+        <div class="archetype-bench-section">
+          <div class="fom-card">
+            <div class="fom-header">
+              <span class="tag-neo tag-purple">Figure of Merit</span>
+              <h4>QCS Figure of Merit: $\text{FoM}_{\text{QCS}}$</h4>
+            </div>
+            <div class="equation-box">
+              $$\text{FoM}_{\text{QCS}} = \frac{Q_{\text{packet}}}{A_{\text{cap}} \cdot |\Delta Q_{\text{residual}}|} \quad \left[\frac{\text{nC}}{\text{mm}^2 \cdot \text{pC}}\right]$$
+            </div>
+            <p class="fom-desc">
+              Measures injected charge density per capacitor area normalized against residual Faradaic charge error.
+            </p>
+          </div>
+          <div class="plot-card">
+            <div class="plot-header">
+              <h4>Silicon Benchmark: Compliance vs. Injected Current</h4>
+              <span style="font-size:0.75rem; color:var(--ink-muted);">Click points to compare in Leaderboard</span>
+            </div>
+            <div class="chart-wrapper">
+              <canvas id="chart-qcs"></canvas>
+            </div>
+          </div>
+        </div>
       </article>
 
       <!-- Archetype 6: High-Density Modular -->
@@ -668,6 +810,31 @@
                   </tr>
                 </tbody>
               </table>
+            </div>
+          </div>
+        </div>
+
+        <!-- Dedicated FoM & Interactive Plot Section -->
+        <div class="archetype-bench-section">
+          <div class="fom-card">
+            <div class="fom-header">
+              <span class="tag-neo tag-teal">Figure of Merit</span>
+              <h4>Modular Figure of Merit: $\text{FoM}_{\text{Modular}}$</h4>
+            </div>
+            <div class="equation-box">
+              $$\text{FoM}_{\text{Modular}} = \frac{N_{\text{channels}} \cdot I_{\text{stim,max}}}{A_{\text{total}} \cdot \Delta T_{\text{thermal}}} \quad \left[\frac{\text{channels} \cdot \text{mA}}{\text{mm}^2 \cdot ^\circ\text{C}}\right]$$
+            </div>
+            <p class="fom-desc">
+              Normalizes spatial channel integration density and drive current against localized thermal tissue heating dissipation.
+            </p>
+          </div>
+          <div class="plot-card">
+            <div class="plot-header">
+              <h4>Silicon Benchmark: Channel Count vs. Compliance</h4>
+              <span style="font-size:0.75rem; color:var(--ink-muted);">Click points to compare in Leaderboard</span>
+            </div>
+            <div class="chart-wrapper">
+              <canvas id="chart-density"></canvas>
             </div>
           </div>
         </div>
@@ -753,6 +920,31 @@
             </div>
           </div>
         </div>
+
+        <!-- Dedicated FoM & Interactive Plot Section -->
+        <div class="archetype-bench-section">
+          <div class="fom-card">
+            <div class="fom-header">
+              <span class="tag-neo tag-blue">Figure of Merit</span>
+              <h4>Closed-Loop Figure of Merit: $\text{FoM}_{\text{CL}}$</h4>
+            </div>
+            <div class="equation-box">
+              $$\text{FoM}_{\text{CL}} = \frac{\text{ANR} \cdot \text{DR}_{\text{stim}}}{T_{\text{recovery}} \cdot \text{NEF}^2 \cdot P_{\text{AFE}}} \times 10^3 \quad \left[\frac{\text{dB}^2}{\text{ms} \cdot \mu\text{W}}\right]$$
+            </div>
+            <p class="fom-desc">
+              Measures artifact suppression dynamic range ($\text{ANR}$) and stimulation dynamic range ($\text{DR}_{\text{stim}}$) against post-stimulus recovery dead-time ($T_{\text{recovery}}$), Noise Efficiency Factor ($\text{NEF}$), and AFE power consumption.
+            </p>
+          </div>
+          <div class="plot-card">
+            <div class="plot-header">
+              <h4>Silicon Benchmark: Compliance vs. Recovery Latency</h4>
+              <span style="font-size:0.75rem; color:var(--ink-muted);">Click points to compare in Leaderboard</span>
+            </div>
+            <div class="chart-wrapper">
+              <canvas id="chart-closedloop"></canvas>
+            </div>
+          </div>
+        </div>
       </article>
 
     </div>
@@ -814,5 +1006,7 @@
       <strong>NS-BENCH</strong> — Open Neural Stimulation Benchmark Platform &bull; Developed by <a href="https://github.com/neural-stimulator" target="_blank" rel="noopener noreferrer">neural-stimulator</a> &bull; Grounded on 224+ Silicon Implementations.
     </p>
   </footer>
+
+  <script src="archetypes.js?v=20261129"></script>
 </body>
 </html>

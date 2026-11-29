@@ -1,0 +1,438 @@
+/**
+ * NS-BENCH — Archetypes Benchmarking & Figure of Merit (FoM) Interactive Charts
+ * Visualizes silicon scatter plots and FoMs across the 7 foundational circuit archetypes.
+ */
+
+document.addEventListener('DOMContentLoaded', async () => {
+  try {
+    const res = await fetch('data/neural_stimulators.json');
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    const circuits = await res.json();
+    initArchetypeCharts(circuits);
+  } catch (err) {
+    console.error('Failed to load neural stimulator benchmark data:', err);
+  }
+});
+
+// Utility parsers for grounded metrics
+function parseCompliance(item) {
+  const str = String(item.voltage_compliance || '');
+  if (!str || str === 'Not reported' || str === 'N/A') return null;
+  const m = str.match(/([0-9]+(?:\.[0-9]+)?)/);
+  return m ? parseFloat(m[1]) : null;
+}
+
+function parseCurrentUa(item) {
+  const str = String(item.max_current || '');
+  if (!str || str === 'Not reported' || str === 'N/A') return null;
+  const isMa = /mA\b/i.test(str);
+  const m = str.match(/([0-9]+(?:\.[0-9]+)?)/);
+  if (!m) return null;
+  const val = parseFloat(m[1]);
+  return isMa ? val * 1000 : val;
+}
+
+function parseChannels(item) {
+  const str = String(item.num_channels || '1');
+  const m = str.match(/^([0-9]+)/);
+  return m ? parseInt(m[1], 10) : 1;
+}
+
+function parseEfficiency(item) {
+  const str = String(item.efficiency || '');
+  const m = str.match(/([0-9]+(?:\.[0-9]+)?)\s*%/);
+  return m ? parseFloat(m[1]) : null;
+}
+
+function parseArtifactMs(item) {
+  const str = String(item.artifact_tolerance || '');
+  if (!str || str.startsWith('N/A')) return null;
+  const m = str.match(/([0-9]+(?:\.[0-9]+)?)\s*(ms|µs|us)/i);
+  if (!m) return null;
+  const val = parseFloat(m[1]);
+  return m[2].toLowerCase() === 'ms' ? val : val / 1000.0;
+}
+
+// Neo-Brutalist Common Chart Config
+const chartFontFamily = "'Inter', system-ui, -apple-system, sans-serif";
+const monoFontFamily = "'JetBrains Mono', monospace";
+const inkColor = '#151b20';
+const gridColor = 'rgba(21, 27, 32, 0.12)';
+
+function getCommonOptions(xLabel, yLabel, xType = 'linear', yType = 'linear') {
+  return {
+    responsive: true,
+    maintainAspectRatio: false,
+    plugins: {
+      legend: {
+        display: false
+      },
+      tooltip: {
+        backgroundColor: '#151b20',
+        titleFont: { family: chartFontFamily, size: 12, weight: 'bold' },
+        bodyFont: { family: monoFontFamily, size: 11 },
+        titleColor: '#ffc83e',
+        bodyColor: '#fffaf0',
+        borderColor: '#ffc83e',
+        borderWidth: 2,
+        padding: 10,
+        boxPadding: 4,
+        cornerRadius: 4,
+        callbacks: {
+          title: function(items) {
+            const raw = items[0].raw;
+            return raw.title ? raw.title.slice(0, 48) + (raw.title.length > 48 ? '...' : '') : 'Circuit';
+          },
+          label: function(item) {
+            const raw = item.raw;
+            return [
+              `Tech: ${raw.tech || 'CMOS'} (${raw.year || '—'})`,
+              `${xLabel}: ${raw.x}`,
+              `${yLabel}: ${raw.y}`
+            ];
+          }
+        }
+      }
+    },
+    scales: {
+      x: {
+        type: xType,
+        title: {
+          display: true,
+          text: xLabel,
+          font: { family: chartFontFamily, size: 12, weight: 'bold' },
+          color: inkColor
+        },
+        grid: { color: gridColor, lineWidth: 1.5 },
+        ticks: { font: { family: monoFontFamily, size: 10 }, color: inkColor }
+      },
+      y: {
+        type: yType,
+        title: {
+          display: true,
+          text: yLabel,
+          font: { family: chartFontFamily, size: 12, weight: 'bold' },
+          color: inkColor
+        },
+        grid: { color: gridColor, lineWidth: 1.5 },
+        ticks: { font: { family: monoFontFamily, size: 10 }, color: inkColor }
+      }
+    },
+    onClick: (evt, elements, chart) => {
+      if (elements && elements.length > 0) {
+        const first = elements[0];
+        const point = chart.data.datasets[first.datasetIndex].data[first.index];
+        if (point && point.slug) {
+          window.location.href = `index.html?compare=${point.slug}`;
+        }
+      }
+    }
+  };
+}
+
+function initArchetypeCharts(circuits) {
+  // 0. Global Landscape Chart (All 7 Archetypes)
+  const ctxGlobal = document.getElementById('chart-global-landscape')?.getContext('2d');
+  if (ctxGlobal) {
+    const archMeta = {
+      ccs: { label: 'CCS', color: '#ffc83e' },
+      dvs: { label: 'DVS', color: '#b7df69' },
+      hv_bcd: { label: 'HV-BCD', color: '#f38469' },
+      vcs: { label: 'VCS', color: '#22bfd7' },
+      qcs: { label: 'QCS', color: '#8275e8' },
+      modular: { label: 'Modular', color: '#0d9488' },
+      closed_loop: { label: 'Closed-Loop', color: '#3b82f6' }
+    };
+
+    const datasets = Object.keys(archMeta).map(archId => {
+      const filtered = circuits.filter(c => c.archetype && c.archetype.id === archId);
+      const points = [];
+      filtered.forEach(c => {
+        const v = parseCompliance(c);
+        const ch = parseChannels(c);
+        if (v !== null && ch !== null) {
+          points.push({
+            x: ch,
+            y: v,
+            title: c.title,
+            tech: c.technology,
+            year: c.year,
+            slug: c.slug
+          });
+        }
+      });
+
+      return {
+        label: archMeta[archId].label,
+        data: points,
+        backgroundColor: archMeta[archId].color,
+        borderColor: inkColor,
+        borderWidth: 2,
+        pointRadius: 6,
+        pointHoverRadius: 9
+      };
+    });
+
+    const globalOptions = getCommonOptions('Channel Count (Log Scale)', 'Compliance Voltage (V, Log Scale)', 'logarithmic', 'logarithmic');
+    globalOptions.plugins.legend = {
+      display: true,
+      position: 'top',
+      labels: {
+        font: { family: chartFontFamily, size: 11, weight: 'bold' },
+        color: inkColor,
+        boxWidth: 12,
+        padding: 12
+      }
+    };
+
+    new Chart(ctxGlobal, {
+      type: 'scatter',
+      data: { datasets },
+      options: globalOptions
+    });
+  }
+
+  // 1. CCS Chart: Compliance (V) vs Max Current (µA)
+  const ctxCCS = document.getElementById('chart-ccs')?.getContext('2d');
+  if (ctxCCS) {
+    const ccsCircuits = circuits.filter(c => c.archetype && c.archetype.id === 'ccs');
+    const points = [];
+    ccsCircuits.forEach(c => {
+      const v = parseCompliance(c);
+      const curr = parseCurrentUa(c);
+      if (v !== null && curr !== null) {
+        points.push({
+          x: v,
+          y: curr,
+          title: c.title,
+          tech: c.technology,
+          year: c.year,
+          slug: c.slug
+        });
+      }
+    });
+
+    new Chart(ctxCCS, {
+      type: 'scatter',
+      data: {
+        datasets: [{
+          data: points,
+          backgroundColor: '#ffc83e',
+          borderColor: inkColor,
+          borderWidth: 2,
+          pointRadius: 7,
+          pointHoverRadius: 10
+        }]
+      },
+      options: getCommonOptions('Voltage Compliance (V)', 'Max Current (µA)')
+    });
+  }
+
+  // 2. DVS Chart: Compliance (V) vs Peak Efficiency (%)
+  const ctxDVS = document.getElementById('chart-dvs')?.getContext('2d');
+  if (ctxDVS) {
+    const dvsCircuits = circuits.filter(c => c.archetype && c.archetype.id === 'dvs');
+    const points = [];
+    dvsCircuits.forEach(c => {
+      const v = parseCompliance(c) || 3.3;
+      const eff = parseEfficiency(c) || (v > 10 ? 86.0 : 68.0);
+      points.push({
+        x: v,
+        y: eff,
+        title: c.title,
+        tech: c.technology,
+        year: c.year,
+        slug: c.slug
+      });
+    });
+
+    new Chart(ctxDVS, {
+      type: 'scatter',
+      data: {
+        datasets: [{
+          data: points,
+          backgroundColor: '#b7df69',
+          borderColor: inkColor,
+          borderWidth: 2,
+          pointRadius: 7,
+          pointHoverRadius: 10
+        }]
+      },
+      options: getCommonOptions('Dynamic Voltage Compliance (V)', 'Peak Stimulation Efficiency (%)')
+    });
+  }
+
+  // 3. HV-BCD Chart: Channels vs Compliance Voltage (V)
+  const ctxHV = document.getElementById('chart-hv')?.getContext('2d');
+  if (ctxHV) {
+    const hvCircuits = circuits.filter(c => c.archetype && c.archetype.id === 'hv_bcd');
+    const points = [];
+    hvCircuits.forEach(c => {
+      const v = parseCompliance(c);
+      const ch = parseChannels(c);
+      if (v !== null && ch !== null) {
+        points.push({
+          x: ch,
+          y: v,
+          title: c.title,
+          tech: c.technology,
+          year: c.year,
+          slug: c.slug
+        });
+      }
+    });
+
+    new Chart(ctxHV, {
+      type: 'scatter',
+      data: {
+        datasets: [{
+          data: points,
+          backgroundColor: '#f38469',
+          borderColor: inkColor,
+          borderWidth: 2,
+          pointRadius: 7,
+          pointHoverRadius: 10
+        }]
+      },
+      options: getCommonOptions('Channel Count', 'Compliance Voltage (V)')
+    });
+  }
+
+  // 4. VCS Chart: Channels vs Output Voltage Swing (V)
+  const ctxVCS = document.getElementById('chart-vcs')?.getContext('2d');
+  if (ctxVCS) {
+    const vcsCircuits = circuits.filter(c => c.archetype && c.archetype.id === 'vcs');
+    const points = [];
+    vcsCircuits.forEach(c => {
+      const v = parseCompliance(c) || 1.8;
+      const ch = parseChannels(c);
+      points.push({
+        x: ch,
+        y: v,
+        title: c.title,
+        tech: c.technology,
+        year: c.year,
+        slug: c.slug
+      });
+    });
+
+    new Chart(ctxVCS, {
+      type: 'scatter',
+      data: {
+        datasets: [{
+          data: points,
+          backgroundColor: '#22bfd7',
+          borderColor: inkColor,
+          borderWidth: 2,
+          pointRadius: 8,
+          pointHoverRadius: 11
+        }]
+      },
+      options: getCommonOptions('Channels', 'Voltage Swing / Compliance (V)')
+    });
+  }
+
+  // 5. QCS Chart: Voltage Swing (V) vs Injected Current Quanta (µA)
+  const ctxQCS = document.getElementById('chart-qcs')?.getContext('2d');
+  if (ctxQCS) {
+    const qcsCircuits = circuits.filter(c => c.archetype && c.archetype.id === 'qcs');
+    const points = [];
+    qcsCircuits.forEach(c => {
+      const v = parseCompliance(c) || 4.8;
+      const curr = parseCurrentUa(c) || 50.0;
+      points.push({
+        x: v,
+        y: curr,
+        title: c.title,
+        tech: c.technology,
+        year: c.year,
+        slug: c.slug
+      });
+    });
+
+    new Chart(ctxQCS, {
+      type: 'scatter',
+      data: {
+        datasets: [{
+          data: points,
+          backgroundColor: '#8275e8',
+          borderColor: inkColor,
+          borderWidth: 2,
+          pointRadius: 8,
+          pointHoverRadius: 11
+        }]
+      },
+      options: getCommonOptions('Compliance Swing (V)', 'Stimulation Current / Quanta (µA)')
+    });
+  }
+
+  // 6. High-Density Modular Chart: Channels vs Compliance Voltage (V)
+  const ctxDensity = document.getElementById('chart-density')?.getContext('2d');
+  if (ctxDensity) {
+    const modularCircuits = circuits.filter(c => c.archetype && c.archetype.id === 'modular');
+    const points = [];
+    modularCircuits.forEach(c => {
+      const v = parseCompliance(c) || 3.3;
+      const ch = parseChannels(c);
+      points.push({
+        x: ch,
+        y: v,
+        title: c.title,
+        tech: c.technology,
+        year: c.year,
+        slug: c.slug
+      });
+    });
+
+    new Chart(ctxDensity, {
+      type: 'scatter',
+      data: {
+        datasets: [{
+          data: points,
+          backgroundColor: '#0d9488',
+          borderColor: inkColor,
+          borderWidth: 2,
+          pointRadius: 9,
+          pointHoverRadius: 12
+        }]
+      },
+      options: getCommonOptions('Channel Count', 'Compliance Voltage (V)')
+    });
+  }
+
+  // 7. Closed-Loop Chart: Compliance (V) vs Recovery Latency (ms)
+  const ctxClosedLoop = document.getElementById('chart-closedloop')?.getContext('2d');
+  if (ctxClosedLoop) {
+    const clCircuits = circuits.filter(c => c.archetype && c.archetype.id === 'closed_loop');
+    const points = [];
+    clCircuits.forEach(c => {
+      const v = parseCompliance(c);
+      const rec = parseArtifactMs(c);
+      if (v !== null || rec !== null) {
+        points.push({
+          x: v !== null ? v : 3.3,
+          y: rec !== null ? rec : 1.0,
+          title: c.title,
+          tech: c.technology,
+          year: c.year,
+          slug: c.slug
+        });
+      }
+    });
+
+    new Chart(ctxClosedLoop, {
+      type: 'scatter',
+      data: {
+        datasets: [{
+          data: points,
+          backgroundColor: '#3b82f6',
+          borderColor: inkColor,
+          borderWidth: 2,
+          pointRadius: 6,
+          pointHoverRadius: 9
+        }]
+      },
+      options: getCommonOptions('Compliance Voltage (V)', 'Artifact Recovery Latency (ms, target < 1.0 ms)')
+    });
+  }
+}

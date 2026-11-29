@@ -1058,3 +1058,67 @@ a {
 .block-method { border-left: 6px solid var(--cyan); }
 .block-result { border-left: 6px solid var(--lime); }
 .block-significance { border-left: 6px solid var(--yellow); }
+
+/* Archetype Benchmarking & Figure of Merit (FoM) System */
+.archetype-bench-section {
+  padding: 20px 24px 24px;
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 20px;
+  border-top: var(--border-ink);
+  background: var(--paper-warm);
+}
+
+@media (max-width: 950px) {
+  .archetype-bench-section {
+    grid-template-columns: 1fr;
+  }
+}
+
+.fom-card, .plot-card {
+  background: var(--white);
+  border: var(--border-ink);
+  border-radius: var(--radius-md);
+  box-shadow: var(--hard-shadow-sm);
+  padding: 18px 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.fom-header, .plot-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.fom-header h4, .plot-header h4 {
+  font-size: 0.95rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  margin: 0;
+  color: var(--ink);
+}
+
+.fom-desc {
+  font-size: 0.88rem;
+  line-height: 1.55;
+  color: var(--ink-light);
+  margin-top: 10px;
+}
+
+.chart-wrapper {
+  position: relative;
+  width: 100%;
+  height: 280px;
+}
+
+.global-chart-wrapper {
+  position: relative;
+  width: 100%;
+  height: 380px;
+}
+
