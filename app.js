@@ -279,6 +279,10 @@ function sortData() {
       va = getSupplyVoltageSummary(a).count;
       vb = getSupplyVoltageSummary(b).count;
       return (va - vb) * factor;
+    } else if (field === 'residual') {
+      va = parseResidualForSort(getResidualChargeAfterBalancing(a));
+      vb = parseResidualForSort(getResidualChargeAfterBalancing(b));
+      return (va - vb) * factor;
     }
 
     return va.toString().localeCompare(vb.toString()) * factor;
@@ -315,7 +319,7 @@ function renderLeaderboard() {
   tbody.innerHTML = '';
 
   if (filteredData.length === 0) {
-    tbody.innerHTML = `<tr><td colspan="12" style="text-align:center; padding: 32px; color: var(--ink-muted); font-weight:700;">No circuits matching your search criteria.</td></tr>`;
+    tbody.innerHTML = `<tr><td colspan="13" style="text-align:center; padding: 32px; color: var(--ink-muted); font-weight:700;">No circuits matching your search criteria.</td></tr>`;
     return;
   }
 
@@ -348,6 +352,7 @@ function renderLeaderboard() {
         ${escapeHtml(c.voltage_compliance || '—')}
       </td>
       <td class="mono col-electrical">${escapeHtml(c.max_current || c.current_range || '—')}</td>
+      <td class="mono col-electrical">${escapeHtml(getResidualChargeAfterBalancing(c))}</td>
       <td class="mono col-integration">${escapeHtml(c.num_channels || c.channels || '1')}</td>
       <td class="col-validation">
         ${getFabricationBadge(c)}
@@ -387,6 +392,13 @@ function getFabricationBadge(c) {
 function getResidualChargeAfterBalancing(c) {
   // Prefer residual charge error (nC/pC); fall back to residual DC current error (nA).
   return c.residual_charge_after_charge_balancing || c.residual_dc_current_error_after_charge_balancing || '—';
+}
+
+function parseResidualForSort(v) {
+  const s = String(v || '').trim();
+  if (!s || s === '—' || s === 'Not reported' || s === 'N/A') return Number.POSITIVE_INFINITY;
+  const m = s.match(/([0-9]+(?:\.[0-9]+)?)/);
+  return m ? parseFloat(m[1]) : Number.POSITIVE_INFINITY;
 }
 
 function parseAreaMm2(c) {
