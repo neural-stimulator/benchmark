@@ -352,7 +352,7 @@ function renderLeaderboard() {
         ${escapeHtml(c.voltage_compliance || '—')}
       </td>
       <td class="mono col-electrical">${escapeHtml(c.max_current || c.current_range || '—')}</td>
-      <td class="mono col-electrical">${escapeHtml(getResidualChargeAfterBalancing(c))}</td>
+      <td class="mono col-electrical">${renderResidualLeaderboardCell(c)}</td>
       <td class="mono col-integration">${escapeHtml(c.num_channels || c.channels || '1')}</td>
       <td class="col-validation">
         ${getFabricationBadge(c)}
@@ -399,6 +399,21 @@ function parseResidualForSort(v) {
   if (!s || s === '—' || s === 'Not reported' || s === 'N/A') return Number.POSITIVE_INFINITY;
   const m = s.match(/([0-9]+(?:\.[0-9]+)?)/);
   return m ? parseFloat(m[1]) : Number.POSITIVE_INFINITY;
+}
+
+function renderResidualLeaderboardCell(c) {
+  const value = getResidualChargeAfterBalancing(c);
+  const confidence = getMetricConfidence(value, 'residual');
+  const dotColor = confidence.level === 'verified'
+    ? 'var(--lime)'
+    : (confidence.level === 'inferred' ? 'var(--cyan)' : 'var(--coral)');
+  const text = value && value !== 'N/A' ? value : 'Not reported';
+  return `
+    <span style="display:inline-flex; align-items:center; gap:6px;">
+      <span style="display:inline-block; width:8px; height:8px; border-radius:50%; border:1px solid var(--ink); background:${dotColor};"></span>
+      <span>${escapeHtml(text)}</span>
+    </span>
+  `;
 }
 
 function parseAreaMm2(c) {
