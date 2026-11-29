@@ -228,8 +228,10 @@ function applyFilters(query) {
     const pubMatch = (c.publication || '').toLowerCase().includes(query);
     const archMatch = (c.archetype ? c.archetype.name : '').toLowerCase().includes(query);
     const valMatch = (c.validation_model || '').toLowerCase().includes(query);
+    const areaMatch = (c.area_per_channel || '').toLowerCase().includes(query);
+    const supplyMatch = getSupplyVoltageDisplay(c).toLowerCase().includes(query);
     const fabMatch = (getFabricationBadge(c)).toLowerCase().includes(query);
-    const matchesSearch = !query || titleMatch || authMatch || techMatch || pubMatch || archMatch || valMatch || fabMatch;
+    const matchesSearch = !query || titleMatch || authMatch || techMatch || pubMatch || archMatch || valMatch || areaMatch || supplyMatch || fabMatch;
     return matchesArchetype && matchesSearch;
   });
 
@@ -264,6 +266,14 @@ function sortData() {
     } else if (field === 'channels') {
       va = parseInt((a.num_channels || a.channels || '0').replace(/[^0-9]/g, ''), 10) || 0;
       vb = parseInt((b.num_channels || b.channels || '0').replace(/[^0-9]/g, ''), 10) || 0;
+      return (va - vb) * factor;
+    } else if (field === 'chip_area') {
+      va = parseAreaMm2(a);
+      vb = parseAreaMm2(b);
+      return (va - vb) * factor;
+    } else if (field === 'supply_count') {
+      va = getSupplyVoltageSummary(a).count;
+      vb = getSupplyVoltageSummary(b).count;
       return (va - vb) * factor;
     }
 
@@ -301,7 +311,7 @@ function renderLeaderboard() {
   tbody.innerHTML = '';
 
   if (filteredData.length === 0) {
-    tbody.innerHTML = `<tr><td colspan="9" style="text-align:center; padding: 32px; color: var(--ink-muted); font-weight:700;">No circuits matching your search criteria.</td></tr>`;
+    tbody.innerHTML = `<tr><td colspan="11" style="text-align:center; padding: 32px; color: var(--ink-muted); font-weight:700;">No circuits matching your search criteria.</td></tr>`;
     return;
   }
 
@@ -330,6 +340,8 @@ function renderLeaderboard() {
       <td class="mono" style="font-weight: 700; color: ${parseFloat(c.voltage_compliance) > 10 ? 'var(--coral)' : 'inherit'};">
         ${escapeHtml(c.voltage_compliance || '—')}
       </td>
+      <td class="mono">${escapeHtml(c.area_per_channel || '—')}</td>
+      <td class="mono">${escapeHtml(getSupplyVoltageDisplay(c))}</td>
       <td class="mono">${escapeHtml(c.max_current || c.current_range || '—')}</td>
       <td class="mono">${escapeHtml(c.num_channels || c.channels || '1')}</td>
       <td>
@@ -370,6 +382,39 @@ function getFabricationBadge(c) {
 function getResidualChargeAfterBalancing(c) {
   // Prefer residual charge error (nC/pC); fall back to residual DC current error (nA).
   return c.residual_charge_after_charge_balancing || c.residual_dc_current_error_after_charge_balancing || '—';
+}
+
+function parseAreaMm2(c) {
+  const s = String(c.area_per_channel || '').trim();
+  if (!s || s === 'Not reported' || s === 'N/A') return Number.POSITIVE_INFINITY;
+  const m = s.match(/([0-9]+(?:\.[0-9]+)?)/);
+  if (!m) return Number.POSITIVE_INFINITY;
+  const val = parseFloat(m[1]);
+  const sl = s.toLowerCase();
+  if (sl.includes('um2') || sl.includes('µm2') || sl.includes('um²') || sl.includes('µm²')) {
+    return val / 1e6;
+  }
+  return val;
+}
+
+function getSupplyVoltageSummary(c) {
+  const raw = String(c.supply_voltage || '').trim();
+  if (!raw || raw.toLowerCase() === 'not reported' || raw === '—') {
+    return { count: 0, raw: 'Not reported' };
+  }
+  const tokens = raw.match(/[±\+\-]?\s*\d+(?:\.\d+)?\s*V/gi) || [];
+  let count = tokens.length;
+  if (count === 0) {
+    count = (raw.includes('/') || raw.includes(' and ') || raw.includes(',')) ? 2 : 1;
+  }
+  return { count, raw };
+}
+
+function getSupplyVoltageDisplay(c) {
+  const info = getSupplyVoltageSummary(c);
+  if (info.count === 0) return 'Not reported';
+  const railWord = info.count === 1 ? 'rail' : 'rails';
+  return `${info.count} ${railWord} (${info.raw})`;
 }
 
 function toggleCompareItem(circuit, isChecked) {
@@ -470,7 +515,7 @@ function renderCompareMatrix() {
   const rows = [
     { label: 'Circuit Archetype', key: 'archetype', fn: c => c.archetype ? c.archetype.name : 'CCS' },
     { label: 'Technology / Process Node', key: 'technology', fn: c => c.technology || 'CMOS' },
-    { label: 'Supply Voltage', key: 'supply_voltage', fn: c => c.supply_voltage || '—' },
+    { label: 'Supply Voltage', key: 'supply_voltage', fn: c => getSupplyVoltageDisplay(c) },
     { label: 'Voltage Compliance Range', key: 'voltage_compliance', fn: c => c.voltage_compliance || '—' },
     { label: 'Maximum Current / Step', key: 'current_range', fn: c => c.max_current || c.current_range || '—' },
     { label: 'Channels / Integration', key: 'channels', fn: c => c.num_channels || c.channels || '1' },
@@ -611,7 +656,7 @@ function openCircuitDetail(c) {
     <div style="margin-top:16px;">
       <h4 style="font-size:0.95rem; font-weight:800; text-transform:uppercase; margin-bottom:6px;">Hardware Specifications</h4>
       <div style="font-size:0.90rem; line-height:1.6; color:var(--ink-light); background:var(--white); padding:14px; border:var(--border-ink); border-radius:var(--radius-sm); box-shadow:var(--hard-shadow-sm); display:grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 8px 16px;">
-        <div><strong>Supply Voltage:</strong> ${escapeHtml(c.supply_voltage || 'Not reported')}</div>
+        <div><strong>Supply Voltage:</strong> ${escapeHtml(getSupplyVoltageDisplay(c))}</div>
         <div><strong>Power Dissipation:</strong> ${escapeHtml(c.standby_power || 'Not reported')}</div>
         <div><strong>Die / Channel Area:</strong> ${escapeHtml(c.area_per_channel || 'Not reported')}</div>
         <div><strong>Power Efficiency:</strong> ${escapeHtml(c.efficiency || 'Not reported')}</div>
