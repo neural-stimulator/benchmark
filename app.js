@@ -199,7 +199,7 @@ function checkUrlParams() {
 
 function applyFilters(query) {
   filteredData = circuitsData.filter(c => {
-    const matchesArchetype = currentFilter === 'all' || (c.archetype && c.archetype.id === currentFilter);
+    const matchesArchetype = currentFilter === 'all' || (c.archetype && (c.archetype.id === currentFilter || (currentFilter === 'modular' && c.archetype.id === 'high_density')));
     const titleMatch = (c.title || '').toLowerCase().includes(query);
     const authMatch = (c.authors || '').toLowerCase().includes(query);
     const techMatch = (c.technology || '').toLowerCase().includes(query);
@@ -238,8 +238,8 @@ function sortData() {
       vb = parseInt(b.year, 10) || 0;
       return (va - vb) * factor;
     } else if (field === 'channels') {
-      va = parseInt((a.channels || '0').replace(/[^0-9]/g, ''), 10) || 0;
-      vb = parseInt((b.channels || '0').replace(/[^0-9]/g, ''), 10) || 0;
+      va = parseInt((a.num_channels || a.channels || '0').replace(/[^0-9]/g, ''), 10) || 0;
+      vb = parseInt((b.num_channels || b.channels || '0').replace(/[^0-9]/g, ''), 10) || 0;
       return (va - vb) * factor;
     }
 
@@ -263,7 +263,8 @@ function getArchetypeBadgeClass(archId) {
     case 'hv_bcd': return 'tag-coral';
     case 'vcs': return 'tag-cyan';
     case 'qcs': return 'tag-purple';
-    case 'modular': case 'high_density': return 'tag-teal';
+    case 'modular':
+    case 'high_density': return 'tag-teal';
     case 'closed_loop': return 'tag-blue';
     default: return 'tag-yellow';
   }
@@ -296,7 +297,7 @@ function renderLeaderboard() {
       <td class="mono" style="font-weight: 700;">${c.year || '—'}</td>
       <td>
         <div class="circuit-title">${escapeHtml(c.title || c.slug)}</div>
-        <div class="circuit-authors">${escapeHtml((c.authors || '').slice(0, 60))} &bull; <em>${escapeHtml(c.publication || '')}</em></div>
+        <div class="circuit-authors">${escapeHtml((c.authors || '').slice(0, 55))} &bull; <em>${escapeHtml(c.publication || '')}</em></div>
       </td>
       <td>
         <span class="tag-neo ${tagClass}">${archName}</span>
@@ -305,8 +306,8 @@ function renderLeaderboard() {
       <td class="mono" style="font-weight: 700; color: ${parseFloat(c.voltage_compliance) > 10 ? 'var(--coral)' : 'inherit'};">
         ${escapeHtml(c.voltage_compliance || '—')}
       </td>
-      <td class="mono">${escapeHtml(c.current_range || '—')}</td>
-      <td class="mono">${escapeHtml(c.channels || '1')}</td>
+      <td class="mono">${escapeHtml(c.max_current || c.current_range || '—')}</td>
+      <td class="mono">${escapeHtml(c.num_channels || c.channels || '1')}</td>
       <td>
         <span class="tag-neo" style="background: var(--paper-deep);">${escapeHtml(c.validation_model || 'Bench')}</span>
       </td>
@@ -414,7 +415,7 @@ function renderCompareMatrix() {
             <div style="font-size:0.9rem; font-weight:800; line-height:1.2;">${escapeHtml(c.title)}</div>
             <button onclick="removeCompareSlug('${c.slug}')" style="background:none; border:none; color:var(--coral); font-weight:900; font-size:1.1rem; cursor:pointer;" title="Remove">&times;</button>
           </div>
-          <div style="font-size:0.75rem; color:var(--ink-muted); margin-top:4px;">${escapeHtml(c.authors.slice(0, 35))} &bull; ${c.year}</div>
+          <div style="font-size:0.75rem; color:var(--ink-muted); margin-top:4px;">${escapeHtml((c.authors || '').slice(0, 35))} &bull; ${c.year}</div>
         </th>
       `).join('')}
     </tr>
@@ -425,13 +426,28 @@ function renderCompareMatrix() {
     { label: 'Circuit Archetype', key: 'archetype', fn: c => c.archetype ? c.archetype.name : 'CCS' },
     { label: 'Technology / Process Node', key: 'technology', fn: c => c.technology || 'CMOS' },
     { label: 'Voltage Compliance Range', key: 'voltage_compliance', fn: c => c.voltage_compliance || '—' },
-    { label: 'Maximum Current / Step', key: 'current_range', fn: c => c.current_range || '—' },
-    { label: 'Channels / Integration', key: 'channels', fn: c => c.channels || '1' },
+    { label: 'Maximum Current / Step', key: 'current_range', fn: c => c.max_current || c.current_range || '—' },
+    { label: 'Channels / Integration', key: 'channels', fn: c => c.num_channels || c.channels || '1' },
     { label: 'Validation Model', key: 'validation_model', fn: c => c.validation_model || 'Bench' },
     { label: 'Charge Balancing Strategy', key: 'charge_balancing', fn: c => c.charge_balancing || 'Passive' },
-    { label: 'Artifact Recovery & Blanking', key: 'artifact_recovery', fn: c => c.artifact_recovery || '—' },
+    { label: 'Artifact Recovery & Blanking', key: 'artifact_recovery', fn: c => c.artifact_tolerance || '—' },
     { label: 'Publication Venue', key: 'publication', fn: c => c.publication || '—' },
-    { label: 'Key Innovation', key: 'tldr', fn: c => c.tldr || '—' }
+    { 
+      label: 'Key Innovation & Highlights', 
+      key: 'tldr', 
+      fn: c => {
+        const sd = c.structured_digest || {};
+        if (sd.method || sd.result) {
+          return `
+            <div style="font-size:0.82rem; line-height:1.5;">
+              ${sd.method ? `<div style="margin-bottom:6px;"><span class="tag-neo tag-cyan" style="font-size:0.68rem; padding:1px 5px;">Method</span> ${renderMarkdown(sd.method)}</div>` : ''}
+              ${sd.result ? `<div><span class="tag-neo tag-lime" style="font-size:0.68rem; padding:1px 5px;">Results</span> ${renderMarkdown(sd.result)}</div>` : ''}
+            </div>
+          `;
+        }
+        return `<div style="font-size:0.82rem; line-height:1.5;">${renderMarkdown(c.tldr)}</div>`;
+      }
+    }
   ];
 
   tbody.innerHTML = rows.map(r => {
@@ -442,7 +458,7 @@ function renderCompareMatrix() {
     return `
       <tr>
         <th class="param-col">${r.label}</th>
-        ${vals.map(v => `<td class="${diffClass}">${escapeHtml(v)}</td>`).join('')}
+        ${vals.map(v => `<td class="${diffClass}">${v}</td>`).join('')}
       </tr>
     `;
   }).join('');
@@ -458,6 +474,58 @@ function openCircuitDetail(c) {
   const archId = c.archetype ? c.archetype.id : 'ccs';
   badge.className = `tag-neo ${getArchetypeBadgeClass(archId)}`;
   badge.textContent = c.archetype ? c.archetype.name : 'CCS';
+
+  const sd = c.structured_digest || {};
+  let digestHtml = '';
+
+  if (sd.problem || sd.method || sd.result || sd.significance) {
+    digestHtml = `
+      <div class="structured-digest-grid">
+        ${sd.problem ? `
+          <div class="digest-block block-problem">
+            <div class="digest-block-header">
+              <span class="tag-neo tag-coral" style="font-size:0.75rem;">Problem</span>
+              <span style="font-size:0.72rem; font-weight:700; color:var(--ink-muted);">Clinical &amp; Scaling Bottleneck</span>
+            </div>
+            <p class="digest-text">${renderMarkdown(sd.problem)}</p>
+          </div>
+        ` : ''}
+        ${sd.method ? `
+          <div class="digest-block block-method">
+            <div class="digest-block-header">
+              <span class="tag-neo tag-cyan" style="font-size:0.75rem;">Method</span>
+              <span style="font-size:0.72rem; font-weight:700; color:var(--ink-muted);">Silicon &amp; Electrode Architecture</span>
+            </div>
+            <p class="digest-text">${renderMarkdown(sd.method)}</p>
+          </div>
+        ` : ''}
+        ${sd.result ? `
+          <div class="digest-block block-result">
+            <div class="digest-block-header">
+              <span class="tag-neo tag-lime" style="font-size:0.75rem;">Main Result</span>
+              <span style="font-size:0.72rem; font-weight:700; color:var(--ink-muted);">Silicon Benchmarks &amp; Validation</span>
+            </div>
+            <p class="digest-text">${renderMarkdown(sd.result)}</p>
+          </div>
+        ` : ''}
+        ${sd.significance ? `
+          <div class="digest-block block-significance">
+            <div class="digest-block-header">
+              <span class="tag-neo tag-yellow" style="font-size:0.75rem;">Significance</span>
+              <span style="font-size:0.72rem; font-weight:700; color:var(--ink-muted);">Prosthetic Translation &amp; Impact</span>
+            </div>
+            <p class="digest-text">${renderMarkdown(sd.significance)}</p>
+          </div>
+        ` : ''}
+      </div>
+    `;
+  } else {
+    digestHtml = `
+      <div style="background:var(--white); padding:16px; border:var(--border-ink); border-radius:var(--radius-sm); box-shadow:var(--hard-shadow-sm); margin-top:14px;">
+        <p class="digest-text">${renderMarkdown(c.tldr || 'No analytical summary available.')}</p>
+      </div>
+    `;
+  }
 
   body.innerHTML = `
     <div style="font-size:0.85rem; color:var(--ink-muted); margin-bottom:12px;">
@@ -477,27 +545,25 @@ function openCircuitDetail(c) {
       </div>
       <div class="detail-metric-card">
         <div class="label">Max Current</div>
-        <div class="value">${escapeHtml(c.current_range || '—')}</div>
+        <div class="value">${escapeHtml(c.max_current || c.current_range || '—')}</div>
       </div>
       <div class="detail-metric-card">
         <div class="label">Channels</div>
-        <div class="value">${escapeHtml(c.channels || '1')}</div>
+        <div class="value">${escapeHtml(c.num_channels || c.channels || '1')}</div>
       </div>
     </div>
 
     <div style="margin-top:20px;">
-      <h4 style="font-size:0.95rem; font-weight:800; text-transform:uppercase; margin-bottom:6px;">Summary &amp; Architecture Digest</h4>
-      <p style="font-size:0.92rem; line-height:1.6; color:var(--ink-light); background:var(--white); padding:14px; border:var(--border-ink); border-radius:var(--radius-sm); box-shadow:var(--hard-shadow-sm);">
-        ${escapeHtml(c.tldr || 'No analytical summary available.')}
-      </p>
+      <h4 style="font-size:0.95rem; font-weight:800; text-transform:uppercase; margin-bottom:4px;">Grounded Circuit Digest</h4>
+      ${digestHtml}
     </div>
 
     <div style="margin-top:16px;">
-      <h4 style="font-size:0.95rem; font-weight:800; text-transform:uppercase; margin-bottom:6px;">Circuit Details &amp; Charge Balancing</h4>
+      <h4 style="font-size:0.95rem; font-weight:800; text-transform:uppercase; margin-bottom:6px;">Hardware Specifications</h4>
       <p style="font-size:0.92rem; line-height:1.6; color:var(--ink-light); background:var(--white); padding:14px; border:var(--border-ink); border-radius:var(--radius-sm); box-shadow:var(--hard-shadow-sm);">
         <strong>Charge Balancing:</strong> ${escapeHtml(c.charge_balancing || 'Passive discharge')}<br>
-        <strong>Artifact Suppression:</strong> ${escapeHtml(c.artifact_recovery || 'Standard blanking')}<br>
-        <strong>Validation:</strong> ${escapeHtml(c.validation_model || 'Bench testing')}
+        <strong>Artifact Suppression:</strong> ${escapeHtml(c.artifact_tolerance || 'Standard blanking')}<br>
+        <strong>Validation Model:</strong> ${escapeHtml(c.validation_model || 'Bench testing')}
       </p>
     </div>
 
@@ -506,7 +572,7 @@ function openCircuitDetail(c) {
         &#9878; ${compareList.some(x => x.slug === c.slug) ? 'Remove from Compare' : 'Add to Compare'}
       </button>
       <a class="btn-neo btn-cyan" href="https://github.com/neural-stimulator/benchmark/tree/main" target="_blank" rel="noopener noreferrer">
-        View Grounded Truth Digest
+        View Grounded Truth Repository
       </a>
     </div>
   `;
@@ -535,4 +601,13 @@ function escapeHtml(str) {
     .replace(/>/g, '&gt;')
     .replace(/"/g, '&quot;')
     .replace(/'/g, '&#039;');
+}
+
+function renderMarkdown(str) {
+  if (!str) return '';
+  let s = escapeHtml(str);
+  s = s.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
+  s = s.replace(/\*([^*]+)\*/g, '<em>$1</em>');
+  s = s.replace(/^- (.*)$/gm, '&bull; $1');
+  return s;
 }

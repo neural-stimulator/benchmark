@@ -41,7 +41,7 @@
       "name": "High-Density & Distributed Modular",
       "badge": "High-Density",
       "color": "#ec4899",
-      "description": "Pad-pitch matched output stages (<0.05 mm²/ch), wireless micro-implants (ultrasound/RF/optical), and scalable 64-1024+ channel stimulators."
+      "description": "Pad-pitch matched output stages (<0.05 mm\u00b2/ch), wireless micro-implants (ultrasound/RF/optical), and scalable 64-1024+ channel stimulators."
     },
     {
       "id": "closed_loop",

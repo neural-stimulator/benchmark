@@ -1017,3 +1017,44 @@ a {
   text-decoration: underline;
   font-weight: 700;
 }
+
+/* Structured Digest Cards in Detail Modal */
+.structured-digest-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 14px;
+}
+
+.digest-block {
+  background: var(--white);
+  border: var(--border-ink);
+  border-radius: var(--radius-sm);
+  box-shadow: var(--hard-shadow-sm);
+  padding: 14px 16px;
+  transition: transform 0.1s ease, box-shadow 0.1s ease;
+}
+
+.digest-block:hover {
+  transform: translate(-1px, -1px);
+  box-shadow: var(--hard-shadow);
+}
+
+.digest-block-header {
+  margin-bottom: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.digest-text {
+  font-size: 0.92rem;
+  line-height: 1.6;
+  color: var(--ink-light);
+  margin: 0;
+}
+
+.block-problem { border-left: 6px solid var(--coral); }
+.block-method { border-left: 6px solid var(--cyan); }
+.block-result { border-left: 6px solid var(--lime); }
+.block-significance { border-left: 6px solid var(--yellow); }
