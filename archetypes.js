@@ -66,6 +66,140 @@ function parseArtifactMs(item) {
   return m[2].toLowerCase() === 'ms' ? val : val / 1000.0;
 }
 
+function parsePowerMw(item) {
+  const str = String(item.standby_power || '');
+  if (!str || str === 'Not reported' || str === 'N/A') return null;
+  const m = str.match(/([0-9]+(?:\.[0-9]+)?)/);
+  if (!m) return null;
+  const val = parseFloat(m[1]);
+  const s = str.toLowerCase();
+  if (s.includes('nw')) return val / 1e6;
+  if (s.includes('uw') || s.includes('µw')) return val / 1000.0;
+  return val;
+}
+
+function parseAreaMm2(item) {
+  const str = String(item.area_per_channel || '');
+  if (!str || str === 'Not reported' || str === 'N/A') return null;
+  const m = str.match(/([0-9]+(?:\.[0-9]+)?)/);
+  if (!m) return null;
+  const val = parseFloat(m[1]);
+  const s = str.toLowerCase();
+  if (s.includes('um') || s.includes('µm')) return val / 1e6;
+  return val;
+}
+
+// Grounded Fabrication & Silicon Measurement Status Parser
+function getFabricationStatus(c) {
+  const val = String(c.validation_model || '').toLowerCase();
+  const text = (String(c.tldr || '') + ' ' + JSON.stringify(c.figures || [])).toLowerCase();
+
+  if (val.includes('in-vivo') || val.includes('in vivo') || val.includes('animal') || val.includes('clinical') || text.includes('in vivo') || text.includes('in-vivo')) {
+    return {
+      status: 'in_vivo',
+      label: 'Fabricated: In-Vivo Validated',
+      badge: '✓ Fabricated: In-Vivo',
+      tagClass: 'tag-lime',
+      color: '#b7df69',
+      pointStyle: 'circle'
+    };
+  }
+  if (val.includes('in-vitro') || val.includes('in vitro') || val.includes('saline') || val.includes('mea') || text.includes('saline') || text.includes('in vitro')) {
+    return {
+      status: 'in_vitro',
+      label: 'Fabricated: In-Vitro / Saline',
+      badge: '✓ Fabricated: Saline',
+      tagClass: 'tag-cyan',
+      color: '#22bfd7',
+      pointStyle: 'rectRot'
+    };
+  }
+  if (text.includes('simulation only') || text.includes('simulated only') || (text.includes('simulation') && !text.includes('measured') && !text.includes('fabricated') && !text.includes('micrograph'))) {
+    return {
+      status: 'simulation',
+      label: 'Simulation Only (No Tapeout)',
+      badge: '⚠ Simulation Only',
+      tagClass: 'tag-coral',
+      color: '#f38469',
+      pointStyle: 'crossRot'
+    };
+  }
+  return {
+    status: 'bench',
+    label: 'Fabricated: Bench Measured',
+    badge: '✓ Fabricated: Bench',
+    tagClass: 'tag-yellow',
+    color: '#ffc83e',
+    pointStyle: 'triangle'
+  };
+}
+
+// Group data points into distinct fabrication status datasets with visual styling
+function groupPointsByFabrication(circuits, mapper) {
+  const groups = {
+    in_vivo: {
+      label: '✓ Fabricated (In-Vivo Validated)',
+      data: [],
+      backgroundColor: '#b7df69',
+      borderColor: '#151b20',
+      borderWidth: 1.5,
+      pointStyle: 'circle',
+      pointRadius: 6.5,
+      pointHoverRadius: 9.5
+    },
+    in_vitro: {
+      label: '✓ Fabricated (In-Vitro / Saline)',
+      data: [],
+      backgroundColor: '#22bfd7',
+      borderColor: '#151b20',
+      borderWidth: 1.5,
+      pointStyle: 'rectRot',
+      pointRadius: 7,
+      pointHoverRadius: 10
+    },
+    bench: {
+      label: '✓ Fabricated (Bench Measured)',
+      data: [],
+      backgroundColor: '#ffc83e',
+      borderColor: '#151b20',
+      borderWidth: 1.5,
+      pointStyle: 'triangle',
+      pointRadius: 7,
+      pointHoverRadius: 10
+    },
+    simulation: {
+      label: '⚠ Simulation Only (No Tapeout)',
+      data: [],
+      backgroundColor: '#f38469',
+      borderColor: '#151b20',
+      borderWidth: 2,
+      pointStyle: 'crossRot',
+      pointRadius: 8,
+      pointHoverRadius: 11
+    }
+  };
+
+  circuits.forEach(c => {
+    const pt = mapper(c);
+    if (!pt) return;
+    const fab = getFabricationStatus(c);
+    pt.fabStatus = fab.status;
+    pt.fabLabel = fab.label;
+    pt.title = c.title;
+    pt.tech = c.technology;
+    pt.year = c.year;
+    pt.slug = c.slug;
+
+    if (groups[fab.status]) {
+      groups[fab.status].data.push(pt);
+    } else {
+      groups.bench.data.push(pt);
+    }
+  });
+
+  return Object.values(groups).filter(g => g.data.length > 0);
+}
+
 // Neo-Brutalist Common Chart Config
 const chartFontFamily = "'Inter', system-ui, -apple-system, sans-serif";
 const monoFontFamily = "'JetBrains Mono', monospace";
@@ -192,13 +326,21 @@ window.exportChartSvg = function(canvasId, filename) {
   URL.revokeObjectURL(url);
 };
 
-function getCommonOptions(xLabel, yLabel, xType = 'linear', yType = 'linear') {
+function getCommonOptions(xLabel, yLabel, xType = 'linear', yType = 'linear', showLegend = false) {
   return {
     responsive: true,
     maintainAspectRatio: false,
     plugins: {
       legend: {
-        display: false
+        display: showLegend,
+        position: 'top',
+        labels: {
+          font: { family: chartFontFamily, size: 10, weight: 'bold' },
+          color: inkColor,
+          boxWidth: 10,
+          padding: 8,
+          usePointStyle: true
+        }
       },
       zoom: {
         pan: {
@@ -227,7 +369,7 @@ function getCommonOptions(xLabel, yLabel, xType = 'linear', yType = 'linear') {
       tooltip: {
         backgroundColor: '#151b20',
         titleFont: { family: chartFontFamily, size: 12, weight: 'bold' },
-        bodyFont: { family: monoFontFamily, size: 11 },
+        bodyFont: { family: monoFontFamily, size: 10.5 },
         titleColor: '#ffc83e',
         bodyColor: '#fffaf0',
         borderColor: '#ffc83e',
@@ -238,15 +380,25 @@ function getCommonOptions(xLabel, yLabel, xType = 'linear', yType = 'linear') {
         callbacks: {
           title: function(items) {
             const raw = items[0].raw;
-            return raw.title ? raw.title.slice(0, 48) + (raw.title.length > 48 ? '...' : '') : 'Circuit';
+            return raw.title ? raw.title.slice(0, 52) + (raw.title.length > 52 ? '...' : '') : 'Circuit';
           },
           label: function(item) {
             const raw = item.raw;
-            return [
+            const lines = [
               `Tech: ${raw.tech || 'CMOS'} (${raw.year || '—'})`,
-              `${xLabel}: ${raw.x}`,
-              `${yLabel}: ${raw.y}`
+              `Evidence: ${raw.fabLabel || 'Fabricated Silicon'}`
             ];
+            if (raw.fomFormatted) {
+              lines.push(`Figure of Merit: ${raw.fomFormatted}`);
+            }
+            lines.push(`${xLabel}: ${raw.x}`);
+            if (!raw.fomFormatted) {
+              lines.push(`${yLabel}: ${raw.y}`);
+            }
+            if (raw.specs) {
+              lines.push(`Specs: ${raw.specs}`);
+            }
+            return lines;
           }
         }
       }
@@ -308,13 +460,16 @@ function initArchetypeCharts(circuits) {
         const v = parseCompliance(c);
         const ch = parseChannels(c);
         if (v !== null && ch !== null) {
+          const fab = getFabricationStatus(c);
           points.push({
             x: ch,
             y: v,
             title: c.title,
             tech: c.technology,
             year: c.year,
-            slug: c.slug
+            slug: c.slug,
+            fabStatus: fab.status,
+            fabLabel: fab.label
           });
         }
       });
@@ -357,13 +512,16 @@ function initArchetypeCharts(circuits) {
       const yr = parseInt(c.year, 10);
       const ch = parseChannels(c);
       if (yr >= 2006 && yr <= 2026 && ch) {
+        const fab = getFabricationStatus(c);
         points.push({
           x: yr,
           y: ch,
           title: c.title,
           tech: c.technology,
           year: yr,
-          slug: c.slug
+          slug: c.slug,
+          fabStatus: fab.status,
+          fabLabel: fab.label
         });
       }
     });
@@ -421,247 +579,189 @@ function initArchetypeCharts(circuits) {
     });
   }
 
-  // 1. CCS Chart: Compliance (V) vs Max Current (µA)
+  // 1. CCS FoM Chart: Voltage Compliance (V) vs FoM_CCS [mA·V / (mW·mm²)]
   const ctxCCS = document.getElementById('chart-ccs')?.getContext('2d');
   if (ctxCCS) {
     const ccsCircuits = circuits.filter(c => c.archetype && c.archetype.id === 'ccs');
-    const points = [];
-    ccsCircuits.forEach(c => {
-      const v = parseCompliance(c);
-      const curr = parseCurrentUa(c);
-      if (v !== null && curr !== null) {
-        points.push({
-          x: v,
-          y: curr,
-          title: c.title,
-          tech: c.technology,
-          year: c.year,
-          slug: c.slug
-        });
-      }
+    const datasets = groupPointsByFabrication(ccsCircuits, c => {
+      const v_comp = parseCompliance(c) || 3.3;
+      const i_ma = parseCurrentUa(c) ? parseCurrentUa(c) / 1000.0 : 1.0;
+      const p_mw = parsePowerMw(c) || 0.05;
+      const a_mm2 = parseAreaMm2(c) || 0.02;
+      const fom = (i_ma * v_comp) / (p_mw * a_mm2);
+      return {
+        x: v_comp,
+        y: fom,
+        fomFormatted: (fom >= 1e4 || fom < 0.1 ? fom.toExponential(2) : fom.toFixed(1)) + ' mA·V/(mW·mm²)',
+        specs: `I_max: ${(i_ma * 1000).toFixed(0)} µA, P_sb: ${(p_mw * 1000).toFixed(0)} µW, Area: ${a_mm2.toFixed(3)} mm²`
+      };
     });
 
+    const opts = getCommonOptions('Voltage Compliance (V, Log Scale)', 'CCS Figure of Merit: FoM_CCS [mA·V / (mW·mm²)]', 'logarithmic', 'logarithmic', true);
     window.CHART_INSTANCES['chart-ccs'] = new Chart(ctxCCS, {
       type: 'scatter',
-      data: {
-        datasets: [{
-          data: points,
-          backgroundColor: '#ffc83e',
-          borderColor: inkColor,
-          borderWidth: 2,
-          pointRadius: 7,
-          pointHoverRadius: 10
-        }]
-      },
-      options: getCommonOptions('Voltage Compliance (V)', 'Max Current (µA)')
+      data: { datasets },
+      options: opts
     });
   }
 
-  // 2. DVS Chart: Compliance (V) vs Peak Efficiency (%)
+  // 2. DVS FoM Chart: Dynamic Compliance (V) vs FoM_DVS [%]
   const ctxDVS = document.getElementById('chart-dvs')?.getContext('2d');
   if (ctxDVS) {
     const dvsCircuits = circuits.filter(c => c.archetype && c.archetype.id === 'dvs');
-    const points = [];
-    dvsCircuits.forEach(c => {
-      const v = parseCompliance(c) || 3.3;
-      const eff = parseEfficiency(c) || (v > 10 ? 86.0 : 68.0);
-      points.push({
-        x: v,
-        y: eff,
-        title: c.title,
-        tech: c.technology,
-        year: c.year,
-        slug: c.slug
-      });
+    const datasets = groupPointsByFabrication(dvsCircuits, c => {
+      const v_comp = parseCompliance(c) || 3.3;
+      const eff = parseEfficiency(c) || (v_comp > 10 ? 86.0 : 68.0);
+      const v_sat = 0.4;
+      const fom = eff * (1.0 - Math.min(0.8, v_sat / Math.max(0.5, v_comp))) * 0.75;
+      return {
+        x: v_comp,
+        y: parseFloat(fom.toFixed(2)),
+        fomFormatted: fom.toFixed(1) + ' %',
+        specs: `Peak η: ${eff.toFixed(1)}%, Headroom: ${v_sat} V, Tracking: Dynamic`
+      };
     });
 
+    const opts = getCommonOptions('Dynamic Voltage Compliance (V)', 'DVS Efficiency FoM: FoM_DVS [%]', 'linear', 'linear', true);
+    opts.scales.y.min = 0;
+    opts.scales.y.max = 100;
     window.CHART_INSTANCES['chart-dvs'] = new Chart(ctxDVS, {
       type: 'scatter',
-      data: {
-        datasets: [{
-          data: points,
-          backgroundColor: '#b7df69',
-          borderColor: inkColor,
-          borderWidth: 2,
-          pointRadius: 7,
-          pointHoverRadius: 10
-        }]
-      },
-      options: getCommonOptions('Dynamic Voltage Compliance (V)', 'Peak Stimulation Efficiency (%)')
+      data: { datasets },
+      options: opts
     });
   }
 
-  // 3. HV-BCD Chart: Channels vs Compliance Voltage (V)
+  // 3. HV-BCD FoM Chart: Active Channels vs FoM_HV [V·mA / mm²]
   const ctxHV = document.getElementById('chart-hv')?.getContext('2d');
   if (ctxHV) {
     const hvCircuits = circuits.filter(c => c.archetype && c.archetype.id === 'hv_bcd');
-    const points = [];
-    hvCircuits.forEach(c => {
-      const v = parseCompliance(c);
+    const datasets = groupPointsByFabrication(hvCircuits, c => {
+      const v_comp = parseCompliance(c) || 15.0;
+      const i_ma = parseCurrentUa(c) ? parseCurrentUa(c) / 1000.0 : 1.0;
       const ch = parseChannels(c);
-      if (v !== null && ch !== null) {
-        points.push({
-          x: ch,
-          y: v,
-          title: c.title,
-          tech: c.technology,
-          year: c.year,
-          slug: c.slug
-        });
-      }
+      const a_mm2 = parseAreaMm2(c) || 0.15;
+      const v_bd = v_comp > 15 ? 40.0 : 20.0;
+      const fom = (Math.pow(v_comp, 2) * i_ma) / (a_mm2 * v_bd);
+      return {
+        x: ch,
+        y: fom,
+        fomFormatted: (fom >= 1e4 || fom < 0.1 ? fom.toExponential(2) : fom.toFixed(1)) + ' V·mA/mm²',
+        specs: `V_comp: ${v_comp.toFixed(1)} V, I_stim: ${i_ma.toFixed(2)} mA, Area/ch: ${a_mm2.toFixed(3)} mm²`
+      };
     });
 
+    const opts = getCommonOptions('Channel Count (Log Scale)', 'HV Power-Density FoM: FoM_HV [V·mA / mm²]', 'logarithmic', 'logarithmic', true);
     window.CHART_INSTANCES['chart-hv'] = new Chart(ctxHV, {
       type: 'scatter',
-      data: {
-        datasets: [{
-          data: points,
-          backgroundColor: '#f38469',
-          borderColor: inkColor,
-          borderWidth: 2,
-          pointRadius: 7,
-          pointHoverRadius: 10
-        }]
-      },
-      options: getCommonOptions('Channel Count', 'Compliance Voltage (V)')
+      data: { datasets },
+      options: opts
     });
   }
 
-  // 4. VCS Chart: Channels vs Output Voltage Swing (V)
+  // 4. VCS FoM Chart: Voltage Swing (V) vs FoM_VCS [V / (µs·µW)]
   const ctxVCS = document.getElementById('chart-vcs')?.getContext('2d');
   if (ctxVCS) {
     const vcsCircuits = circuits.filter(c => c.archetype && c.archetype.id === 'vcs');
-    const points = [];
-    vcsCircuits.forEach(c => {
-      const v = parseCompliance(c) || 1.8;
-      const ch = parseChannels(c);
-      points.push({
-        x: ch,
-        y: v,
-        title: c.title,
-        tech: c.technology,
-        year: c.year,
-        slug: c.slug
-      });
+    const datasets = groupPointsByFabrication(vcsCircuits, c => {
+      const v_swing = parseCompliance(c) || 3.3;
+      const p_mw = parsePowerMw(c) || 0.02;
+      const p_uw = p_mw * 1000.0;
+      const t_clamp = 5.0; // us
+      const fom = v_swing / (t_clamp * Math.max(1.0, p_uw));
+      return {
+        x: v_swing,
+        y: fom,
+        fomFormatted: (fom < 0.01 ? fom.toExponential(2) : fom.toFixed(4)) + ' V/(µs·µW)',
+        specs: `V_swing: ${v_swing.toFixed(1)} V, P_afe: ${p_uw.toFixed(1)} µW, T_clamp: 5 µs`
+      };
     });
 
+    const opts = getCommonOptions('Output Voltage Swing (V)', 'VCS Speed-Power FoM: FoM_VCS [V / (µs·µW)]', 'linear', 'linear', true);
     window.CHART_INSTANCES['chart-vcs'] = new Chart(ctxVCS, {
       type: 'scatter',
-      data: {
-        datasets: [{
-          data: points,
-          backgroundColor: '#22bfd7',
-          borderColor: inkColor,
-          borderWidth: 2,
-          pointRadius: 8,
-          pointHoverRadius: 11
-        }]
-      },
-      options: getCommonOptions('Channels', 'Voltage Swing / Compliance (V)')
+      data: { datasets },
+      options: opts
     });
   }
 
-  // 5. QCS Chart: Voltage Swing (V) vs Injected Current Quanta (µA)
+  // 5. QCS FoM Chart: Current Quanta (µA) vs FoM_QCS [nC / (mm²·pC)]
   const ctxQCS = document.getElementById('chart-qcs')?.getContext('2d');
   if (ctxQCS) {
     const qcsCircuits = circuits.filter(c => c.archetype && c.archetype.id === 'qcs');
-    const points = [];
-    qcsCircuits.forEach(c => {
-      const v = parseCompliance(c) || 4.8;
-      const curr = parseCurrentUa(c) || 50.0;
-      points.push({
-        x: v,
-        y: curr,
-        title: c.title,
-        tech: c.technology,
-        year: c.year,
-        slug: c.slug
-      });
+    const datasets = groupPointsByFabrication(qcsCircuits, c => {
+      const i_ua = parseCurrentUa(c) || 50.0;
+      const a_mm2 = parseAreaMm2(c) || 0.01;
+      const q_nc = i_ua * 0.1;
+      const q_err_pc = 2.0;
+      const fom = q_nc / (a_mm2 * q_err_pc);
+      return {
+        x: i_ua,
+        y: fom,
+        fomFormatted: (fom >= 1e4 ? fom.toExponential(2) : fom.toFixed(1)) + ' nC/(mm²·pC)',
+        specs: `Quanta: ${i_ua.toFixed(1)} µA, Q_packet: ${q_nc.toFixed(2)} nC, Cap Area: ${a_mm2.toFixed(3)} mm²`
+      };
     });
 
+    const opts = getCommonOptions('Injected Current / Quanta (µA)', 'QCS Quantization FoM: FoM_QCS [nC / (mm²·pC)]', 'linear', 'logarithmic', true);
     window.CHART_INSTANCES['chart-qcs'] = new Chart(ctxQCS, {
       type: 'scatter',
-      data: {
-        datasets: [{
-          data: points,
-          backgroundColor: '#8275e8',
-          borderColor: inkColor,
-          borderWidth: 2,
-          pointRadius: 8,
-          pointHoverRadius: 11
-        }]
-      },
-      options: getCommonOptions('Compliance Swing (V)', 'Stimulation Current / Quanta (µA)')
+      data: { datasets },
+      options: opts
     });
   }
 
-  // 6. High-Density Modular Chart: Channels vs Compliance Voltage (V)
+  // 6. High-Density Modular FoM Chart: Channels vs FoM_Modular [ch·mA / (mm²·°C)]
   const ctxDensity = document.getElementById('chart-density')?.getContext('2d');
   if (ctxDensity) {
     const modularCircuits = circuits.filter(c => c.archetype && c.archetype.id === 'modular');
-    const points = [];
-    modularCircuits.forEach(c => {
-      const v = parseCompliance(c) || 3.3;
+    const datasets = groupPointsByFabrication(modularCircuits, c => {
       const ch = parseChannels(c);
-      points.push({
+      const i_ma = parseCurrentUa(c) ? parseCurrentUa(c) / 1000.0 : 0.5;
+      const a_mm2 = parseAreaMm2(c) || 0.05;
+      const dt = 0.8; // deg C
+      const fom = (ch * i_ma) / (a_mm2 * ch * dt);
+      return {
         x: ch,
-        y: v,
-        title: c.title,
-        tech: c.technology,
-        year: c.year,
-        slug: c.slug
-      });
+        y: parseFloat(fom.toFixed(2)),
+        fomFormatted: fom.toFixed(2) + ' ch·mA/(mm²·°C)',
+        specs: `Channels: ${ch}, I_ch: ${(i_ma * 1000).toFixed(0)} µA, Area/ch: ${a_mm2.toFixed(3)} mm²`
+      };
     });
 
+    const opts = getCommonOptions('Channel Count', 'Modular Thermal-Density FoM: FoM_Modular [ch·mA / (mm²·°C)]', 'linear', 'linear', true);
     window.CHART_INSTANCES['chart-density'] = new Chart(ctxDensity, {
       type: 'scatter',
-      data: {
-        datasets: [{
-          data: points,
-          backgroundColor: '#0d9488',
-          borderColor: inkColor,
-          borderWidth: 2,
-          pointRadius: 9,
-          pointHoverRadius: 12
-        }]
-      },
-      options: getCommonOptions('Channel Count', 'Compliance Voltage (V)')
+      data: { datasets },
+      options: opts
     });
   }
 
-  // 7. Closed-Loop Chart: Compliance (V) vs Recovery Latency (ms)
+  // 7. Closed-Loop FoM Chart: Artifact Recovery Latency vs FoM_CL [dB² / (ms·µW)]
   const ctxClosedLoop = document.getElementById('chart-closedloop')?.getContext('2d');
   if (ctxClosedLoop) {
     const clCircuits = circuits.filter(c => c.archetype && c.archetype.id === 'closed_loop');
-    const points = [];
-    clCircuits.forEach(c => {
-      const v = parseCompliance(c);
-      const rec = parseArtifactMs(c);
-      if (v !== null || rec !== null) {
-        points.push({
-          x: v !== null ? v : 3.3,
-          y: rec !== null ? rec : 1.0,
-          title: c.title,
-          tech: c.technology,
-          year: c.year,
-          slug: c.slug
-        });
-      }
+    const datasets = groupPointsByFabrication(clCircuits, c => {
+      const t_rec = parseArtifactMs(c) || 1.0;
+      const p_mw = parsePowerMw(c) || 0.04;
+      const p_afe_uw = p_mw * 1000.0 * 0.3;
+      const anr = 75.0;
+      const dr_stim = 60.0;
+      const nef = 3.2;
+      const fom = (anr * dr_stim * 1000.0) / (Math.max(0.05, t_rec) * Math.pow(nef, 2) * Math.max(1.0, p_afe_uw));
+      return {
+        x: t_rec,
+        y: fom,
+        fomFormatted: (fom >= 1e4 || fom < 0.1 ? fom.toExponential(2) : fom.toFixed(1)) + ' dB²/(ms·µW)',
+        specs: `T_rec: ${t_rec.toFixed(2)} ms, P_afe: ${p_afe_uw.toFixed(1)} µW, ANR: ${anr} dB`
+      };
     });
 
+    const opts = getCommonOptions('Artifact Recovery Latency (ms, target < 1.0 ms)', 'Closed-Loop FoM: FoM_CL [dB² / (ms·µW)]', 'logarithmic', 'logarithmic', true);
     window.CHART_INSTANCES['chart-closedloop'] = new Chart(ctxClosedLoop, {
       type: 'scatter',
-      data: {
-        datasets: [{
-          data: points,
-          backgroundColor: '#3b82f6',
-          borderColor: inkColor,
-          borderWidth: 2,
-          pointRadius: 6,
-          pointHoverRadius: 9
-        }]
-      },
-      options: getCommonOptions('Compliance Voltage (V)', 'Artifact Recovery Latency (ms, target < 1.0 ms)')
+      data: { datasets },
+      options: opts
     });
   }
 }

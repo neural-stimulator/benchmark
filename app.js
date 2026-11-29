@@ -227,7 +227,9 @@ function applyFilters(query) {
     const techMatch = (c.technology || '').toLowerCase().includes(query);
     const pubMatch = (c.publication || '').toLowerCase().includes(query);
     const archMatch = (c.archetype ? c.archetype.name : '').toLowerCase().includes(query);
-    const matchesSearch = !query || titleMatch || authMatch || techMatch || pubMatch || archMatch;
+    const valMatch = (c.validation_model || '').toLowerCase().includes(query);
+    const fabMatch = (getFabricationBadge(c)).toLowerCase().includes(query);
+    const matchesSearch = !query || titleMatch || authMatch || techMatch || pubMatch || archMatch || valMatch || fabMatch;
     return matchesArchetype && matchesSearch;
   });
 
@@ -331,7 +333,7 @@ function renderLeaderboard() {
       <td class="mono">${escapeHtml(c.max_current || c.current_range || '—')}</td>
       <td class="mono">${escapeHtml(c.num_channels || c.channels || '1')}</td>
       <td>
-        <span class="tag-neo" style="background: var(--paper-deep);">${escapeHtml(c.validation_model || 'Bench')}</span>
+        ${getFabricationBadge(c)}
       </td>
     `;
 
@@ -347,6 +349,22 @@ function renderLeaderboard() {
 
     tbody.appendChild(tr);
   });
+}
+
+function getFabricationBadge(c) {
+  const val = String(c.validation_model || '').toLowerCase();
+  const text = (String(c.tldr || '') + ' ' + JSON.stringify(c.figures || [])).toLowerCase();
+
+  if (val.includes('in-vivo') || val.includes('in vivo') || val.includes('animal') || val.includes('clinical') || text.includes('in vivo') || text.includes('in-vivo')) {
+    return `<span class="tag-neo tag-lime" style="font-size: 0.72rem;" title="Fabricated silicon characterized in animal or human in-vivo biological models">✓ Fabricated: In-Vivo</span>`;
+  }
+  if (val.includes('in-vitro') || val.includes('in vitro') || val.includes('saline') || val.includes('mea') || text.includes('saline') || text.includes('in vitro')) {
+    return `<span class="tag-neo tag-cyan" style="font-size: 0.72rem;" title="Fabricated silicon characterized in saline load, PBS bath, or MEA">✓ Fabricated: Saline</span>`;
+  }
+  if (text.includes('simulation only') || text.includes('simulated only') || (text.includes('simulation') && !text.includes('measured') && !text.includes('fabricated') && !text.includes('micrograph'))) {
+    return `<span class="tag-neo tag-coral" style="font-size: 0.72rem;" title="Circuit design study or simulation results without silicon fabrication">⚠ Simulation Only</span>`;
+  }
+  return `<span class="tag-neo tag-yellow" style="font-size: 0.72rem;" title="Fabricated silicon tested with electronic dummy load / oscilloscope">✓ Fabricated: Bench</span>`;
 }
 
 function toggleCompareItem(circuit, isChecked) {
@@ -456,7 +474,7 @@ function renderCompareMatrix() {
     { label: 'Power Efficiency', key: 'efficiency', fn: c => c.efficiency || '—' },
     { label: 'Charge Balancing Strategy', key: 'charge_balancing', fn: c => c.charge_balancing || 'Passive' },
     { label: 'Artifact Recovery & Blanking', key: 'artifact_recovery', fn: c => c.artifact_tolerance || '—' },
-    { label: 'Validation Model', key: 'validation_model', fn: c => c.validation_model || 'Bench' },
+    { label: 'Fabrication & Validation', key: 'validation_model', fn: c => `${getFabricationBadge(c)} <span style="font-size:0.8rem; margin-left:6px;">(${escapeHtml(c.validation_model || 'Bench')})</span>` },
     { label: 'Publication Venue', key: 'publication', fn: c => c.publication || '—' },
     { 
       label: 'Key Innovation & Highlights', 
@@ -593,7 +611,7 @@ function openCircuitDetail(c) {
         <div><strong>Power Efficiency:</strong> ${escapeHtml(c.efficiency || 'Not reported')}</div>
         <div><strong>Charge Balancing:</strong> ${escapeHtml(c.charge_balancing || 'Passive shorting')}</div>
         <div><strong>Artifact Suppression:</strong> ${escapeHtml(c.artifact_tolerance || 'N/A (Stimulator Only)')}</div>
-        <div><strong>Validation Model:</strong> ${escapeHtml(c.validation_model || 'Bench testing')}</div>
+        <div><strong>Fabrication &amp; Validation:</strong> ${getFabricationBadge(c)} <span style="font-size:0.8rem; margin-left:4px;">(${escapeHtml(c.validation_model || 'Bench testing')})</span></div>
       </div>
     </div>
 

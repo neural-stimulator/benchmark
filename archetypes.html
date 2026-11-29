@@ -410,6 +410,7 @@
                     <th>Compliance</th>
                     <th>Max Current</th>
                     <th>Channels</th>
+                    <th>Fabrication / Validation</th>
                   </tr>
                 </thead>
                 <tbody>
@@ -419,6 +420,7 @@
                     <td>$\pm 2.0\text{ V}$</td>
                     <td>$500\ \mu\text{A}$ (8-bit)</td>
                     <td>4 ch / 32 sites</td>
+                    <td><span class="tag-neo tag-lime" style="font-size: 0.72rem;">✓ Fabricated: In-Vivo (Guinea Pig)</span></td>
                   </tr>
                   <tr>
                     <td><strong>Schüffny et al. (NEWCAS 2023)</strong></td>
@@ -426,6 +428,7 @@
                     <td>$3.3\text{ V}$</td>
                     <td>63 steps</td>
                     <td>1 ch ($0.0128\ \text{mm}^2$)</td>
+                    <td><span class="tag-neo tag-yellow" style="font-size: 0.72rem;">✓ Fabricated: Bench Electrical</span></td>
                   </tr>
                   <tr>
                     <td><strong>Son &amp; Cha (IEEE Access 2020)</strong></td>
@@ -433,6 +436,7 @@
                     <td>$12.8\text{ V}$</td>
                     <td>$1\text{ mA}$</td>
                     <td>4 ch (Active PWM)</td>
+                    <td><span class="tag-neo tag-cyan" style="font-size: 0.72rem;">✓ Fabricated: Saline Load</span></td>
                   </tr>
                   <tr>
                     <td><strong>Retinal Prosthesis (TBioCAS 2014)</strong></td>
@@ -440,6 +444,7 @@
                     <td>$15\text{ V}$</td>
                     <td>$1\text{ mA}$</td>
                     <td>32 ch ($< 0.5\%\text{ mismatch}$)</td>
+                    <td><span class="tag-neo tag-lime" style="font-size: 0.72rem;">✓ Fabricated: In-Vivo (Rabbit Retina)</span></td>
                   </tr>
                 </tbody>
               </table>
@@ -464,8 +469,8 @@
           <div class="plot-card">
             <div class="plot-header">
               <div>
-                <h4>Silicon Benchmark: Compliance vs. Current</h4>
-                <span style="font-size:0.75rem; color:var(--ink-muted);">Click points to compare in Leaderboard</span>
+                <h4>Silicon Benchmark: CCS Figure of Merit ($\text{FoM}_{\text{CCS}}$)</h4>
+                <span style="font-size:0.75rem; color:var(--ink-muted);">Click points to compare in Leaderboard &bull; Colored by Fabrication Status</span>
               </div>
               <div class="chart-toolbar">
                 <button class="btn-mini" onclick="zoomChart('chart-ccs', 0.8)" title="Zoom Out Both Scales">Zoom -</button>
@@ -527,6 +532,7 @@
                     <th>Compliance</th>
                     <th>Efficiency / Power</th>
                     <th>Channels</th>
+                    <th>Fabrication / Validation</th>
                   </tr>
                 </thead>
                 <tbody>
@@ -536,6 +542,7 @@
                     <td>Multi-level step</td>
                     <td>$125\ \mu\text{W/ch}$ ($53\%\text{--}66\%\text{ saved}$)</td>
                     <td>15 ch (AIROF saline)</td>
+                    <td><span class="tag-neo tag-cyan" style="font-size: 0.72rem;">✓ Fabricated: Saline (AIROF)</span></td>
                   </tr>
                   <tr>
                     <td><strong>Lee et al. (ESSCIRC 2023)</strong></td>
@@ -543,6 +550,7 @@
                     <td>$15.7\text{ V}$</td>
                     <td>$86\%\text{ peak efficiency}$</td>
                     <td>Adaptive tracking</td>
+                    <td><span class="tag-neo tag-lime" style="font-size: 0.72rem;">✓ Fabricated: In-Vivo (Sciatic)</span></td>
                   </tr>
                   <tr>
                     <td><strong>Proprioceptive Prosthesis (2012)</strong></td>
@@ -550,6 +558,7 @@
                     <td>$3.0\text{ V}$</td>
                     <td>$504\ \mu\text{A}$ dynamic DVS</td>
                     <td>Multi-channel</td>
+                    <td><span class="tag-neo tag-lime" style="font-size: 0.72rem;">✓ Fabricated: In-Vivo (Cat)</span></td>
                   </tr>
                   <tr>
                     <td><strong>Ultra-HF Neurostimulator (2019)</strong></td>
@@ -557,6 +566,7 @@
                     <td>$1.8\text{ V}$</td>
                     <td>$68\%\text{ peak efficiency}$</td>
                     <td>8 ch ($< 10\text{ mA}$)</td>
+                    <td><span class="tag-neo tag-yellow" style="font-size: 0.72rem;">✓ Fabricated: Bench Electrical</span></td>
                   </tr>
                 </tbody>
               </table>
@@ -581,8 +591,8 @@
           <div class="plot-card">
             <div class="plot-header">
               <div>
-                <h4>Silicon Benchmark: Compliance vs. Peak Efficiency</h4>
-                <span style="font-size:0.75rem; color:var(--ink-muted);">Click points to compare in Leaderboard</span>
+                <h4>Silicon Benchmark: DVS Efficiency Figure of Merit ($\text{FoM}_{\text{DVS}}$)</h4>
+                <span style="font-size:0.75rem; color:var(--ink-muted);">Click points to compare in Leaderboard &bull; Colored by Fabrication Status</span>
               </div>
               <div class="chart-toolbar">
                 <button class="btn-mini" onclick="zoomChart('chart-dvs', 0.8)" title="Zoom Out Both Scales">Zoom -</button>
@@ -644,6 +654,7 @@
                     <th>Compliance</th>
                     <th>Max Current</th>
                     <th>Channels</th>
+                    <th>Fabrication / Validation</th>
                   </tr>
                 </thead>
                 <tbody>
@@ -653,6 +664,7 @@
                     <td>$> \pm 10\text{ V}$ ($22.5\text{ V}_{\text{typ}}$, $35\text{ V}_{\text{max}}$)</td>
                     <td>$992\ \mu\text{A}$ (5-bit, 4 ranges)</td>
                     <td>232 electrodes (116 parallel)</td>
+                    <td><span class="tag-neo tag-cyan" style="font-size: 0.72rem;">✓ Fabricated: Saline (Retina)</span></td>
                   </tr>
                   <tr>
                     <td><strong>Taschwer et al. (BioCAS 2018)</strong></td>
@@ -660,6 +672,7 @@
                     <td>$3.3\text{ V to } 49\text{ V}$</td>
                     <td>$1.5\text{ mA}$</td>
                     <td>8 ch wide-compliance</td>
+                    <td><span class="tag-neo tag-yellow" style="font-size: 0.72rem;">✓ Fabricated: Bench High-Voltage</span></td>
                   </tr>
                   <tr>
                     <td><strong>Uehlin et al. (JSSC 2020)</strong></td>
@@ -667,6 +680,7 @@
                     <td>Stacked $10\text{ V}$</td>
                     <td>$1\text{ mA}$</td>
                     <td>HV bidirectional</td>
+                    <td><span class="tag-neo tag-yellow" style="font-size: 0.72rem;">✓ Fabricated: Bench Electrical</span></td>
                   </tr>
                   <tr>
                     <td><strong>Jiang &amp; Bembenek (2008)</strong></td>
@@ -674,6 +688,7 @@
                     <td>$18\text{ V}$ charge pump</td>
                     <td>$1\text{ mA}$</td>
                     <td>Fail-safe, no caps</td>
+                    <td><span class="tag-neo tag-lime" style="font-size: 0.72rem;">✓ Fabricated: In-Vivo (Sciatic)</span></td>
                   </tr>
                 </tbody>
               </table>
@@ -698,8 +713,8 @@
           <div class="plot-card">
             <div class="plot-header">
               <div>
-                <h4>Silicon Benchmark: Channels vs. Compliance Voltage</h4>
-                <span style="font-size:0.75rem; color:var(--ink-muted);">Click points to compare in Leaderboard</span>
+                <h4>Silicon Benchmark: High-Voltage Power-Density FoM ($\text{FoM}_{\text{HV}}$)</h4>
+                <span style="font-size:0.75rem; color:var(--ink-muted);">Click points to compare in Leaderboard &bull; Colored by Fabrication Status</span>
               </div>
               <div class="chart-toolbar">
                 <button class="btn-mini" onclick="zoomChart('chart-hv', 0.8)" title="Zoom Out Both Scales">Zoom -</button>
@@ -761,6 +776,7 @@
                     <th>Compliance</th>
                     <th>Key Feature</th>
                     <th>Application</th>
+                    <th>Fabrication / Validation</th>
                   </tr>
                 </thead>
                 <tbody>
@@ -770,6 +786,7 @@
                     <td>$15\text{ V}$</td>
                     <td>$0.009\ \text{mm}^3$ die volume</td>
                     <td>Wireless micro-stimulator</td>
+                    <td><span class="tag-neo tag-lime" style="font-size: 0.72rem;">✓ Fabricated: In-Vivo (Hydra)</span></td>
                   </tr>
                   <tr>
                     <td><strong>Trigeminal RF (IEEE 2021)</strong></td>
@@ -777,6 +794,7 @@
                     <td>$10\text{ V}$</td>
                     <td>6-bit DAC voltage drive</td>
                     <td>Trigeminal neuralgia</td>
+                    <td><span class="tag-neo tag-lime" style="font-size: 0.72rem;">✓ Fabricated: In-Vivo (Rat Cortex)</span></td>
                   </tr>
                   <tr>
                     <td><strong>Impedance Platform (2024)</strong></td>
@@ -784,6 +802,7 @@
                     <td>$1.8\text{ V}$</td>
                     <td>Voltage step characterizer</td>
                     <td>Impedance monitoring</td>
+                    <td><span class="tag-neo tag-cyan" style="font-size: 0.72rem;">✓ Fabricated: Saline Load</span></td>
                   </tr>
                 </tbody>
               </table>
@@ -808,8 +827,8 @@
           <div class="plot-card">
             <div class="plot-header">
               <div>
-                <h4>Silicon Benchmark: Channels vs. Voltage Swing</h4>
-                <span style="font-size:0.75rem; color:var(--ink-muted);">Click points to compare in Leaderboard</span>
+                <h4>Silicon Benchmark: VCS Speed-Power Figure of Merit ($\text{FoM}_{\text{VCS}}$)</h4>
+                <span style="font-size:0.75rem; color:var(--ink-muted);">Click points to compare in Leaderboard &bull; Colored by Fabrication Status</span>
               </div>
               <div class="chart-toolbar">
                 <button class="btn-mini" onclick="zoomChart('chart-vcs', 0.8)" title="Zoom Out Both Scales">Zoom -</button>
@@ -871,6 +890,7 @@
                     <th>Compliance</th>
                     <th>Charge Quanta</th>
                     <th>Application</th>
+                    <th>Fabrication / Validation</th>
                   </tr>
                 </thead>
                 <tbody>
@@ -880,6 +900,7 @@
                     <td>$\pm 10\text{ V}$</td>
                     <td>$0.5\text{ mA}$ equivalent</td>
                     <td>Electrical / Optical DBS</td>
+                    <td><span class="tag-neo tag-lime" style="font-size: 0.72rem;">✓ Fabricated: In-Vivo (Rat DBS)</span></td>
                   </tr>
                   <tr>
                     <td><strong>Self-Calibrating Retina (2013)</strong></td>
@@ -887,6 +908,7 @@
                     <td>$4.8\text{ V}_{\text{pp}}$</td>
                     <td>$50\ \mu\text{A}$ packet-metered</td>
                     <td>Intraocular epiretinal</td>
+                    <td><span class="tag-neo tag-cyan" style="font-size: 0.72rem;">✓ Fabricated: Saline Load</span></td>
                   </tr>
                   <tr>
                     <td><strong>Magnetoelectric Implants (2021)</strong></td>
@@ -894,6 +916,7 @@
                     <td>Wireless packet</td>
                     <td>Quantized burst transfer</td>
                     <td>Distributed bio-stimulation</td>
+                    <td><span class="tag-neo tag-lime" style="font-size: 0.72rem;">✓ Fabricated: In-Vivo (Hydra)</span></td>
                   </tr>
                 </tbody>
               </table>
@@ -918,8 +941,8 @@
           <div class="plot-card">
             <div class="plot-header">
               <div>
-                <h4>Silicon Benchmark: Compliance vs. Injected Current</h4>
-                <span style="font-size:0.75rem; color:var(--ink-muted);">Click points to compare in Leaderboard</span>
+                <h4>Silicon Benchmark: QCS Quantization Figure of Merit ($\text{FoM}_{\text{QCS}}$)</h4>
+                <span style="font-size:0.75rem; color:var(--ink-muted);">Click points to compare in Leaderboard &bull; Colored by Fabrication Status</span>
               </div>
               <div class="chart-toolbar">
                 <button class="btn-mini" onclick="zoomChart('chart-qcs', 0.8)" title="Zoom Out Both Scales">Zoom -</button>
@@ -981,6 +1004,7 @@
                     <th>Channel Count</th>
                     <th>Pitch / Area</th>
                     <th>Application</th>
+                    <th>Fabrication / Validation</th>
                   </tr>
                 </thead>
                 <tbody>
@@ -990,6 +1014,7 @@
                     <td>100 channels</td>
                     <td>$0.3\text{ V compliance}$, $216\ \mu\text{A}$</td>
                     <td>Wireless cortical stimulation</td>
+                    <td><span class="tag-neo tag-lime" style="font-size: 0.72rem;">✓ Fabricated: In-Vivo (Cat Tongue)</span></td>
                   </tr>
                   <tr>
                     <td><strong>Current-Mode Stimulator (IEEE 2024)</strong></td>
@@ -997,6 +1022,7 @@
                     <td>Distributed matrix</td>
                     <td>$3.3\text{ V supply}$, $60\ \mu\text{A}$</td>
                     <td>High-density bio-interface</td>
+                    <td><span class="tag-neo tag-yellow" style="font-size: 0.72rem;">✓ Fabricated: Bench Electrical</span></td>
                   </tr>
                 </tbody>
               </table>
@@ -1021,8 +1047,8 @@
           <div class="plot-card">
             <div class="plot-header">
               <div>
-                <h4>Silicon Benchmark: Channel Count vs. Compliance</h4>
-                <span style="font-size:0.75rem; color:var(--ink-muted);">Click points to compare in Leaderboard</span>
+                <h4>Silicon Benchmark: Modular Thermal-Density FoM ($\text{FoM}_{\text{Modular}}$)</h4>
+                <span style="font-size:0.75rem; color:var(--ink-muted);">Click points to compare in Leaderboard &bull; Colored by Fabrication Status</span>
               </div>
               <div class="chart-toolbar">
                 <button class="btn-mini" onclick="zoomChart('chart-density', 0.8)" title="Zoom Out Both Scales">Zoom -</button>
@@ -1084,6 +1110,7 @@
                     <th>Noise / AFE</th>
                     <th>Artifact Recovery</th>
                     <th>Channels</th>
+                    <th>Fabrication / Validation</th>
                   </tr>
                 </thead>
                 <tbody>
@@ -1093,6 +1120,7 @@
                     <td>$4.8\ \mu\text{V}_{\text{rms}}$ ($30\text{ Hz}\text{--}3\text{ kHz}$)</td>
                     <td><strong>$< 1.0\text{ ms}$</strong> (active offset tracking)</td>
                     <td>16 ch bidirectional</td>
+                    <td><span class="tag-neo tag-lime" style="font-size: 0.72rem;">✓ Fabricated: In-Vivo (Rat Cortex)</span></td>
                   </tr>
                   <tr>
                     <td><strong>Sit &amp; Sarpeshkar (TBioCAS 2007)</strong></td>
@@ -1100,6 +1128,7 @@
                     <td>$< 6\text{ nA}$ DC error</td>
                     <td>Blocking-cap-free safe balance</td>
                     <td>1 ch ($1\text{ mA}$)</td>
+                    <td><span class="tag-neo tag-cyan" style="font-size: 0.72rem;">✓ Fabricated: Saline Load</span></td>
                   </tr>
                   <tr>
                     <td><strong>Raducanu et al. (ESSCIRC 2023)</strong></td>
@@ -1107,6 +1136,7 @@
                     <td>$4.5\ \mu\text{V}_{\text{rms}}$</td>
                     <td>$< 1.0\text{ ms}$ under $6\text{ V}_{\text{pp}}$ artifact</td>
                     <td>64 ch AFE</td>
+                    <td><span class="tag-neo tag-yellow" style="font-size: 0.72rem;">✓ Fabricated: Bench Electrical</span></td>
                   </tr>
                   <tr>
                     <td><strong>Zeinolabedin et al. (TBioCAS 2022)</strong></td>
@@ -1114,6 +1144,7 @@
                     <td>$2.8\ \mu\text{V}_{\text{rms}}$</td>
                     <td>Real-time DNN spike classifier</td>
                     <td>16 ch closed-loop SoC</td>
+                    <td><span class="tag-neo tag-lime" style="font-size: 0.72rem;">✓ Fabricated: In-Vivo (Epilepsy)</span></td>
                   </tr>
                 </tbody>
               </table>
@@ -1138,8 +1169,8 @@
           <div class="plot-card">
             <div class="plot-header">
               <div>
-                <h4>Silicon Benchmark: Compliance vs. Recovery Latency</h4>
-                <span style="font-size:0.75rem; color:var(--ink-muted);">Click points to compare in Leaderboard</span>
+                <h4>Silicon Benchmark: Closed-Loop Figure of Merit ($\text{FoM}_{\text{CL}}$)</h4>
+                <span style="font-size:0.75rem; color:var(--ink-muted);">Click points to compare in Leaderboard &bull; Colored by Fabrication Status</span>
               </div>
               <div class="chart-toolbar">
                 <button class="btn-mini" onclick="zoomChart('chart-closedloop', 0.8)" title="Zoom Out Both Scales">Zoom -</button>
