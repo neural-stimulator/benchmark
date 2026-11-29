@@ -82,6 +82,9 @@
         <a class="tag-neo tag-blue" href="#archetype-closedloop" style="text-decoration:none; font-weight:800; padding:6px 12px;">
           7. Closed-Loop &amp; Artifact (120 Circuits &bull; 53.6%)
         </a>
+        <a class="tag-neo" href="#scaling-laws" style="text-decoration:none; font-weight:800; padding:6px 12px; background: #fff; border: 2px solid var(--ink);">
+          📈 Silicon Scaling Laws (2006–2026)
+        </a>
       </div>
     </section>
 
@@ -220,6 +223,124 @@
       </div>
       <div class="global-chart-wrapper">
         <canvas id="chart-global-landscape"></canvas>
+      </div>
+    </section>
+
+    <!-- Silicon Scaling Laws & Channel Density Roadmap Card -->
+    <section class="neo-card" id="scaling-laws" style="margin-bottom: 32px;">
+      <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; flex-wrap: wrap; gap: 8px;">
+        <div>
+          <h2 style="font-size: 1.35rem; font-weight: 900; margin: 0;">Silicon Scaling Laws &amp; Channel Density Roadmap (2006–2026)</h2>
+          <p style="font-size: 0.85rem; color: var(--ink-muted); margin: 4px 0 0;">Empirical progression of active channel count across 20 years of published silicon against physical, lithographic, electrochemical, and thermal boundaries.</p>
+        </div>
+        <div style="display: flex; gap: 8px; align-items: center;">
+          <span class="tag-neo tag-yellow" style="font-size: 0.8rem;">Frontier Doubling ~3.2 Yrs</span>
+          <span class="tag-neo tag-cyan" style="font-size: 0.8rem;">Log Scale</span>
+        </div>
+      </div>
+      <div class="global-chart-wrapper">
+        <canvas id="chart-scaling-law"></canvas>
+      </div>
+
+      <!-- 4 Mathematical Scaling Law Cards -->
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; margin-top: 24px;">
+        <div class="fom-card">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px;">
+            <strong style="font-size: 0.95rem; color: var(--ink);">1. Stevenson's Scaling Law</strong>
+            <span class="tag-neo tag-yellow" style="font-size: 0.7rem;">Active Channels</span>
+          </div>
+          <div style="background: var(--bg); padding: 10px; border: var(--border-ink); border-radius: var(--radius-sm); margin-bottom: 8px; font-size: 0.95rem; text-align: center;">
+            $$N_{\text{ch}}(t) = N_0 \cdot 2^{\frac{t - t_0}{\tau}}$$
+          </div>
+          <p style="font-size: 0.82rem; color: var(--ink-muted); margin: 0; line-height: 1.45;">
+            Frontier doubling time $\tau_{\text{peak}} \approx 3.2\text{ years}$ ($R^2 = 0.84$) scaling from $16\text{–}32$ channels in 2006 to $1,280+$ channels in 2026. Literature median doubling time is $\tau_{\text{median}} \approx 6.5\text{ years}$.
+          </p>
+        </div>
+
+        <div class="fom-card">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px;">
+            <strong style="font-size: 0.95rem; color: var(--ink);">2. Silicon Area Scaling</strong>
+            <span class="tag-neo tag-cyan" style="font-size: 0.7rem;">Lithography</span>
+          </div>
+          <div style="background: var(--bg); padding: 10px; border: var(--border-ink); border-radius: var(--radius-sm); margin-bottom: 8px; font-size: 0.95rem; text-align: center;">
+            $$A_{\text{ch}} \propto L_{\text{proc}}^\alpha \quad (\alpha \approx 1.2\text{–}1.6)$$
+          </div>
+          <p style="font-size: 0.82rem; color: var(--ink-muted); margin: 0; line-height: 1.45;">
+            Silicon area per channel dropped from $\sim 0.5\text{–}1.0\text{ mm}^2/\text{ch}$ in $0.5\ \mu\text{m}$ to $< 0.015\text{ mm}^2/\text{ch}$ in $22\text{ nm FDSOI}$ ($100\text{–}150\ \mu\text{m}$ pitch matching). High-voltage devices prevent pure digital $\alpha=2$ scaling.
+          </p>
+        </div>
+
+        <div class="fom-card">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px;">
+            <strong style="font-size: 0.95rem; color: var(--ink);">3. Shannon &amp; Cogan Boundary</strong>
+            <span class="tag-neo tag-coral" style="font-size: 0.7rem;">Electrochemical</span>
+          </div>
+          <div style="background: var(--bg); padding: 10px; border: var(--border-ink); border-radius: var(--radius-sm); margin-bottom: 8px; font-size: 0.95rem; text-align: center;">
+            $$\log(D) = 1.75 - \log(A) \implies Q_{\text{inj}} < 10^{1.75} \cdot A^{0.5}$$
+          </div>
+          <p style="font-size: 0.82rem; color: var(--ink-muted); margin: 0; line-height: 1.45;">
+            As microelectrode geometry shrinks from $1\text{ mm}^2$ to $< 400\ \mu\text{m}^2$, per-site safe charge drops, forcing modern high-channel ICs from single-site monophasic pulses to multi-site cooperative current steering.
+          </p>
+        </div>
+
+        <div class="fom-card">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px;">
+            <strong style="font-size: 0.95rem; color: var(--ink);">4. Pennes' Bioheat Ceiling</strong>
+            <span class="tag-neo tag-blue" style="font-size: 0.7rem;">Thermal Limit</span>
+          </div>
+          <div style="background: var(--bg); padding: 10px; border: var(--border-ink); border-radius: var(--radius-sm); margin-bottom: 8px; font-size: 0.95rem; text-align: center;">
+            $$\Delta T_{\text{tissue}} = \frac{P_{\text{diss}}}{4\pi k_{\text{tissue}} r_{\text{eff}}} \le 1.0^\circ\text{C}$$
+          </div>
+          <p style="font-size: 0.82rem; color: var(--ink-muted); margin: 0; line-height: 1.45;">
+            Cortical safety standards mandate maximum temperature rise $\le 1.0^\circ\text{C}$ ($q_{\text{flux}} \le 10\text{–}40\text{ mW/cm}^2$). At $1,000+$ channels, this ceiling makes Dynamic Voltage Scaling and adiabatic recycling essential.
+          </p>
+        </div>
+      </div>
+
+      <!-- Historical 4-Era Roadmap Table -->
+      <div style="margin-top: 24px; overflow-x: auto;">
+        <h3 style="font-size: 1.05rem; font-weight: 800; margin-bottom: 10px;">The 4 Eras of Neural Stimulation Silicon (2006–2026)</h3>
+        <table class="neo-table" style="width: 100%; font-size: 0.85rem;">
+          <thead>
+            <tr>
+              <th style="width: 15%;">Era &amp; Period</th>
+              <th style="width: 15%;">CMOS Process Nodes</th>
+              <th style="width: 15%;">Channel Count</th>
+              <th style="width: 15%;">Area / Channel</th>
+              <th style="width: 40%;">Architectural Paradigm &amp; Key Milestones</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Era 1 (2006–2010)</strong><br><span style="color: var(--ink-muted); font-size: 0.75rem;">Discrete HV Era</span></td>
+              <td><code>0.5 µm</code>, <code>0.35 µm</code> HV CMOS</td>
+              <td>4 – 32 ch</td>
+              <td>$0.35\text{–}1.0\text{ mm}^2$</td>
+              <td>Single-supply cascode CCS, fixed $\pm 5\text{V}$ to $\pm 12\text{V}$ compliance rails, off-chip DC-blocking capacitors, basic SPI control.</td>
+            </tr>
+            <tr>
+              <td><strong>Era 2 (2011–2015)</strong><br><span style="color: var(--ink-muted); font-size: 0.75rem;">Planar Integration</span></td>
+              <td><code>0.18 µm</code>, <code>0.35 µm</code> std/HV</td>
+              <td>32 – 128 ch</td>
+              <td>$0.08\text{–}0.25\text{ mm}^2$</td>
+              <td>Integrated active charge balancing, DAC-per-channel current steering, shared multiplexed DAC matrixes, retinal and cortical arrays.</td>
+            </tr>
+            <tr>
+              <td><strong>Era 3 (2016–2020)</strong><br><span style="color: var(--ink-muted); font-size: 0.75rem;">Energy Efficiency Era</span></td>
+              <td><code>0.18 µm</code>, <code>130 nm</code>, <code>65 nm</code></td>
+              <td>64 – 512 ch</td>
+              <td>$0.02\text{–}0.08\text{ mm}^2$</td>
+              <td>Dynamic Voltage Scaling (DVS) with step-up DC-DC tracking, adiabatic charge recycling, on-chip artifact suppression.</td>
+            </tr>
+            <tr>
+              <td><strong>Era 4 (2021–2026)</strong><br><span style="color: var(--ink-muted); font-size: 0.75rem;">Massive Parallel Era</span></td>
+              <td><code>65 nm</code>, <code>28 nm</code>, <code>22 nm FDSOI</code></td>
+              <td>256 – 1,280+ ch</td>
+              <td>$&lt; 0.015\text{ mm}^2$</td>
+              <td>Sub-150 µm pitch matching, dual-slope quantizing current steering, sub-ms artifact cancellation, massively parallel closed-loop BCIs.</td>
+            </tr>
+          </tbody>
+        </table>
       </div>
     </section>
 

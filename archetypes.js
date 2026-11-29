@@ -192,6 +192,78 @@ function initArchetypeCharts(circuits) {
     });
   }
 
+  // 0B. Scaling Law Chart: Publication Year vs. Channel Count
+  const ctxScaling = document.getElementById('chart-scaling-law')?.getContext('2d');
+  if (ctxScaling) {
+    const points = [];
+    circuits.forEach(c => {
+      const yr = parseInt(c.year, 10);
+      const ch = parseChannels(c);
+      if (yr >= 2006 && yr <= 2026 && ch) {
+        points.push({
+          x: yr,
+          y: ch,
+          title: c.title,
+          tech: c.technology,
+          year: yr,
+          slug: c.slug
+        });
+      }
+    });
+
+    // Stevenson's Scaling Law Trendline: N(t) = 16 * 2^((t - 2006) / 3.2)
+    const trendline = [];
+    for (let y = 2006; y <= 2026; y += 2) {
+      trendline.push({
+        x: y,
+        y: Math.round(16 * Math.pow(2, (y - 2006) / 3.2))
+      });
+    }
+
+    const scalingOpts = getCommonOptions('Publication Year (2006–2026)', 'Active Channel Count (Log Scale)', 'linear', 'logarithmic');
+    scalingOpts.scales.x.min = 2005;
+    scalingOpts.scales.x.max = 2027;
+    scalingOpts.scales.x.ticks = { stepSize: 2, font: { family: monoFontFamily, size: 10 }, color: inkColor };
+    scalingOpts.plugins.legend = {
+      display: true,
+      position: 'top',
+      labels: {
+        font: { family: chartFontFamily, size: 11, weight: 'bold' },
+        color: inkColor,
+        boxWidth: 12,
+        padding: 12
+      }
+    };
+
+    new Chart(ctxScaling, {
+      data: {
+        datasets: [
+          {
+            type: 'scatter',
+            label: 'Silicon Implemented ICs (n=224)',
+            data: points,
+            backgroundColor: 'rgba(21, 27, 32, 0.75)',
+            borderColor: '#ffc83e',
+            borderWidth: 1.5,
+            pointRadius: 5,
+            pointHoverRadius: 8
+          },
+          {
+            type: 'line',
+            label: 'Frontier Scaling Law (Doubling ~3.2 yrs)',
+            data: trendline,
+            borderColor: '#f38469',
+            borderWidth: 3,
+            borderDash: [5, 4],
+            fill: false,
+            pointRadius: 0
+          }
+        ]
+      },
+      options: scalingOpts
+    });
+  }
+
   // 1. CCS Chart: Compliance (V) vs Max Current (µA)
   const ctxCCS = document.getElementById('chart-ccs')?.getContext('2d');
   if (ctxCCS) {
