@@ -587,6 +587,12 @@ a {
   background: var(--paper);
 }
 
+.neo-table th.group-meta { background: #f2ebd2; }
+.neo-table th.group-tech { background: #eceff8; }
+.neo-table th.group-electrical { background: #eaf4f2; }
+.neo-table th.group-integration { background: #f4efdf; }
+.neo-table th.group-validation { background: #f3ebf8; }
+
 .neo-table th.sorted-asc::after {
   content: " ▲";
   font-size: 0.7rem;
@@ -620,6 +626,13 @@ a {
 .neo-table tbody tr.row-selected {
   background: var(--yellow-soft);
 }
+
+/* Subtle body tint per metric group for fast scanability */
+.neo-table tbody td.col-meta { background: #fffef9; }
+.neo-table tbody td.col-tech { background: #f9fbff; }
+.neo-table tbody td.col-electrical { background: #f7fcfb; }
+.neo-table tbody td.col-integration { background: #fffdf5; }
+.neo-table tbody td.col-validation { background: #fcf8ff; }
 
 /* Badges & Tags */
 .tag-neo {

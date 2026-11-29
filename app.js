@@ -332,24 +332,24 @@ function renderLeaderboard() {
       <td style="text-align: center;" onclick="event.stopPropagation();">
         <input type="checkbox" class="compare-checkbox" ${isCompared ? 'checked' : ''} data-slug="${c.slug}" title="Add to comparison">
       </td>
-      <td class="mono" style="font-weight: 700;">${c.year || '—'}</td>
-      <td>
+      <td class="mono col-meta" style="font-weight: 700;">${c.year || '—'}</td>
+      <td class="col-meta">
         <div class="circuit-title">${escapeHtml(c.title || c.slug)}</div>
         <div class="circuit-authors">${escapeHtml((c.authors || '').slice(0, 55))} &bull; <em>${escapeHtml(c.publication || '')}</em></div>
       </td>
-      <td>
+      <td class="col-meta">
         <span class="tag-neo ${tagClass}">${archName}</span>
       </td>
-      <td class="mono">${escapeHtml(c.technology || 'CMOS')}</td>
-      <td class="mono">${escapeHtml(c.area_per_channel || '—')}</td>
-      <td class="mono">${getSupplyVoltageSummary(c).count || '—'}</td>
-      <td class="mono">${escapeHtml(getSupplyVoltageDisplay(c))}</td>
-      <td class="mono" style="font-weight: 700; color: ${parseFloat(c.voltage_compliance) > 10 ? 'var(--coral)' : 'inherit'};">
+      <td class="mono col-tech">${escapeHtml(c.technology || 'CMOS')}</td>
+      <td class="mono col-tech">${escapeHtml(c.area_per_channel || '—')}</td>
+      <td class="mono col-electrical">${getSupplyVoltageSummary(c).count || '—'}</td>
+      <td class="mono col-electrical">${escapeHtml(getSupplyVoltageDisplay(c))}</td>
+      <td class="mono col-electrical" style="font-weight: 700; color: ${parseFloat(c.voltage_compliance) > 10 ? 'var(--coral)' : 'inherit'};">
         ${escapeHtml(c.voltage_compliance || '—')}
       </td>
-      <td class="mono">${escapeHtml(c.max_current || c.current_range || '—')}</td>
-      <td class="mono">${escapeHtml(c.num_channels || c.channels || '1')}</td>
-      <td>
+      <td class="mono col-electrical">${escapeHtml(c.max_current || c.current_range || '—')}</td>
+      <td class="mono col-integration">${escapeHtml(c.num_channels || c.channels || '1')}</td>
+      <td class="col-validation">
         ${getFabricationBadge(c)}
       </td>
     `;
