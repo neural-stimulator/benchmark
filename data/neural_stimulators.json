@@ -767,11 +767,11 @@
     "doi": "10.1109/TBCAS.2008.927238",
     "tldr": "This paper presents a 3-channel digitally programmable biphasic stimulation driver fabricated in AMS 0.35 µm CMOS for an implantable vestibular prosthesis. To eliminate dangerous high-voltage inductive switching glitches and turn-on/turn-off charge buildup without paying the continuous power penalty of full current steering, the ASIC introduces a \"partial-current-steering\" technique that diverts current through an on-chip dummy load for only one clock cycle at pulse edges. Delivering asymmetric (1:4 pulse width, 4:1 current amplitude), charge-balanced current pulses up to 735 µA across a 10 V compliance rail, the stimulator limits stimulus charge mismatch to 0.5% while drawing only 19.85 µA of static bias current.",
     "archetype": {
-      "id": "modular",
-      "name": "High-Density & Distributed Modular",
-      "badge": "High-Density",
-      "color": "#ec4899",
-      "description": "Pad-pitch matched output stages (<0.05 mm²/ch), wireless micro-implants (ultrasound/RF/optical), and scalable 64-1024+ channel stimulators."
+      "id": "hv_bcd",
+      "name": "High-Voltage BCD & Output Drivers",
+      "badge": "High-Voltage",
+      "color": "#f59e0b",
+      "description": "High-voltage BCD, DMOS, or stacked CMOS drivers providing >12V to 100V compliance for high-impedance microelectrodes and deep neural tissue."
     },
     "technology": "0.35 µm",
     "voltage_compliance": "9V",
@@ -2375,11 +2375,11 @@
     "doi": "",
     "tldr": "- Presents a complete, chronically implantable optogenetic stimulation prototype built around a three-IC stack (two 0.8 µm HV-CMOS mixed-signal ICs and a 0.25 µm CMOS microcontroller) inside a hermetic titanium package with a custom hermetic optical fiber feedthrough.\n- Implements a dual-channel optical stimulation engine (blue 469 nm and green 518 nm LEDs) with a tunable 1.5×–5× charge pump and 512 correlated-double-sampled (CDS) sense-resistor current output stages delivering up to 51.2 mA per channel (10-bit monotonicity, 0.153 Hz–1 kHz rate, 100 µs–12 ms pulse width).\n- Integrates inductive RF powering and two-way OOK telemetry (175 kHz telemetry at 4.4 kbps up to 0.5 m; 50–130 kHz RF recharge achieving 50 mA recharge current and 7% power transfer efficiency at 25 mm through the titanium case) alongside a PTAT temperature sensor (0.1 °C resolution) to keep tissue heating below 2 °C.\n- Achieves 6.69 mW/mm² (blue) and 1.4 mW/mm² (green) at 50 mA x-fiber, and 13.38 mW/mm² (blue) / 2.8 mW/mm² (green) using diode back-biasing, demonstrating action-potential initiation and 5 Hz firing in ChR2-transfected primary hippocampal neurons *in vitro*.",
     "archetype": {
-      "id": "emerging",
-      "name": "Emerging Neuromorphic & Synaptic",
-      "badge": "Neuromorphic",
-      "color": "#14b8a6",
-      "description": "Memristive/ferroelectric synaptic plasticity emulators, 2D material interfaces, and optogenetic micro-LED drivers."
+      "id": "ccs",
+      "name": "Current-Controlled Stimulator (CCS)",
+      "badge": "Current-Mode",
+      "color": "#3b82f6",
+      "description": "Current-DAC or current-source output stages delivering programmable biphasic/monophasic rectangular current pulses with active or passive charge balancing."
     },
     "technology": "0.8 µm",
     "voltage_compliance": "N/A",
@@ -4023,11 +4023,11 @@
     "doi": "",
     "tldr": "- **Problem:** Existing closed-loop deep brain stimulation (DBS) systems rely on power-hungry spike-sorting/PCA processors or multi-chip assemblies that are ill-suited for wireless power harvesting and long-term implantation.\n- **Method:** A fully self-contained 180 nm CMOS SoC processes neural signals entirely in the logarithmic domain—combining four 54 dB LNAs, a 100 kS/s 8-bit logarithmic pipeline ADC, multiplier-less 15th-order log-domain FIR filters, a shift-based LFP-energy PI controller, an 8-channel biphasic current stimulator (up to 4.2 mA for optogenetics/DBS), a 915 MHz RF-DC power harvester, and a 2.4 GHz backscatter transceiver.\n- **Main result:** The 2 × 2 mm² (4 mm²) prototype consumes 468 μW total (wireless 915 MHz power mode with 116 μA stimulation), achieves 54 dB LNA gain (0.64 Hz–6 kHz), 35.5 dB SNDR (5.6-bit ENOB) across a 10-bit dynamic range, 48.5% simulated DSP filter power reduction over linear FIR filters, and 6.25 pJ/bit backscatter TX energy at 800 kbps.\n- **Why it matters:** Demonstrates the first wirelessly powered, single-chip closed-loop DBS SoC using LFP energy feedback, bridging low-power implantable recording/processing with high-current electrical and optogenetic stimulation.",
     "archetype": {
-      "id": "emerging",
-      "name": "Emerging Neuromorphic & Synaptic",
-      "badge": "Neuromorphic",
-      "color": "#14b8a6",
-      "description": "Memristive/ferroelectric synaptic plasticity emulators, 2D material interfaces, and optogenetic micro-LED drivers."
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
     },
     "technology": "180 nm",
     "voltage_compliance": "N/A",
@@ -4795,11 +4795,11 @@
     "doi": "",
     "tldr": "- **Problem:** Conventional inductively powered neural stimulators suffer from cascaded power losses across rectifiers, regulators, and current drivers (CCS) or poor charge control (VCS), while wireless optogenetic micro-LEDs demand high instantaneous power that collapses inductive link voltages.\n- **Method:** A 4-channel wireless switched-capacitor based stimulating (SCS) SoC in 0.35 µm CMOS charges four pairs of 1 µF off-chip storage capacitors directly from a 2 MHz inductive link via a dual-control inductive capacitor charger, enforces biphasic charge balance via a capacitive-feedback charge monitoring circuit, and delivers decaying exponential pulses to electrical electrodes or series-connected micro-LEDs.\n- **Main result:** Achieves 82% capacitor charging efficiency, 98% charge transfer efficiency, and 80.4% overall stimulator efficiency at ±2 V capacitor targets, with <22 nC residual charge (2.2% mismatch at ±2 V) and 35–56% higher simulated neural activation efficacy for decaying exponential pulses at 1 ms pulse width.\n- **Why it matters:** Demonstrates the first fully integrated wireless SCS SoC validated in vivo for both electrical DBS (cat internal capsule EMG) and wireless optogenetic stimulation (rat visual cortex LFP phase synchronization).",
     "archetype": {
-      "id": "emerging",
-      "name": "Emerging Neuromorphic & Synaptic",
-      "badge": "Neuromorphic",
-      "color": "#14b8a6",
-      "description": "Memristive/ferroelectric synaptic plasticity emulators, 2D material interfaces, and optogenetic micro-LED drivers."
+      "id": "qcs",
+      "name": "Charge-Controlled & Switched-Capacitor",
+      "badge": "Charge-Metering",
+      "color": "#06b6d4",
+      "description": "Flying-capacitor charge redistribution, charge-metering packets, and multi-phase capacitive pumps ensuring inherent charge neutrality."
     },
     "technology": "0.35 µm",
     "voltage_compliance": "N/A",
@@ -5423,11 +5423,11 @@
     "doi": "10.1109/TBCAS.2016.2536709",
     "tldr": "A mixed-signal locomotive processing unit (LPU) ASIC implemented in 0.5-µm and 0.18-µm CMOS that integrates programmable state-based central pattern generation, rule-based sensory feedback, and 14 independent current-mode stimulation channels with on-chip waveshaping, generating temporally adapting intraspinal microstimulation (ISMS) patterns for functional restoration of feline overground walking while consuming only 16 mW (a 98% reduction over desktop instrumentation).",
     "archetype": {
-      "id": "emerging",
-      "name": "Emerging Neuromorphic & Synaptic",
-      "badge": "Neuromorphic",
-      "color": "#14b8a6",
-      "description": "Memristive/ferroelectric synaptic plasticity emulators, 2D material interfaces, and optogenetic micro-LED drivers."
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
     },
     "technology": "0.5 µm",
     "voltage_compliance": "N/A",
@@ -5889,11 +5889,11 @@
     "doi": "",
     "tldr": "A mixed-signal associative memory integrated circuit in standard $65\\,\\text{nm}$ CMOS implementing Gripon-Berrou Encoded Neural Networks (ENNs), consisting of 30 neurons (\"fanals\") grouped into 5 clusters and storing 10 binary memory cliques. By combining subthreshold analog Winner-Take-All (WTA) computational cores with digital pulse signaling, environmental PVT compensation, and matrix tiling, the ASIC achieves a record-low energy consumption of $68\\,\\text{fJ}$ per synaptic event per neuron—over two orders of magnitude lower than TrueNorth ($26\\,\\text{pJ}$) and SpiNNaker ($450\\,\\text{nJ}$)—with a total retrieval energy of $278\\,\\text{fJ}$ per fanal and a $58\\,\\text{ns}$ convergence time.",
     "archetype": {
-      "id": "emerging",
-      "name": "Emerging Neuromorphic & Synaptic",
-      "badge": "Neuromorphic",
-      "color": "#14b8a6",
-      "description": "Memristive/ferroelectric synaptic plasticity emulators, 2D material interfaces, and optogenetic micro-LED drivers."
+      "id": "ccs",
+      "name": "Current-Controlled Stimulator (CCS)",
+      "badge": "Current-Mode",
+      "color": "#3b82f6",
+      "description": "Current-DAC or current-source output stages delivering programmable biphasic/monophasic rectangular current pulses with active or passive charge balancing."
     },
     "technology": "0.18μm",
     "voltage_compliance": "N/A",
@@ -6497,11 +6497,11 @@
     "doi": "10.1109/TBCAS.2017.2697816",
     "tldr": "A 0.18-µm high-voltage CMOS neural stimulator employing high-frequency switched-capacitor (HFSC) energy transfer and step-wise active charge balancing, achieving 50% peak energy efficiency, compact silicon footprint ($0.035\\text{ mm}^2$ per channel) without off-chip components or dedicated inductive supplies, and residual electrode voltage below $50\\text{ mV}$.",
     "archetype": {
-      "id": "qcs",
-      "name": "Charge-Controlled & Switched-Capacitor",
-      "badge": "Charge-Metering",
-      "color": "#06b6d4",
-      "description": "Flying-capacitor charge redistribution, charge-metering packets, and multi-phase capacitive pumps ensuring inherent charge neutrality."
+      "id": "hv_bcd",
+      "name": "High-Voltage BCD & Output Drivers",
+      "badge": "High-Voltage",
+      "color": "#f59e0b",
+      "description": "High-voltage BCD, DMOS, or stacked CMOS drivers providing >12V to 100V compliance for high-impedance microelectrodes and deep neural tissue."
     },
     "technology": "0.5 μm",
     "voltage_compliance": "N/A",
@@ -6791,11 +6791,11 @@
     "doi": "10.1109/TBCAS.2016.2623949",
     "tldr": "A high-radiance, high-density $90 \\times 90$ ($8,100$-pixel) micro-LED ($\\mu\\text{LED}$) optoelectronic stimulator hybridly integrating gallium nitride (GaN, $470\\text{ nm}$) emitters with a custom active-matrix CMOS driver ASIC ($8\\text{ mm} \\times 8\\text{ mm}$), delivering an irradiance up to $65\\text{ mW/mm}^2$ ($1.4\\text{ mW/mm}^2$ on retina) at 25 FPS for optogenetic retinal prostheses and planar neural stimulation.",
     "archetype": {
-      "id": "emerging",
-      "name": "Emerging Neuromorphic & Synaptic",
-      "badge": "Neuromorphic",
-      "color": "#14b8a6",
-      "description": "Memristive/ferroelectric synaptic plasticity emulators, 2D material interfaces, and optogenetic micro-LED drivers."
+      "id": "ccs",
+      "name": "Current-Controlled Stimulator (CCS)",
+      "badge": "Current-Mode",
+      "color": "#3b82f6",
+      "description": "Current-DAC or current-source output stages delivering programmable biphasic/monophasic rectangular current pulses with active or passive charge balancing."
     },
     "technology": "150 µm",
     "voltage_compliance": "N/A",
@@ -7200,11 +7200,11 @@
     "doi": "",
     "tldr": "- **Problem:** Existing neural-interface ICs either lack simultaneous multichannel optogenetic stimulation and multimodal (AP + LFP) recording with on-chip digitization, or rely on open-loop LED drivers that suffer from current variation across battery voltages and LED forward-voltage tolerances.\n- **Method:** A 0.13-μm CMOS SoC integrating 10 recording channels (programmable-BW folded-cascode bio-amplifier, ΔΣ MASH 1-1-1 ADC with digital pre-subtraction and 35% bias duty-cycling, and on-chip Hogenauer-pruned CIC4 decimation filter) alongside a 4-channel PWM-modulated regulated cascode LED driver and SPI interface.\n- **Main result:** Each recording channel achieves 3.2 μVrms input-referred noise (10 Hz–7 kHz), NEF of 2.30, 9.75-bit ENOB (SNDR = 60.45 dB at OSR = 25, BW = 10 kHz), and 11.2 μW/ch total power from 1.2 V; the LED driver regulates up to 35 mA with 0.06% intra-channel and 3.1% inter-channel variation across three LED types.\n- **Why it matters:** Demonstrated in vivo inside a wireless headstage on a virally mediated ChR2 Long-Evans rat (VPM and motor cortex), capturing both spontaneous/evoked spikes and beta/gamma LFP oscillations (12–100 Hz) with minimal light artifacts.",
     "archetype": {
-      "id": "emerging",
-      "name": "Emerging Neuromorphic & Synaptic",
-      "badge": "Neuromorphic",
-      "color": "#14b8a6",
-      "description": "Memristive/ferroelectric synaptic plasticity emulators, 2D material interfaces, and optogenetic micro-LED drivers."
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
     },
     "technology": "65 nm",
     "voltage_compliance": "N/A",
@@ -7348,11 +7348,11 @@
     "doi": "",
     "tldr": "A monolithic multi-modal neural interface SoC fabricated in 0.13-µm CMOS integrating 4 closed-loop optical stimulation channels (0 to 35 mA with active current regulation across $V_{forward} = 2.9\\text{--}3.36\\text{ V}$) and 16 electrophysiological recording channels supporting both action potentials (AP) and local field potentials (LFP). The recording path features a low-noise analog frontend ($3.2\\ \\mu\\text{V}_{rms}$ noise over 7 kHz, $\\text{NEF} = 2.302$) coupled to a 3rd-order discrete-time $\\Delta\\Sigma$ MASH 1-1-1 ADC with digital pre-subtraction and 35% bias duty-cycling, followed by an on-chip 4th-order cascaded integrator-comb ($\\text{CIC}_4$) decimation filter. Consuming only 11.2 µW per recording channel (AFE + ADC + DF), the chip was enclosed in a head-mounted wireless platform and demonstrated in vivo simultaneous optical stimulation and evoked extracellular neural recording in ChR2-expressing rats.",
     "archetype": {
-      "id": "emerging",
-      "name": "Emerging Neuromorphic & Synaptic",
-      "badge": "Neuromorphic",
-      "color": "#14b8a6",
-      "description": "Memristive/ferroelectric synaptic plasticity emulators, 2D material interfaces, and optogenetic micro-LED drivers."
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
     },
     "technology": "0.13μm",
     "voltage_compliance": "N/A",
@@ -8423,11 +8423,11 @@
     "doi": "",
     "tldr": "An 8-channel high-voltage neural stimulation front-end (SFE) IC microfabricated in $0.18\\,\\mu\\text{m}$ HV CMOS that achieves an unprecedented intrinsic charge imbalance of only $0.034\\%$ without active charge balancing circuitry. Operating with a wide voltage compliance range of $42.6\\,\\text{V}$ ($\\pm 21.3\\,\\text{V}$ at $V_{DDH} = 22.5\\,\\text{V}$), it delivers programmable biphasic stimulation currents from $6.1\\,\\mu\\text{A}$ up to $21.7\\,\\text{mA}$ using an extended H-bridge architecture. It incorporates an on-chip, ADC-free \"Triode Indicator\" compliance monitor with $45\\,\\text{mV}$ detection accuracy consuming only $4\\,\\mu\\text{A}$, alongside a rigorous mathematical analysis and in-vitro verification of steady-state resting electrode potential ($V_{C0}$).",
     "archetype": {
-      "id": "vcs",
-      "name": "Voltage-Controlled Stimulator (VCS)",
-      "badge": "Voltage-Mode",
-      "color": "#8b5cf6",
-      "description": "Direct voltage-pulse stimulation, active pulse-clamp discharge, or H-bridge switched stimulus drivers."
+      "id": "hv_bcd",
+      "name": "High-Voltage BCD & Output Drivers",
+      "badge": "High-Voltage",
+      "color": "#f59e0b",
+      "description": "High-voltage BCD, DMOS, or stacked CMOS drivers providing >12V to 100V compliance for high-impedance microelectrodes and deep neural tissue."
     },
     "technology": "0.35 µm",
     "voltage_compliance": "20V",
@@ -9200,11 +9200,11 @@
     "doi": "",
     "tldr": "Presents a miniature, lightweight (1.13 cm³, 3.0 g including 40 mAh LiPo battery) wireless electro-optic headstage for real-time closed-loop (CL) optogenetics in freely moving rodents. The core innovation is a custom 0.13 µm CMOS Neural Decoder IC (ND-IC, 1.2 mm² die, consuming 56.9 µW/channel at 25 AP/s) that integrates on-chip action potential (AP) detection, discrete wavelet transform (DWT) data compression, and online unsupervised spike sorting. Utilizing a novel Symmlet-2 DWT coefficient sorting tree, the compression core reduces algorithmic complexity from $O(n^2)$ to $O(n \\log n)$ while cutting memory requirements by 2×. The classification core reuses Level-3 DWT coefficients for implicit dimensionality reduction (eliminating power-hungry PCA) and automatically sorts spikes into up to 5 clusters using background noise standard deviation ($\\sigma$). The complete headstage achieves an ultra-low closed-loop latency of 0.823 ms and 2h40 autonomy, and is validated in vivo in a head-fixed rat and freely moving transgenic mice.",
     "archetype": {
-      "id": "emerging",
-      "name": "Emerging Neuromorphic & Synaptic",
-      "badge": "Neuromorphic",
-      "color": "#14b8a6",
-      "description": "Memristive/ferroelectric synaptic plasticity emulators, 2D material interfaces, and optogenetic micro-LED drivers."
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
     },
     "technology": "0.13 µm",
     "voltage_compliance": "N/A",
@@ -9825,11 +9825,11 @@
     "doi": "",
     "tldr": "This paper presents a miniaturized, wirelessly powered bidirectional optogenetic neurostimulator System-on-Chip (SoC) fabricated in standard 0.13-µm CMOS. The implant integrates a novel low-headroom (200 mV) highly linear current driver, a 2-channel optical stimulator with 3-bit DAC intensity and arbitrary pattern control, a 2-channel low-noise neural recording front-end (7.79 µVrms IRN, 8-bit SAR ADC), and power management harvesting energy over a 13.56-MHz inductive link. To overcome light scattering and thermal dissipation in biological tissue, high-precision drop-on-demand inkjet printing is used to fabricate polymeric microlenses (µlenses) directly onto micro-LEDs, boosting optical irradiance by 30.4% and reducing required electrical drive power by 3.3×. The system was validated through optical bench testing and in vitro optogenetic activation of intracellular calcium transients in Neuro2a cells.",
     "archetype": {
-      "id": "emerging",
-      "name": "Emerging Neuromorphic & Synaptic",
-      "badge": "Neuromorphic",
-      "color": "#14b8a6",
-      "description": "Memristive/ferroelectric synaptic plasticity emulators, 2D material interfaces, and optogenetic micro-LED drivers."
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
     },
     "technology": "365 nm",
     "voltage_compliance": "N/A",
@@ -11956,11 +11956,11 @@
     "doi": "",
     "tldr": "A fully implantable closed-loop opto-electro neural interface ($40 \\times 20 \\times 10\\text{ mm}^3$) for chronic motor neuron disease studies in freely behaving rodents, integrating a custom 0.18-µm CMOS ASIC with 4 modular stimulator units (each driving 16 optoelectronic channels up to 16 mA with arbitrary waveforms from 1.5 Hz to 50 kHz), a bandwidth-programmable neural recording front-end (50–73 dB gain), a Qi-compliant wireless inductive power link (>100 mW at 2 cm), a 2.5-hour backup rechargeable battery, and a 2-Mbps BLE bidirectional telemetry interface.",
     "archetype": {
-      "id": "emerging",
-      "name": "Emerging Neuromorphic & Synaptic",
-      "badge": "Neuromorphic",
-      "color": "#14b8a6",
-      "description": "Memristive/ferroelectric synaptic plasticity emulators, 2D material interfaces, and optogenetic micro-LED drivers."
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
     },
     "technology": "470 nm",
     "voltage_compliance": "N/A",
@@ -12451,11 +12451,11 @@
     "doi": "",
     "tldr": "A wirelessly powered 4-channel optogenetic neurostimulator SoC in 130-nm CMOS ($3 \\times 2\\text{ mm}^2$) employing biologically inspired cycled light-toggling stimulation to sustain long optical pulses and low frequencies (<10 Hz) with an ultra-compact storage capacitor, driven by a high-gain (850 A/A), supply-immune (tolerating 12% voltage droop) current amplifier delivering up to 10 mA, paired with inkjet-printed 30× directivity-enhancing µlenses, integrated neural recording, temperature monitoring, and bidirectional wireless telemetry.",
     "archetype": {
-      "id": "emerging",
-      "name": "Emerging Neuromorphic & Synaptic",
-      "badge": "Neuromorphic",
-      "color": "#14b8a6",
-      "description": "Memristive/ferroelectric synaptic plasticity emulators, 2D material interfaces, and optogenetic micro-LED drivers."
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
     },
     "technology": "470 nm",
     "voltage_compliance": "N/A",
@@ -12925,11 +12925,11 @@
     "doi": "",
     "tldr": "A 4-channel stacked switched-capacitor neural stimulation (SSCS) SoC fabricated in standard 0.25-µm CMOS ($3.90 \\times 3.45\\text{ mm}^2$) that delivers up to 9 V of high-voltage compliance without requiring dedicated high-voltage process options or external HV supplies, achieving 71.4% overall stimulation efficiency and rapid stimulus-synchronized charge balancing (<4 cycles settling time, eliminating additional inter-pulse balance phases).",
     "archetype": {
-      "id": "qcs",
-      "name": "Charge-Controlled & Switched-Capacitor",
-      "badge": "Charge-Metering",
-      "color": "#06b6d4",
-      "description": "Flying-capacitor charge redistribution, charge-metering packets, and multi-phase capacitive pumps ensuring inherent charge neutrality."
+      "id": "hv_bcd",
+      "name": "High-Voltage BCD & Output Drivers",
+      "badge": "High-Voltage",
+      "color": "#f59e0b",
+      "description": "High-voltage BCD, DMOS, or stacked CMOS drivers providing >12V to 100V compliance for high-impedance microelectrodes and deep neural tissue."
     },
     "technology": "CMOS",
     "voltage_compliance": "N/A",
@@ -13539,11 +13539,11 @@
     "doi": "",
     "tldr": "A miniature, wirelessly powered optoelectronic neural interface implant ($4 \\times 4 \\times 2.5\\text{ mm}^3$, 18 mg) fabricated in 0.18-µm standard CMOS ($1.5 \\times 1.4\\text{ mm}^2$ die) that achieves simultaneous high-current optical stimulation and artifact-tolerant neural recording. The stimulator employs a linear charging switched-capacitor stimulator (LC-SCS) with a self-gate-driven 3× charge pump, achieving **95% peak charging efficiency** and delivering 12-mA peak pulses to an off-chip micro-LED while requiring only a single off-chip capacitor. The recording frontend incorporates a 1st-order continuous-time delta-sigma modulator (CT-$\\Delta\\Sigma\\text{M}$) with a noise-shaping SAR (NS-SAR) quantizer, achieving **81.9 dB SNDR** (83.7 dB dynamic range) across a 10-kHz bandwidth and tolerating up to $400\\text{ mV}_{pp}$ stimulation artifacts. In vivo optical stimulation and simultaneous LFP recording were validated in ChR2-transfected rats.",
     "archetype": {
-      "id": "emerging",
-      "name": "Emerging Neuromorphic & Synaptic",
-      "badge": "Neuromorphic",
-      "color": "#14b8a6",
-      "description": "Memristive/ferroelectric synaptic plasticity emulators, 2D material interfaces, and optogenetic micro-LED drivers."
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
     },
     "technology": "465 nm",
     "voltage_compliance": "N/A",
@@ -13767,11 +13767,11 @@
     "doi": "",
     "tldr": "An 8-channel current-controlled neural stimulator fabricated in standard 0.18-um CMOS using only 3.3-V low-voltage transistors, achieving a wide 3.3-V to 11-V dynamic supply compliance range (0\text{ V}$ peak compliance across H-bridge), .5\text{ mA}$ maximum current, 8 arbitrary waveform modalities, and $<10\text{ }\\mu\text{W/ch}$ average active power ($<1\text{ }\\mu\text{W}$ standby at 3.3 V) via Output-Adaptive-Self-Bias (OSB) and Supply-Tracking Schemes (STS).",
     "archetype": {
-      "id": "vcs",
-      "name": "Voltage-Controlled Stimulator (VCS)",
-      "badge": "Voltage-Mode",
-      "color": "#8b5cf6",
-      "description": "Direct voltage-pulse stimulation, active pulse-clamp discharge, or H-bridge switched stimulus drivers."
+      "id": "hv_bcd",
+      "name": "High-Voltage BCD & Output Drivers",
+      "badge": "High-Voltage",
+      "color": "#f59e0b",
+      "description": "High-voltage BCD, DMOS, or stacked CMOS drivers providing >12V to 100V compliance for high-impedance microelectrodes and deep neural tissue."
     },
     "technology": "0.18µm",
     "voltage_compliance": "N/A",
@@ -15041,11 +15041,11 @@
     "doi": "10.1109/TBCAS.2024.3488713",
     "tldr": "This paper presents a fully implantable, inductively powered closed-loop retinal optogenetic stimulator IC fabricated in 180-nm standard CMOS paired with a 100-channel custom InGaN-on-sapphire microLED ($\\mu\\text{LED}$) optrode array. The stimulator leverages opsin photon integration properties via **raster scanning and Poisson temporal coding**, reducing matrix interconnect complexity to $M + N$ wires while maintaining a flat instantaneous-to-average power ratio ($\\sim 1$). For real-time closed-loop intensity calibration, the IC integrates a compact, fully analog, ADC-less spike detector based on an **Energy of Derivative (ED)** operator and a switched-capacitor (SC) rolling average filter ($0.026\\,\\text{mm}^2$ area, $1.02\\,\\mu\\text{W}$ power overhead). The detector achieves adaptive thresholding across varied SNR conditions without requiring digital signal processors, dynamically tuning unit optical stimulus currents ($10\\text{--}310\\,\\mu\\text{A}$) to compensate for opsin expression variability across retinal ganglion cells (RGCs).",
     "archetype": {
-      "id": "emerging",
-      "name": "Emerging Neuromorphic & Synaptic",
-      "badge": "Neuromorphic",
-      "color": "#14b8a6",
-      "description": "Memristive/ferroelectric synaptic plasticity emulators, 2D material interfaces, and optogenetic micro-LED drivers."
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
     },
     "technology": "130nm",
     "voltage_compliance": "N/A",
@@ -16923,11 +16923,11 @@
     "doi": "10.1109/ICICDT63592.2024.10717674",
     "tldr": "A 30 nm wurtzite-type ferroelectric $\\text{Al}_{0.73}\\text{Sc}_{0.27}\\text{N}$ thin-film memristor crossbar array ($\\text{Cu}/\\text{AlScN}/\\text{Pt}$) exhibiting sub-microsecond volatile threshold switching ($V_{th} = 0.5\\text{ V}$, $V_{hold} = 0.03\\text{ V}$) and artificial synaptic weight regulation under high-speed 150 ns electrical pulses across varying intervals (50–300 ns) and amplitudes (0.1–0.6 V) for neuromorphic edge computing.",
     "archetype": {
-      "id": "emerging",
-      "name": "Emerging Neuromorphic & Synaptic",
-      "badge": "Neuromorphic",
-      "color": "#14b8a6",
-      "description": "Memristive/ferroelectric synaptic plasticity emulators, 2D material interfaces, and optogenetic micro-LED drivers."
+      "id": "ccs",
+      "name": "Current-Controlled Stimulator (CCS)",
+      "badge": "Current-Mode",
+      "color": "#3b82f6",
+      "description": "Current-DAC or current-source output stages delivering programmable biphasic/monophasic rectangular current pulses with active or passive charge balancing."
     },
     "technology": "30 nm",
     "voltage_compliance": "N/A",
@@ -17041,11 +17041,11 @@
     "doi": "10.1109/BioCAS61083.2024.10798280",
     "tldr": "A 4-layer multiplierless Spiking Neural Network (SNN) processor for peripheral nervous system (PNS) motor signal decoding that eliminates hardware multipliers by constraining leaky integrate-and-fire (LIF) membrane decay to $\\beta = 1 - 2^{-5}$ (a single 5-bit right shift and subtraction), achieving $>0.89$ macro F1-score across 6 rats for 3-class motor decoding and maintaining $>80\\%$ classification accuracy under severe $80\\%$ synaptic pruning.",
     "archetype": {
-      "id": "emerging",
-      "name": "Emerging Neuromorphic & Synaptic",
-      "badge": "Neuromorphic",
-      "color": "#14b8a6",
-      "description": "Memristive/ferroelectric synaptic plasticity emulators, 2D material interfaces, and optogenetic micro-LED drivers."
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
     },
     "technology": "CMOS",
     "voltage_compliance": "N/A",
@@ -17544,11 +17544,11 @@
     "doi": "",
     "tldr": "A 16-channel monopolar neurostimulation IC fabricated in standard 0.18-$\\mu$m standard CMOS (no high-voltage or BCD options) that achieves $\\pm 6\\text{ V}$ output compliance and a peak power density of $25.44\\text{ mW/mm}^2$. The stimulator incorporates a self-adaptive transistor-stacked output driver topology with an on-chip Bias Control Generator (BCG) that eliminates oxide breakdown and parasitic body-diode leakage paths across both high-impedance and low-impedance tissue loads. The high-voltage rails ($\\pm 6\\text{ V}$) are supplied by an on-chip multiple-output switched-capacitor charge-pump converter utilizing pulse-skipping modulation (PSM) and systematic area-efficiency optimization. Each driver provides 8-bit current control ($1\\ \\mu\\text{A}$ to $256\\ \\mu\\text{A}$) with an ultra-compact per-channel area of only $0.026\\ \\text{mm}^2$, achieving an anodic-cathodic charge mismatch of only 0.31%.",
     "archetype": {
-      "id": "qcs",
-      "name": "Charge-Controlled & Switched-Capacitor",
-      "badge": "Charge-Metering",
-      "color": "#06b6d4",
-      "description": "Flying-capacitor charge redistribution, charge-metering packets, and multi-phase capacitive pumps ensuring inherent charge neutrality."
+      "id": "hv_bcd",
+      "name": "High-Voltage BCD & Output Drivers",
+      "badge": "High-Voltage",
+      "color": "#f59e0b",
+      "description": "High-voltage BCD, DMOS, or stacked CMOS drivers providing >12V to 100V compliance for high-impedance microelectrodes and deep neural tissue."
     },
     "technology": "BCD",
     "voltage_compliance": "N/A",
@@ -19415,11 +19415,11 @@
     "doi": "10.1109/TCDS.2024.3451586",
     "tldr": "This paper introduces a biomimetic spiking neural network (SNN) that emulates avian and mammalian auditory brainstem sound localization by coupling two-terminal monolayer molybdenum disulfide ($MoS_2$) memristive synaptic devices exhibiting short-term depression (STD) with leaky integrate-and-fire (LIF) neurons. By mimicking the superior olivary complex—integrating the nucleus magnocellularis (NM), nucleus laminaris (NL), lateral inhibitory interneurons, and superior olivary nucleus (SON) gain-control feedback—the network achieves robust sound localization across a wide >40 dB acoustic dynamic range with 1-degree angular resolution and 96.4% accuracy, maintaining precision even under high acoustic noise.",
     "archetype": {
-      "id": "emerging",
-      "name": "Emerging Neuromorphic & Synaptic",
-      "badge": "Neuromorphic",
-      "color": "#14b8a6",
-      "description": "Memristive/ferroelectric synaptic plasticity emulators, 2D material interfaces, and optogenetic micro-LED drivers."
+      "id": "ccs",
+      "name": "Current-Controlled Stimulator (CCS)",
+      "badge": "Current-Mode",
+      "color": "#3b82f6",
+      "description": "Current-DAC or current-source output stages delivering programmable biphasic/monophasic rectangular current pulses with active or passive charge balancing."
     },
     "technology": "300 nm",
     "voltage_compliance": "N/A",
@@ -19509,11 +19509,11 @@
     "doi": "10.1109/TBCAS.2024.3481267",
     "tldr": "This paper introduces BrainForest, a neuromorphic, multiplier-less, bit-serial 1024-tree gradient-boosted decision forest processor fabricated in 65-nm CMOS for responsive neurostimulation implants. By replacing conventional digital FIR filter banks with two bio-inspired spiking neuron layers—resonate-and-fire (RAF) neurons for spectral energy extraction and leaky-integrator neurons for multi-timescale temporal feature aggregation—and exploiting sparse spike-driven clock gating, the processor slashes active power by 93% (consuming 9.6 uW to 118 uW at 1.2 V), achieving 97.5% epileptic seizure detection sensitivity with only 2.08 false alarms per hour on the CHB-MIT clinical database.",
     "archetype": {
-      "id": "emerging",
-      "name": "Emerging Neuromorphic & Synaptic",
-      "badge": "Neuromorphic",
-      "color": "#14b8a6",
-      "description": "Memristive/ferroelectric synaptic plasticity emulators, 2D material interfaces, and optogenetic micro-LED drivers."
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
     },
     "technology": "TSMC standard 65-nm LP CMOS process",
     "voltage_compliance": "N/A",
@@ -20669,11 +20669,11 @@
     "doi": "10.1109/TBCAS.2024.3396191",
     "tldr": "A modular, scalable 13.56 MHz wireless power transmission (WPT) arena designed for standard T- and Y-mazes to support uninterrupted optical/electrical stimulation and neural recording in freely moving rodents. Employing an 8-resonator transmitter array configured in an overlapped parallel resonant topology, the system delivers up to 69 mW of power to a moving 4 × 4 cm² headstage at a 4 cm vertical distance with a Power Transfer Efficiency (PTE) of up to 53% and 81% power delivery uniformity, controlled by a closed-loop RF power adaptation mechanism.",
     "archetype": {
-      "id": "emerging",
-      "name": "Emerging Neuromorphic & Synaptic",
-      "badge": "Neuromorphic",
-      "color": "#14b8a6",
-      "description": "Memristive/ferroelectric synaptic plasticity emulators, 2D material interfaces, and optogenetic micro-LED drivers."
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
     },
     "technology": "CMOS",
     "voltage_compliance": "N/A",
@@ -20771,11 +20771,11 @@
     "doi": "10.1109/ISCAS56072.2025.11044275",
     "tldr": "A comprehensive Electrostatic Discharge (ESD) protection strategy for 10 V-compliant high-voltage neural stimulators implemented in a standard low-voltage 65 nm CMOS technology. By identifying that conventional reliance on implicit drain-body diodes in stacked H-bridge MOSFETs causes catastrophic overvoltage failure (high dynamic resistance of 16.8–25.6 Ω), the authors introduce explicit diode networks under the I/O pads (Rdyn = 327 mΩ) paired with an RC-triggered stacked-MOSFET ESD clamp (Rdyn = 1.89 Ω), successfully passing standard 2 kV Human Body Model (HBM) ESD events without degrading normal biphasic stimulation.",
     "archetype": {
-      "id": "vcs",
-      "name": "Voltage-Controlled Stimulator (VCS)",
-      "badge": "Voltage-Mode",
-      "color": "#8b5cf6",
-      "description": "Direct voltage-pulse stimulation, active pulse-clamp discharge, or H-bridge switched stimulus drivers."
+      "id": "hv_bcd",
+      "name": "High-Voltage BCD & Output Drivers",
+      "badge": "High-Voltage",
+      "color": "#f59e0b",
+      "description": "High-voltage BCD, DMOS, or stacked CMOS drivers providing >12V to 100V compliance for high-impedance microelectrodes and deep neural tissue."
     },
     "technology": "Standard 65 nm bulk CMOS with standard 2",
     "voltage_compliance": "10V",
@@ -21820,11 +21820,11 @@
     "doi": "",
     "tldr": "A 200-mm monolithically integrated CMOS-photonics dual-wavelength neural probe delivering 1280 recording electrodes, 384 readout channels, and 88 optical emission sites across a single 10-mm shank, featuring on-chip 6-level thermo-optic Mach-Zehnder switch trees, 96 integrated monitoring photodiodes with C-TIAs for real-time calibration, and integrated thermal sensing to restrict brain heating.",
     "archetype": {
-      "id": "emerging",
-      "name": "Emerging Neuromorphic & Synaptic",
-      "badge": "Neuromorphic",
-      "color": "#14b8a6",
-      "description": "Memristive/ferroelectric synaptic plasticity emulators, 2D material interfaces, and optogenetic micro-LED drivers."
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
     },
     "technology": "130-nm CMOS process with post-processed 200-mm dual-layer PECVD SiN photonics; companion photonic driver fabricated in 180-nm HV CMOS",
     "voltage_compliance": "N/A",
@@ -22179,11 +22179,11 @@
     "doi": "",
     "tldr": "A hybrid CMOS–memristor neuromorphic auditory front-end that couples an 8-channel 130-nm CMOS asynchronous delta-modulator (ADM) encoder IC to volatile $\\text{HfTiO}_x$ memristors to emulate auditory-nerve short-term adaptation. Active acoustic onsets trigger programming pulses that rapidly increase memristor conductance and widen the encoding threshold $\\Delta$ (desensitization), while spontaneous filament relaxation passively restores sensitivity during quiet periods (resensitization) without static control power, achieving superior onset sharpening and fine temporal feature preservation at reduced spike budgets.",
     "archetype": {
-      "id": "emerging",
-      "name": "Emerging Neuromorphic & Synaptic",
-      "badge": "Neuromorphic",
-      "color": "#14b8a6",
-      "description": "Memristive/ferroelectric synaptic plasticity emulators, 2D material interfaces, and optogenetic micro-LED drivers."
+      "id": "ccs",
+      "name": "Current-Controlled Stimulator (CCS)",
+      "badge": "Current-Mode",
+      "color": "#3b82f6",
+      "description": "Current-DAC or current-source output stages delivering programmable biphasic/monophasic rectangular current pulses with active or passive charge balancing."
     },
     "technology": "130 nm",
     "voltage_compliance": "N/A",
@@ -22820,11 +22820,11 @@
     "doi": "10.1109/ISCAS.2026.placeholder",
     "tldr": "A 4-channel Deep Brain Stimulation (DBS) neural stimulator IC fabricated in standard 180 nm BCD CMOS that achieves 23 V voltage compliance with a record-compact area of only $0.2\\text{ mm}^2/\\text{channel}$ and $1.77\\text{ mA}$ maximum stimulus current, enabled by an active/passive current-steering level shifter that safely regulates the gate-source voltage ($V_{GS} \\le 1.8\\text{ V}$) of 24 V LDMOS switches across high-voltage transitions without requiring bulky high-voltage level shifters.",
     "archetype": {
-      "id": "modular",
-      "name": "High-Density & Distributed Modular",
-      "badge": "High-Density",
-      "color": "#ec4899",
-      "description": "Pad-pitch matched output stages (<0.05 mm²/ch), wireless micro-implants (ultrasound/RF/optical), and scalable 64-1024+ channel stimulators."
+      "id": "hv_bcd",
+      "name": "High-Voltage BCD & Output Drivers",
+      "badge": "High-Voltage",
+      "color": "#f59e0b",
+      "description": "High-voltage BCD, DMOS, or stacked CMOS drivers providing >12V to 100V compliance for high-impedance microelectrodes and deep neural tissue."
     },
     "technology": "Standard 180 nm BCD CMOS process (1",
     "voltage_compliance": "23V",
@@ -23144,11 +23144,11 @@
     "doi": "",
     "tldr": "This paper presents a wirelessly compatible implantable hybrid optogenetic stimulation SoC fabricated in 130 nm CMOS that combines sub-threshold electrical preconditioning with an inductor-assisted switched-capacitor LED driver delivering decaying exponential irradiance. By applying an electrical pre-pulse (30 µA, biphasic) that pre-depolarizes the neuronal membrane potential without eliciting action potentials, the optical activation threshold of ChR2-expressing neurons is drastically reduced. Coupled with a resonant-assisted switched-capacitor stimulator that reuses stored energy and exploits the natural exponential RC discharge to match opsin channel kinetics, the system achieves 94.05% capacitor charging efficiency, 99.14% discharging efficiency, 90.75% peak LED driving efficiency, and up to 70.64% overall LED driving energy savings compared to conventional rectangular optogenetics in ex vivo retinal patch-clamp recordings.",
     "archetype": {
-      "id": "emerging",
-      "name": "Emerging Neuromorphic & Synaptic",
-      "badge": "Neuromorphic",
-      "color": "#14b8a6",
-      "description": "Memristive/ferroelectric synaptic plasticity emulators, 2D material interfaces, and optogenetic micro-LED drivers."
+      "id": "qcs",
+      "name": "Charge-Controlled & Switched-Capacitor",
+      "badge": "Charge-Metering",
+      "color": "#06b6d4",
+      "description": "Flying-capacitor charge redistribution, charge-metering packets, and multi-phase capacitive pumps ensuring inherent charge neutrality."
     },
     "technology": "130 nm",
     "voltage_compliance": "N/A",
@@ -23741,11 +23741,11 @@
     "doi": "",
     "tldr": "This paper reports a fiber-less, large-scale bidirectional opto-electrophysiology neural interface headstage integrating 128 optical stimulation channels (using monolithically embedded GaN micro-LEDs) and 256 recording channels (iridium microelectrodes) distributed across an 8-shank optoelectrode array. Fabricated with two-step ball-bump bonding and a custom low-noise, segmented current-mode stimulator CMOS ASIC, the miniature headstage weighs just 3.5 g with a footprint of $23.8 \\times 28.8\\text{ mm}^2$. It achieves state-of-the-art channel densities ($0.56\\text{ channels/mm}^2$ and $109.71\\text{ channels/g}$) and was validated in vivo through bilateral hippocampal recording and localized micro-scale optogenetic stimulation in mice.",
     "archetype": {
-      "id": "emerging",
-      "name": "Emerging Neuromorphic & Synaptic",
-      "badge": "Neuromorphic",
-      "color": "#14b8a6",
-      "description": "Memristive/ferroelectric synaptic plasticity emulators, 2D material interfaces, and optogenetic micro-LED drivers."
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
     },
     "technology": "465 nm",
     "voltage_compliance": "N/A",

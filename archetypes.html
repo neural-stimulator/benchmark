@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Circuit Archetypes — NS-BENCH</title>
+  <title>The 7 Neural Stimulator Archetypes — NS-BENCH</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
@@ -75,7 +75,7 @@
 
       <nav class="header-nav">
         <a class="nav-link" href="index.html">Leaderboard</a>
-        <a class="nav-link active" href="archetypes.html">Circuit Archetypes</a>
+        <a class="nav-link active" href="archetypes.html">The 7 Archetypes</a>
       </nav>
 
       <div class="header-actions">
@@ -88,9 +88,9 @@
   </header>
 
   <main class="hero-section" style="padding-top: 2.5rem;">
-    <h1 class="hero-title">Neural Stimulation Circuit Archetypes</h1>
+    <h1 class="hero-title">The 7 Archetypes of Neural Stimulators</h1>
     <p class="hero-desc">
-      A comprehensive circuit taxonomy categorizing neural stimulation topologies by their physical driving mode, supply regulation, safety charge balancing, and closed-loop integration.
+      A foundational circuit taxonomy classifying neural stimulation architectures by their electrical driving mode, supply voltage regulation, safety charge balancing, modular integration, and closed-loop artifact mitigation.
     </p>
 
     <!-- Archetype 1 -->
@@ -102,7 +102,7 @@
         </div>
       </div>
       <p style="color: var(--text-muted); line-height: 1.6;">
-        The dominant stimulation topology in biomedical implants. A high-output-impedance current DAC (IDAC) drives the electrode interface, delivering rectangular biphasic current pulses invariant to biological tissue impedance variations.
+        The dominant stimulation topology in clinical and implantable neurotechnology. A high-output-impedance current DAC (IDAC) drives the electrode interface, delivering rectangular biphasic current pulses invariant to biological tissue impedance variations.
       </p>
       <div class="equation-box">
         I_stim = (V_ref / R_bias) &times; &sum; (b_i &times; 2^i) &emsp;|&emsp; V_ele(t) = I_stim &times; R_s + (I_stim / C_dl) &times; t
@@ -112,15 +112,15 @@
           <div class="archetype-subbox-title">Key Advantages</div>
           <ul style="padding-left: 1.25rem; font-size: 0.85rem; color: var(--text-muted); line-height: 1.6;">
             <li>Exact charge delivery: Q = I_stim &times; T_pulse regardless of electrode polarization.</li>
-            <li>Direct control of neuronal firing threshold and action potential recruitment.</li>
+            <li>Direct control of neuronal firing threshold and spatial recruitment.</li>
             <li>Amenable to multi-channel current steering and monopolar/bipolar configurations.</li>
           </ul>
         </div>
         <div class="archetype-subbox">
           <div class="archetype-subbox-title">Circuit Challenges</div>
           <ul style="padding-left: 1.25rem; font-size: 0.85rem; color: var(--text-muted); line-height: 1.6;">
-            <li>High power dissipation: P_wasted = (VDD - V_ele(t)) &times; I_stim during initial pulse onset.</li>
-            <li>Channel-length modulation requires cascode or active regulated-cascode structures, limiting headroom.</li>
+            <li>High power dissipation: P_wasted = (VDD - V_ele(t)) &times; I_stim during pulse onset.</li>
+            <li>Channel-length modulation requires cascode or active regulated-cascode structures.</li>
             <li>Requires active or passive charge balancing to prevent residual DC tissue damage.</li>
           </ul>
         </div>
@@ -145,7 +145,7 @@
         <div class="archetype-subbox">
           <div class="archetype-subbox-title">Key Innovations</div>
           <ul style="padding-left: 1.25rem; font-size: 0.85rem; color: var(--text-muted); line-height: 1.6;">
-            <li>Near-adiabatic energy transfer: slashes heat dissipation by 50% to 70%.</li>
+            <li>Near-adiabatic energy transfer: slashes thermal dissipation by 50% to 70%.</li>
             <li>Digital zero-current switching (ZCS) in DCM using capacitive voltage-ratio quantizers.</li>
             <li>Fast dynamic tracking (>100 mV/&mu;s) matching rapid microelectrode polarization.</li>
           </ul>
@@ -172,6 +172,9 @@
       <p style="color: var(--text-muted); line-height: 1.6;">
         Leverages specialized Bipolar-CMOS-DMOS (BCD) silicon processes, high-voltage LDMOS transistors, or stacked low-voltage transistors to provide voltage compliances from 15 V up to 100 V for deep brain stimulation, epiretinal prostheses, and transcutaneous nerve stimulation.
       </p>
+      <div class="equation-box">
+        V_compliance &ge; 15.7 V &emsp;|&emsp; V_breakdown_detection &lt; 5 ns &emsp;|&emsp; I_stim &le; 10 mA
+      </div>
       <div class="archetype-grid">
         <div class="archetype-subbox">
           <div class="archetype-subbox-title">Design Highlights</div>
@@ -188,15 +191,63 @@
     <div class="archetype-card">
       <div class="archetype-header">
         <div>
-          <span class="badge-tag" style="background: rgba(99, 102, 241, 0.2); color: #6366f1; margin-bottom: 0.5rem;">Archetype 4</span>
+          <span class="badge-tag" style="background: rgba(139, 92, 246, 0.2); color: #8b5cf6; margin-bottom: 0.5rem;">Archetype 4</span>
+          <h2 class="archetype-title">Voltage-Controlled Stimulators (VCS / Voltage-Mode)</h2>
+        </div>
+      </div>
+      <p style="color: var(--text-muted); line-height: 1.6;">
+        Applies controlled voltage steps directly to the electrode interface using low-impedance voltage buffers or H-bridge switch matrices, offering simple hardware topologies with active pulse-clamp discharge for rapid charge removal.
+      </p>
+      <div class="equation-box">
+        I_stim(t) = (V_pulse / R_s) &times; e^(-t / (R_s &times; C_dl))
+      </div>
+    </div>
+
+    <!-- Archetype 5 -->
+    <div class="archetype-card">
+      <div class="archetype-header">
+        <div>
+          <span class="badge-tag" style="background: rgba(6, 182, 212, 0.2); color: #06b6d4; margin-bottom: 0.5rem;">Archetype 5</span>
+          <h2 class="archetype-title">Charge-Controlled & Switched-Capacitor (QCS)</h2>
+        </div>
+      </div>
+      <p style="color: var(--text-muted); line-height: 1.6;">
+        Delivers discrete charge packets using flying capacitors, switched-capacitor networks, or charge-metering pumps. Inherent capacitive isolation guarantees safe DC blocking without requiring bulky discrete series DC-blocking capacitors.
+      </p>
+      <div class="equation-box">
+        &Delta;Q_packet = C_flying &times; &Delta;V &emsp;|&emsp; Q_net &approx; 0 C (Inherent DC Blocking)
+      </div>
+    </div>
+
+    <!-- Archetype 6 -->
+    <div class="archetype-card">
+      <div class="archetype-header">
+        <div>
+          <span class="badge-tag" style="background: rgba(236, 72, 153, 0.2); color: #ec4899; margin-bottom: 0.5rem;">Archetype 6</span>
+          <h2 class="archetype-title">High-Density & Distributed Modular Interfaces</h2>
+        </div>
+      </div>
+      <p style="color: var(--text-muted); line-height: 1.6;">
+        Scales channel counts to hundreds or thousands of sites by packing output stages directly underneath electrode bonding pads (<0.05 mm²/ch) or implementing wireless, untethered micro-stimulators powered by ultrasound, optical, or resonant RF links.
+      </p>
+      <div class="equation-box">
+        Area / Channel &le; 0.024 mm^2 &emsp;|&emsp; Pad Pitch = 150 &times; 150 &mu;m^2 &emsp;|&emsp; Scalable to 4096+ Electrodes
+      </div>
+    </div>
+
+    <!-- Archetype 7 -->
+    <div class="archetype-card">
+      <div class="archetype-header">
+        <div>
+          <span class="badge-tag" style="background: rgba(99, 102, 241, 0.2); color: #6366f1; margin-bottom: 0.5rem;">Archetype 7</span>
           <h2 class="archetype-title">Bidirectional Closed-Loop & Artifact-Tolerant Interfaces</h2>
         </div>
       </div>
       <p style="color: var(--text-muted); line-height: 1.6;">
-        Combines multi-channel stimulation with high-gain, low-noise neural recording on the same silicon die. Integrates hardware artifact suppression (input blanking switches, automatic threshold-triggered recovery, or phase-cancellation loops) to enable sub-millisecond post-stimulus neural recording.
+        Integrates high-energy stimulation with ultra-sensitive microvolt neural recording on a single die. Features sub-millisecond artifact suppression (input blanking, threshold-triggered auto-recovery, or VCO phase-cancellation) to track neural responses immediately after stimulation.
       </p>
       <div class="equation-box">
-        T_recovery &lt; 1 ms &emsp;|&emsp; V_artifact &le; 6 V_pp &emsp;|&emsp; Input Noise &le; 6 &mu;V_rms (AP band)
+        T_recovery &lt; 1 ms &emsp;|&emsp; V_artifact_tolerance &ge; 6 V_pp &emsp;|&emsp; Input Noise &le; 6 &mu;V_rms (AP band)
       </div>
     </div>
   </main>

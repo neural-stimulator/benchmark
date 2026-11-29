@@ -49,23 +49,15 @@
       "badge": "Artifact-Tolerant",
       "color": "#6366f1",
       "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
-    },
-    {
-      "id": "emerging",
-      "name": "Emerging Neuromorphic & Synaptic",
-      "badge": "Neuromorphic",
-      "color": "#14b8a6",
-      "description": "Memristive/ferroelectric synaptic plasticity emulators, 2D material interfaces, and optogenetic micro-LED drivers."
     }
   ],
   "counts": {
-    "ccs": 31,
+    "ccs": 37,
     "dvs": 15,
-    "hv_bcd": 31,
-    "vcs": 7,
-    "qcs": 7,
-    "modular": 4,
-    "closed_loop": 105,
-    "emerging": 23
+    "hv_bcd": 39,
+    "vcs": 4,
+    "qcs": 6,
+    "modular": 2,
+    "closed_loop": 120
   }
 }
