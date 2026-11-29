@@ -55,11 +55,158 @@
         The 7 Foundational Circuit Archetypes of <span class="score-highlight">Neural Stimulators</span>
       </h1>
       <p class="hero-desc">
-        Across more than 224 silicon implementations in the IEEE solid-state, bio-circuits, and neuroengineering literature, neural stimulator front-ends partition cleanly into <strong>exactly 7 foundational circuit archetypes</strong>. Each archetype addresses distinct fundamental trade-offs between voltage compliance, power efficiency, charge balancing safety, channel density, and stimulation artifact recovery.
+        Across <strong>224 verified silicon implementations</strong> from the IEEE solid-state (JSSC, ISSCC), bio-circuits (TBioCAS, BioCAS), and neural engineering literature, neural interface front-ends partition into <strong>exactly 7 foundational circuit archetypes</strong>. Each archetype reflects a fundamental design choice balancing compliance voltage, energy efficiency, charge balancing safety, channel integration density, and stimulation artifact recovery.
       </p>
+
+      <!-- Statistical Archetype Jump Bar -->
+      <div style="margin-top: 20px; display: flex; flex-wrap: wrap; gap: 10px;">
+        <a class="tag-neo tag-yellow" href="#archetype-ccs" style="text-decoration:none; font-weight:800; padding:6px 12px;">
+          1. CCS (38 Circuits &bull; 17.0%)
+        </a>
+        <a class="tag-neo tag-lime" href="#archetype-dvs" style="text-decoration:none; font-weight:800; padding:6px 12px;">
+          2. DVS &amp; Adiabatic (15 Circuits &bull; 6.7%)
+        </a>
+        <a class="tag-neo tag-coral" href="#archetype-hv" style="text-decoration:none; font-weight:800; padding:6px 12px;">
+          3. HV BCD &amp; Stacked (39 Circuits &bull; 17.4%)
+        </a>
+        <a class="tag-neo tag-cyan" href="#archetype-vcs" style="text-decoration:none; font-weight:800; padding:6px 12px;">
+          4. VCS &amp; Voltage-Mode (4 Circuits &bull; 1.8%)
+        </a>
+        <a class="tag-neo tag-purple" href="#archetype-qcs" style="text-decoration:none; font-weight:800; padding:6px 12px;">
+          5. QCS Switched-Cap (6 Circuits &bull; 2.7%)
+        </a>
+        <a class="tag-neo tag-teal" href="#archetype-density" style="text-decoration:none; font-weight:800; padding:6px 12px;">
+          6. High-Density Modular (2 Circuits &bull; 0.9%)
+        </a>
+        <a class="tag-neo tag-blue" href="#archetype-closedloop" style="text-decoration:none; font-weight:800; padding:6px 12px;">
+          7. Closed-Loop &amp; Artifact (120 Circuits &bull; 53.6%)
+        </a>
+      </div>
     </section>
 
-    <!-- 7 Archetype Cards Grid -->
+    <!-- Master Architectural Trade-off Matrix -->
+    <section class="neo-card" style="margin-bottom: 32px;">
+      <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; flex-wrap: wrap; gap: 8px;">
+        <div>
+          <h2 style="font-size: 1.35rem; font-weight: 900; margin: 0;">Master Architectural Trade-off Matrix</h2>
+          <p style="font-size: 0.85rem; color: var(--ink-muted); margin: 4px 0 0;">Comprehensive cross-archetype comparison across physics, power, compliance, safety, and clinical application.</p>
+        </div>
+        <span class="tag-neo tag-yellow" style="font-size: 0.8rem;">224 Silicon ASICs Analyzed</span>
+      </div>
+
+      <div class="table-wrap">
+        <table class="neo-table">
+          <thead>
+            <tr>
+              <th style="min-width: 170px;">Archetype</th>
+              <th>Output Drive Stage</th>
+              <th>Compliance ($V_{\text{comp}}$)</th>
+              <th>Efficiency ($\eta$)</th>
+              <th>Charge Balance Mechanism</th>
+              <th>Area / Channel</th>
+              <th>Artifact Recovery</th>
+              <th>Primary Clinical Targets</th>
+              <th style="text-align: center;">Leaderboard</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><span class="tag-neo tag-yellow">1. CCS</span><br><strong>Current-Controlled</strong></td>
+              <td>Regulated cascode current DACs</td>
+              <td>$1.8\text{–}12\text{ V}$</td>
+              <td>$40\%\text{–}65\%$ (limited by cascode dropout)</td>
+              <td>Active PWM trim + passive shorting switch ($< 100\text{ nA}$)</td>
+              <td>$0.01\text{–}0.08\text{ mm}^2$</td>
+              <td>Standard blanking ($> 2\text{ ms}$)</td>
+              <td>Cochlear prostheses, spinal cord, DBS</td>
+              <td style="text-align: center;">
+                <a class="btn-neo btn-yellow" href="index.html?archetype=ccs" style="padding: 4px 8px; font-size: 0.75rem;">View 38</a>
+              </td>
+            </tr>
+            <tr>
+              <td><span class="tag-neo tag-lime">2. DVS</span><br><strong>Dynamic Voltage &amp; Adiabatic</strong></td>
+              <td>Buck/boost tracking or stepped supply</td>
+              <td>$3\text{–}18\text{ V}$ (dynamic)</td>
+              <td>$75\%\text{–}90\%$ (adaptive headroom tracking)</td>
+              <td>Energy recovery recycling + active balance</td>
+              <td>$0.05\text{–}0.25\text{ mm}^2$ (+ passives)</td>
+              <td>Moderate ($1\text{–}2\text{ ms}$)</td>
+              <td>High-channel retinal &amp; visual implants</td>
+              <td style="text-align: center;">
+                <a class="btn-neo btn-lime" href="index.html?archetype=dvs" style="padding: 4px 8px; font-size: 0.75rem;">View 15</a>
+              </td>
+            </tr>
+            <tr>
+              <td><span class="tag-neo tag-coral">3. HV BCD</span><br><strong>High-Voltage Drivers</strong></td>
+              <td>DMOS / stacked CMOS + level shifters</td>
+              <td>$15\text{–}100\text{ V}$</td>
+              <td>$30\%\text{–}50\%$ (high quiescent overhead)</td>
+              <td>High-voltage switches, active window sensing</td>
+              <td>$0.15\text{–}0.50\text{ mm}^2$ (isolation wells)</td>
+              <td>Slow ($> 5\text{ ms}$)</td>
+              <td>Deep brain stimulation, peripheral nerve, TENS</td>
+              <td style="text-align: center;">
+                <a class="btn-neo btn-coral" href="index.html?archetype=hv_bcd" style="padding: 4px 8px; font-size: 0.75rem;">View 39</a>
+              </td>
+            </tr>
+            <tr>
+              <td><span class="tag-neo tag-cyan">4. VCS</span><br><strong>Voltage-Controlled</strong></td>
+              <td>Low-impedance op-amp or H-bridge buffer</td>
+              <td>Bounded by supply ($1.8\text{–}15\text{ V}$)</td>
+              <td>$60\%\text{–}80\%$ (direct drive)</td>
+              <td>Active pulse-clamp discharge loop</td>
+              <td>$0.01\text{–}0.04\text{ mm}^2$</td>
+              <td>Sub-millisecond pulse clamp</td>
+              <td>Impedance tracking, pain relief, wireless motes</td>
+              <td style="text-align: center;">
+                <a class="btn-neo btn-cyan" href="index.html?archetype=vcs" style="padding: 4px 8px; font-size: 0.75rem;">View 4</a>
+              </td>
+            </tr>
+            <tr>
+              <td><span class="tag-neo tag-purple">5. QCS</span><br><strong>Charge-Controlled</strong></td>
+              <td>Multi-phase flying-capacitor packet pumps</td>
+              <td>$2\text{–}10\text{ V}$</td>
+              <td>$70\%\text{–}85\%$ (capacitive charge transfer)</td>
+              <td>Inherent packet quantization ($\Delta Q_{\text{net}} \approx 0$)</td>
+              <td>$0.08\text{–}0.20\text{ mm}^2$ (on-chip MIM caps)</td>
+              <td>Inherent zero-residual settling</td>
+              <td>Opto-electrical DBS, safe retinal arrays</td>
+              <td style="text-align: center;">
+                <a class="btn-neo btn-purple" href="index.html?archetype=qcs" style="padding: 4px 8px; font-size: 0.75rem;">View 6</a>
+              </td>
+            </tr>
+            <tr>
+              <td><span class="tag-neo tag-teal">6. Modular</span><br><strong>High-Density Modular</strong></td>
+              <td>Pad-pitch matched unit cells &amp; motes</td>
+              <td>$1.8\text{–}5\text{ V}$</td>
+              <td>$65\%\text{–}80\%$ (compact current steering)</td>
+              <td>Dynamic current copying + micro-shorting</td>
+              <td>$< 0.05\text{ mm}^2$ (pitch-matched)</td>
+              <td>Localized blanking ($1\text{–}3\text{ ms}$)</td>
+              <td>Ultra-dense cortical BCI (100–1024+ channels)</td>
+              <td style="text-align: center;">
+                <a class="btn-neo btn-teal" href="index.html?archetype=modular" style="padding: 4px 8px; font-size: 0.75rem;">View 2</a>
+              </td>
+            </tr>
+            <tr>
+              <td><span class="tag-neo tag-blue">7. Closed-Loop</span><br><strong>Bidirectional Transceivers</strong></td>
+              <td>Co-integrated stimulator + low-noise AFEs</td>
+              <td>$1.8\text{–}12\text{ V}$</td>
+              <td>$50\%\text{–}75\%$ (AFE + stim balance)</td>
+              <td>Active baseline offset tracking + fast discharge</td>
+              <td>$0.03\text{–}0.15\text{ mm}^2$</td>
+              <td><strong>$< 1.0\text{ ms}$</strong> (sub-ms auto-recovery)</td>
+              <td>Adaptive epilepsy suppression, closed-loop BCIs</td>
+              <td style="text-align: center;">
+                <a class="btn-neo btn-blue" href="index.html?archetype=closed_loop" style="padding: 4px 8px; font-size: 0.75rem;">View 120</a>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 7 Archetype In-Depth Deep Dives -->
     <div class="archetype-section">
 
       <!-- Archetype 1: CCS -->
@@ -69,30 +216,77 @@
             <span class="tag-neo tag-yellow">Archetype 1</span>
             <span>Current-Controlled Stimulators (CCS)</span>
           </div>
-          <span class="tag-neo">38 Grounded Circuits</span>
+          <div style="display:flex; align-items:center; gap:8px;">
+            <span class="tag-neo">38 Grounded Silicon ASICs</span>
+            <a class="btn-neo btn-yellow" href="index.html?archetype=ccs" style="padding:4px 10px; font-size:0.8rem;">Explore in Leaderboard &rarr;</a>
+          </div>
         </div>
         <div class="archetype-card-body">
           <div class="archetype-text-block">
-            <h4>Core Circuit Topology</h4>
+            <h4>Core Circuit Topology &amp; Operation Mechanism</h4>
             <p>
-              High-output-impedance current DACs driving the tissue with regulated cascode, folded-cascode, or active gain-boosted current mirrors. Employs active charge balancing (pulse-width modulation, offset compensation DACs) and passive shorting switches to clear residual electrode voltage.
+              Current-Controlled Stimulators utilize high-output-impedance current digital-to-analog converters (IDACs) to deliver deterministic rectangular biphasic current pulses ($I_{\text{stim}}$) independent of fluctuations in electrode-tissue interface impedance ($Z_{\text{tissue}}$). The output driver topology typically features regulated cascodes, folded cascodes, or active operational transconductance amplifier (OTA) gain-boosted current mirrors driving an H-bridge polarity-reversing switch matrix.
             </p>
-            <h4>Fundamental Equations</h4>
+            <h4>Fundamental Equations &amp; Physics</h4>
             <div class="equation-box">
               $$Q_{\text{inj}} = \int_0^{T_{\text{pulse}}} I_{\text{stim}}(t)\,dt = I_{\text{stim}} \cdot T_{\text{pulse}}$$
-              $$r_{\text{out}} \approx g_{m,\text{casc}} \cdot r_{o,\text{casc}} \cdot r_{o,\text{src}} \gg |Z_{\text{tissue}}|$$
+              $$r_{\text{out}} \approx g_{m,\text{casc}} \cdot r_{o,\text{casc}} \cdot r_{o,\text{src}} \gg |Z_{\text{tissue}}| \quad (r_{\text{out}} > 50\text{–}100\text{ M}\Omega)$$
+              $$P_{\text{loss}} = \left(V_{\text{DD}} - V_{\text{elec}}(t)\right) \cdot I_{\text{stim}} \quad \text{where } V_{\text{elec}}(t) = I R_s + \frac{I t}{C_{\text{dl}}}$$
             </div>
+            <h4>Charge Balancing &amp; Safety Mechanisms</h4>
+            <p>
+              Electrochemical safety requires net residual DC current $I_{\text{DC}} < 100\text{ nA}$ to prevent toxic electrode electrolysis and tissue pH changes. CCS designs achieve this via anodic/cathodic pulse-width modulation (PWM), auxiliary fine-current trimming DACs, and low-impedance passive shorting switches ($R_{\text{on}} < 50\ \Omega$) deployed between stimulation bursts.
+            </p>
           </div>
           <div class="archetype-text-block">
-            <h4>Key Circuit Challenges</h4>
+            <h4>Key Circuit Bottlenecks &amp; Trade-offs</h4>
             <p>
-              Voltage compliance drops across cascode devices waste static power: $P_{\text{loss}} = (V_{\text{DD}} - V_{\text{elec}}) \cdot I_{\text{stim}}$. Achieving $< 100\text{ nA}$ DC residual current requires precise matched balancing circuits or calibrated trimming DACs.
+              Because the supply rail $V_{\text{DD}}$ must accommodate the peak polarization voltage at the end of the pulse plus the cascode saturation headroom ($2 V_{\text{ds,sat}}$), a large voltage drop ($V_{\text{DD}} - V_{\text{elec}}$) is dropped across driving transistors during the early phase of stimulation, resulting in low thermodynamic power conversion efficiency ($30\%\text{–}60\%$).
             </p>
-            <h4>Benchmark Silicon Examples</h4>
-            <p>
-              <strong>Schüffny et al. (NEWCAS 2023)</strong>: 22 nm FDSOI stacked-transistor 3.3 V stimulator ($0.0128\ \text{mm}^2/\text{ch}$, 63 current steps).<br>
-              <strong>Son &amp; Cha (IEEE Access 2020)</strong>: 180 nm CMOS anodic pulse-modulated active balancing ($12.8\text{ V}$ compliance).
-            </p>
+            <h4>Representative Grounded Silicon Implementations</h4>
+            <div class="table-wrap" style="margin-top: 8px;">
+              <table class="neo-table" style="font-size: 0.8rem;">
+                <thead>
+                  <tr>
+                    <th>Paper / Year</th>
+                    <th>Process</th>
+                    <th>Compliance</th>
+                    <th>Max Current</th>
+                    <th>Channels</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>Bhatti et al. (JSSC 2006)</strong></td>
+                    <td>0.5 µm AMI CMOS</td>
+                    <td>$\pm 2.0\text{ V}$</td>
+                    <td>$500\ \mu\text{A}$ (8-bit)</td>
+                    <td>4 ch / 32 sites</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Schüffny et al. (NEWCAS 2023)</strong></td>
+                    <td>22 nm FDSOI</td>
+                    <td>$3.3\text{ V}$</td>
+                    <td>63 steps</td>
+                    <td>1 ch ($0.0128\ \text{mm}^2$)</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Son &amp; Cha (IEEE Access 2020)</strong></td>
+                    <td>180 nm CMOS</td>
+                    <td>$12.8\text{ V}$</td>
+                    <td>$1\text{ mA}$</td>
+                    <td>4 ch (Active PWM)</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Retinal Prosthesis (TBioCAS 2014)</strong></td>
+                    <td>0.35 µm HV</td>
+                    <td>$15\text{ V}$</td>
+                    <td>$1\text{ mA}$</td>
+                    <td>32 ch ($< 0.5\%\text{ mismatch}$)</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
           </div>
         </div>
       </article>
@@ -104,30 +298,77 @@
             <span class="tag-neo tag-lime">Archetype 2</span>
             <span>Dynamic Voltage Supply &amp; Adiabatic (DVS)</span>
           </div>
-          <span class="tag-neo">15 Grounded Circuits</span>
+          <div style="display:flex; align-items:center; gap:8px;">
+            <span class="tag-neo">15 Grounded Silicon ASICs</span>
+            <a class="btn-neo btn-lime" href="index.html?archetype=dvs" style="padding:4px 10px; font-size:0.8rem;">Explore in Leaderboard &rarr;</a>
+          </div>
         </div>
         <div class="archetype-card-body">
           <div class="archetype-text-block">
-            <h4>Core Circuit Topology</h4>
+            <h4>Core Circuit Topology &amp; Operation Mechanism</h4>
             <p>
-              Integrates real-time headroom tracking loops with inductive buck/boost converters or multi-ratio resonant switched-capacitor supplies that dynamically track electrode voltage $V_{\text{elec}}(t)$, keeping $V_{\text{drop}} = V_{\text{DD}}(t) - V_{\text{elec}}(t)$ at the minimum saturation threshold ($V_{\text{ds,sat}}$).
+              To eliminate the massive transistor dropout losses of traditional CCS drivers, DVS stimulators synthesize an adaptive supply voltage $V_{\text{DD}}(t)$ that dynamically tracks the rising electrode electrochemical potential in real time. Architectures incorporate synchronous inductive buck/boost converters with zero-voltage switching (ZVS), multi-tap secondary telemetry coils, or resonant switched-capacitor charge pumps.
             </p>
-            <h4>Fundamental Equations</h4>
+            <h4>Fundamental Equations &amp; Physics</h4>
             <div class="equation-box">
-              $$\eta_{\text{stim}} = \frac{\int_0^T I_{\text{stim}}(t) V_{\text{elec}}(t)\,dt}{\int_0^T I_{\text{stim}}(t) V_{\text{DD}}(t)\,dt} \rightarrow 80\%\text{–}90\%$$
-              $$V_{\text{DD}}(t) = V_{\text{elec}}(t) + V_{\text{margin}}$$
+              $$V_{\text{DD}}(t) = V_{\text{elec}}(t) + V_{\text{headroom}} \quad \text{where } V_{\text{headroom}} \approx V_{\text{ds,sat}} \approx 150\text{–}300\text{ mV}$$
+              $$\eta_{\text{stim}} = \frac{\int_0^T I_{\text{stim}}(t) V_{\text{elec}}(t)\,dt}{\int_0^T I_{\text{stim}}(t) V_{\text{DD}}(t)\,dt} \ge 80\%\text{–}90\%$$
+              $$P_{\text{min,theory}} = \frac{4 R_s Q^2}{T^2} \quad \text{with energy recycling: } E_{\text{rec}} \approx \frac{1}{2} C_{\text{dl}} V_{\text{peak}}^2$$
             </div>
+            <h4>Charge Balancing &amp; Adiabatic Recycling</h4>
+            <p>
+              During the reverse pulse phase, stored electrostatic charge on the double-layer capacitance $C_{\text{dl}}$ is not dumped to ground through a resistor. Instead, it is stepped back through the multi-rail supply capacitors, transferring charge back into the supply tank (adiabatic energy recycling) while ensuring near-zero residual DC accumulation.
+            </p>
           </div>
           <div class="archetype-text-block">
-            <h4>Key Circuit Challenges</h4>
+            <h4>Key Circuit Bottlenecks &amp; Trade-offs</h4>
             <p>
-              Requires high-speed comparator-driven tracking to avoid current source saturation during steep transient transitions. Flying capacitor banks and off-chip inductors introduce area and volume overhead in micro-implants.
+              Tracking control loops must maintain high loop gain and fast transient response ($< 1\ \mu\text{s}$) to prevent current source saturation during steep edge transitions. Multi-level switched capacitors and discrete inductors impose significant package volume and board-area constraints in micro-implants.
             </p>
-            <h4>Benchmark Silicon Examples</h4>
-            <p>
-              <strong>Lee et al. (ESSCIRC 2023)</strong>: 180 nm CMOS 15.7 V compliance stimulator achieving 86% peak efficiency with dynamic supply tracking.<br>
-              <strong>Lo et al. (TBioCAS 2017)</strong>: Adaptive step-up DC-DC converter for multi-channel retinal prostheses.
-            </p>
+            <h4>Representative Grounded Silicon Implementations</h4>
+            <div class="table-wrap" style="margin-top: 8px;">
+              <table class="neo-table" style="font-size: 0.8rem;">
+                <thead>
+                  <tr>
+                    <th>Paper / Year</th>
+                    <th>Process</th>
+                    <th>Compliance</th>
+                    <th>Efficiency / Power</th>
+                    <th>Channels</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>Kelly &amp; Wyatt (TBioCAS 2011)</strong></td>
+                    <td>1.5 µm CMOS</td>
+                    <td>Multi-level step</td>
+                    <td>$125\ \mu\text{W/ch}$ ($53\%\text{--}66\%\text{ saved}$)</td>
+                    <td>15 ch (AIROF saline)</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Lee et al. (ESSCIRC 2023)</strong></td>
+                    <td>180 nm CMOS</td>
+                    <td>$15.7\text{ V}$</td>
+                    <td>$86\%\text{ peak efficiency}$</td>
+                    <td>Adaptive tracking</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Proprioceptive Prosthesis (2012)</strong></td>
+                    <td>0.35 µm CMOS</td>
+                    <td>$3.0\text{ V}$</td>
+                    <td>$504\ \mu\text{A}$ dynamic DVS</td>
+                    <td>Multi-channel</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Ultra-HF Neurostimulator (2019)</strong></td>
+                    <td>0.18 µm CMOS</td>
+                    <td>$1.8\text{ V}$</td>
+                    <td>$68\%\text{ peak efficiency}$</td>
+                    <td>8 ch ($< 10\text{ mA}$)</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
           </div>
         </div>
       </article>
@@ -139,30 +380,77 @@
             <span class="tag-neo tag-coral">Archetype 3</span>
             <span>High-Voltage BCD &amp; Output Drivers</span>
           </div>
-          <span class="tag-neo">39 Grounded Circuits</span>
+          <div style="display:flex; align-items:center; gap:8px;">
+            <span class="tag-neo">39 Grounded Silicon ASICs</span>
+            <a class="btn-neo btn-coral" href="index.html?archetype=hv_bcd" style="padding:4px 10px; font-size:0.8rem;">Explore in Leaderboard &rarr;</a>
+          </div>
         </div>
         <div class="archetype-card-body">
           <div class="archetype-text-block">
-            <h4>Core Circuit Topology</h4>
+            <h4>Core Circuit Topology &amp; Operation Mechanism</h4>
             <p>
-              Utilizes specialized Bipolar-CMOS-DMOS (BCD) processes or stacked low-voltage transistors with floating gate-drive level shifters to deliver $15\text{ V}$ to $100\text{ V}$ voltage compliance for high-impedance microelectrodes, deep brain stimulation (DBS), or transcutaneous activation.
+              When driving high-impedance intraneural microelectrodes ($Z_E > 50\text{–}200\text{ k}\Omega$) or conducting transcutaneous stimulation through skin/skull, compliance voltages of $15\text{ V}$ to $100\text{ V}$ are mandatory. HV archetypes utilize specialized Bipolar-CMOS-DMOS (BCD), Silicon-on-Insulator (SOI), or high-voltage extended-drain MOS (EDMOS/LDMOS) transistors. Floating level-shifters and bootstrap gate-drive circuits translate low-voltage digital controls across $20\text{–}50\text{ V}$ potential barriers.
             </p>
-            <h4>Fundamental Equations</h4>
+            <h4>Fundamental Equations &amp; Physics</h4>
             <div class="equation-box">
               $$V_{\text{compliance}} = V_{\text{DD,HV}} - 2 \cdot V_{\text{ds,sat}} > 20\text{–}100\text{ V}$$
-              $$V_{\text{stress}} = \max(V_{\text{gs}}, V_{\text{gd}}, V_{\text{ds}}) \le V_{\text{breakdown}}$$
+              $$\text{Safe Operating Area (SOA):} \quad \max(V_{\text{gs}}, V_{\text{gd}}, V_{\text{ds}}) \le V_{\text{breakdown}}$$
+              $$P_{\text{quiescent}} = V_{\text{DD,HV}} \cdot I_{\text{bias,levelshift}} \quad (V_{\text{stress}} \text{ clamps required})$$
             </div>
+            <h4>Safety &amp; ESD Protection in High-Voltage Domains</h4>
+            <p>
+              Standard $5\text{ V}$ I/O ESD structures cannot handle $> 20\text{ V}$ swings. Advanced designs (e.g. Ortmanns 2007) harness the intrinsic drain-bulk parasitic diodes of massive output cascode transistors ($A \ge 400\ \mu\text{m}^2$) to achieve $2\text{ kV}$ HBM ESD protection without dedicated pad arrays, combined with high-side fault-current cutoff comparators ($\pm 20\ \mu\text{A}$ detection window).
+            </p>
           </div>
           <div class="archetype-text-block">
-            <h4>Key Circuit Challenges</h4>
+            <h4>Key Circuit Bottlenecks &amp; Trade-offs</h4>
             <p>
-              High-voltage junction isolation wells occupy substantial silicon area ($>0.1\text{–}0.5\ \text{mm}^2/\text{channel}$). Gate-oxide overstress during rapid power cycling or tissue open-circuit faults requires robust Zener clamps and dynamic level shifters.
+              High-voltage junction isolation wells and guard rings impose a substantial silicon area penalty ($> 0.1\text{–}0.5\ \text{mm}^2/\text{channel}$), capping integration density. Rapid power-rail transients risk gate-oxide dielectric breakdown unless bidirectional Zener clamps are integrated across gate-source terminals.
             </p>
-            <h4>Benchmark Silicon Examples</h4>
-            <p>
-              <strong>Uehlin et al. (JSSC 2020)</strong>: 65 nm CMOS high-voltage bidirectional neural interface with charge pumps.<br>
-              <strong>Taschwer et al. (BioCAS 2018)</strong>: 350 nm HV-CMOS stimulator with $3.3\text{ V}$ to $49\text{ V}$ compliance range.
-            </p>
+            <h4>Representative Grounded Silicon Implementations</h4>
+            <div class="table-wrap" style="margin-top: 8px;">
+              <table class="neo-table" style="font-size: 0.8rem;">
+                <thead>
+                  <tr>
+                    <th>Paper / Year</th>
+                    <th>Process</th>
+                    <th>Compliance</th>
+                    <th>Max Current</th>
+                    <th>Channels</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>Ortmanns et al. (JSSC 2007)</strong></td>
+                    <td>0.35 µm HV CMOS (H35)</td>
+                    <td>$> \pm 10\text{ V}$ ($22.5\text{ V}_{\text{typ}}$, $35\text{ V}_{\text{max}}$)</td>
+                    <td>$992\ \mu\text{A}$ (5-bit, 4 ranges)</td>
+                    <td>232 electrodes (116 parallel)</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Taschwer et al. (BioCAS 2018)</strong></td>
+                    <td>0.35 µm HV-CMOS</td>
+                    <td>$3.3\text{ V to } 49\text{ V}$</td>
+                    <td>$1.5\text{ mA}$</td>
+                    <td>8 ch wide-compliance</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Uehlin et al. (JSSC 2020)</strong></td>
+                    <td>65 nm CMOS</td>
+                    <td>Stacked $10\text{ V}$</td>
+                    <td>$1\text{ mA}$</td>
+                    <td>HV bidirectional</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Jiang &amp; Bembenek (2008)</strong></td>
+                    <td>1.0 µm SOI CMOS</td>
+                    <td>$18\text{ V}$ charge pump</td>
+                    <td>$1\text{ mA}$</td>
+                    <td>Fail-safe, no caps</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
           </div>
         </div>
       </article>
@@ -174,30 +462,70 @@
             <span class="tag-neo tag-cyan">Archetype 4</span>
             <span>Voltage-Controlled Stimulators (VCS)</span>
           </div>
-          <span class="tag-neo">4 Grounded Circuits</span>
+          <div style="display:flex; align-items:center; gap:8px;">
+            <span class="tag-neo">4 Grounded Silicon ASICs</span>
+            <a class="btn-neo btn-cyan" href="index.html?archetype=vcs" style="padding:4px 10px; font-size:0.8rem;">Explore in Leaderboard &rarr;</a>
+          </div>
         </div>
         <div class="archetype-card-body">
           <div class="archetype-text-block">
-            <h4>Core Circuit Topology</h4>
+            <h4>Core Circuit Topology &amp; Operation Mechanism</h4>
             <p>
-              Low-output-impedance voltage buffers, H-bridge switches, and active pulse-clamp amplifiers that drive defined voltage steps directly onto the electrode, allowing load-dependent current to charge the Helmholtz double-layer capacitance.
+              Voltage-Controlled Stimulators enforce a low output impedance ($r_{\text{out}} \approx 0\ \Omega$) by applying defined rectangular or exponential voltage pulses directly across the tissue load using push-pull class-AB buffers or high-speed MOS switch bridges. The resulting current profile is dictated by the biological Helmholtz double-layer impedance ($R_s$ in series with $C_{\text{dl}}$).
             </p>
-            <h4>Fundamental Equations</h4>
+            <h4>Fundamental Equations &amp; Physics</h4>
             <div class="equation-box">
               $$I_{\text{stim}}(t) = \frac{V_{\text{pulse}} - V_c(t)}{R_s} = \frac{V_{\text{pulse}}}{R_s} e^{-t / (R_s C_{\text{dl}})}$$
-              $$E_{\text{diss}} = \frac{1}{2} C_{\text{dl}} V_{\text{pulse}}^2 + R_s \int I(t)^2\,dt$$
+              $$E_{\text{diss}} = \frac{1}{2} C_{\text{dl}} V_{\text{pulse}}^2 + R_s \int_0^{T_{\text{pulse}}} I(t)^2\,dt$$
+              $$\text{Peak Initial Current:} \quad I_{\text{peak}} = \frac{V_{\text{pulse}}}{R_s}$$
             </div>
+            <h4>Active Pulse-Clamp Discharge</h4>
+            <p>
+              Because current decays exponentially, residual charge remains trapped on $C_{\text{dl}}$. VCS circuits deploy active pulse-clamp discharge amplifiers that switch the electrode to a virtual ground reference immediately after the pulse, forcing rapid discharge within $< 500\ \mu\text{s}$.
+            </p>
           </div>
           <div class="archetype-text-block">
-            <h4>Key Circuit Challenges</h4>
+            <h4>Key Circuit Bottlenecks &amp; Trade-offs</h4>
             <p>
-              Injected current and charge are sensitive to electrochemical electrode-electrolyte impedance fluctuations ($Z_{\text{dl}}$). Overcoming tissue damage requires active current limiting or rapid pulse clamping.
+              Delivered charge is highly sensitive to biological electrode impedance drifts. If tissue encapsulation or protein fouling increases $R_s$, the injected charge drops significantly. Conversely, lower impedance causes large initial current spikes that can exceed safe Faradaic limits unless hardware current limiters are implemented.
             </p>
-            <h4>Benchmark Silicon Examples</h4>
-            <p>
-              <strong>Active Pulse-Clamp Stimulator (TBioCAS 2023)</strong>: Low-power voltage driver with fast sub-millisecond recovery clamp.<br>
-              <strong>Voltage-Mode H-Bridge Matrix (BioCAS 2019)</strong>: Multi-electrode switching array for peripheral nerve stimulation.
-            </p>
+            <h4>Representative Grounded Silicon Implementations</h4>
+            <div class="table-wrap" style="margin-top: 8px;">
+              <table class="neo-table" style="font-size: 0.8rem;">
+                <thead>
+                  <tr>
+                    <th>Paper / Year</th>
+                    <th>Process</th>
+                    <th>Compliance</th>
+                    <th>Key Feature</th>
+                    <th>Application</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>The Microbead (TBioCAS 2019)</strong></td>
+                    <td>180 nm HV CMOS</td>
+                    <td>$15\text{ V}$</td>
+                    <td>$0.009\ \text{mm}^3$ die volume</td>
+                    <td>Wireless micro-stimulator</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Trigeminal RF (IEEE 2021)</strong></td>
+                    <td>0.35 µm CMOS</td>
+                    <td>$10\text{ V}$</td>
+                    <td>6-bit DAC voltage drive</td>
+                    <td>Trigeminal neuralgia</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Impedance Platform (2024)</strong></td>
+                    <td>0.18 µm CMOS</td>
+                    <td>$1.8\text{ V}$</td>
+                    <td>Voltage step characterizer</td>
+                    <td>Impedance monitoring</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
           </div>
         </div>
       </article>
@@ -209,30 +537,70 @@
             <span class="tag-neo tag-purple">Archetype 5</span>
             <span>Charge-Controlled &amp; Switched-Capacitor (QCS)</span>
           </div>
-          <span class="tag-neo">6 Grounded Circuits</span>
+          <div style="display:flex; align-items:center; gap:8px;">
+            <span class="tag-neo">6 Grounded Silicon ASICs</span>
+            <a class="btn-neo btn-purple" href="index.html?archetype=qcs" style="padding:4px 10px; font-size:0.8rem;">Explore in Leaderboard &rarr;</a>
+          </div>
         </div>
         <div class="archetype-card-body">
           <div class="archetype-text-block">
-            <h4>Core Circuit Topology</h4>
+            <h4>Core Circuit Topology &amp; Operation Mechanism</h4>
             <p>
-              Flying-capacitor charge-metering circuits that inject discrete charge quanta ($\Delta Q = C_{\text{fly}} \cdot \Delta V$) on non-overlapping clock phases, inherently bounding total injected charge by physics and eliminating DC leakage risks.
+              Charge-Controlled Stimulators abandon continuous current/voltage driving altogether. Instead, they meter stimulation through flying capacitors ($C_{\text{fly}}$) switched across non-overlapping multi-phase clocks ($\Phi_1, \Phi_2$). Each cycle transfers a discrete charge quantum $\Delta Q = C_{\text{fly}} \cdot \Delta V$ into the tissue, bounding total delivered charge by fundamental capacitance physics.
             </p>
-            <h4>Fundamental Equations</h4>
+            <h4>Fundamental Equations &amp; Physics</h4>
             <div class="equation-box">
-              $$Q_{\text{packet}} = C_{\text{fly}} \cdot (V_{\text{high}} - V_{\text{low}})$$
-              $$Q_{\text{total}} = N_{\text{cycles}} \cdot Q_{\text{packet}}, \quad \Delta Q_{\text{net}} \rightarrow 0$$
+              $$\Delta Q_{\text{packet}} = C_{\text{fly}} \cdot (V_{\text{charge}} - V_{\text{discharge}})$$
+              $$Q_{\text{total}} = N_{\text{cycles}} \cdot \Delta Q_{\text{packet}}, \quad I_{\text{eff}} = f_{\text{clk}} \cdot \Delta Q_{\text{packet}}$$
+              $$\Delta Q_{\text{residual}} = Q_{\text{cathodic}} - Q_{\text{anodic}} \rightarrow 0 \quad (\text{inherent symmetry})$$
             </div>
+            <h4>Inherent Fail-Safe Charge Neutrality</h4>
+            <p>
+              Because no DC conductive path ever connects the power supplies to the tissue, a catastrophic transistor short-circuit fault cannot produce continuous DC leakage current. This provides the highest intrinsic hardware patient safety among all archetypes without requiring bulky off-chip DC-blocking capacitors.
+            </p>
           </div>
           <div class="archetype-text-block">
-            <h4>Key Circuit Challenges</h4>
+            <h4>Key Circuit Bottlenecks &amp; Trade-offs</h4>
             <p>
-              Integrated capacitors ($C_{\text{fly}}$) require high capacitance density (MIM or MoM) to deliver therapeutic charge ($> 10\text{ nC}$) without excessive die area. Clock feedthrough and switch charge injection must be canceled symmetrically.
+              Integrated capacitors (MIM or deep-trench MoM) require large die area: delivering therapeutic charges of $10\text{–}100\text{ nC}$ requires either massive capacitors ($> 1\ \text{nF}$) or high clock frequencies ($f_{\text{clk}} > 1\text{ MHz}$) that exacerbate parasitic switch charge injection and clock feedthrough.
             </p>
-            <h4>Benchmark Silicon Examples</h4>
-            <p>
-              <strong>Charge-Metering Switched-Capacitor Array (JSSC 2021)</strong>: 0.18 um CMOS multi-phase charge-packet stimulator.<br>
-              <strong>Discrete Charge-Balancing ASIC (TBioCAS 2020)</strong>: Self-timed flying capacitor stimulator for cochlear implants.
-            </p>
+            <h4>Representative Grounded Silicon Implementations</h4>
+            <div class="table-wrap" style="margin-top: 8px;">
+              <table class="neo-table" style="font-size: 0.8rem;">
+                <thead>
+                  <tr>
+                    <th>Paper / Year</th>
+                    <th>Process</th>
+                    <th>Compliance</th>
+                    <th>Charge Quanta</th>
+                    <th>Application</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>Switched-Cap DBS (TBioCAS 2015)</strong></td>
+                    <td>0.18 µm HV</td>
+                    <td>$\pm 10\text{ V}$</td>
+                    <td>$0.5\text{ mA}$ equivalent</td>
+                    <td>Electrical / Optical DBS</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Self-Calibrating Retina (2013)</strong></td>
+                    <td>0.35 µm HV</td>
+                    <td>$4.8\text{ V}_{\text{pp}}$</td>
+                    <td>$50\ \mu\text{A}$ packet-metered</td>
+                    <td>Intraocular epiretinal</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Magnetoelectric Implants (2021)</strong></td>
+                    <td>180 nm CMOS</td>
+                    <td>Wireless packet</td>
+                    <td>Quantized burst transfer</td>
+                    <td>Distributed bio-stimulation</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
           </div>
         </div>
       </article>
@@ -244,30 +612,63 @@
             <span class="tag-neo tag-teal">Archetype 6</span>
             <span>High-Density &amp; Distributed Modular</span>
           </div>
-          <span class="tag-neo">2 Grounded Circuits</span>
+          <div style="display:flex; align-items:center; gap:8px;">
+            <span class="tag-neo">2 Grounded Silicon ASICs</span>
+            <a class="btn-neo btn-teal" href="index.html?archetype=modular" style="padding:4px 10px; font-size:0.8rem;">Explore in Leaderboard &rarr;</a>
+          </div>
         </div>
         <div class="archetype-card-body">
           <div class="archetype-text-block">
-            <h4>Core Circuit Topology</h4>
+            <h4>Core Circuit Topology &amp; Operation Mechanism</h4>
             <p>
-              Pad-pitch matched output drivers ($< 0.05\ \text{mm}^2/\text{channel}$) placed directly underneath electrode arrays, or distributed wireless untethered floating micro-implants communicating via ultrasound, RF, or inductive links.
+              High-Density Modular stimulators target high channel counts ($100\text{ to } 1024+\text{ channels}$) by matching the output driver area directly to the microelectrode pad pitch ($< 150\times 150\ \mu\text{m}^2$, or $< 0.0225\ \text{mm}^2/\text{channel}$). Output stages are distributed in a 2D matrix directly beneath microelectrode sites, eliminating long routing traces and parasitic wire capacitance.
             </p>
-            <h4>Fundamental Equations</h4>
+            <h4>Fundamental Equations &amp; Physics</h4>
             <div class="equation-box">
-              $$\text{Channel Density} = \frac{N_{\text{channels}}}{\text{Active Area}} > 20\text{–}100\ \text{ch/mm}^2$$
-              $$A_{\text{unit}} \le \text{Pitch}^2 \approx (150\times 150)\ \mu\text{m}^2 = 0.0225\ \text{mm}^2$$
+              $$\text{Channel Integration Density} = \frac{N_{\text{channels}}}{\text{Active Die Area}} \ge 20\text{–}100\ \text{channels/mm}^2$$
+              $$\text{Max Tissue Heating:} \quad \Delta T_{\text{tissue}} \approx \frac{P_{\text{total,diss}}}{4 \pi k_{\text{tissue}} r_{\text{eff}}} \le 1.0^\circ\text{C}$$
+              $$\text{Corridor Routing Width:} \quad W_{\text{wire}} \le \frac{\text{Pitch} - W_{\text{driver}}}{N_{\text{channels/col}}}$$
             </div>
+            <h4>Per-Electrode Dynamic Current Copying</h4>
+            <p>
+              To maintain sub-percent charge balancing without bulky blocking caps in a tiny $< 0.05\ \text{mm}^2$ footprint, modular cells employ dynamic current copying: the cathodic current is stored onto a tiny intra-cell MIM capacitor ($\approx 2\text{–}6\text{ pF}$) during phase 1 and used to calibrate the anodic mirror during phase 2 ($< 0.5\%\text{ mismatch}$).
+            </p>
           </div>
           <div class="archetype-text-block">
-            <h4>Key Circuit Challenges</h4>
+            <h4>Key Circuit Bottlenecks &amp; Trade-offs</h4>
             <p>
-              Massive spatial constraints rule out large on-chip blocking capacitors. Digital bus routing and power distribution must fit into narrow interconnect corridors without crosstalk or localized tissue hotspots ($< 1^\circ\text{C}$).
+              Operating hundreds of channels concurrently creates strict localized thermal dissipation limits ($\Delta T < 1^\circ\text{C}$ to avoid brain tissue necrosis). Digital address decoding and serial configuration buses must be routed without inducing digital clock feedthrough into adjacent high-impedance stimulating sites.
             </p>
-            <h4>Benchmark Silicon Examples</h4>
-            <p>
-              <strong>Raducanu et al. (ESSCIRC 2023)</strong>: 128-channel cortical vision ASIC with $0.024\ \text{mm}^2/\text{ch}$ output stages matching $150\ \mu\text{m}$ pad pitch.<br>
-              <strong>Park et al. (ISSCC 2020)</strong>: 1225-channel temperature-regulated neuromorphic retinal prosthesis SoC.
-            </p>
+            <h4>Representative Grounded Silicon Implementations</h4>
+            <div class="table-wrap" style="margin-top: 8px;">
+              <table class="neo-table" style="font-size: 0.8rem;">
+                <thead>
+                  <tr>
+                    <th>Paper / Year</th>
+                    <th>Process</th>
+                    <th>Channel Count</th>
+                    <th>Pitch / Area</th>
+                    <th>Application</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>100-Channel Wireless ASIC (JSSC 2009)</strong></td>
+                    <td>0.6 µm BiCMOS</td>
+                    <td>100 channels</td>
+                    <td>$0.3\text{ V compliance}$, $216\ \mu\text{A}$</td>
+                    <td>Wireless cortical stimulation</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Current-Mode Stimulator (IEEE 2024)</strong></td>
+                    <td>0.18 µm CMOS</td>
+                    <td>Distributed matrix</td>
+                    <td>$3.3\text{ V supply}$, $60\ \mu\text{A}$</td>
+                    <td>High-density bio-interface</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
           </div>
         </div>
       </article>
@@ -279,35 +680,132 @@
             <span class="tag-neo tag-blue">Archetype 7</span>
             <span>Bidirectional Closed-Loop &amp; Artifact-Tolerant</span>
           </div>
-          <span class="tag-neo">120 Grounded Circuits</span>
+          <div style="display:flex; align-items:center; gap:8px;">
+            <span class="tag-neo">120 Grounded Silicon ASICs (Dominant Paradigm)</span>
+            <a class="btn-neo btn-blue" href="index.html?archetype=closed_loop" style="padding:4px 10px; font-size:0.8rem;">Explore in Leaderboard &rarr;</a>
+          </div>
         </div>
         <div class="archetype-card-body">
           <div class="archetype-text-block">
-            <h4>Core Circuit Topology</h4>
+            <h4>Core Circuit Topology &amp; Operation Mechanism</h4>
             <p>
-              Combines stimulation current drivers with ultra-low-noise neural recording front-ends featuring front-end blanking switches, rapid auto-recovery loops across pseudo-resistors, active digital artifact cancellation, or shared-electrode hardware.
+              The dominant paradigm in modern neuromodulation combines high-voltage stimulation drivers with ultra-low-noise bio-potential recording amplifiers on the same microelectrode array. To prevent the massive stimulation artifact ($0.5\text{–}10\text{ V}$) from saturating sensitive recording front-ends ($10\text{–}100\ \mu\text{V}$ spikes), these transceivers integrate front-end blanking switches, tunable pseudo-resistors, sampled electrochemical offset tracking, and closed-loop active transconductance discharge amplifiers.
             </p>
-            <h4>Fundamental Equations</h4>
+            <h4>Fundamental Equations &amp; Physics</h4>
             <div class="equation-box">
-              $$T_{\text{recovery}} = \frac{C_{\text{in}} \cdot V_{\text{artifact}}}{I_{\text{discharge}}} \ll 1\text{ ms}$$
-              $$\text{Artifact Attenuation} = \frac{V_{\text{artifact,out}}}{V_{\text{artifact,in}}} > 60\text{–}80\text{ dB}$$
+              $$\text{Artifact-to-Neural Ratio (ANR):} \quad 20 \log_{10} \left(\frac{V_{\text{artifact}}}{V_{\text{neural}}}\right) \approx 80\text{–}120\text{ dB}$$
+              $$T_{\text{recovery}} = \frac{C_{\text{in}} \cdot V_{\text{artifact}}}{I_{\text{discharge}}} \le 1.0\text{ ms} \quad (\text{clinical target: } < 1\text{ ms})$$
+              $$\text{Noise Efficiency Factor:} \quad \text{NEF} = V_{\text{ni,rms}} \sqrt{\frac{2 I_{\text{tot}}}{\pi \cdot U_T \cdot 4 k T \cdot \text{BW}}} \le 2\text{–}4$$
             </div>
+            <h4>Electrochemical Baseline Tracking</h4>
+            <p>
+              Simple shorting to ground fails because the electrode sits at a non-zero open-circuit electrochemical resting potential ($V_{\text{offset}}$). Pioneered by Blum et al. (TCAS-I 2007), advanced front-ends sample $V_{\text{offset}}$ onto feedback capacitors before stimulation and use a closed-loop transconductance amplifier during phase 3 to actively force the electrode back to its exact pre-stimulation baseline within $< 1\text{ ms}$.
+            </p>
           </div>
           <div class="archetype-text-block">
-            <h4>Key Circuit Challenges</h4>
+            <h4>Key Circuit Bottlenecks &amp; Trade-offs</h4>
             <p>
-              Stimulation voltages ($1\text{–}10\text{ V}$) exceed microvolt neural action potentials ($10\text{–}100\ \mu\text{V}$) by $80\text{–}120\text{ dB}$. Saturated recording amplifiers blind closed-loop control during the crucial $< 2\text{ ms}$ post-stimulus window.
+              Residual Faradaic polarization tails can persist for hundreds of milliseconds if charge balance is imperfect. High-pass filtering corners must be adapted dynamically to prevent baseline wander without filtering out low-frequency local field potentials (LFPs, $1\text{–}100\text{ Hz}$).
             </p>
-            <h4>Benchmark Silicon Examples</h4>
-            <p>
-              <strong>Raducanu et al. (ESSCIRC 2023)</strong>: 64-channel recording with auto-recovery achieving $< 1\text{ ms}$ dead-time under $6\text{ V}_{\text{pp}}$ artifacts.<br>
-              <strong>Zeinolabedin et al. (TBioCAS 2022)</strong>: 22 nm FDSOI 16-channel neural SoC with real-time DNN accelerator and spike classifier.
-            </p>
+            <h4>Representative Grounded Silicon Implementations</h4>
+            <div class="table-wrap" style="margin-top: 8px;">
+              <table class="neo-table" style="font-size: 0.8rem;">
+                <thead>
+                  <tr>
+                    <th>Paper / Year</th>
+                    <th>Process</th>
+                    <th>Noise / AFE</th>
+                    <th>Artifact Recovery</th>
+                    <th>Channels</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>Blum et al. (TCAS-I 2007)</strong></td>
+                    <td>0.5 µm AMI CMOS</td>
+                    <td>$4.8\ \mu\text{V}_{\text{rms}}$ ($30\text{ Hz}\text{--}3\text{ kHz}$)</td>
+                    <td><strong>$< 1.0\text{ ms}$</strong> (active offset tracking)</td>
+                    <td>16 ch bidirectional</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Sit &amp; Sarpeshkar (TBioCAS 2007)</strong></td>
+                    <td>0.7 µm AMI HV</td>
+                    <td>$< 6\text{ nA}$ DC error</td>
+                    <td>Blocking-cap-free safe balance</td>
+                    <td>1 ch ($1\text{ mA}$)</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Raducanu et al. (ESSCIRC 2023)</strong></td>
+                    <td>65 nm CMOS</td>
+                    <td>$4.5\ \mu\text{V}_{\text{rms}}$</td>
+                    <td>$< 1.0\text{ ms}$ under $6\text{ V}_{\text{pp}}$ artifact</td>
+                    <td>64 ch AFE</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Zeinolabedin et al. (TBioCAS 2022)</strong></td>
+                    <td>22 nm FDSOI</td>
+                    <td>$2.8\ \mu\text{V}_{\text{rms}}$</td>
+                    <td>Real-time DNN spike classifier</td>
+                    <td>16 ch closed-loop SoC</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
           </div>
         </div>
       </article>
 
     </div>
+
+    <!-- Clinical Application & Selection Guide -->
+    <section class="neo-card" style="margin-top: 36px; margin-bottom: 40px;">
+      <h2 style="font-size: 1.35rem; font-weight: 900; margin-bottom: 12px;">Clinical Application &amp; Archetype Selection Guide</h2>
+      <p style="font-size: 0.92rem; color: var(--ink-light); line-height: 1.6; margin-bottom: 18px;">
+        Choosing the optimal circuit archetype depends on the anatomical target, electrode impedance profile, channel count scaling, and whether concurrent neural sensing is required:
+      </p>
+
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px;">
+        <div style="background: var(--white); padding: 16px; border: var(--border-ink); border-radius: var(--radius-sm); box-shadow: var(--hard-shadow-sm);">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
+            <strong style="font-size: 1.0rem;">Cochlear Implants</strong>
+            <span class="tag-neo tag-yellow">CCS / QCS</span>
+          </div>
+          <p style="font-size: 0.85rem; color: var(--ink-light); line-height: 1.5; margin: 0;">
+            Requires 16–32 channels, $\pm 2\text{–}5\text{ V}$ compliance, tight current-matching ($< 1\%$), and high pulse repetition rates ($> 1\text{–}5\text{ kHz}$) to preserve residual hearing and speech tonal resolution.
+          </p>
+        </div>
+
+        <div style="background: var(--white); padding: 16px; border: var(--border-ink); border-radius: var(--radius-sm); box-shadow: var(--hard-shadow-sm);">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
+            <strong style="font-size: 1.0rem;">Epiretinal / Visual Prostheses</strong>
+            <span class="tag-neo tag-lime">DVS / Modular</span>
+          </div>
+          <p style="font-size: 0.85rem; color: var(--ink-light); line-height: 1.5; margin: 0;">
+            Requires 100–1024+ parallel channels, $< 1^\circ\text{C}$ ocular tissue heating constraint, and dynamic voltage tracking to overcome high-impedance platinum or diamond electrode polarization.
+          </p>
+        </div>
+
+        <div style="background: var(--white); padding: 16px; border: var(--border-ink); border-radius: var(--radius-sm); box-shadow: var(--hard-shadow-sm);">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
+            <strong style="font-size: 1.0rem;">Deep Brain Stimulation (DBS)</strong>
+            <span class="tag-neo tag-coral">HV BCD / DVS</span>
+          </div>
+          <p style="font-size: 0.85rem; color: var(--ink-light); line-height: 1.5; margin: 0;">
+            Requires $10\text{–}25\text{ V}$ compliance to drive macro-electrode fibrous encapsulation tissues, multi-year battery life, and high output current up to $5\text{–}10\text{ mA}$ for Parkinson's and tremor control.
+          </p>
+        </div>
+
+        <div style="background: var(--white); padding: 16px; border: var(--border-ink); border-radius: var(--radius-sm); box-shadow: var(--hard-shadow-sm);">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
+            <strong style="font-size: 1.0rem;">Closed-Loop BCI &amp; Epilepsy</strong>
+            <span class="tag-neo tag-blue">Closed-Loop Transceiver</span>
+          </div>
+          <p style="font-size: 0.85rem; color: var(--ink-light); line-height: 1.5; margin: 0;">
+            Requires concurrent low-noise spike/LFP acquisition ($< 5\ \mu\text{V}_{\text{rms}}$), sub-millisecond post-stimulus artifact recovery ($< 1\text{ ms}$), and on-chip classification accelerators.
+          </p>
+        </div>
+      </div>
+    </section>
   </main>
 
   <!-- Footer -->

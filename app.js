@@ -180,6 +180,15 @@ function setupEventListeners() {
 function checkUrlParams() {
   try {
     const params = new URLSearchParams(window.location.search);
+    const arch = params.get('archetype');
+    if (arch) {
+      currentFilter = arch;
+      document.querySelectorAll('.pill-btn').forEach(btn => {
+        btn.classList.toggle('active', btn.getAttribute('data-archetype') === arch);
+      });
+      applyFilters(document.getElementById('search-input')?.value.toLowerCase().trim() || '');
+    }
+
     const comp = params.get('compare');
     if (comp) {
       const slugs = comp.split(',');
