@@ -275,6 +275,10 @@ function sortData() {
       va = getSupplyVoltageSummary(a).count;
       vb = getSupplyVoltageSummary(b).count;
       return (va - vb) * factor;
+    } else if (field === 'supply_rails') {
+      va = getSupplyVoltageSummary(a).count;
+      vb = getSupplyVoltageSummary(b).count;
+      return (va - vb) * factor;
     }
 
     return va.toString().localeCompare(vb.toString()) * factor;
@@ -311,7 +315,7 @@ function renderLeaderboard() {
   tbody.innerHTML = '';
 
   if (filteredData.length === 0) {
-    tbody.innerHTML = `<tr><td colspan="11" style="text-align:center; padding: 32px; color: var(--ink-muted); font-weight:700;">No circuits matching your search criteria.</td></tr>`;
+    tbody.innerHTML = `<tr><td colspan="12" style="text-align:center; padding: 32px; color: var(--ink-muted); font-weight:700;">No circuits matching your search criteria.</td></tr>`;
     return;
   }
 
@@ -341,6 +345,7 @@ function renderLeaderboard() {
         ${escapeHtml(c.voltage_compliance || '—')}
       </td>
       <td class="mono">${escapeHtml(c.area_per_channel || '—')}</td>
+      <td class="mono">${getSupplyVoltageSummary(c).count || '—'}</td>
       <td class="mono">${escapeHtml(getSupplyVoltageDisplay(c))}</td>
       <td class="mono">${escapeHtml(c.max_current || c.current_range || '—')}</td>
       <td class="mono">${escapeHtml(c.num_channels || c.channels || '1')}</td>
