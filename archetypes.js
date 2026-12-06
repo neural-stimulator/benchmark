@@ -490,6 +490,10 @@ function getCommonOptions(xLabel, yLabel, xType = 'linear', yType = 'linear', sh
             speed: 0.1,
             modifierKey: 'ctrl'
           },
+          drag: {
+            enabled: false,
+            drawTime: 'beforeDatasetsDraw'
+          },
           pinch: {
             enabled: true
           },
@@ -691,6 +695,7 @@ function initArchetypeCharts(circuits) {
     };
 
     window.CHART_INSTANCES['chart-scaling-law'] = new Chart(ctxScaling, {
+      type: 'scatter',
       data: {
         datasets: [
           ...scatterDatasets,
