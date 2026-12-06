@@ -3824,6 +3824,343 @@
     "pdf_path": "papers/2008-wireless-integrated-circuit-for-100-channel-neural-stimulation/paper.pdf"
   },
   {
+    "slug": "2009-a-configurable-ic-for-wireless-real-time-in-vivo-monitoring-of-chemical-and-electrical-neural-activity",
+    "title": "A Configurable IC for Wireless Real-Time In Vivo Monitoring of Chemical and Electrical Neural Activity",
+    "authors": "Masoud Roham, Charles D. Blaha, Paul A. Garris, Kendall H. Lee, and Pedram Mohseni",
+    "affiliations": "Case Western Reserve University (Cleveland, OH); University of Memphis (Memphis, TN); Illinois State University (Normal, IL); Mayo Clinic (Rochester, MN)",
+    "publication": "31st Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBS), Minneapolis, MN, USA, September 2–6, 2009",
+    "year": 2009,
+    "doi": "",
+    "tldr": "- **Problem:** Understanding brain function requires simultaneous monitoring of both electrical action potentials/LFPs and chemical neurotransmitter dynamics in real time, yet existing wireless ICs typically target only one modality or use amperometry with limited chemical specificity.\n- **Method:** A 16-channel configurable IC fabricated in 0.5-µm CMOS (7.83 mm²) integrates a continuous-time 3rd-order $\\Delta\\Sigma$ modulator ($\\Delta\\Sigma$M) per channel that can be individually configured for current-driven neurochemical sensing (FSCV or amperometry) or voltage-driven neuroelectrical recording via an AC-coupled $G_m$ front-end, paired with an on-chip FSCV waveform generator, data fusion core (DFC), and 433-MHz FSK transmitter.\n- **Main Result:** Each channel achieves 4.69 µVrms input-referred noise (1.1–5 kHz BW, 80 µW) in neuroelectrical mode and 94.1 pArms (5 kHz BW, 71 µW) in 300-V/s FSCV mode (or 10.2 pArms at 50 Hz BW for amperometry), with total 4-channel wireless transmission power of 2.9 mW at 5.44 Mb/s.\n- **Validation:** Demonstrated in vitro dopamine calibration (~10.3 nA/µM sensitivity, matching a wired potentiostat) and wireless in vivo recording of electrically evoked dopamine release in the rat caudate-putamen (3 channels at 300-V/s FSCV) and spontaneous neural spikes in the ventral pallidum.",
+    "structured_digest": {
+      "problem": "Understanding brain function requires simultaneous monitoring of both electrical action potentials/LFPs and chemical neurotransmitter dynamics in real time, yet existing wireless ICs typically target only one modality or use amperometry with limited chemical specificity.",
+      "method": "A 16-channel configurable IC fabricated in 0.5-µm CMOS (7.83 mm²) integrates a continuous-time 3rd-order $\\Delta\\Sigma$ modulator ($\\Delta\\Sigma$M) per channel that can be individually configured for current-driven neurochemical sensing (FSCV or amperometry) or voltage-driven neuroelectrical recording via an AC-coupled $G_m$ front-end, paired with an on-chip FSCV waveform generator, data fusion core (DFC), and 433-MHz FSK transmitter.",
+      "result": "Each channel achieves 4.69 µVrms input-referred noise (1.1–5 kHz BW, 80 µW) in neuroelectrical mode and 94.1 pArms (5 kHz BW, 71 µW) in 300-V/s FSCV mode (or 10.2 pArms at 50 Hz BW for amperometry), with total 4-channel wireless transmission power of 2.9 mW at 5.44 Mb/s.\n- **Validation:** Demonstrated in vitro dopamine calibration (~10.3 nA/µM sensitivity, matching a wired potentiostat) and wireless in vivo recording of electrically evoked dopamine release in the rat caudate-putamen (3 channels at 300-V/s FSCV) and spontaneous neural spikes in the ventral pallidum."
+    },
+    "archetype": {
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
+    },
+    "technology": "0.5 µm CMOS",
+    "voltage_compliance": "Not reported",
+    "supply_voltage": "Not reported",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "16",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "7.83 mm²",
+    "standby_power": "2.9 mW @ 5.44 Mb/s (Encoded)",
+    "validation_model": "In-Vivo Biological",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Architecture of the microsystem for wireless neurochemical (NC) and neuroelectrical (NE) monitoring.",
+        "image": "papers/2009-a-configurable-ic-for-wireless-real-time-in-vivo-monitoring-of-chemical-and-electrical-neural-activity/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Transistor-level circuit schematic of one recording channel in the wireless system. The chip also incorporates a programmable arbitrary waveform generator to produce the triangle FSCV voltage waveform applied to the r...",
+        "image": "papers/2009-a-configurable-ic-for-wireless-real-time-in-vivo-monitoring-of-chemical-and-electrical-neural-activity/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Microphotograph of the 2.7 × 2.9-mm2 IC.",
+        "image": "papers/2009-a-configurable-ic-for-wireless-real-time-in-vivo-monitoring-of-chemical-and-electrical-neural-activity/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Measured frequency spectrum of one ∆ΣM output for a 1-kHz, 10-nApp input current (top) and the resulting ADC current resolution measured versus the decimated sampling frequency for amperometry (up to 100 Hz) and FSCV...",
+        "image": "papers/2009-a-configurable-ic-for-wireless-real-time-in-vivo-monitoring-of-chemical-and-electrical-neural-activity/figures/figure_04.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "Wireless in vivo recording of spontaneous electrical activity from the ventral pallidum of an anesthetized rat (top) and expanded view of three representative action potentials (bottom). Spike amplitudes are input-ref...",
+        "image": "papers/2009-a-configurable-ic-for-wireless-real-time-in-vivo-monitoring-of-chemical-and-electrical-neural-activity/figures/figure_08.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Standard calibration curve (background-subtracted dopamine current versus concentration) measured in wireless and wired fashions.",
+        "image": "papers/2009-a-configurable-ic-for-wireless-real-time-in-vivo-monitoring-of-chemical-and-electrical-neural-activity/figures/figure_05.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Background-subtracted cyclic voltammogram of dopamine oxidation and reduction measured wirelessly in the rat caudate-putamen.",
+        "image": "papers/2009-a-configurable-ic-for-wireless-real-time-in-vivo-monitoring-of-chemical-and-electrical-neural-activity/figures/figure_06.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Simultaneous, multichannel, transient dopamine release measured wirelessly in the rat caudate-putamen after 2 seconds of 50-Hz electrical stimulation applied to the rat MFB at t = 10 seconds.",
+        "image": "papers/2009-a-configurable-ic-for-wireless-real-time-in-vivo-monitoring-of-chemical-and-electrical-neural-activity/figures/figure_07.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2009-a-configurable-ic-for-wireless-real-time-in-vivo-monitoring-of-chemical-and-electrical-neural-activity/analysis.md",
+    "paper_md_path": "papers/2009-a-configurable-ic-for-wireless-real-time-in-vivo-monitoring-of-chemical-and-electrical-neural-activity/paper.md",
+    "pdf_path": "papers/2009-a-configurable-ic-for-wireless-real-time-in-vivo-monitoring-of-chemical-and-electrical-neural-activity/paper.pdf"
+  },
+  {
+    "slug": "2009-a-fast-and-safe-discharge-circuit-for-implantable-stimulators-using-a-depletion-transistor",
+    "title": "A Fast and Safe Discharge Circuit for Implantable Stimulators Using a Depletion Transistor",
+    "authors": "Xiao Liu and Andreas Demosthenous",
+    "affiliations": "Department of Electronic and Electrical Engineering, University College London, WC1E 7JE, UK",
+    "publication": "2009 IEEE Conference Proceedings (ISBN 978-1-4244-4918-7/09)",
+    "year": 2009,
+    "doi": "",
+    "tldr": "- **Problem:** Conventional passive discharge circuits using a large parallel resistor or a standard enhancement-mode MOS switch require long discharge times (limiting stimulation rate) and can fail unsafe if control signals are lost.\n- **Method:** Replaces the standard MOS discharge switch with a normally-on depletion-mode transistor ($M_1$) driven through an ac-coupled floating-diode charge pump ($C_1$, $D_1$, $D_2$, $C_2$, $R_1$), oscillating $\\Phi_2$ only during the short stimulation and inter-phase delay (IPD) phases to hold $M_1$ off, and holding $\\Phi_2$ constant (or failing to 0 V / absent) to keep $M_1$ on at $V_{\\text{GS}} = 0\\text{ V}$.\n- **Main result:** In a 0.6-$\\mu\\text{m}$ SOI CMOS simulation discharging a 10 V load (with $\\le 1\\text{ mA}$ peak discharge current), the depletion transistor achieves 14.2 ms (to 1%, i.e., 10 mV) and 16.1 ms (to 0.1%, i.e., 1 mV) — at least 50% faster than a standard MOS switch (24.0 ms / 30.7 ms) and ~5–6.7× faster than a fixed resistor (78.4 ms / 107.6 ms).\n- **Why it matters:** Enables higher stimulation repetition rates, lower control-clock power, automatic fail-safe electrode discharge upon control-signal loss, and isolation against gate-oxide breakdown without off-chip blocking capacitors.",
+    "structured_digest": {
+      "problem": "Conventional passive discharge circuits using a large parallel resistor or a standard enhancement-mode MOS switch require long discharge times (limiting stimulation rate) and can fail unsafe if control signals are lost.",
+      "method": "Replaces the standard MOS discharge switch with a normally-on depletion-mode transistor ($M_1$) driven through an ac-coupled floating-diode charge pump ($C_1$, $D_1$, $D_2$, $C_2$, $R_1$), oscillating $\\Phi_2$ only during the short stimulation and inter-phase delay (IPD) phases to hold $M_1$ off, and holding $\\Phi_2$ constant (or failing to 0 V / absent) to keep $M_1$ on at $V_{\\text{GS}} = 0\\text{ V}$.",
+      "result": "In a 0.6-$\\mu\\text{m}$ SOI CMOS simulation discharging a 10 V load (with $\\le 1\\text{ mA}$ peak discharge current), the depletion transistor achieves 14.2 ms (to 1%, i.e., 10 mV) and 16.1 ms (to 0.1%, i.e., 1 mV) — at least 50% faster than a standard MOS switch (24.0 ms / 30.7 ms) and ~5–6.7× faster than a fixed resistor (78.4 ms / 107.6 ms).\n- **Why it matters:** Enables higher stimulation repetition rates, lower control-clock power, automatic fail-safe electrode discharge upon control-signal loss, and isolation against gate-oxide breakdown without off-chip blocking capacitors."
+    },
+    "archetype": {
+      "id": "ccs",
+      "name": "Current-Controlled Stimulator (CCS)",
+      "badge": "Current-Mode",
+      "color": "#3b82f6",
+      "description": "Current-DAC or current-source output stages delivering programmable biphasic/monophasic rectangular current pulses with active or passive charge balancing."
+    },
+    "technology": "0.6 µm SOI CMOS",
+    "voltage_compliance": "Not reported",
+    "supply_voltage": "Not reported",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "Bench Electrical (Dummy Load)",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Conventional discharge methods: (a) discharge via a large resistor, (b) discharge via a standard MOS switch and a resistor, and (c) timing signals to drive the stimulation and discharge phases.",
+        "image": "papers/2009-a-fast-and-safe-discharge-circuit-for-implantable-stimulators-using-a-depletion-transistor/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Discharge of a 10V load using different discharge methods.",
+        "image": "papers/2009-a-fast-and-safe-discharge-circuit-for-implantable-stimulators-using-a-depletion-transistor/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Discharge switch circuit using a depletion transistor.",
+        "image": "papers/2009-a-fast-and-safe-discharge-circuit-for-implantable-stimulators-using-a-depletion-transistor/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Driving signals for the discharge circuit in Figure 3.",
+        "image": "papers/2009-a-fast-and-safe-discharge-circuit-for-implantable-stimulators-using-a-depletion-transistor/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Floating diode implemented using NMOS transistors.",
+        "image": "papers/2009-a-fast-and-safe-discharge-circuit-for-implantable-stimulators-using-a-depletion-transistor/figures/figure_05.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Discharge switch performance using foundry diodes and diode-connected transistors respectively.",
+        "image": "papers/2009-a-fast-and-safe-discharge-circuit-for-implantable-stimulators-using-a-depletion-transistor/figures/figure_06.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "VGS and power consumption of the discharge transistor at different frequencies.",
+        "image": "papers/2009-a-fast-and-safe-discharge-circuit-for-implantable-stimulators-using-a-depletion-transistor/figures/figure_07.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "Simulated waveforms. Upper: voltage across the load; lower: stimulus current through the load.",
+        "image": "papers/2009-a-fast-and-safe-discharge-circuit-for-implantable-stimulators-using-a-depletion-transistor/figures/figure_08.png"
+      },
+      {
+        "figure_number": "9",
+        "caption": "Die photo of the discharge switch 1 (using foundry’s junction diodes) and switch 2 (using diode-connected transistors).",
+        "image": "papers/2009-a-fast-and-safe-discharge-circuit-for-implantable-stimulators-using-a-depletion-transistor/figures/figure_09.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": "I",
+        "caption": "TIME REQUIRED TO DISCHARGE TO A DESIRED VOLTAGE LEVEL USING DIFFERENT PASSIVE DISCHARGE METHODS Target",
+        "image": "papers/2009-a-fast-and-safe-discharge-circuit-for-implantable-stimulators-using-a-depletion-transistor/tables/table_01.png",
+        "md_file": "papers/2009-a-fast-and-safe-discharge-circuit-for-implantable-stimulators-using-a-depletion-transistor/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2009-a-fast-and-safe-discharge-circuit-for-implantable-stimulators-using-a-depletion-transistor/analysis.md",
+    "paper_md_path": "papers/2009-a-fast-and-safe-discharge-circuit-for-implantable-stimulators-using-a-depletion-transistor/paper.md",
+    "pdf_path": "papers/2009-a-fast-and-safe-discharge-circuit-for-implantable-stimulators-using-a-depletion-transistor/paper.pdf"
+  },
+  {
+    "slug": "2009-a-four-channel-microelectronic-system-for-neural-signal-regeneration",
+    "title": "A Four-Channel Microelectronic System for Neural Signal Regeneration",
+    "authors": "Shu-Shan Xie, Zhi-Gong Wang, Xiao-Ying Lü, Wen-Yuan Li, Hai-Xian Pan",
+    "affiliations": "1. Institute of RF- & OE-ICs, Southeast University, 210096 Nanjing, China (S.-S. Xie, Z.-G. Wang, W.-Y. Li); 2. State Key Lab of Bio-Electronics, Southeast University, 210096 Nanjing, China (X.-Y. Lü, H.-X. Pan)",
+    "publication": "2009 3rd International Conference on Bioinformatics and Biomedical Engineering (iCBBE 2009), IEEE (ISBN: 978-1-4244-2902-8)",
+    "year": 2009,
+    "doi": "",
+    "tldr": "- Designs a four-channel bidirectional microelectronic system in a standard 0.5 μm CMOS process (CSMC, Wuxi, China) for spinal nerve signal recording and functional electrical stimulation (FES) across a nerve injury interval.\n- Uses a three-stage voltage-stimulating regeneration architecture per channel consisting of an AC-coupled front-end detecting circuit (blocking capacitors + tunable linear-region MOS-resistors), a gain stage, and a voltage-stimulating output buffer.\n- Combines two custom operational amplifiers: a PMOS-input low-noise low-power two-stage OPA for front-end sensing, and a constant-$g_m$ rail-to-rail input/output OPA with a feed-forward input stage for gain and stimulation.\n- Post-layout/circuit simulations under ±2.5 V supply achieve a -2.5 V to +2.5 V output range, 16.46 mW total power consumption, 19.3 nV/√Hz equivalent input noise at 100 Hz (excluding $1/f$ noise), and a 1.21 mm × 1.286 mm (1210 μm × 1286 μm) chip area.",
+    "structured_digest": {},
+    "archetype": {
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
+    },
+    "technology": "0.5 µm CMOS",
+    "voltage_compliance": "Bounded by supply (±2.5 V)",
+    "supply_voltage": "±2.5 V",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "4",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "In-Vivo Biological",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "The schema of implanted engineering",
+        "image": "papers/2009-a-four-channel-microelectronic-system-for-neural-signal-regeneration/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "The function diagram of bridging system",
+        "image": "papers/2009-a-four-channel-microelectronic-system-for-neural-signal-regeneration/figures/figure_02.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "The Front-End Circuit",
+        "image": "papers/2009-a-four-channel-microelectronic-system-for-neural-signal-regeneration/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "The simulated amplitude-frequency curves of the system: curve represents the gain, from up to down, VCON is -1.5 V, -1.8 V, -2 V, -2.5 V",
+        "image": "papers/2009-a-four-channel-microelectronic-system-for-neural-signal-regeneration/figures/figure_05.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "The three-stage voltage stimulating regeneration system",
+        "image": "papers/2009-a-four-channel-microelectronic-system-for-neural-signal-regeneration/figures/figure_03.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "The circuit schematic of the low-noise low-power two-stage OPA",
+        "image": "papers/2009-a-four-channel-microelectronic-system-for-neural-signal-regeneration/figures/figure_06.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "The circuit schematic of the feedforward input stage",
+        "image": "papers/2009-a-four-channel-microelectronic-system-for-neural-signal-regeneration/figures/figure_08.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "The circuit schematic of the constant gm rail-to-Rail input and output OPA",
+        "image": "papers/2009-a-four-channel-microelectronic-system-for-neural-signal-regeneration/figures/figure_07.png"
+      },
+      {
+        "figure_number": "9",
+        "caption": "The simulation curve of gmN, gmP and gm",
+        "image": "papers/2009-a-four-channel-microelectronic-system-for-neural-signal-regeneration/figures/figure_09.png"
+      },
+      {
+        "figure_number": "10",
+        "caption": "Layout of the 4-channel generation system: Area: 1210 μm×1286 μm Table 1 The simulation results of the four-channel generation system Parameter Unit value",
+        "image": "papers/2009-a-four-channel-microelectronic-system-for-neural-signal-regeneration/figures/figure_10.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2009-a-four-channel-microelectronic-system-for-neural-signal-regeneration/analysis.md",
+    "paper_md_path": "papers/2009-a-four-channel-microelectronic-system-for-neural-signal-regeneration/paper.md",
+    "pdf_path": "papers/2009-a-four-channel-microelectronic-system-for-neural-signal-regeneration/paper.pdf"
+  },
+  {
+    "slug": "2009-a-neural-implant-asic-for-the-restoration-of-balance-in-individuals-with-vestibular-dysfunction",
+    "title": "A Neural Implant ASIC for the Restoration of Balance in Individuals with Vestibular Dysfunction",
+    "authors": "Timothy G. Constandinou, Julius Georgiou, and Chris Toumazou",
+    "affiliations": "Holistic Electronics Research Lab, ECE Department, University of Cyprus, Nicosia 1678, Cyprus; Institute of Biomedical Engineering, Imperial College of Science, Tech. & Medicine, London SW7 2AZ, UK",
+    "publication": "2009 IEEE Proceedings (ISBN 978-1-4244-3828-0/09)",
+    "year": 2009,
+    "doi": "",
+    "tldr": "- Problem: Individuals with a dysfunctional vestibular end-organ suffer from dizziness, imbalance, blurred vision (impaired vestibulo-ocular reflex, VOR), and instability in locomotion due to abnormal signaling to the VIIIth cranial (vestibulocochlear) nerve.\n- Method: The authors design a custom 5-degree-of-freedom (3 radial, 2 linear axes) vestibular prosthesis ASIC in AMS 0.35 μm 2P4M CMOS (`3 mm × 2 mm` die) comprising system references (bandgap, PTAT, external crystal + prescaler), sensor front-ends (otolith tilt processor with long-time-constant OTA-C adaptation and arcsine converter; semicircular canal bandpass OTA-C processor; switched-capacitor power detection / anti-aliasing filter; S&H and V-to-I converter), and a 5-channel digitally programmable asymmetric charge-balanced biphasic stimulator using continuous interleaved sampling (CIS).\n- Main result: Cadence Spectre (5.1.41isr1) BSIM3v3 system-level transient simulations demonstrate end-to-end operation from 5 sinusoidal inertia inputs (`VIN1,IN2 = 1.65 ± 0.33 V` at 50 Hz, 100 Hz; `VIN3–IN5 = 1.5 ± 0.2 V` at 10 Hz, 100 Hz, 1 kHz) through tilt/radial conditioning, power detection, and sample-and-hold V-to-I conversion to interleaved biphasic stimulation output currents; the prototype IC was fabricated and awaiting hybrid integration and prototype testing.\n- Why it matters: Moves vestibular prostheses beyond discrete/board-level prototypes toward an implantable System-in-Package (SiP) ASIC integrating both semicircular canal (3-axis) and otolith (2-axis) pathways with cochlear-implant-inspired power-saving and safety features.",
+    "structured_digest": {
+      "problem": "Individuals with a dysfunctional vestibular end-organ suffer from dizziness, imbalance, blurred vision (impaired vestibulo-ocular reflex, VOR), and instability in locomotion due to abnormal signaling to the VIIIth cranial (vestibulocochlear) nerve.\n- Method: The authors design a custom 5-degree-of-freedom (3 radial, 2 linear axes) vestibular prosthesis ASIC in AMS 0.35 μm 2P4M CMOS (`3 mm × 2 mm` die) comprising system references (bandgap, PTAT, external crystal + prescaler), sensor front-ends (otolith tilt processor with long-time-constant OTA-C adaptation and arcsine converter; semicircular canal bandpass OTA-C processor; switched-capacitor power detection / anti-aliasing filter; S&H and V-to-I converter), and a 5-channel digitally programmable asymmetric charge-balanced biphasic stimulator using continuous interleaved sampling (CIS).\n- Main result: Cadence Spectre (5.1.41isr1) BSIM3v3 system-level transient simulations demonstrate end-to-end operation from 5 sinusoidal inertia inputs (`VIN1,IN2 = 1.65 ± 0.33 V` at 50 Hz, 100 Hz; `VIN3–IN5 = 1.5 ± 0.2 V` at 10 Hz, 100 Hz, 1 kHz) through tilt/radial conditioning, power detection, and sample-and-hold V-to-I conversion to interleaved biphasic stimulation output currents; the prototype IC was fabricated and awaiting hybrid integration and prototype testing.\n- Why it matters: Moves vestibular prostheses beyond discrete/board-level prototypes toward an implantable System-in-Package (SiP) ASIC integrating both semicircular canal (3-axis) and otolith (2-axis) pathways with cochlear-implant-inspired power-saving and safety features.",
+      "method": "The authors design a custom 5-degree-of-freedom (3 radial, 2 linear axes) vestibular prosthesis ASIC in AMS 0.35 μm 2P4M CMOS (`3 mm × 2 mm` die) comprising system references (bandgap, PTAT, external crystal + prescaler), sensor front-ends (otolith tilt processor with long-time-constant OTA-C adaptation and arcsine converter; semicircular canal bandpass OTA-C processor; switched-capacitor power detection / anti-aliasing filter; S&H and V-to-I converter), and a 5-channel digitally programmable asymmetric charge-balanced biphasic stimulator using continuous interleaved sampling (CIS).\n- Main result: Cadence Spectre (5.1.41isr1) BSIM3v3 system-level transient simulations demonstrate end-to-end operation from 5 sinusoidal inertia inputs (`VIN1,IN2 = 1.65 ± 0.33 V` at 50 Hz, 100 Hz; `VIN3–IN5 = 1.5 ± 0.2 V` at 10 Hz, 100 Hz, 1 kHz) through tilt/radial conditioning, power detection, and sample-and-hold V-to-I conversion to interleaved biphasic stimulation output currents; the prototype IC was fabricated and awaiting hybrid integration and prototype testing.\n- Why it matters: Moves vestibular prostheses beyond discrete/board-level prototypes toward an implantable System-in-Package (SiP) ASIC integrating both semicircular canal (3-axis) and otolith (2-axis) pathways with cochlear-implant-inspired power-saving and safety features.",
+      "result": "Cadence Spectre (5.1.41isr1) BSIM3v3 system-level transient simulations demonstrate end-to-end operation from 5 sinusoidal inertia inputs (`VIN1,IN2 = 1.65 ± 0.33 V` at 50 Hz, 100 Hz; `VIN3–IN5 = 1.5 ± 0.2 V` at 10 Hz, 100 Hz, 1 kHz) through tilt/radial conditioning, power detection, and sample-and-hold V-to-I conversion to interleaved biphasic stimulation output currents; the prototype IC was fabricated and awaiting hybrid integration and prototype testing.\n- Why it matters: Moves vestibular prostheses beyond discrete/board-level prototypes toward an implantable System-in-Package (SiP) ASIC integrating both semicircular canal (3-axis) and otolith (2-axis) pathways with cochlear-implant-inspired power-saving and safety features."
+    },
+    "archetype": {
+      "id": "qcs",
+      "name": "Charge-Controlled & Switched-Capacitor",
+      "badge": "Charge-Metering",
+      "color": "#06b6d4",
+      "description": "Flying-capacitor charge redistribution, charge-metering packets, and multi-phase capacitive pumps ensuring inherent charge neutrality."
+    },
+    "technology": "0.35 µm 2P4M CMOS",
+    "voltage_compliance": "Not reported",
+    "supply_voltage": "Not reported",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "5",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "In-Vivo Biological",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Diagram of the mammalian vestibular system including the variousnerve bundle endings, i.e. the target stimulation sites.",
+        "image": "papers/2009-a-neural-implant-asic-for-the-restoration-of-balance-in-individuals-with-vestibular-dysfunction/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Top-level system architecture of the vestibular prosthesis ASIC.",
+        "image": "papers/2009-a-neural-implant-asic-for-the-restoration-of-balance-in-individuals-with-vestibular-dysfunction/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Top-level schematic for the accelerometer front-end incorporatingthe tilt extraction and long time constant adaptation.",
+        "image": "papers/2009-a-neural-implant-asic-for-the-restoration-of-balance-in-individuals-with-vestibular-dysfunction/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Top-level schematic for the gyroscope front-end incorporating abandpass approximation to the semicircular canal dynamics.",
+        "image": "papers/2009-a-neural-implant-asic-for-the-restoration-of-balance-in-individuals-with-vestibular-dysfunction/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Top-level schematic for the 5-channel biphasic stimulator.",
+        "image": "papers/2009-a-neural-implant-asic-for-the-restoration-of-balance-in-individuals-with-vestibular-dysfunction/figures/figure_05.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Layout of the vestibular processor IC. The sub-blocks indicated are:(a) the stimulator, (b) V-to-I converters, (c) anti-aliasing ﬁlters, (d) masterreferences, (e-f) XZ,YZ-plane tilt, (g-i) X,Y and Z-axis radial accele...",
+        "image": "papers/2009-a-neural-implant-asic-for-the-restoration-of-balance-in-individuals-with-vestibular-dysfunction/figures/figure_06.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "System-level transient analysis showing (from top to bottom):(a) inertia input signals, (b) processed tilt (linear acceleration) signals, (c)processed gyro (radial acceleration) signals, (d) power detection signals (a...",
+        "image": "papers/2009-a-neural-implant-asic-for-the-restoration-of-balance-in-individuals-with-vestibular-dysfunction/figures/figure_07.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2009-a-neural-implant-asic-for-the-restoration-of-balance-in-individuals-with-vestibular-dysfunction/analysis.md",
+    "paper_md_path": "papers/2009-a-neural-implant-asic-for-the-restoration-of-balance-in-individuals-with-vestibular-dysfunction/paper.md",
+    "pdf_path": "papers/2009-a-neural-implant-asic-for-the-restoration-of-balance-in-individuals-with-vestibular-dysfunction/paper.pdf"
+  },
+  {
     "slug": "2009-a-neural-recording-and-stimulation-technique-using-passivated-electrodes-and-micro-inductors",
     "title": "A Neural Recording and Stimulation Technique using Passivated Electrodes and Micro-Inductors",
     "authors": "Sehyung Jeon, Yoonkey Nam, and SeongHwan Cho",
@@ -4099,6 +4436,874 @@
     "pdf_path": "papers/2009-a-wireless-integrated-circuit-for-100-channel-charge-balanced-neural-stimulation/paper.pdf"
   },
   {
+    "slug": "2009-biphasic-current-pulse-self-calibration-techniques-for-monopolar-current-stimulation",
+    "title": "Biphasic-Current-Pulse Self-Calibration Techniques For Monopolar Current Stimulation",
+    "authors": "Song Guo and Hoi Lee",
+    "affiliations": "Department of Electrical Engineering, The University of Texas at Dallas, Richardson, TX 75080-3021, USA",
+    "publication": "2009 IEEE Biomedical Circuits and Systems Conference (BioCAS 2009)",
+    "year": 2009,
+    "doi": "",
+    "tldr": "- **Problem:** Monopolar biphasic current stimulators suffer from current-amplitude mismatch between anodic ($I_a$) and cathodic ($|I_c|$) pulses, causing residual DC current that can exceed the 25 nA long-term safety limit unless bulky ~100 nF DC-blocking capacitors or rate-limiting inter-pulse electrode shorting are used.\n- **Method:** A compact negative-feedback self-calibration loop using a single 2 pF poly-poly sampling capacitor ($C_1$), active-cascode output stages ($A_1, A_2, M_3, M_4$), and a dummy-transmission-gate switch ($SW_1$) matches $I_a = I_2 + I_3$ to $I_c = I_1$.\n- **Key Result:** Simulated in a 0.35-$\\mu$m high-voltage CMOS process ($\\pm 5\\text{ V}$ supply), the worst-case $I_a$ vs. $|I_c|$ mismatch is 0.14 $\\mu$A nominal (at 1016.93 $\\mu$A / 1016.79 $\\mu$A) and $< 0.3\\ \\mu\\text{A}$ (0.03%) across Monte Carlo process/mismatch runs at 1 mA full scale, corresponding to $< 7.5\\text{ nA}$ residual DC current error for 10-$\\mu$s pulses at 2500 pps.\n- **Impact:** Eliminates off-chip DC-blocking capacitors and long inter-pulse shorting periods while achieving $> 10\\times$ lower current mismatch than a regular transmission-gate switch.",
+    "structured_digest": {
+      "problem": "Monopolar biphasic current stimulators suffer from current-amplitude mismatch between anodic ($I_a$) and cathodic ($|I_c|$) pulses, causing residual DC current that can exceed the 25 nA long-term safety limit unless bulky ~100 nF DC-blocking capacitors or rate-limiting inter-pulse electrode shorting are used.",
+      "method": "A compact negative-feedback self-calibration loop using a single 2 pF poly-poly sampling capacitor ($C_1$), active-cascode output stages ($A_1, A_2, M_3, M_4$), and a dummy-transmission-gate switch ($SW_1$) matches $I_a = I_2 + I_3$ to $I_c = I_1$.\n- **Key Result:** Simulated in a 0.35-$\\mu$m high-voltage CMOS process ($\\pm 5\\text{ V}$ supply), the worst-case $I_a$ vs. $|I_c|$ mismatch is 0.14 $\\mu$A nominal (at 1016.93 $\\mu$A / 1016.79 $\\mu$A) and $< 0.3\\ \\mu\\text{A}$ (0.03%) across Monte Carlo process/mismatch runs at 1 mA full scale, corresponding to $< 7.5\\text{ nA}$ residual DC current error for 10-$\\mu$s pulses at 2500 pps.\n- **Impact:** Eliminates off-chip DC-blocking capacitors and long inter-pulse shorting periods while achieving $> 10\\times$ lower current mismatch than a regular transmission-gate switch.",
+      "result": "** Simulated in a 0.35-$\\mu$m high-voltage CMOS process ($\\pm 5\\text{ V}$ supply), the worst-case $I_a$ vs. $|I_c|$ mismatch is 0.14 $\\mu$A nominal (at 1016.93 $\\mu$A / 1016.79 $\\mu$A) and $< 0.3\\ \\mu\\text{A}$ (0.03%) across Monte Carlo process/mismatch runs at 1 mA full scale, corresponding to $< 7.5\\text{ nA}$ residual DC current error for 10-$\\mu$s pulses at 2500 pps.\n- **Impact:** Eliminates off-chip DC-blocking capacitors and long inter-pulse shorting periods while achieving $> 10\\times$ lower current mismatch than a regular transmission-gate switch."
+    },
+    "archetype": {
+      "id": "hv_bcd",
+      "name": "High-Voltage BCD & Output Drivers",
+      "badge": "High-Voltage",
+      "color": "#f59e0b",
+      "description": "High-voltage BCD, DMOS, or stacked CMOS drivers providing >12V to 100V compliance for high-impedance microelectrodes and deep neural tissue."
+    },
+    "technology": "High-Voltage 0.35 µm",
+    "voltage_compliance": "± 5 V",
+    "supply_voltage": "+5 V / -5 V",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": "< 7.5 nA",
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "Bench Electrical (Dummy Load)",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Structure of the monopolar current stimulation scheme. neural tissue damage [1]. It is further indicated in [2] that the safe limit of the residual DC current error in neural implants is 25 nA for long-term stimulatio...",
+        "image": "papers/2009-biphasic-current-pulse-self-calibration-techniques-for-monopolar-current-stimulation/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Structure of the proposed stimulator. pulses. The effectiveness depends on the initial charge imbalance and the electrode time constant of the discharge. Although it has been demonstrated that the DC current error of...",
+        "image": "papers/2009-biphasic-current-pulse-self-calibration-techniques-for-monopolar-current-stimulation/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "(a) Regular implementation of switch SW1 and (b) switch with dummy transmission gate for minimizing the charge injection error.",
+        "image": "papers/2009-biphasic-current-pulse-self-calibration-techniques-for-monopolar-current-stimulation/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Circuit implementation of I1 and I2. capacitances of different types of transistors, it is difficult to achieve the exact matching of Cp and Cn after process fabrication. Large C1 can also reduce ΔVC1 by increasing th...",
+        "image": "papers/2009-biphasic-current-pulse-self-calibration-techniques-for-monopolar-current-stimulation/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Simulated stimulation current of the proposed stimulator.",
+        "image": "papers/2009-biphasic-current-pulse-self-calibration-techniques-for-monopolar-current-stimulation/figures/figure_05.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Differences between anodic and cathodic stimulation currents. and M20 provide the biasing voltage for amplifier A2. The biasing current Ib is mirrored to the pMOS current source I2 through M21 - M24. By using smaller...",
+        "image": "papers/2009-biphasic-current-pulse-self-calibration-techniques-for-monopolar-current-stimulation/figures/figure_06.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": "I",
+        "caption": "PERFORMANCE COMPARISONS WITH PREVIOUSLY REPORTED STIMULATORS",
+        "image": "papers/2009-biphasic-current-pulse-self-calibration-techniques-for-monopolar-current-stimulation/tables/table_01.png",
+        "md_file": "papers/2009-biphasic-current-pulse-self-calibration-techniques-for-monopolar-current-stimulation/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2009-biphasic-current-pulse-self-calibration-techniques-for-monopolar-current-stimulation/analysis.md",
+    "paper_md_path": "papers/2009-biphasic-current-pulse-self-calibration-techniques-for-monopolar-current-stimulation/paper.md",
+    "pdf_path": "papers/2009-biphasic-current-pulse-self-calibration-techniques-for-monopolar-current-stimulation/paper.pdf"
+  },
+  {
+    "slug": "2009-cmos-based-multichip-networked-flexible-retinal-stimulator-designed-for-image-based-retinal-prosthesis",
+    "title": "CMOS-Based Multichip Networked Flexible Retinal Stimulator Designed for Image-Based Retinal Prosthesis",
+    "authors": "Takashi Tokuda, Kohei Hiyama, Shigeki Sawamura, Kiyotaka Sasagawa, Yasuo Terasawa, Kentaro Nishida, Yoshiyuki Kitaguchi, Takashi Fujikado, Yasuo Tano, and Jun Ohta",
+    "affiliations": "Graduate School of Materials Science, Nara Institute of Science and Technology (Tokuda, Hiyama, Sawamura, Sasagawa, Ohta); Toshiba Corporation (Hiyama, current); Canon Inc. (Sawamura, current); Vision Institute, R&D Division, NIDEK Company, Ltd. (Terasawa); Graduate School of Medicine, Osaka University (Nishida, Kitaguchi, Fujikado, Tano)",
+    "publication": "IEEE Transactions on Electron Devices",
+    "year": 2009,
+    "doi": "10.1109/TED.2009.2030552",
+    "tldr": "- Problem: Prior multichip CMOS retinal stimulators only relayed single-site external currents without on-chip current generation or local light-sensing control, limiting simultaneous multisite image-based stimulation on a curved, flexible retina.\n- Method: Redesigned a 200 µm × 200 µm unit chip in 0.35 µm 2-poly 4-metal standard CMOS (5 V) featuring an 8-bit addressable control logic over a 5-wire bus (`VDD`, `GND`, `CONT1`, `CONT2`, `STIM`), a binary-weighted bidirectional constant-current stimulator (50–1050 µA in 50 µA steps), and a 3-transistor active pixel sensor (5 µm × 5 µm photodiode) with a latched comparator for local light-controlled stimulation.\n- Main results: Verified control logic operation up to at least 40 MHz, demonstrated simultaneous 4-chip and 41-unit radial patterned current injection (100 µA, projected \"N\" pattern) in dry benchtop tests, and demonstrated for the first time in vivo light-controlled retinal stimulation in a rabbit using 950 nm IR illumination (100 µA and 200 µA anodic pulses, 1000 µs duration), evoking cortical EEP responses at 20–60 ms.\n- Why it matters: Establishes a scalable, addressable multichip networked architecture that combines mechanical flexibility for spherical retinal packaging with on-site optical sensing and programmable biphasic current generation.",
+    "structured_digest": {
+      "problem": "Prior multichip CMOS retinal stimulators only relayed single-site external currents without on-chip current generation or local light-sensing control, limiting simultaneous multisite image-based stimulation on a curved, flexible retina.\n- Method: Redesigned a 200 µm × 200 µm unit chip in 0.35 µm 2-poly 4-metal standard CMOS (5 V) featuring an 8-bit addressable control logic over a 5-wire bus (`VDD`, `GND`, `CONT1`, `CONT2`, `STIM`), a binary-weighted bidirectional constant-current stimulator (50–1050 µA in 50 µA steps), and a 3-transistor active pixel sensor (5 µm × 5 µm photodiode) with a latched comparator for local light-controlled stimulation.\n- Main results: Verified control logic operation up to at least 40 MHz, demonstrated simultaneous 4-chip and 41-unit radial patterned current injection (100 µA, projected \"N\" pattern) in dry benchtop tests, and demonstrated for the first time in vivo light-controlled retinal stimulation in a rabbit using 950 nm IR illumination (100 µA and 200 µA anodic pulses, 1000 µs duration), evoking cortical EEP responses at 20–60 ms.\n- Why it matters: Establishes a scalable, addressable multichip networked architecture that combines mechanical flexibility for spherical retinal packaging with on-site optical sensing and programmable biphasic current generation.",
+      "method": "Redesigned a 200 µm × 200 µm unit chip in 0.35 µm 2-poly 4-metal standard CMOS (5 V) featuring an 8-bit addressable control logic over a 5-wire bus (`VDD`, `GND`, `CONT1`, `CONT2`, `STIM`), a binary-weighted bidirectional constant-current stimulator (50–1050 µA in 50 µA steps), and a 3-transistor active pixel sensor (5 µm × 5 µm photodiode) with a latched comparator for local light-controlled stimulation.\n- Main results: Verified control logic operation up to at least 40 MHz, demonstrated simultaneous 4-chip and 41-unit radial patterned current injection (100 µA, projected \"N\" pattern) in dry benchtop tests, and demonstrated for the first time in vivo light-controlled retinal stimulation in a rabbit using 950 nm IR illumination (100 µA and 200 µA anodic pulses, 1000 µs duration), evoking cortical EEP responses at 20–60 ms.\n- Why it matters: Establishes a scalable, addressable multichip networked architecture that combines mechanical flexibility for spherical retinal packaging with on-site optical sensing and programmable biphasic current generation.",
+      "result": "Verified control logic operation up to at least 40 MHz, demonstrated simultaneous 4-chip and 41-unit radial patterned current injection (100 µA, projected \"N\" pattern) in dry benchtop tests, and demonstrated for the first time in vivo light-controlled retinal stimulation in a rabbit using 950 nm IR illumination (100 µA and 200 µA anodic pulses, 1000 µs duration), evoking cortical EEP responses at 20–60 ms.\n- Why it matters: Establishes a scalable, addressable multichip networked architecture that combines mechanical flexibility for spherical retinal packaging with on-site optical sensing and programmable biphasic current generation."
+    },
+    "archetype": {
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
+    },
+    "technology": "0.35 µm 2 poly 4 metal standard CMOS",
+    "voltage_compliance": "Not reported",
+    "supply_voltage": "Not reported",
+    "max_current": "100 µA",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "In-Vivo Biological",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Layout and block diagram of the unit chip for a multichip ﬂexibleretinal stimulator.",
+        "image": "papers/2009-cmos-based-multichip-networked-flexible-retinal-stimulator-designed-for-image-based-retinal-prosthesis/figures/figure_01.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Schematic for the light-controlled decision circuitry.",
+        "image": "papers/2009-cmos-based-multichip-networked-flexible-retinal-stimulator-designed-for-image-based-retinal-prosthesis/figures/figure_03.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Operation sequence for the unit chip.",
+        "image": "papers/2009-cmos-based-multichip-networked-flexible-retinal-stimulator-designed-for-image-based-retinal-prosthesis/figures/figure_02.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Schematic for the bidirectional constant-current stimulator.",
+        "image": "papers/2009-cmos-based-multichip-networked-flexible-retinal-stimulator-designed-for-image-based-retinal-prosthesis/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Control and injection traces observed during the operation of the unit chips. (a) Biphasic current injection from a single unit chip using the on-chipstimulator. (b) Biphasic current injection from a single unit chip...",
+        "image": "papers/2009-cmos-based-multichip-networked-flexible-retinal-stimulator-designed-for-image-based-retinal-prosthesis/figures/figure_05.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Results of the image-based patterned current injection.",
+        "image": "papers/2009-cmos-based-multichip-networked-flexible-retinal-stimulator-designed-for-image-based-retinal-prosthesis/figures/figure_07.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Threshold light intensity as a function of the accumulation time for thelight-controlled decision circuitry.",
+        "image": "papers/2009-cmos-based-multichip-networked-flexible-retinal-stimulator-designed-for-image-based-retinal-prosthesis/figures/figure_06.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "Experimental setup and EEP traces observed in the in vivo retinal stimulation experiment using a rabbit.",
+        "image": "papers/2009-cmos-based-multichip-networked-flexible-retinal-stimulator-designed-for-image-based-retinal-prosthesis/figures/figure_08.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": "I",
+        "caption": "SPECIFICATIONS OF THE UNIT CHIP",
+        "image": "papers/2009-cmos-based-multichip-networked-flexible-retinal-stimulator-designed-for-image-based-retinal-prosthesis/tables/table_01.png",
+        "md_file": "papers/2009-cmos-based-multichip-networked-flexible-retinal-stimulator-designed-for-image-based-retinal-prosthesis/tables/table_01.md"
+      },
+      {
+        "table_number": "II",
+        "caption": "COMMAND TABLE",
+        "image": "papers/2009-cmos-based-multichip-networked-flexible-retinal-stimulator-designed-for-image-based-retinal-prosthesis/tables/table_01.png",
+        "md_file": "papers/2009-cmos-based-multichip-networked-flexible-retinal-stimulator-designed-for-image-based-retinal-prosthesis/tables/table_01.md"
+      },
+      {
+        "table_number": "III",
+        "caption": "VARIATIONS OF THE RETINAL STIMULATOR CHIPS",
+        "image": "papers/2009-cmos-based-multichip-networked-flexible-retinal-stimulator-designed-for-image-based-retinal-prosthesis/tables/table_01.png",
+        "md_file": "papers/2009-cmos-based-multichip-networked-flexible-retinal-stimulator-designed-for-image-based-retinal-prosthesis/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2009-cmos-based-multichip-networked-flexible-retinal-stimulator-designed-for-image-based-retinal-prosthesis/analysis.md",
+    "paper_md_path": "papers/2009-cmos-based-multichip-networked-flexible-retinal-stimulator-designed-for-image-based-retinal-prosthesis/paper.md",
+    "pdf_path": "papers/2009-cmos-based-multichip-networked-flexible-retinal-stimulator-designed-for-image-based-retinal-prosthesis/paper.pdf"
+  },
+  {
+    "slug": "2009-continuous-eeg-classification-for-a-self-paced-bci",
+    "title": "Continuous EEG Classification for a Self-paced BCI",
+    "authors": "Abdul Satti, Damien Coyle, Girijesh Prasad",
+    "affiliations": "Intelligent Systems Research Centre, Faculty of Computing and Engineering, University of Ulster, Derry, Northern Ireland, UK",
+    "publication": "Proceedings of the 4th International IEEE EMBS Conference on Neural Engineering (NER), Antalya, Turkey, April 29 – May 2, 2009",
+    "year": 2009,
+    "doi": "",
+    "tldr": "- Problem: Real-world self-paced (asynchronous) EEG brain-computer interfaces (BCIs) must continuously distinguish intentional-control (IC) motor imagery states from non-control (NC) idle periods despite nonstationary EEG, noise spikes/outliers, classification latency, and DC classifier bias during NC states.\n- Method: The authors combine subject-specific frequency band selection via Particle Swarm Optimization (PSO), Common Spatial Patterns (CSP) with optional eigenvector filtration for noisy subjects, Linear Discriminant Analysis (LDA), Savitzky-Golay smoothing of continuous classifier outputs, a moving-average anti-biasing (DC offset removal) stage, and gradient-switched multiple thresholding.\n- Main result: Evaluated on all 7 subjects (4 real, 3 artificial) of BCI Competition IV Dataset I, adding anti-biasing and multiple thresholding improves mean true positive rate (TPR) from 70.3% to 76.1% (+5.8 percentage points; ~6% stated in text), reduces mean false positive rate (FPR) from 31.3% to 20.2% (-11.1 percentage points), and lowers mean squared error (SE) from 0.41 to 0.35.\n- Why it matters: The pipeline demonstrates that post-classification temporal conditioning (bias removal and asymmetric gradient thresholding) substantially reduces false activations during NC periods without requiring complex nonlinear classifiers.",
+    "structured_digest": {
+      "problem": "Real-world self-paced (asynchronous) EEG brain-computer interfaces (BCIs) must continuously distinguish intentional-control (IC) motor imagery states from non-control (NC) idle periods despite nonstationary EEG, noise spikes/outliers, classification latency, and DC classifier bias during NC states.\n- Method: The authors combine subject-specific frequency band selection via Particle Swarm Optimization (PSO), Common Spatial Patterns (CSP) with optional eigenvector filtration for noisy subjects, Linear Discriminant Analysis (LDA), Savitzky-Golay smoothing of continuous classifier outputs, a moving-average anti-biasing (DC offset removal) stage, and gradient-switched multiple thresholding.\n- Main result: Evaluated on all 7 subjects (4 real, 3 artificial) of BCI Competition IV Dataset I, adding anti-biasing and multiple thresholding improves mean true positive rate (TPR) from 70.3% to 76.1% (+5.8 percentage points; ~6% stated in text), reduces mean false positive rate (FPR) from 31.3% to 20.2% (-11.1 percentage points), and lowers mean squared error (SE) from 0.41 to 0.35.\n- Why it matters: The pipeline demonstrates that post-classification temporal conditioning (bias removal and asymmetric gradient thresholding) substantially reduces false activations during NC periods without requiring complex nonlinear classifiers.",
+      "method": "The authors combine subject-specific frequency band selection via Particle Swarm Optimization (PSO), Common Spatial Patterns (CSP) with optional eigenvector filtration for noisy subjects, Linear Discriminant Analysis (LDA), Savitzky-Golay smoothing of continuous classifier outputs, a moving-average anti-biasing (DC offset removal) stage, and gradient-switched multiple thresholding.\n- Main result: Evaluated on all 7 subjects (4 real, 3 artificial) of BCI Competition IV Dataset I, adding anti-biasing and multiple thresholding improves mean true positive rate (TPR) from 70.3% to 76.1% (+5.8 percentage points; ~6% stated in text), reduces mean false positive rate (FPR) from 31.3% to 20.2% (-11.1 percentage points), and lowers mean squared error (SE) from 0.41 to 0.35.\n- Why it matters: The pipeline demonstrates that post-classification temporal conditioning (bias removal and asymmetric gradient thresholding) substantially reduces false activations during NC periods without requiring complex nonlinear classifiers.",
+      "result": "Evaluated on all 7 subjects (4 real, 3 artificial) of BCI Competition IV Dataset I, adding anti-biasing and multiple thresholding improves mean true positive rate (TPR) from 70.3% to 76.1% (+5.8 percentage points; ~6% stated in text), reduces mean false positive rate (FPR) from 31.3% to 20.2% (-11.1 percentage points), and lowers mean squared error (SE) from 0.41 to 0.35.\n- Why it matters: The pipeline demonstrates that post-classification temporal conditioning (bias removal and asymmetric gradient thresholding) substantially reduces false activations during NC periods without requiring complex nonlinear classifiers."
+    },
+    "archetype": {
+      "id": "ccs",
+      "name": "Current-Controlled Stimulator (CCS)",
+      "badge": "Current-Mode",
+      "color": "#3b82f6",
+      "description": "Current-DAC or current-source output stages delivering programmable biphasic/monophasic rectangular current pulses with active or passive charge balancing."
+    },
+    "technology": "CMOS (Integrated Circuit)",
+    "voltage_compliance": "Not reported",
+    "supply_voltage": "Not reported",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "Bench Electrical",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Timing paradigm for training.",
+        "image": "papers/2009-continuous-eeg-classification-for-a-self-paced-bci/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Eigenvector optimization of CSP Vector 1 for Subject 2",
+        "image": "papers/2009-continuous-eeg-classification-for-a-self-paced-bci/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Saviztky-Golay smoothing on Classification output for sub 1",
+        "image": "papers/2009-continuous-eeg-classification-for-a-self-paced-bci/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Anti Biasing on Saviztky-Golay filtered output for sub 1",
+        "image": "papers/2009-continuous-eeg-classification-for-a-self-paced-bci/figures/figure_04.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": "I",
+        "caption": "COMPARISON OF SQUARED ERROR, TP AND FP RATES",
+        "image": "papers/2009-continuous-eeg-classification-for-a-self-paced-bci/tables/table_01.png",
+        "md_file": "papers/2009-continuous-eeg-classification-for-a-self-paced-bci/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2009-continuous-eeg-classification-for-a-self-paced-bci/analysis.md",
+    "paper_md_path": "papers/2009-continuous-eeg-classification-for-a-self-paced-bci/paper.md",
+    "pdf_path": "papers/2009-continuous-eeg-classification-for-a-self-paced-bci/paper.pdf"
+  },
+  {
+    "slug": "2009-design-and-experiment-of-motor-function-mapping-of-rat-s-spinal-cords",
+    "title": "Design and Experiment of Motor Function Mapping of Rat’s Spinal Cords",
+    "authors": "Xiaoyan Shen¹,⁴, Zhigong Wang¹, Xiaoying Lü², Zhenlin Jiang³, Wenyuan Li¹, Xintai Zhao¹, Zonghao Huang¹",
+    "affiliations": "¹Institute of RF- & OE-ICs, Southeast University, 210096 Nanjing, P. R. China; ²State Key Lab of Bioelectronics, Southeast University, 210096 Nanjing, P. R. China; ³Key Lab of Neural Regeneration of Jiangsu Province, Nantong University, 226001 Nantong, P.R. China; ⁴School of Electronic Information, Nantong University, 226007 Nantong, P.R. China",
+    "publication": "IEEE Conference Proceedings (ISBN 978-1-4244-2902-8/09; specific conference name not printed in PDF)",
+    "year": 2009,
+    "doi": "",
+    "tldr": "- **Problem:** Microelectronic neural channel bridging for spinal cord injury (SCI) requires selective functional electrical stimulation (FES) of intact lower motor neuron pools, but detailed functional maps linking rat spinal cord stimulation sites to specific target muscles were lacking.\n- **Method:** Fabricated Parylene-C–insulated 4-needle acupuncture electrode arrays, positioned them via a stereotactic frame in anesthetized male Sprague-Dawley (SD) rats across T10–L5, applied charge-balanced asymmetrical biphasic pulses (1 Hz, 2 ms anode-first / 200 µs cathode-second, $T_1/T_2 = 10$), and recorded electromyogram (EMG) thresholds using a Cerebus 128 system.\n- **Main result:** Mapped 13 distinct stimulation coordinates across segments T10 to L5 to specific abdominal, hindlimb, lumbar, and tail muscles, demonstrating selective single-muscle activation at stimulation thresholds below 1 V (120 mVpp to 740 mVpp).\n- **Significance:** Provides a practical normalized spatial reference map ($X, Y$) and stimulation waveform parameter set ($T_1/T_2 \\ge 7$, set to 10) for electrode placement in microelectronic spinal cord channel-bridging neuroprostheses.",
+    "structured_digest": {
+      "problem": "Microelectronic neural channel bridging for spinal cord injury (SCI) requires selective functional electrical stimulation (FES) of intact lower motor neuron pools, but detailed functional maps linking rat spinal cord stimulation sites to specific target muscles were lacking.",
+      "method": "Fabricated Parylene-C–insulated 4-needle acupuncture electrode arrays, positioned them via a stereotactic frame in anesthetized male Sprague-Dawley (SD) rats across T10–L5, applied charge-balanced asymmetrical biphasic pulses (1 Hz, 2 ms anode-first / 200 µs cathode-second, $T_1/T_2 = 10$), and recorded electromyogram (EMG) thresholds using a Cerebus 128 system.",
+      "result": "Mapped 13 distinct stimulation coordinates across segments T10 to L5 to specific abdominal, hindlimb, lumbar, and tail muscles, demonstrating selective single-muscle activation at stimulation thresholds below 1 V (120 mVpp to 740 mVpp).",
+      "significance": "Provides a practical normalized spatial reference map ($X, Y$) and stimulation waveform parameter set ($T_1/T_2 \\ge 7$, set to 10) for electrode placement in microelectronic spinal cord channel-bridging neuroprostheses."
+    },
+    "archetype": {
+      "id": "ccs",
+      "name": "Current-Controlled Stimulator (CCS)",
+      "badge": "Current-Mode",
+      "color": "#3b82f6",
+      "description": "Current-DAC or current-source output stages delivering programmable biphasic/monophasic rectangular current pulses with active or passive charge balancing."
+    },
+    "technology": "CMOS (Integrated Circuit)",
+    "voltage_compliance": "Not reported",
+    "supply_voltage": "Not reported",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "Bench Electrical",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "3",
+        "caption": "The photograph of an experimental scene with the stereotactic positioner",
+        "image": "papers/2009-design-and-experiment-of-motor-function-mapping-of-rat-s-spinal-cords/figures/figure_03.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Self-made needle electrode array",
+        "image": "papers/2009-design-and-experiment-of-motor-function-mapping-of-rat-s-spinal-cords/figures/figure_02.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "EMG signal recorded at the biceps femoris remarkable reaction. For the data reading, the posterior median sulcus, and the upper surface of the spinal cord were used as the origins of the x- and y-coordinate, respectiv...",
+        "image": "papers/2009-design-and-experiment-of-motor-function-mapping-of-rat-s-spinal-cords/figures/figure_05.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Pulse shape for stimulation",
+        "image": "papers/2009-design-and-experiment-of-motor-function-mapping-of-rat-s-spinal-cords/figures/figure_04.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": "I",
+        "caption": "THE RELATIONSHIP BETWEEN SPINAL CORD OF RATS AND MUSCLE ACTION",
+        "image": "papers/2009-design-and-experiment-of-motor-function-mapping-of-rat-s-spinal-cords/tables/table_01.png",
+        "md_file": "papers/2009-design-and-experiment-of-motor-function-mapping-of-rat-s-spinal-cords/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2009-design-and-experiment-of-motor-function-mapping-of-rat-s-spinal-cords/analysis.md",
+    "paper_md_path": "papers/2009-design-and-experiment-of-motor-function-mapping-of-rat-s-spinal-cords/paper.md",
+    "pdf_path": "papers/2009-design-and-experiment-of-motor-function-mapping-of-rat-s-spinal-cords/paper.pdf"
+  },
+  {
+    "slug": "2009-development-and-implantation-of-a-minimally-invasive-wireless-subretinal-neurostimulator",
+    "title": "Development and Implantation of a Minimally Invasive Wireless Subretinal Neurostimulator",
+    "authors": "Douglas B. Shire, Shawn K. Kelly, Jinghua Chen, Patrick Doyle, Marcus D. Gingerich, Stuart F. Cogan, William A. Drohan, Oscar Mendoza, Luke Theogarajan, John L. Wyatt, and Joseph F. Rizzo",
+    "affiliations": "Veterans Affairs (VA) Center for Innovative Visual Rehabilitation, VA Boston Healthcare System (Boston, MA); Cornell University (Ithaca, NY); Massachusetts Eye and Ear Infirmary / Harvard Medical School (Boston, MA); Boston Veterans Affairs Research Institute (Boston, MA); EIC Laboratories, Inc. (Norwood, MA); Massachusetts Institute of Technology (Cambridge, MA); University of California, Santa Barbara (Santa Barbara, CA)",
+    "publication": "IEEE Transactions on Biomedical Engineering",
+    "year": 2009,
+    "doi": "10.1109/TBME.2009.2021401",
+    "tldr": "- Problem: Long-term preclinical evaluation of retinal prostheses requires a chronically implantable, wirelessly driven neurostimulator that avoids chronic pars plana transscleral micro-cables, intra-ocular heat-dissipating electronics, and retinal tack trauma.\n- Method: The authors developed a flexible polyimide-based wireless subretinal prosthesis (12 mm × 31 mm) housing a 0.5-µm CMOS 15-channel stimulator ASIC (30,000 transistors, 2.3 × 2.3 mm²), dual-band inductive power (125 kHz) and ASK data (15 MHz, 100 kb/s) coils, and a microfabricated 16-µm-thick polyimide array with 300-nm sputtered iridium oxide film (SIROF) electrodes, encapsulated in poly(dimethylsiloxane) (PDMS) and implanted ab externo in Yucatan minipigs.\n- Results: Bench and saline-bath testing demonstrated reliable wireless power/data transmission up to 22 mm in air and 20 mm in saline (~100 mW primary input) and 5–10 mm in vivo; 59 of 84 SIROF electrodes survived long-term pulsing (average 177 days, max 409 days at 0.76 mC/cm², 16 pulses/s); and in vivo wireless stimulation was verified in three Yucatan minipigs for over 7 months (up to 30 weeks) via contact-lens stimulus artifacts with preserved ERGs.\n- Significance: Demonstrates surgical and engineering feasibility of an ab externo, extraocular-mounted wireless subretinal prosthesis delivering currents well above human/animal perceptual thresholds, establishing the foundation for hermetically packaged clinical devices.",
+    "structured_digest": {
+      "problem": "Long-term preclinical evaluation of retinal prostheses requires a chronically implantable, wirelessly driven neurostimulator that avoids chronic pars plana transscleral micro-cables, intra-ocular heat-dissipating electronics, and retinal tack trauma.\n- Method: The authors developed a flexible polyimide-based wireless subretinal prosthesis (12 mm × 31 mm) housing a 0.5-µm CMOS 15-channel stimulator ASIC (30,000 transistors, 2.3 × 2.3 mm²), dual-band inductive power (125 kHz) and ASK data (15 MHz, 100 kb/s) coils, and a microfabricated 16-µm-thick polyimide array with 300-nm sputtered iridium oxide film (SIROF) electrodes, encapsulated in poly(dimethylsiloxane) (PDMS) and implanted ab externo in Yucatan minipigs.\n- Results: Bench and saline-bath testing demonstrated reliable wireless power/data transmission up to 22 mm in air and 20 mm in saline (~100 mW primary input) and 5–10 mm in vivo; 59 of 84 SIROF electrodes survived long-term pulsing (average 177 days, max 409 days at 0.76 mC/cm², 16 pulses/s); and in vivo wireless stimulation was verified in three Yucatan minipigs for over 7 months (up to 30 weeks) via contact-lens stimulus artifacts with preserved ERGs.\n- Significance: Demonstrates surgical and engineering feasibility of an ab externo, extraocular-mounted wireless subretinal prosthesis delivering currents well above human/animal perceptual thresholds, establishing the foundation for hermetically packaged clinical devices.",
+      "method": "The authors developed a flexible polyimide-based wireless subretinal prosthesis (12 mm × 31 mm) housing a 0.5-µm CMOS 15-channel stimulator ASIC (30,000 transistors, 2.3 × 2.3 mm²), dual-band inductive power (125 kHz) and ASK data (15 MHz, 100 kb/s) coils, and a microfabricated 16-µm-thick polyimide array with 300-nm sputtered iridium oxide film (SIROF) electrodes, encapsulated in poly(dimethylsiloxane) (PDMS) and implanted ab externo in Yucatan minipigs.\n- Results: Bench and saline-bath testing demonstrated reliable wireless power/data transmission up to 22 mm in air and 20 mm in saline (~100 mW primary input) and 5–10 mm in vivo; 59 of 84 SIROF electrodes survived long-term pulsing (average 177 days, max 409 days at 0.76 mC/cm², 16 pulses/s); and in vivo wireless stimulation was verified in three Yucatan minipigs for over 7 months (up to 30 weeks) via contact-lens stimulus artifacts with preserved ERGs.\n- Significance: Demonstrates surgical and engineering feasibility of an ab externo, extraocular-mounted wireless subretinal prosthesis delivering currents well above human/animal perceptual thresholds, establishing the foundation for hermetically packaged clinical devices.",
+      "result": "Bench and saline-bath testing demonstrated reliable wireless power/data transmission up to 22 mm in air and 20 mm in saline (~100 mW primary input) and 5–10 mm in vivo; 59 of 84 SIROF electrodes survived long-term pulsing (average 177 days, max 409 days at 0.76 mC/cm², 16 pulses/s); and in vivo wireless stimulation was verified in three Yucatan minipigs for over 7 months (up to 30 weeks) via contact-lens stimulus artifacts with preserved ERGs.\n- Significance: Demonstrates surgical and engineering feasibility of an ab externo, extraocular-mounted wireless subretinal prosthesis delivering currents well above human/animal perceptual thresholds, establishing the foundation for hermetically packaged clinical devices.",
+      "significance": "Demonstrates surgical and engineering feasibility of an ab externo, extraocular-mounted wireless subretinal prosthesis delivering currents well above human/animal perceptual thresholds, establishing the foundation for hermetically packaged clinical devices."
+    },
+    "archetype": {
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
+    },
+    "technology": "0.5 µm CMOS",
+    "voltage_compliance": "Bounded by supply (40 V)",
+    "supply_voltage": "40 V",
+    "max_current": "775 µA",
+    "efficiency": "Not reported",
+    "num_channels": "15",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "In-Vivo Biological",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "(Left) and (center) Graphical images of the ab externo approach forinsertion of the electrode array. Inset: the array enters the subretinal spacethrough a scleral ﬂap, after a retinal bleb (center) has been raised to...",
+        "image": "papers/2009-development-and-implantation-of-a-minimally-invasive-wireless-subretinal-neurostimulator/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Engineering design of the subretinal microstimulator system. (a) Im-planted components are built on a ﬂexible, polyimide substrate. After assembly,the entire unit is coated in poly(dimethylsiloxane) except for the sti...",
+        "image": "papers/2009-development-and-implantation-of-a-minimally-invasive-wireless-subretinal-neurostimulator/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "(a) Primary power and data transmitter circuits. (b) Primary transmit-ting coils encapsulated in poly(dimethylsiloxane). (c) Schematic diagram of thepower and data inductive link-based transmission systems for the vis...",
+        "image": "papers/2009-development-and-implantation-of-a-minimally-invasive-wireless-subretinal-neurostimulator/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Micrograph of the custom stimulator chip used in these trials [50].There are 15 output current drivers. Reconstruction of the input waveform isperformed using a delay-locked loop.",
+        "image": "papers/2009-development-and-implantation-of-a-minimally-invasive-wireless-subretinal-neurostimulator/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "(a) Schematic cross section diagram showing the electrode array fab-rication process. (b) Light micrograph of an IrOx stimulating site immediatelypostfabrication, and at right, an SEM of an identical 400-µm-diameter s...",
+        "image": "papers/2009-development-and-implantation-of-a-minimally-invasive-wireless-subretinal-neurostimulator/figures/figure_05.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "(a) Implantation of a microstimulator. (b) Prosthesis is sutured overthe location of the sclera ﬂap. In this surgery, a polyimide guide was used toprepare the way for the electrode array (seen here prior to insertion)...",
+        "image": "papers/2009-development-and-implantation-of-a-minimally-invasive-wireless-subretinal-neurostimulator/figures/figure_07.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Comparison of the CVs of a representative SIROF stimulating elec-trode, initially and after 228 days pulsing (0.76 mC/cm2, 0.95 µC/phase) at 16pulses/s. The increase in charge storage capacity is attributed to rehydra...",
+        "image": "papers/2009-development-and-implantation-of-a-minimally-invasive-wireless-subretinal-neurostimulator/figures/figure_06.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "(a) Fundus photograph of an electrode array in the subretinal spacetaken one week postsurgery. Note retinal blood vessels over the implant site.(b) Histological slide showing minimal adverse tissue responses to the pr...",
+        "image": "papers/2009-development-and-implantation-of-a-minimally-invasive-wireless-subretinal-neurostimulator/figures/figure_08.png"
+      },
+      {
+        "figure_number": "9",
+        "caption": "Typical electrode voltage waveforms (a) when the stimulator drovea dummy load consisting of a series resistor of 4 kΩ(representing the accessresistance and the series resistance of the lead), and a parallel combinatio...",
+        "image": "papers/2009-development-and-implantation-of-a-minimally-invasive-wireless-subretinal-neurostimulator/figures/figure_09.png"
+      },
+      {
+        "figure_number": "10",
+        "caption": "(a) Testing the wireless microstimulator in a saline bath. (b) In vitrotest setup. (c) Measured potential difference (in millivolts) between two needleelectrodes placed in close proximity to the prosthesis in a saline...",
+        "image": "papers/2009-development-and-implantation-of-a-minimally-invasive-wireless-subretinal-neurostimulator/figures/figure_10.png"
+      },
+      {
+        "figure_number": "11",
+        "caption": "In vivo testing. (a) Representative ERG traces showing no signiﬁcantchanges in waveform between preoperative and postoperative measurements.(b) Photograph showing the wireless transmission system and PXI computerdrive...",
+        "image": "papers/2009-development-and-implantation-of-a-minimally-invasive-wireless-subretinal-neurostimulator/figures/figure_11.png"
+      },
+      {
+        "figure_number": "12",
+        "caption": "Representative waveforms of stimulus artifacts from wirelessly drivenretinal microstimulators in Yucatan minipigs at 0, 2, 6, and 12 weeks postop-eration. The “control” waveform was collected when transmitted power to...",
+        "image": "papers/2009-development-and-implantation-of-a-minimally-invasive-wireless-subretinal-neurostimulator/figures/figure_12.png"
+      },
+      {
+        "figure_number": "13",
+        "caption": "Photographs demonstrating partial exposure of different implantedmicrostimulators through the minipig conjunctiva. (a) 3 weeks after surgery. (b)18 weeks after surgery.",
+        "image": "papers/2009-development-and-implantation-of-a-minimally-invasive-wireless-subretinal-neurostimulator/figures/figure_13.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": "I",
+        "caption": "COMPARISON BETWEEN SUB- AND EPIRETINAL VISUAL PROSTHESIS",
+        "image": "papers/2009-development-and-implantation-of-a-minimally-invasive-wireless-subretinal-neurostimulator/tables/table_01.png",
+        "md_file": "papers/2009-development-and-implantation-of-a-minimally-invasive-wireless-subretinal-neurostimulator/tables/table_01.md"
+      },
+      {
+        "table_number": "III",
+        "caption": "MPLANT COIL PARAMETERS",
+        "image": "papers/2009-development-and-implantation-of-a-minimally-invasive-wireless-subretinal-neurostimulator/tables/table_01.png",
+        "md_file": "papers/2009-development-and-implantation-of-a-minimally-invasive-wireless-subretinal-neurostimulator/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2009-development-and-implantation-of-a-minimally-invasive-wireless-subretinal-neurostimulator/analysis.md",
+    "paper_md_path": "papers/2009-development-and-implantation-of-a-minimally-invasive-wireless-subretinal-neurostimulator/paper.md",
+    "pdf_path": "papers/2009-development-and-implantation-of-a-minimally-invasive-wireless-subretinal-neurostimulator/paper.pdf"
+  },
+  {
+    "slug": "2009-high-voltage-tolerant-stimulation-monitoring-circuit-in-conventional-cmos-process",
+    "title": "High-Voltage Tolerant Stimulation Monitoring Circuit in Conventional CMOS Process",
+    "authors": "Edward K.F. Lee",
+    "affiliations": "Alfred Mann Foundation, 25134 Rye Canyon Loop, Suite 200, Santa Clarita, CA, USA (`edl@aemf.org`)",
+    "publication": "IEEE 2009 Custom Integrated Circuits Conference (CICC)",
+    "year": 2009,
+    "doi": "",
+    "tldr": "- **Problem:** Implantable functional electrical stimulation (FES) systems need to monitor stimulator output voltages (up to ~6 V for low-impedance nerve-bundle electrodes) to preserve charge balance and detect electrode open/short faults, without requiring expensive high-voltage IC processes or two-chip solutions.\n- **Method:** Proposes a 6 V stimulation monitoring front-end (8:1 multiplexer + rail-to-rail unity-gain buffer opamp) implemented in a conventional 0.18 µm CMOS process using only standard 3.3 V I/O devices with Deep NWell isolation and dual supplies ($V_{\\text{DDH}} = 6\\text{ V}$, $V_{\\text{Mid}} = 3\\text{ V}$).\n- **Key circuits:** Uses a 0–3 V to 3–6 V logic level converter, a composite high-voltage analog switch whose internal nodes and gate-source/drain-source voltages remain below 3.3 V in both ON and OFF states, and complementary NMOS/PMOS sub-threshold differential stages with cascode/follower stress protection for constant-$g_m$ rail-to-rail operation.\n- **Main results:** Fabricated in 0.18 µm CMOS (390×90 µm² total active area), achieving switch on-resistance of 1.42–3.15 kΩ (>10 MHz bandwidth), opamp $g_m = 37.2\\text{ }\\mu\\text{S} \\pm 2.9\\%$ across 0–6 V ICMV, $f_T = 750\\text{ kHz}$, 139 dB DC gain, −61 dB THD at 5.5 Vpp (1 kHz), 20 µA total opamp current at 6 V, <1 µs channel switching time, and >60 dB isolation at 10 kHz.",
+    "structured_digest": {
+      "problem": "Implantable functional electrical stimulation (FES) systems need to monitor stimulator output voltages (up to ~6 V for low-impedance nerve-bundle electrodes) to preserve charge balance and detect electrode open/short faults, without requiring expensive high-voltage IC processes or two-chip solutions.",
+      "method": "Proposes a 6 V stimulation monitoring front-end (8:1 multiplexer + rail-to-rail unity-gain buffer opamp) implemented in a conventional 0.18 µm CMOS process using only standard 3.3 V I/O devices with Deep NWell isolation and dual supplies ($V_{\\text{DDH}} = 6\\text{ V}$, $V_{\\text{Mid}} = 3\\text{ V}$).\n- **Key circuits:** Uses a 0–3 V to 3–6 V logic level converter, a composite high-voltage analog switch whose internal nodes and gate-source/drain-source voltages remain below 3.3 V in both ON and OFF states, and complementary NMOS/PMOS sub-threshold differential stages with cascode/follower stress protection for constant-$g_m$ rail-to-rail operation.\n- **Main results:** Fabricated in 0.18 µm CMOS (390×90 µm² total active area), achieving switch on-resistance of 1.42–3.15 kΩ (>10 MHz bandwidth), opamp $g_m = 37.2\\text{ }\\mu\\text{S} \\pm 2.9\\%$ across 0–6 V ICMV, $f_T = 750\\text{ kHz}$, 139 dB DC gain, −61 dB THD at 5.5 Vpp (1 kHz), 20 µA total opamp current at 6 V, <1 µs channel switching time, and >60 dB isolation at 10 kHz.",
+      "result": "** Fabricated in 0.18 µm CMOS (390×90 µm² total active area), achieving switch on-resistance of 1.42–3.15 kΩ (>10 MHz bandwidth), opamp $g_m = 37.2\\text{ }\\mu\\text{S} \\pm 2.9\\%$ across 0–6 V ICMV, $f_T = 750\\text{ kHz}$, 139 dB DC gain, −61 dB THD at 5.5 Vpp (1 kHz), 20 µA total opamp current at 6 V, <1 µs channel switching time, and >60 dB isolation at 10 kHz."
+    },
+    "archetype": {
+      "id": "hv_bcd",
+      "name": "High-Voltage BCD & Output Drivers",
+      "badge": "High-Voltage",
+      "color": "#f59e0b",
+      "description": "High-voltage BCD, DMOS, or stacked CMOS drivers providing >12V to 100V compliance for high-impedance microelectrodes and deep neural tissue."
+    },
+    "technology": "0.18 µm CMOS process",
+    "voltage_compliance": "Bounded by supply (56.9 V)",
+    "supply_voltage": "56.9 V dB @ 1 kHz<br>39.1 V dB @ 10 kHz",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "8",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "170×90 µm²",
+    "standby_power": "Not reported",
+    "validation_model": "Bench Electrical (Dummy Load)",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Stimulation monitor architecture",
+        "image": "papers/2009-high-voltage-tolerant-stimulation-monitoring-circuit-in-conventional-cmos-process/figures/figure_01.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "High-voltage switch design",
+        "image": "papers/2009-high-voltage-tolerant-stimulation-monitoring-circuit-in-conventional-cmos-process/figures/figure_03.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Logic level converter",
+        "image": "papers/2009-high-voltage-tolerant-stimulation-monitoring-circuit-in-conventional-cmos-process/figures/figure_02.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "High voltage rail-to-rail opamp design",
+        "image": "papers/2009-high-voltage-tolerant-stimulation-monitoring-circuit-in-conventional-cmos-process/figures/figure_05.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "High voltage NMOS differential stage",
+        "image": "papers/2009-high-voltage-tolerant-stimulation-monitoring-circuit-in-conventional-cmos-process/figures/figure_04.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Die photo",
+        "image": "papers/2009-high-voltage-tolerant-stimulation-monitoring-circuit-in-conventional-cmos-process/figures/figure_06.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Measured switch on-resistance vs. input voltage",
+        "image": "papers/2009-high-voltage-tolerant-stimulation-monitoring-circuit-in-conventional-cmos-process/figures/figure_07.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "Measured gm vs. input common-mode voltage",
+        "image": "papers/2009-high-voltage-tolerant-stimulation-monitoring-circuit-in-conventional-cmos-process/figures/figure_08.png"
+      },
+      {
+        "figure_number": "9",
+        "caption": "Monitoring circuit output (upper trace: monitor",
+        "image": "papers/2009-high-voltage-tolerant-stimulation-monitoring-circuit-in-conventional-cmos-process/figures/figure_09.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2009-high-voltage-tolerant-stimulation-monitoring-circuit-in-conventional-cmos-process/analysis.md",
+    "paper_md_path": "papers/2009-high-voltage-tolerant-stimulation-monitoring-circuit-in-conventional-cmos-process/paper.md",
+    "pdf_path": "papers/2009-high-voltage-tolerant-stimulation-monitoring-circuit-in-conventional-cmos-process/paper.pdf"
+  },
+  {
+    "slug": "2009-implementation-of-integratable-pdms-based-conformable-microelectrode-arrays-using-a-multilayer-wiring-interconnect-technology",
+    "title": "Implementation of Integratable PDMS-Based Conformable Microelectrode Arrays Using a Multilayer Wiring Interconnect Technology",
+    "authors": "Liang Guo, Stephen P. DeWeerth",
+    "affiliations": "Wallace H. Coulter Department of Biomedical Engineering, Georgia Institute of Technology and Emory University, Atlanta, GA 30332 USA",
+    "publication": "31st Annual International Conference of the IEEE Engineering in Medicine and Biology Society (IEEE EMBS), Minneapolis, Minnesota, USA, September 2–6, 2009",
+    "year": 2009,
+    "doi": "",
+    "tldr": "- Problem: Prior polydimethylsiloxane (PDMS)-based conformable microelectrode arrays (MEAs) were limited to a single conducting layer and lacked reliable, compact packaging to external circuits, restricting electrode density, channel capacity, and usability.\n- Method: The authors combine aperture-diffraction UV exposure of thick negative photoresist (`NR5-8000`) to form tapered sacrificial posts, molding of conically recessed PDMS vias, and anisotropic electron-beam gold deposition via lift-off to interconnect multiple conducting layers within PDMS and between PDMS and a rigid substrate (glass).\n- Main Result: Achieved `10 µm` gold trace width, `10 µm` minimum via base diameter, electrode diameter to center-to-center spacing ratio up to `1:2`, a functional two-layer PDMS LED demo circuit under folding, and an 8-electrode connector-integrated PDMS MEA that recorded synchronized 4-channel frog gastrocnemius EMG during muscle contraction.\n- Why It Matters: Enables high-density, multi-layer conformable elastomeric MEAs with compact, pluggable external packaging and potential direct integration with silicon ICs for neural prostheses, functional electrical stimulation (FES), and electrophysiology.",
+    "structured_digest": {
+      "problem": "Prior polydimethylsiloxane (PDMS)-based conformable microelectrode arrays (MEAs) were limited to a single conducting layer and lacked reliable, compact packaging to external circuits, restricting electrode density, channel capacity, and usability.\n- Method: The authors combine aperture-diffraction UV exposure of thick negative photoresist (`NR5-8000`) to form tapered sacrificial posts, molding of conically recessed PDMS vias, and anisotropic electron-beam gold deposition via lift-off to interconnect multiple conducting layers within PDMS and between PDMS and a rigid substrate (glass).\n- Main Result: Achieved `10 µm` gold trace width, `10 µm` minimum via base diameter, electrode diameter to center-to-center spacing ratio up to `1:2`, a functional two-layer PDMS LED demo circuit under folding, and an 8-electrode connector-integrated PDMS MEA that recorded synchronized 4-channel frog gastrocnemius EMG during muscle contraction.\n- Why It Matters: Enables high-density, multi-layer conformable elastomeric MEAs with compact, pluggable external packaging and potential direct integration with silicon ICs for neural prostheses, functional electrical stimulation (FES), and electrophysiology.",
+      "method": "The authors combine aperture-diffraction UV exposure of thick negative photoresist (`NR5-8000`) to form tapered sacrificial posts, molding of conically recessed PDMS vias, and anisotropic electron-beam gold deposition via lift-off to interconnect multiple conducting layers within PDMS and between PDMS and a rigid substrate (glass).\n- Main Result: Achieved `10 µm` gold trace width, `10 µm` minimum via base diameter, electrode diameter to center-to-center spacing ratio up to `1:2`, a functional two-layer PDMS LED demo circuit under folding, and an 8-electrode connector-integrated PDMS MEA that recorded synchronized 4-channel frog gastrocnemius EMG during muscle contraction.\n- Why It Matters: Enables high-density, multi-layer conformable elastomeric MEAs with compact, pluggable external packaging and potential direct integration with silicon ICs for neural prostheses, functional electrical stimulation (FES), and electrophysiology.",
+      "result": "Achieved `10 µm` gold trace width, `10 µm` minimum via base diameter, electrode diameter to center-to-center spacing ratio up to `1:2`, a functional two-layer PDMS LED demo circuit under folding, and an 8-electrode connector-integrated PDMS MEA that recorded synchronized 4-channel frog gastrocnemius EMG during muscle contraction.\n- Why It Matters: Enables high-density, multi-layer conformable elastomeric MEAs with compact, pluggable external packaging and potential direct integration with silicon ICs for neural prostheses, functional electrical stimulation (FES), and electrophysiology."
+    },
+    "archetype": {
+      "id": "ccs",
+      "name": "Current-Controlled Stimulator (CCS)",
+      "badge": "Current-Mode",
+      "color": "#3b82f6",
+      "description": "Current-DAC or current-source output stages delivering programmable biphasic/monophasic rectangular current pulses with active or passive charge balancing."
+    },
+    "technology": "Discrete / Board-Level PCB",
+    "voltage_compliance": "Not reported",
+    "supply_voltage": "Not reported",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "8",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "In-Vivo Biological",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Concept for implementing multilayer interconnects on PDMSsubstrate. (a) Aperture Diffraction is used in exposing thick negativephotoresist. (b) Upon exposure using the conﬁguration in (a), a taperedsacriﬁcial post is...",
+        "image": "papers/2009-implementation-of-integratable-pdms-based-conformable-microelectrode-arrays-using-a-multilayer-wiring-interconnect-technology/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Demonstration of multilayer interconnects within PDMS. (a) Atapered sacriﬁcial post. (b) A conically recessed via. (c) A simple two-layer LED demo circuit. (d) While folded, the device still maintained itsfunctionality.",
+        "image": "papers/2009-implementation-of-integratable-pdms-based-conformable-microelectrode-arrays-using-a-multilayer-wiring-interconnect-technology/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Different packaging solutions for PDMS-based MEAs. (a) Aclamping method. (b) Thin wires were glued to the contact pads usingconductive epoxy/polymer, followed by PDMS encapsulation. (c) Integratedpackaging solution us...",
+        "image": "papers/2009-implementation-of-integratable-pdms-based-conformable-microelectrode-arrays-using-a-multilayer-wiring-interconnect-technology/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Muscle surface recording experiment using a connector-integratedMEA. (a) Experiment setup. (b) Recording data: stimulus (top), four-channelEMG signals (middle), and contraction force (bottom).",
+        "image": "papers/2009-implementation-of-integratable-pdms-based-conformable-microelectrode-arrays-using-a-multilayer-wiring-interconnect-technology/figures/figure_04.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2009-implementation-of-integratable-pdms-based-conformable-microelectrode-arrays-using-a-multilayer-wiring-interconnect-technology/analysis.md",
+    "paper_md_path": "papers/2009-implementation-of-integratable-pdms-based-conformable-microelectrode-arrays-using-a-multilayer-wiring-interconnect-technology/paper.md",
+    "pdf_path": "papers/2009-implementation-of-integratable-pdms-based-conformable-microelectrode-arrays-using-a-multilayer-wiring-interconnect-technology/paper.pdf"
+  },
+  {
+    "slug": "2009-light-controlled-retinal-stimulation-on-rabbit-using-cmos-based-flexible-multi-chip-stimulator",
+    "title": "Light-controlled retinal stimulation on rabbit using CMOS-based flexible multi-chip stimulator",
+    "authors": "T. Tokuda, Y. Takeuchi, T. Noda, K. Sasagawa, K. Nishida, Y. Kitaguchi, T. Fujikado, Y. Tano, and J. Ohta",
+    "affiliations": "Nara Institute of Science and Technology (NAIST), Ikoma, Nara, Japan (Tokuda, Takeuchi, Noda, Sasagawa, Ohta); Graduate School of Medicine, Osaka University, Suita, Osaka, Japan (Nishida, Kitaguchi, Fujikado, Tano)",
+    "publication": "31st Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBS), Minneapolis, Minnesota, USA, September 2–6, 2009",
+    "year": 2009,
+    "doi": "",
+    "tldr": "- Problem: Retinal prostheses aiming for image-based patterned stimulation need both mechanical flexibility to conform to the eye and per-site light sensing without adding extra interconnect wires to a multi-chip array.\n- Method: The authors integrate a simplified 3-transistor active pixel sensor (APS) with a binary comparator/latch onto each of the 9 stimulation outputs of a 600 µm-wide CMOS unit chip, using `VDD` as the reset voltage and the existing `CONTROL` pulse train for photodiode reset, discharge timing, and latching.\n- Key Result: Bench testing confirmed electrode addressing (`\"0000000111\"` and `\"0000001001\"`) and light-gated `STIM` pulse transfer, with threshold light intensity tunable from ~160 µW/cm² (at ~0.5 ms discharge time) down to a few µW/cm² (at 20–100 ms); in vivo suprachoroidal transretinal stimulation (STS) in a rabbit using a 4 × 1 flexible array and 950 nm IR illumination elicited cortical EEP responses (20–60 ms latency) at 100 µA and 200 µA only when illuminated.\n- Why it matters: Demonstrates a minimal-wire, on-site light-controlled retinal stimulation architecture in vivo, bridging passive multi-chip electrode arrays toward image-based retinal prostheses.",
+    "structured_digest": {
+      "problem": "Retinal prostheses aiming for image-based patterned stimulation need both mechanical flexibility to conform to the eye and per-site light sensing without adding extra interconnect wires to a multi-chip array.\n- Method: The authors integrate a simplified 3-transistor active pixel sensor (APS) with a binary comparator/latch onto each of the 9 stimulation outputs of a 600 µm-wide CMOS unit chip, using `VDD` as the reset voltage and the existing `CONTROL` pulse train for photodiode reset, discharge timing, and latching.\n- Key Result: Bench testing confirmed electrode addressing (`\"0000000111\"` and `\"0000001001\"`) and light-gated `STIM` pulse transfer, with threshold light intensity tunable from ~160 µW/cm² (at ~0.5 ms discharge time) down to a few µW/cm² (at 20–100 ms); in vivo suprachoroidal transretinal stimulation (STS) in a rabbit using a 4 × 1 flexible array and 950 nm IR illumination elicited cortical EEP responses (20–60 ms latency) at 100 µA and 200 µA only when illuminated.\n- Why it matters: Demonstrates a minimal-wire, on-site light-controlled retinal stimulation architecture in vivo, bridging passive multi-chip electrode arrays toward image-based retinal prostheses.",
+      "method": "The authors integrate a simplified 3-transistor active pixel sensor (APS) with a binary comparator/latch onto each of the 9 stimulation outputs of a 600 µm-wide CMOS unit chip, using `VDD` as the reset voltage and the existing `CONTROL` pulse train for photodiode reset, discharge timing, and latching.\n- Key Result: Bench testing confirmed electrode addressing (`\"0000000111\"` and `\"0000001001\"`) and light-gated `STIM` pulse transfer, with threshold light intensity tunable from ~160 µW/cm² (at ~0.5 ms discharge time) down to a few µW/cm² (at 20–100 ms); in vivo suprachoroidal transretinal stimulation (STS) in a rabbit using a 4 × 1 flexible array and 950 nm IR illumination elicited cortical EEP responses (20–60 ms latency) at 100 µA and 200 µA only when illuminated.\n- Why it matters: Demonstrates a minimal-wire, on-site light-controlled retinal stimulation architecture in vivo, bridging passive multi-chip electrode arrays toward image-based retinal prostheses.",
+      "result": "Bench testing confirmed electrode addressing (`\"0000000111\"` and `\"0000001001\"`) and light-gated `STIM` pulse transfer, with threshold light intensity tunable from ~160 µW/cm² (at ~0.5 ms discharge time) down to a few µW/cm² (at 20–100 ms); in vivo suprachoroidal transretinal stimulation (STS) in a rabbit using a 4 × 1 flexible array and 950 nm IR illumination elicited cortical EEP responses (20–60 ms latency) at 100 µA and 200 µA only when illuminated.\n- Why it matters: Demonstrates a minimal-wire, on-site light-controlled retinal stimulation architecture in vivo, bridging passive multi-chip electrode arrays toward image-based retinal prostheses."
+    },
+    "archetype": {
+      "id": "ccs",
+      "name": "Current-Controlled Stimulator (CCS)",
+      "badge": "Current-Mode",
+      "color": "#3b82f6",
+      "description": "Current-DAC or current-source output stages delivering programmable biphasic/monophasic rectangular current pulses with active or passive charge balancing."
+    },
+    "technology": "CMOS (Integrated Circuit)",
+    "voltage_compliance": "Not reported",
+    "supply_voltage": "Not reported",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "In-Vivo Biological",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "2",
+        "caption": "(a) Block diagram and (b) layout of the unit chip.",
+        "image": "papers/2009-light-controlled-retinal-stimulation-on-rabbit-using-cmos-based-flexible-multi-chip-stimulator/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Operating sequences of the multi-chip stimulator Fig. 4. Schematic of the light-sensing circuitry",
+        "image": "papers/2009-light-controlled-retinal-stimulation-on-rabbit-using-cmos-based-flexible-multi-chip-stimulator/figures/figure_03.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Depencence of the threshold light intensity on the pulse length for APS discharge (measurement time).",
+        "image": "papers/2009-light-controlled-retinal-stimulation-on-rabbit-using-cmos-based-flexible-multi-chip-stimulator/figures/figure_06.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2009-light-controlled-retinal-stimulation-on-rabbit-using-cmos-based-flexible-multi-chip-stimulator/analysis.md",
+    "paper_md_path": "papers/2009-light-controlled-retinal-stimulation-on-rabbit-using-cmos-based-flexible-multi-chip-stimulator/paper.md",
+    "pdf_path": "papers/2009-light-controlled-retinal-stimulation-on-rabbit-using-cmos-based-flexible-multi-chip-stimulator/paper.pdf"
+  },
+  {
+    "slug": "2009-neural-signal-sensing-transmission-and-functional-regeneration-on-different-toads-bodies",
+    "title": "Neural Signal Sensing, Transmission and Functional Regeneration on Different Toads’ Bodies",
+    "authors": "Xiaoyan Shen, Zhigong Wang, Senior Member, IEEE, Xiaoying Lü, Zhenglin Jiang, Wenyuan Li, Xintai Zhao, and Zonghao Huang",
+    "affiliations": "Xiaoyan Shen: Institute of RF- & OE-ICs, Southeast University, Nanjing, P. R. China (doctoral candidate), and Nantong University, Nantong, P. R. China (associate professor); Zhigong Wang (corresponding author), Wenyuan Li, Xintai Zhao, Zonghao Huang: Institute of RF- & OE-ICs, Southeast University, Nanjing, P. R. China; Xiaoying Lü: State Key Lab of Bioelectronics, Southeast University, Nanjing, P. R. China; Zhenglin Jiang: Key Lab of Neural Regeneration of Jiangsu Province, Nantong University, Nantong, P. R. China",
+    "publication": "31st Annual International Conference of the IEEE Engineering in Medicine and Biology Society (IEEE EMBS), Minneapolis, Minnesota, USA, September 2–6, 2009",
+    "year": 2009,
+    "doi": "",
+    "tldr": "- Problem: Central nervous system (CNS) / spinal cord injury (SCI) causes flaccid paralysis and loss of sensation below the lesion, and prior vertebrate (rat) nerve-regeneration experiments suffered from anesthesia-induced nerve suppression and stimulus artifacts from electrical excitation.\n- Method: A microelectronic neural-bridging system (realized with both discrete commercial op-amps and a CMOS IC) senses sciatic nerve signals from one spinal toad—elicited via chemical stimulation (1% sulfuric acid on the left toes) rather than electrical pulses—amplifies/filters them, and delivers functional electronic stimulation (FES) to the sciatic nerve of a second spinal toad.\n- Main result: Sciatic nerve signals and left-leg EMG bursts were successfully regenerated from the first spinal toad to the second, with the second toad exhibiting corresponding leg contraction and delayed, amplitude-discriminated EMG impulses matching the first toad's neural/EMG bursts.\n- Why it matters: Separating the source and target organisms onto two decerebrated spinal toads eliminates organism-internal volume conduction and anesthesia confounds, providing a clean, long-lived testbed to verify microelectronic neural bridging and nerve-to-muscle causality.",
+    "structured_digest": {
+      "problem": "Central nervous system (CNS) / spinal cord injury (SCI) causes flaccid paralysis and loss of sensation below the lesion, and prior vertebrate (rat) nerve-regeneration experiments suffered from anesthesia-induced nerve suppression and stimulus artifacts from electrical excitation.\n- Method: A microelectronic neural-bridging system (realized with both discrete commercial op-amps and a CMOS IC) senses sciatic nerve signals from one spinal toad—elicited via chemical stimulation (1% sulfuric acid on the left toes) rather than electrical pulses—amplifies/filters them, and delivers functional electronic stimulation (FES) to the sciatic nerve of a second spinal toad.\n- Main result: Sciatic nerve signals and left-leg EMG bursts were successfully regenerated from the first spinal toad to the second, with the second toad exhibiting corresponding leg contraction and delayed, amplitude-discriminated EMG impulses matching the first toad's neural/EMG bursts.\n- Why it matters: Separating the source and target organisms onto two decerebrated spinal toads eliminates organism-internal volume conduction and anesthesia confounds, providing a clean, long-lived testbed to verify microelectronic neural bridging and nerve-to-muscle causality.",
+      "method": "A microelectronic neural-bridging system (realized with both discrete commercial op-amps and a CMOS IC) senses sciatic nerve signals from one spinal toad—elicited via chemical stimulation (1% sulfuric acid on the left toes) rather than electrical pulses—amplifies/filters them, and delivers functional electronic stimulation (FES) to the sciatic nerve of a second spinal toad.\n- Main result: Sciatic nerve signals and left-leg EMG bursts were successfully regenerated from the first spinal toad to the second, with the second toad exhibiting corresponding leg contraction and delayed, amplitude-discriminated EMG impulses matching the first toad's neural/EMG bursts.\n- Why it matters: Separating the source and target organisms onto two decerebrated spinal toads eliminates organism-internal volume conduction and anesthesia confounds, providing a clean, long-lived testbed to verify microelectronic neural bridging and nerve-to-muscle causality.",
+      "result": "Sciatic nerve signals and left-leg EMG bursts were successfully regenerated from the first spinal toad to the second, with the second toad exhibiting corresponding leg contraction and delayed, amplitude-discriminated EMG impulses matching the first toad's neural/EMG bursts.\n- Why it matters: Separating the source and target organisms onto two decerebrated spinal toads eliminates organism-internal volume conduction and anesthesia confounds, providing a clean, long-lived testbed to verify microelectronic neural bridging and nerve-to-muscle causality."
+    },
+    "archetype": {
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
+    },
+    "technology": "Discrete / Board-Level PCB",
+    "voltage_compliance": "Not reported",
+    "supply_voltage": "Not reported",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "4",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "In-Vivo Biological",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "The schematic of microelectronic neural-bridging system",
+        "image": "papers/2009-neural-signal-sensing-transmission-and-functional-regeneration-on-different-toads-bodies/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "The photograph of the microelectronic neural- bridging system made of discrete devices The neural-bridging IC realized in a CMOS process consists of a low noise pre-amplifier, a current-mode instrumentation amplifier,...",
+        "image": "papers/2009-neural-signal-sensing-transmission-and-functional-regeneration-on-different-toads-bodies/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "The experiment schema of the signal regeneration between the sciatic nerves of 2 toads, under a stimulation of 1% sulfuric acid",
+        "image": "papers/2009-neural-signal-sensing-transmission-and-functional-regeneration-on-different-toads-bodies/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Sciatic nerve signals and EMG signals in a regeneration experiment",
+        "image": "papers/2009-neural-signal-sensing-transmission-and-functional-regeneration-on-different-toads-bodies/figures/figure_04.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2009-neural-signal-sensing-transmission-and-functional-regeneration-on-different-toads-bodies/analysis.md",
+    "paper_md_path": "papers/2009-neural-signal-sensing-transmission-and-functional-regeneration-on-different-toads-bodies/paper.md",
+    "pdf_path": "papers/2009-neural-signal-sensing-transmission-and-functional-regeneration-on-different-toads-bodies/paper.pdf"
+  },
+  {
+    "slug": "2009-six-channel-neural-signal-regeneration-integrated-circuit",
+    "title": "Six-Channel Neural Signal Regeneration Integrated Circuit",
+    "authors": "Wenyuan Li, Fei Wang, Zhigong Wang, Xiaoying Lü, and Xiaoyan Shen",
+    "affiliations": "Institute of RF- & OE-ICs, Southeast University, 210096 Nanjing, China (W. Li, F. Wang, Z. Wang, X. Shen); State Key Laboratory of Bioelectronics, Southeast University, 210096 Nanjing, China (X. Lü)",
+    "publication": "31st Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBS / EMBC)",
+    "year": 2009,
+    "doi": "10.1109/iembs.2009.5334230",
+    "tldr": "- **Problem:** Spinal cord and peripheral nerve bundle injuries sever neural signal pathways, causing loss of motor and sensory function where biological regeneration methods often fail; microelectronic neural signal regeneration requires compact, low-noise, high-CMRR, multi-channel ICs capable of detecting 10 μV–1 mV signals amid 1–2 V electrode offsets and −60 dB SNR and driving functional electrical stimulation (FES).\n- **Method:** A six-channel neural signal regeneration IC fabricated in CSMC 0.5-μm CMOS (±2.5 V supply), where each channel combines an off-chip AC-coupling RC network, a 3-op-amp instrumentation amplifier (using a 2-stage telescopic cascode PMOS-input OTA, A1, with off-chip gain resistor $R_g$), an inverting OPA stage (A1), and a constant-$g_m$ rail-to-rail unity-gain output buffer (A2) using an electronic Zener diode ($M_{Z1}$–$M_{Z5}$).\n- **Main results:** Six channels occupy 1.9 mm × 1.6 mm; measured single-channel performance achieves <5 mW power (3.62 mW simulated), 58–109 dB adjustable gain (60–110 dB in abstract; 58–111 dB simulated), >4 kHz 3-dB bandwidth, >5 MHz GBW, −2.5 V to +2.5 V (~5 Vpp) output swing, and <2 mV input offset voltage.\n- **In-vivo validation:** Packaged IC successfully bridged neural signals between two toads' left leg nerves using acupuncture electrodes after 1% sulfuric-acid foot stimulation, eliciting a matching flinching reflex in the second toad.",
+    "structured_digest": {
+      "problem": "Spinal cord and peripheral nerve bundle injuries sever neural signal pathways, causing loss of motor and sensory function where biological regeneration methods often fail; microelectronic neural signal regeneration requires compact, low-noise, high-CMRR, multi-channel ICs capable of detecting 10 μV–1 mV signals amid 1–2 V electrode offsets and −60 dB SNR and driving functional electrical stimulation (FES).",
+      "method": "A six-channel neural signal regeneration IC fabricated in CSMC 0.5-μm CMOS (±2.5 V supply), where each channel combines an off-chip AC-coupling RC network, a 3-op-amp instrumentation amplifier (using a 2-stage telescopic cascode PMOS-input OTA, A1, with off-chip gain resistor $R_g$), an inverting OPA stage (A1), and a constant-$g_m$ rail-to-rail unity-gain output buffer (A2) using an electronic Zener diode ($M_{Z1}$–$M_{Z5}$).\n- **Main results:** Six channels occupy 1.9 mm × 1.6 mm; measured single-channel performance achieves <5 mW power (3.62 mW simulated), 58–109 dB adjustable gain (60–110 dB in abstract; 58–111 dB simulated), >4 kHz 3-dB bandwidth, >5 MHz GBW, −2.5 V to +2.5 V (~5 Vpp) output swing, and <2 mV input offset voltage.\n- **In-vivo validation:** Packaged IC successfully bridged neural signals between two toads' left leg nerves using acupuncture electrodes after 1% sulfuric-acid foot stimulation, eliciting a matching flinching reflex in the second toad.",
+      "result": "** Six channels occupy 1.9 mm × 1.6 mm; measured single-channel performance achieves <5 mW power (3.62 mW simulated), 58–109 dB adjustable gain (60–110 dB in abstract; 58–111 dB simulated), >4 kHz 3-dB bandwidth, >5 MHz GBW, −2.5 V to +2.5 V (~5 Vpp) output swing, and <2 mV input offset voltage.\n- **In-vivo validation:** Packaged IC successfully bridged neural signals between two toads' left leg nerves using acupuncture electrodes after 1% sulfuric-acid foot stimulation, eliciting a matching flinching reflex in the second toad."
+    },
+    "archetype": {
+      "id": "ccs",
+      "name": "Current-Controlled Stimulator (CCS)",
+      "badge": "Current-Mode",
+      "color": "#3b82f6",
+      "description": "Current-DAC or current-source output stages delivering programmable biphasic/monophasic rectangular current pulses with active or passive charge balancing."
+    },
+    "technology": "0.5 µm CMOS",
+    "voltage_compliance": "Bounded by supply (±2.5 V)",
+    "supply_voltage": "±2.5 V",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "5 mW/ch",
+    "validation_model": "In-Vivo Biological",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Neural signal regeneration circuit",
+        "image": "papers/2009-six-channel-neural-signal-regeneration-integrated-circuit/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Schematic of the operational amplifier A1",
+        "image": "papers/2009-six-channel-neural-signal-regeneration-integrated-circuit/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Schematic of the operational amplifier A2",
+        "image": "papers/2009-six-channel-neural-signal-regeneration-integrated-circuit/figures/figure_03.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Photomicrograph of the chip All circuits are simulated in Synopsys Star Hspice and Cadence Spectre. The test results indicate that a signal channel power consumption is less than 5 mW, the output swing is about 5 V wi...",
+        "image": "papers/2009-six-channel-neural-signal-regeneration-integrated-circuit/figures/figure_05.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Output signal waveforms at different frequencies of input signal",
+        "image": "papers/2009-six-channel-neural-signal-regeneration-integrated-circuit/figures/figure_06.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": "1",
+        "caption": "Results of the neural signal regeneration circuit",
+        "image": "papers/2009-six-channel-neural-signal-regeneration-integrated-circuit/tables/table_01.png",
+        "md_file": "papers/2009-six-channel-neural-signal-regeneration-integrated-circuit/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2009-six-channel-neural-signal-regeneration-integrated-circuit/analysis.md",
+    "paper_md_path": "papers/2009-six-channel-neural-signal-regeneration-integrated-circuit/paper.md",
+    "pdf_path": "papers/2009-six-channel-neural-signal-regeneration-integrated-circuit/paper.pdf"
+  },
+  {
+    "slug": "2009-the-boston-retinal-prosthesis-a-15-channel-hermetic-wireless-neural-stimulator",
+    "title": "The Boston Retinal Prosthesis: A 15-Channel Hermetic Wireless Neural Stimulator",
+    "authors": "Shawn K. Kelly, Douglas B. Shire, Patrick Doyle, Marcus D. Gingerich, William A. Drohan, Joseph F. Rizzo, III, Jinghua Chen, Luke S. Theogarajan, Stuart F. Cogan, John L. Wyatt",
+    "affiliations": "Boston VA Healthcare System (Boston, MA, USA); Massachusetts Eye and Ear Infirmary (Boston, MA, USA); University of California, Santa Barbara (Santa Barbara, CA, USA); EIC Laboratories (Norwood, MA, USA); Massachusetts Institute of Technology (Cambridge, MA, USA)",
+    "publication": "2009 2nd International Symposium on Applied Sciences in Biomedical and Communication Technologies (ISABEL)",
+    "year": 2009,
+    "doi": "10.1109/ISABEL.2009.5373638",
+    "tldr": "- **Problem:** Earlier PDMS-coated retinal prostheses cannot survive the 5–10 year chronic implantation lifetimes required for human clinical trials, and placing receiver coils near the temporal scleral flap obstructed surgical insertion of the subretinal electrode array.\n- **Method:** The authors developed a second-generation, 15-channel wirelessly powered and controlled retinal prosthesis encased in a curved hermetic titanium package (11 mm × 11 mm × 2 mm) with spherically molded anterior gold power/data coils (9.5 mm mean radius) and a serpentine 16 µm polyimide thin-film array of 400 µm sputtered iridium oxide film (SIROF) electrodes implanted subretinally via an ab externo approach.\n- **Main results:** SIROF electrodes survived 2900 hours of continuous in vitro pulsing at 200 µC/cm² (1 ms, 50 Hz) with maximum cathodal potential ($E_{\\text{mc}}$) around 0.4 V vs. Ag|AgCl (well positive of the −0.6 V water-reduction limit); wireless operation was verified in saline and in vivo in two Yucatan minipigs for 3 months and 5.5 months via non-invasive contact-lens stimulus-artifact recordings.\n- **Why it matters:** Replacing silicone encapsulation with a welded titanium hermetic enclosure and relocating the coils to the anterior eye enables 10-year target longevity and unobstructed surgical access, while revealing conjunctival erosion as the key remaining mechanical failure mode to solve before human trials.",
+    "structured_digest": {
+      "problem": "Earlier PDMS-coated retinal prostheses cannot survive the 5–10 year chronic implantation lifetimes required for human clinical trials, and placing receiver coils near the temporal scleral flap obstructed surgical insertion of the subretinal electrode array.",
+      "method": "The authors developed a second-generation, 15-channel wirelessly powered and controlled retinal prosthesis encased in a curved hermetic titanium package (11 mm × 11 mm × 2 mm) with spherically molded anterior gold power/data coils (9.5 mm mean radius) and a serpentine 16 µm polyimide thin-film array of 400 µm sputtered iridium oxide film (SIROF) electrodes implanted subretinally via an ab externo approach.\n- **Main results:** SIROF electrodes survived 2900 hours of continuous in vitro pulsing at 200 µC/cm² (1 ms, 50 Hz) with maximum cathodal potential ($E_{\\text{mc}}$) around 0.4 V vs. Ag|AgCl (well positive of the −0.6 V water-reduction limit); wireless operation was verified in saline and in vivo in two Yucatan minipigs for 3 months and 5.5 months via non-invasive contact-lens stimulus-artifact recordings.\n- **Why it matters:** Replacing silicone encapsulation with a welded titanium hermetic enclosure and relocating the coils to the anterior eye enables 10-year target longevity and unobstructed surgical access, while revealing conjunctival erosion as the key remaining mechanical failure mode to solve before human trials.",
+      "result": "** SIROF electrodes survived 2900 hours of continuous in vitro pulsing at 200 µC/cm² (1 ms, 50 Hz) with maximum cathodal potential ($E_{\\text{mc}}$) around 0.4 V vs. Ag|AgCl (well positive of the −0.6 V water-reduction limit); wireless operation was verified in saline and in vivo in two Yucatan minipigs for 3 months and 5.5 months via non-invasive contact-lens stimulus-artifact recordings.\n- **Why it matters:** Replacing silicone encapsulation with a welded titanium hermetic enclosure and relocating the coils to the anterior eye enables 10-year target longevity and unobstructed surgical access, while revealing conjunctival erosion as the key remaining mechanical failure mode to solve before human trials."
+    },
+    "archetype": {
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
+    },
+    "technology": "0.5 µm CMOS",
+    "voltage_compliance": "Not reported",
+    "supply_voltage": "Not reported",
+    "max_current": "Up to 930 µA / 30 µA step (30–120 µA typical)",
+    "efficiency": "Not reported",
+    "num_channels": "15",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "In-Vivo Biological",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "2",
+        "caption": "Custom integrated circuit for the retinal prosthesis. This 0.5 µm CMOS chip receives incoming stimulation data, decodes it with a delay locked loop, and delivers the appropriate stimulation currents to electrodes with...",
+        "image": "papers/2009-the-boston-retinal-prosthesis-a-15-channel-hermetic-wireless-neural-stimulator/figures/figure_02.png"
+      },
+      {
+        "figure_number": "1",
+        "caption": "Data are encoded in the carrier by amplitude shift keying (ASK), with pulse width modulation (PWM) encoding of bits. Duty cycle of 30% represents a 1, while 50% represents a 0.",
+        "image": "papers/2009-the-boston-retinal-prosthesis-a-15-channel-hermetic-wireless-neural-stimulator/figures/figure_01.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "First-generation retinal prosthesis. The flexible implant wraps around the eye, with coils and electrode array in the superior-temporal quadrant and controller circuitry in the superior-nasal quadrant. The prosthesis...",
+        "image": "papers/2009-the-boston-retinal-prosthesis-a-15-channel-hermetic-wireless-neural-stimulator/figures/figure_03.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Hermetic retinal prosthesis and associated primary power and data coils. The device on the left is a prototype of the device in Fig. 4. The gold power and data secondary coils are wound on a sphere to match the curvat...",
+        "image": "papers/2009-the-boston-retinal-prosthesis-a-15-channel-hermetic-wireless-neural-stimulator/figures/figure_05.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Drawing of hermetic implant concept. The power and data receiver coils rest on the front of the eye, just beneath the conjunctiva. The electronics are encased in a hermetic titanium package, and the electrode array in...",
+        "image": "papers/2009-the-boston-retinal-prosthesis-a-15-channel-hermetic-wireless-neural-stimulator/figures/figure_04.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Retinal implant circuit board. The communication, control, and stimulation integrated circuit is attached to the board along with power supply components, and this board is inserted into the curved titanium package. T...",
+        "image": "papers/2009-the-boston-retinal-prosthesis-a-15-channel-hermetic-wireless-neural-stimulator/figures/figure_06.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Photo of the retinal surgeon implanting a hermetic prosthesis onto the minipig eye. The molded gold telemetry coil surrounds the cornea, while the titanium hermetic case containing the custom stimulation electronics i...",
+        "image": "papers/2009-the-boston-retinal-prosthesis-a-15-channel-hermetic-wireless-neural-stimulator/figures/figure_07.png"
+      },
+      {
+        "figure_number": "10",
+        "caption": "In vitro electrode test waveform for a wirelessly-driven implant. The bottom waveform shows the electrode waveform in saline, measured via a test tail which is trimmed off before surgery.",
+        "image": "papers/2009-the-boston-retinal-prosthesis-a-15-channel-hermetic-wireless-neural-stimulator/figures/figure_10.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "Voltage transients of eight SIROF electrodes on a polyimide array. The electrodes have been pulsed for 2900 hours at 200 µC/cm2. A sample current waveform is also shown.",
+        "image": "papers/2009-the-boston-retinal-prosthesis-a-15-channel-hermetic-wireless-neural-stimulator/figures/figure_08.png"
+      },
+      {
+        "figure_number": "9",
+        "caption": "Cyclic voltammagrams of eight SIROF electrodes after 670 hours (solid) and 2900 hours (dashed) of pulsing at 200 µC/cm2.",
+        "image": "papers/2009-the-boston-retinal-prosthesis-a-15-channel-hermetic-wireless-neural-stimulator/figures/figure_09.png"
+      },
+      {
+        "figure_number": "11",
+        "caption": "Measured electrical stimulus artifact from the minipig eye. Variation in waveform size is thought to be a result of variation in electrode position on the eye.",
+        "image": "papers/2009-the-boston-retinal-prosthesis-a-15-channel-hermetic-wireless-neural-stimulator/figures/figure_11.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2009-the-boston-retinal-prosthesis-a-15-channel-hermetic-wireless-neural-stimulator/analysis.md",
+    "paper_md_path": "papers/2009-the-boston-retinal-prosthesis-a-15-channel-hermetic-wireless-neural-stimulator/paper.md",
+    "pdf_path": "papers/2009-the-boston-retinal-prosthesis-a-15-channel-hermetic-wireless-neural-stimulator/paper.pdf"
+  },
+  {
     "slug": "2010-a-64-channel-programmable-closed-loop-neurostimulator-with-8-channel-neural-amplifier-and-logarithmic-adc",
     "title": "A 64 Channel Programmable Closed-Loop Neurostimulator With 8 Channel Neural Amplifier and Logarithmic ADC",
     "authors": "Jongwoo Lee, Hyo-Gyuem Rhew, Daryl R. Kipke, Michael P. Flynn",
@@ -4232,6 +5437,145 @@
     "analysis_path": "papers/2010-a-64-channel-programmable-closed-loop-neurostimulator-with-8-channel-neural-amplifier-and-logarithmic-adc/analysis.md",
     "paper_md_path": "papers/2010-a-64-channel-programmable-closed-loop-neurostimulator-with-8-channel-neural-amplifier-and-logarithmic-adc/paper.md",
     "pdf_path": "papers/2010-a-64-channel-programmable-closed-loop-neurostimulator-with-8-channel-neural-amplifier-and-logarithmic-adc/paper.pdf"
+  },
+  {
+    "slug": "2010-a-cmos-based-multichip-flexible-retinal-stimulator-for-simultaneous-multi-site-stimulation",
+    "title": "A CMOS-based multichip flexible retinal stimulator for simultaneous multi-site stimulation",
+    "authors": "T. Tokuda, Y. Sagawa, T. Noda, K. Sasagawa, K. Nishida, T. Fujikado, and J. Ohta",
+    "affiliations": "T. Tokuda, Y. Sagawa, T. Noda, K. Sasagawa, and J. Ohta: Nara Institute of Science and Technology, Ikoma, Nara, Japan; K. Nishida and T. Fujikado: Graduate School of Medicine, Osaka University, Suita, Osaka, Japan",
+    "publication": "32nd Annual International Conference of the IEEE EMBS (EMBC), Buenos Aires, Argentina",
+    "year": 2010,
+    "doi": "",
+    "tldr": "- Problem: Prior multi-chip flexible retinal stimulators relied on external stimulators or multi-electrode unit chips that could not perform simultaneous multi-site stimulation with independently programmed per-site currents.\n- Architecture: A single-electrode / unit-chip CMOS architecture connected on a 5-channel parallel bus (`VDD`, `GND`, `CONT1`, `CONT2`, `STIM`) with a 9-bit address buffer, 8-bit command buffer, and an on-chip 5-channel bidirectional current generator (50–400 µA branches).\n- Packaging: Four unit chips fabricated as an interconnected CMOS array on one die, flip-chip bonded to a polyimide flexible substrate, separated by DRIE/RIE, equipped with Pt bump electrodes, and encapsulated in 5 µm Parylene.\n- Key result: Benchtop die testing demonstrated sequential (50–200 µA) and 4-chip simultaneous biphasic stimulation; in vivo suprachoroidal transretinal stimulation (STS) in a rabbit showed 2–3× total current (~100 µA/chip, ~4.7 V max) and a drastically enhanced electrically evoked potential (EEP) peak (~30 ms latency) during 3-site simultaneous stimulation.",
+    "structured_digest": {
+      "problem": "Prior multi-chip flexible retinal stimulators relied on external stimulators or multi-electrode unit chips that could not perform simultaneous multi-site stimulation with independently programmed per-site currents.\n- Architecture: A single-electrode / unit-chip CMOS architecture connected on a 5-channel parallel bus (`VDD`, `GND`, `CONT1`, `CONT2`, `STIM`) with a 9-bit address buffer, 8-bit command buffer, and an on-chip 5-channel bidirectional current generator (50–400 µA branches).\n- Packaging: Four unit chips fabricated as an interconnected CMOS array on one die, flip-chip bonded to a polyimide flexible substrate, separated by DRIE/RIE, equipped with Pt bump electrodes, and encapsulated in 5 µm Parylene.\n- Key result: Benchtop die testing demonstrated sequential (50–200 µA) and 4-chip simultaneous biphasic stimulation; in vivo suprachoroidal transretinal stimulation (STS) in a rabbit showed 2–3× total current (~100 µA/chip, ~4.7 V max) and a drastically enhanced electrically evoked potential (EEP) peak (~30 ms latency) during 3-site simultaneous stimulation.",
+      "result": "Benchtop die testing demonstrated sequential (50–200 µA) and 4-chip simultaneous biphasic stimulation; in vivo suprachoroidal transretinal stimulation (STS) in a rabbit showed 2–3× total current (~100 µA/chip, ~4.7 V max) and a drastically enhanced electrically evoked potential (EEP) peak (~30 ms latency) during 3-site simultaneous stimulation."
+    },
+    "archetype": {
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
+    },
+    "technology": "CMOS (Integrated Circuit)",
+    "voltage_compliance": "4.7 V",
+    "supply_voltage": "Not reported",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "5",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "In-Vivo Biological",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "3",
+        "caption": "Structure of the control sequence for multi-site stimulation. TABLE I: Assignment of the bits of command buffer",
+        "image": "papers/2010-a-cmos-based-multichip-flexible-retinal-stimulator-for-simultaneous-multi-site-stimulation/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Schematic of the on-chip stimulation generator. Charge-balanced bidirectional current injection is the stimulation scheme candidate bearing the most expectations for retinal prosthesis. We implemented a bidirectional...",
+        "image": "papers/2010-a-cmos-based-multichip-flexible-retinal-stimulator-for-simultaneous-multi-site-stimulation/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Demonstrative traces of (a) sequential current injections using one unit chip, and (b) simultaneous multi-site current injection using four unit chips. Fig. 5(a) and (b) show typical control and output traces of the u...",
+        "image": "papers/2010-a-cmos-based-multichip-flexible-retinal-stimulator-for-simultaneous-multi-site-stimulation/figures/figure_05.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2010-a-cmos-based-multichip-flexible-retinal-stimulator-for-simultaneous-multi-site-stimulation/analysis.md",
+    "paper_md_path": "papers/2010-a-cmos-based-multichip-flexible-retinal-stimulator-for-simultaneous-multi-site-stimulation/paper.md",
+    "pdf_path": "papers/2010-a-cmos-based-multichip-flexible-retinal-stimulator-for-simultaneous-multi-site-stimulation/paper.pdf"
+  },
+  {
+    "slug": "2010-a-dc-isolated-fine-controlled-neural-stimulator",
+    "title": "A DC-Isolated Fine-Controlled Neural Stimulator",
+    "authors": "Xiao Liu, Andreas Demosthenous, Nick Donaldson",
+    "affiliations": "Department of Electronic and Electrical Engineering, University College London, London WC1E 7JE, UK (X. Liu, A. Demosthenous); Department of Medical Physics and Bioengineering, University College London, London WC1E 6BT, UK (N. Donaldson)",
+    "publication": "2010 IEEE European Solid-State Circuits Conference (ESSCIRC)",
+    "year": 2010,
+    "doi": "",
+    "tldr": "- Presents a DC-isolated, 8-bit fine-controlled neural stimulator ASIC in a 0.6-μm high-voltage silicon-on-insulator (SOI) CMOS process operating from a single 12 V supply and occupying 4 mm² (excluding test pads) for embedding inside Finetech Medical® active electrode books.\n- Compares a unity-transistor-centered single-bias 8-bit current generator (area 45X) against a binary-weighted dual-bias 8-bit current generator (area 15X + 15Y) tailored for tripolar functional electrical stimulation (FES), where coarse anodal amplitude and fine differential asymmetry compensation are separated.\n- Integrates 51-pF on-chip poly-poly blocking capacitors using high-frequency current-switching (HFCS) above 1 MHz for single-fault DC safety, and adds a single-stage operational transconductance amplifier (OTA) tracking buffer to bias the local p-tub and cancel bottom-plate parasitic capacitance $C_{\\text{par1}}$.\n- Measured silicon results demonstrate good intra-section linearity for the dual-bias current generator (degrading only every 16 steps at section transitions) and < 4% HFCS current loss at 400 μA nominal stimulus for switching frequencies below 4 MHz across 400 Ω to 2000 Ω electrode loads.",
+    "structured_digest": {},
+    "archetype": {
+      "id": "hv_bcd",
+      "name": "High-Voltage BCD & Output Drivers",
+      "badge": "High-Voltage",
+      "color": "#f59e0b",
+      "description": "High-voltage BCD, DMOS, or stacked CMOS drivers providing >12V to 100V compliance for high-impedance microelectrodes and deep neural tissue."
+    },
+    "technology": "0.6 µm silicon-on-insulator (SOI",
+    "voltage_compliance": "Bounded by supply (12 V)",
+    "supply_voltage": "12 V",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "4 mm²",
+    "standby_power": "Not reported",
+    "validation_model": "Bench Electrical (Dummy Load)",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Side view of an electrode book.",
+        "image": "papers/2010-a-dc-isolated-fine-controlled-neural-stimulator/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Functional block diagram of the stimulator ASIC.",
+        "image": "papers/2010-a-dc-isolated-fine-controlled-neural-stimulator/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Current generator circuits. Top: unity transistor centered with single bias; Bottom: binary-weighted with dual biases.",
+        "image": "papers/2010-a-dc-isolated-fine-controlled-neural-stimulator/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "A HFCS output stage.",
+        "image": "papers/2010-a-dc-isolated-fine-controlled-neural-stimulator/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Buffer circuit to minimize leakage. (a) Cross-section view of the poly-poly capacitor and associated parasitic capacitors; (b) Model after buffer biasing.",
+        "image": "papers/2010-a-dc-isolated-fine-controlled-neural-stimulator/figures/figure_05.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "Current loss with and without buffers for different loads. (best viewed in color)",
+        "image": "papers/2010-a-dc-isolated-fine-controlled-neural-stimulator/figures/figure_08.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Measured linearity (output current vs. input) of both single-bias and dual bias current generator circuits. (best viewed in color)",
+        "image": "papers/2010-a-dc-isolated-fine-controlled-neural-stimulator/figures/figure_07.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Die photo of the stimulatorASIC.",
+        "image": "papers/2010-a-dc-isolated-fine-controlled-neural-stimulator/figures/figure_06.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": "I",
+        "caption": "SILICON AREA OF CURRENT GENERATORS FOR DIFFERENT LAYOUT TOPOLOGIES",
+        "image": "papers/2010-a-dc-isolated-fine-controlled-neural-stimulator/tables/table_01.png",
+        "md_file": "papers/2010-a-dc-isolated-fine-controlled-neural-stimulator/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2010-a-dc-isolated-fine-controlled-neural-stimulator/analysis.md",
+    "paper_md_path": "papers/2010-a-dc-isolated-fine-controlled-neural-stimulator/paper.md",
+    "pdf_path": "papers/2010-a-dc-isolated-fine-controlled-neural-stimulator/paper.pdf"
   },
   {
     "slug": "2010-development-and-in-vivo-demonstration-of-cmos-based-multichip-retinal-stimulator-with-simultaneous-multisite-stimulation-capability",
