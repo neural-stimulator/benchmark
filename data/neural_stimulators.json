@@ -2462,6 +2462,52 @@
     "pdf_path": "papers/2007-towards-a-reconfigurable-sense-and-stimulate-neural-interface-generating-biphasic-interleaved-stimulus/paper.pdf"
   },
   {
+    "slug": "2008-a-128-channel-6mw-wireless-neural-recording-ic-with-on-the-fly-spike-sorting-and-uwb-tansmitter",
+    "title": "A 128-Channel 6mW Wireless Neural Recording IC with On-the-Fly Spike Sorting and UWB Tansmitter",
+    "authors": "Moosung Chae, Wentai Liu, Zhi Yang, Tungchien Chen, Jungsuk Kim, Mohanasankar Sivaprakasam, Mehmet Yuce",
+    "affiliations": "1: University of California at Santa Cruz, Santa Cruz, CA; 2: National Chiao-Tung University, Hsinchu, Taiwan; 3: National Taiwan University, Taipei, Taiwan; 4: University of New Castle, Callaghan, Australia",
+    "publication": "2008 IEEE International Solid-State Circuits Conference (ISSCC 2008), Session 7 (TD: Electronics for Life Sciences), Paper 7.6",
+    "year": 2008,
+    "doi": "",
+    "tldr": "- Problem: Miniaturized, untethered neural recording systems require simultaneous multi-channel recording, low-power operation, on-chip spike detection and sorting (without prohibitive PCA memory), and high-bandwidth wireless telemetry.\n- Method: A 128-channel IC in 0.35 µm 4M2P CMOS combines eight 16:1 time-multiplexed analog front-end blocks (using a sequential turn-on scheme), a 6–9-bit SAR ADC (640 kSample/s), an on-the-fly DSP spike-sorting engine (energy-filter spike detector, channel-specified noise-shaping filter, and max-min feature extractor), and an impulse-radio UWB transmitter (OOK/PPM, up to 90 Mb/s).\n- Main result: Measured total chip power is 6.0 mW from ±1.65 V in streaming mode (50% in the 8 front-ends, 1.6 mW in UWB TX with PPM, 0.1 mW in DSP), with 4.9 µVrms input-referred noise, 90 dB CMRR, 80 dB PSRR, and validated extracellular recordings from a dissected snail brain.\n- Why it matters: Demonstrates a fully integrated 128-channel wireless neural recording SoC that supports both raw 128-channel streaming and low-power on-the-fly spike feature extraction within a 6 mW power budget.",
+    "structured_digest": {
+      "problem": "Miniaturized, untethered neural recording systems require simultaneous multi-channel recording, low-power operation, on-chip spike detection and sorting (without prohibitive PCA memory), and high-bandwidth wireless telemetry.\n- Method: A 128-channel IC in 0.35 µm 4M2P CMOS combines eight 16:1 time-multiplexed analog front-end blocks (using a sequential turn-on scheme), a 6–9-bit SAR ADC (640 kSample/s), an on-the-fly DSP spike-sorting engine (energy-filter spike detector, channel-specified noise-shaping filter, and max-min feature extractor), and an impulse-radio UWB transmitter (OOK/PPM, up to 90 Mb/s).\n- Main result: Measured total chip power is 6.0 mW from ±1.65 V in streaming mode (50% in the 8 front-ends, 1.6 mW in UWB TX with PPM, 0.1 mW in DSP), with 4.9 µVrms input-referred noise, 90 dB CMRR, 80 dB PSRR, and validated extracellular recordings from a dissected snail brain.\n- Why it matters: Demonstrates a fully integrated 128-channel wireless neural recording SoC that supports both raw 128-channel streaming and low-power on-the-fly spike feature extraction within a 6 mW power budget.",
+      "method": "A 128-channel IC in 0.35 µm 4M2P CMOS combines eight 16:1 time-multiplexed analog front-end blocks (using a sequential turn-on scheme), a 6–9-bit SAR ADC (640 kSample/s), an on-the-fly DSP spike-sorting engine (energy-filter spike detector, channel-specified noise-shaping filter, and max-min feature extractor), and an impulse-radio UWB transmitter (OOK/PPM, up to 90 Mb/s).\n- Main result: Measured total chip power is 6.0 mW from ±1.65 V in streaming mode (50% in the 8 front-ends, 1.6 mW in UWB TX with PPM, 0.1 mW in DSP), with 4.9 µVrms input-referred noise, 90 dB CMRR, 80 dB PSRR, and validated extracellular recordings from a dissected snail brain.\n- Why it matters: Demonstrates a fully integrated 128-channel wireless neural recording SoC that supports both raw 128-channel streaming and low-power on-the-fly spike feature extraction within a 6 mW power budget.",
+      "result": "Measured total chip power is 6.0 mW from ±1.65 V in streaming mode (50% in the 8 front-ends, 1.6 mW in UWB TX with PPM, 0.1 mW in DSP), with 4.9 µVrms input-referred noise, 90 dB CMRR, 80 dB PSRR, and validated extracellular recordings from a dissected snail brain.\n- Why it matters: Demonstrates a fully integrated 128-channel wireless neural recording SoC that supports both raw 128-channel streaming and low-power on-the-fly spike feature extraction within a 6 mW power budget."
+    },
+    "archetype": {
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
+    },
+    "technology": "0.35 µm 4M2P CMOS",
+    "voltage_compliance": "Bounded by supply (±1.65 V)",
+    "supply_voltage": "±1.65 V",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "128",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "8.8 mm × 7.2 mm",
+    "standby_power": "6.0 mW",
+    "validation_model": "Bench Electrical (Dummy Load)",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "7",
+        "caption": "6.3: Proposed spike sorting algorithm.",
+        "image": "papers/2008-a-128-channel-6mw-wireless-neural-recording-ic-with-on-the-fly-spike-sorting-and-uwb-tansmitter/figures/figure_07.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2008-a-128-channel-6mw-wireless-neural-recording-ic-with-on-the-fly-spike-sorting-and-uwb-tansmitter/analysis.md",
+    "paper_md_path": "papers/2008-a-128-channel-6mw-wireless-neural-recording-ic-with-on-the-fly-spike-sorting-and-uwb-tansmitter/paper.md",
+    "pdf_path": "papers/2008-a-128-channel-6mw-wireless-neural-recording-ic-with-on-the-fly-spike-sorting-and-uwb-tansmitter/paper.pdf"
+  },
+  {
     "slug": "2008-a-5-mu-w-channel-spectral-analysis-ic-for-chronic-bidirectional-brain-machine-interfaces",
     "title": "A 5 μW/Channel Spectral Analysis IC for Chronic Bidirectional Brain–Machine Interfaces",
     "authors": "Al-Thaddeus Avestruz, Wesley Santa, Dave Carlson, Randy Jensen, Scott Stanslaski, Alan Helfenstine, and Tim Denison",
@@ -2594,6 +2640,262 @@
     "pdf_path": "papers/2008-a-5-mu-w-channel-spectral-analysis-ic-for-chronic-bidirectional-brain-machine-interfaces/paper.pdf"
   },
   {
+    "slug": "2008-a-64-channelprogrammable-closed-loop-deep-brain-stimulator-with-8-channel-neural-amplifier-and-logarithmic-adc",
+    "title": "A 64 ChannelProgrammable Closed-loop Deep Brain Stimulator with 8 Channel Neural Amplifier and Logarithmic ADC",
+    "authors": "Jongwoo Lee, Hyo-Gyuem Rhew, Daryl Kipke, and Michael Flynn",
+    "affiliations": "EECS, University of Michigan, 1301 Beal Ave., Ann Arbor, MI 48109, USA",
+    "publication": "2008 Symposium on VLSI Circuits Digest of Technical Papers",
+    "year": 2008,
+    "doi": "",
+    "tldr": "- Presents a 271 µW, 2.67 mm² single-chip closed-loop deep brain stimulator (CDBS) IC in 0.18 µm CMOS operating from a 1.8 V supply.\n- Combines 8 front-end low-noise neural amplifiers (LNAs) multiplexed into a 200 kS/s 8-bit logarithmic pipeline ADC (55 dB dynamic range, 44 dB peak SNDR) and two 22-tap FIR Butterworth digital filters to separate LFPs (10–50 Hz) from neural spikes (400 Hz–5 kHz).\n- Integrates 64 biphasic, charge-balanced current-steering stimulation channels using a shared 2-bit coarse prescaler DAC and 64 per-channel 4-bit fine DACs (48 current levels up to 135 µA in 3 µA steps, < 1% charge-balance error).\n- Demonstrates electrical characterization on a 1 kΩ tissue-emulating load and in-vivo cortical recording in a chronically implanted Long Evans rat showing neural spikes at 8.6 dB SNR alongside stimulation artifacts.",
+    "structured_digest": {},
+    "archetype": {
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
+    },
+    "technology": "0.18 µm",
+    "voltage_compliance": "1.8 V",
+    "supply_voltage": "1.8 V",
+    "max_current": "135 µA",
+    "efficiency": "Not reported",
+    "num_channels": "8",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": "< 1% mismatch",
+    "area_per_channel": "1.8 × 1.5 mm²",
+    "standby_power": "0.27 mW",
+    "validation_model": "In-Vivo Biological",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "2",
+        "caption": "8bit log ADC",
+        "image": "papers/2008-a-64-channelprogrammable-closed-loop-deep-brain-stimulator-with-8-channel-neural-amplifier-and-logarithmic-adc/figures/figure_02.png"
+      },
+      {
+        "figure_number": "1",
+        "caption": "The system architecture of CDBS.",
+        "image": "papers/2008-a-64-channelprogrammable-closed-loop-deep-brain-stimulator-with-8-channel-neural-amplifier-and-logarithmic-adc/figures/figure_01.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Stimulator architecture with current steering DAC.",
+        "image": "papers/2008-a-64-channelprogrammable-closed-loop-deep-brain-stimulator-with-8-channel-neural-amplifier-and-logarithmic-adc/figures/figure_03.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Measured SNDR of LNA/ADC; DNL/INL of Log ADC; measured stimulation output; and DNL/INL of current DAC.",
+        "image": "papers/2008-a-64-channelprogrammable-closed-loop-deep-brain-stimulator-with-8-channel-neural-amplifier-and-logarithmic-adc/figures/figure_05.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Recorded neural signal from the cortex of a rat brain.",
+        "image": "papers/2008-a-64-channelprogrammable-closed-loop-deep-brain-stimulator-with-8-channel-neural-amplifier-and-logarithmic-adc/figures/figure_06.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Closed-loop DBS die micrograph.",
+        "image": "papers/2008-a-64-channelprogrammable-closed-loop-deep-brain-stimulator-with-8-channel-neural-amplifier-and-logarithmic-adc/figures/figure_04.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2008-a-64-channelprogrammable-closed-loop-deep-brain-stimulator-with-8-channel-neural-amplifier-and-logarithmic-adc/analysis.md",
+    "paper_md_path": "papers/2008-a-64-channelprogrammable-closed-loop-deep-brain-stimulator-with-8-channel-neural-amplifier-and-logarithmic-adc/paper.md",
+    "pdf_path": "papers/2008-a-64-channelprogrammable-closed-loop-deep-brain-stimulator-with-8-channel-neural-amplifier-and-logarithmic-adc/paper.pdf"
+  },
+  {
+    "slug": "2008-a-high-output-impedance-current-microstimulator-for-anatomical-rewiring-of-cortical-circuitry",
+    "title": "A High-Output-Impedance Current Microstimulator for Anatomical Rewiring of Cortical Circuitry",
+    "authors": "Meysam Azin, Pedram Mohseni",
+    "affiliations": "Electrical Engineering and Computer Science Department, Case Western Reserve University, Cleveland, OH 44106 USA (`meysam.azin@case.edu`, `pedram.mohseni@case.edu`)",
+    "publication": "2008 IEEE International Symposium on Circuits and Systems (ISCAS)",
+    "year": 2008,
+    "doi": "",
+    "tldr": "- Problem: Activity-dependent cortical stimulation for anatomical rewiring after brain injury requires a compact, implantable current microstimulator that maintains constant stimulus current across varying electrode–tissue impedances while maximizing voltage compliance and ensuring charge balance.\n- Method: The authors design a 6-bit programmable bipolar current microstimulator in TSMC 0.35 μm 2P/4M n-well CMOS using 5-V thick-oxide transistors, an active-feedback folded-cascode current mirror with `M2` substrate tied to its source to suppress impact ionization, fast on/off switching (`S8–S9` with `CC = 0.8 pF`), and programmable passive electrode shorting resistors (`6.8–48 kΩ`).\n- Key Results: The 200 μm × 110 μm stimulator delivers up to 94.5 μA (1.5 μA LSB) with 4.7 V voltage compliance from a 5-V supply (94% of `VDD`), 86% current efficiency, `< ±0.47 LSB` (`< ±0.7 μA`) DAC INL, `< 1 μs` rise time into 10 kΩ, `> 45 MΩ` measured output impedance (~1 GΩ simulated), and `45 μW` idle / `< 5 μW` standby power.\n- Validation: Functionality is verified both on the bench and in vitro in saline using a 5-site iridium oxide (IrO) silicon Michigan microelectrode probe.",
+    "structured_digest": {
+      "problem": "Activity-dependent cortical stimulation for anatomical rewiring after brain injury requires a compact, implantable current microstimulator that maintains constant stimulus current across varying electrode–tissue impedances while maximizing voltage compliance and ensuring charge balance.\n- Method: The authors design a 6-bit programmable bipolar current microstimulator in TSMC 0.35 μm 2P/4M n-well CMOS using 5-V thick-oxide transistors, an active-feedback folded-cascode current mirror with `M2` substrate tied to its source to suppress impact ionization, fast on/off switching (`S8–S9` with `CC = 0.8 pF`), and programmable passive electrode shorting resistors (`6.8–48 kΩ`).\n- Key Results: The 200 μm × 110 μm stimulator delivers up to 94.5 μA (1.5 μA LSB) with 4.7 V voltage compliance from a 5-V supply (94% of `VDD`), 86% current efficiency, `< ±0.47 LSB` (`< ±0.7 μA`) DAC INL, `< 1 μs` rise time into 10 kΩ, `> 45 MΩ` measured output impedance (~1 GΩ simulated), and `45 μW` idle / `< 5 μW` standby power.\n- Validation: Functionality is verified both on the bench and in vitro in saline using a 5-site iridium oxide (IrO) silicon Michigan microelectrode probe.",
+      "method": "The authors design a 6-bit programmable bipolar current microstimulator in TSMC 0.35 μm 2P/4M n-well CMOS using 5-V thick-oxide transistors, an active-feedback folded-cascode current mirror with `M2` substrate tied to its source to suppress impact ionization, fast on/off switching (`S8–S9` with `CC = 0.8 pF`), and programmable passive electrode shorting resistors (`6.8–48 kΩ`).\n- Key Results: The 200 μm × 110 μm stimulator delivers up to 94.5 μA (1.5 μA LSB) with 4.7 V voltage compliance from a 5-V supply (94% of `VDD`), 86% current efficiency, `< ±0.47 LSB` (`< ±0.7 μA`) DAC INL, `< 1 μs` rise time into 10 kΩ, `> 45 MΩ` measured output impedance (~1 GΩ simulated), and `45 μW` idle / `< 5 μW` standby power.\n- Validation: Functionality is verified both on the bench and in vitro in saline using a 5-site iridium oxide (IrO) silicon Michigan microelectrode probe.",
+      "result": "The 200 μm × 110 μm stimulator delivers up to 94.5 μA (1.5 μA LSB) with 4.7 V voltage compliance from a 5-V supply (94% of `VDD`), 86% current efficiency, `< ±0.47 LSB` (`< ±0.7 μA`) DAC INL, `< 1 μs` rise time into 10 kΩ, `> 45 MΩ` measured output impedance (~1 GΩ simulated), and `45 μW` idle / `< 5 μW` standby power.\n- Validation: Functionality is verified both on the bench and in vitro in saline using a 5-site iridium oxide (IrO) silicon Michigan microelectrode probe."
+    },
+    "archetype": {
+      "id": "modular",
+      "name": "High-Density & Distributed Modular",
+      "badge": "High-Density",
+      "color": "#ec4899",
+      "description": "Pad-pitch matched output stages (<0.05 mm²/ch), wireless micro-implants (ultrasound/RF/optical), and scalable 64-1024+ channel stimulators."
+    },
+    "technology": "0.35 µm 2P/4M CMOS",
+    "voltage_compliance": "4.7 V (`Iout` = 94.5 μA)",
+    "supply_voltage": "Not reported",
+    "max_current": "94.5 µA",
+    "efficiency": "86% (`Iout` = 94.5 μA)",
+    "num_channels": "5",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "200 µm × 110 µm",
+    "standby_power": "45 µW (`Iout` = 0); < 5 µW (Standby)",
+    "validation_model": "In-Vivo Biological",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Schematic block diagram of the proposed integrated neural implant for activity-dependent intracortical microstimulation.",
+        "image": "papers/2008-a-high-output-impedance-current-microstimulator-for-anatomical-rewiring-of-cortical-circuitry/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Hypothetical effects of activity-dependent stimulation on long-range intracortical connectivity. Left: After injury to B, normal connections are lost (dashed arrow). Post-injury growth proteins induce local axonal spr...",
+        "image": "papers/2008-a-high-output-impedance-current-microstimulator-for-anatomical-rewiring-of-cortical-circuitry/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "a) A two-transistor cascode current mirror. b) A current mirror with boosted output impedance via active feedback.",
+        "image": "papers/2008-a-high-output-impedance-current-microstimulator-for-anatomical-rewiring-of-cortical-circuitry/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Transistor schematic of the feedback amplifier.",
+        "image": "papers/2008-a-high-output-impedance-current-microstimulator-for-anatomical-rewiring-of-cortical-circuitry/figures/figure_04.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Schematic diagram of the current-based cortical stimulator.",
+        "image": "papers/2008-a-high-output-impedance-current-microstimulator-for-anatomical-rewiring-of-cortical-circuitry/figures/figure_06.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "a) Simulated output current in Fig. 3(b) with the substrate of M2tied to its source (solid line) and to Vdd (dotted line). b) Simulated output resistance with the substrate of M2 tied to its source.",
+        "image": "papers/2008-a-high-output-impedance-current-microstimulator-for-anatomical-rewiring-of-cortical-circuitry/figures/figure_05.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Microphotograph of the fabricated chip.",
+        "image": "papers/2008-a-high-output-impedance-current-microstimulator-for-anatomical-rewiring-of-cortical-circuitry/figures/figure_07.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "Measured stimulus output current versus the output voltage for four different DAC input values.",
+        "image": "papers/2008-a-high-output-impedance-current-microstimulator-for-anatomical-rewiring-of-cortical-circuitry/figures/figure_08.png"
+      },
+      {
+        "figure_number": "10",
+        "caption": "Measured stimulus current (top) and site voltage (bottom) during in vitro experiments with the microstimulator interfaced with a silicon-substrate Michigan probe. The DAC input code and the time duration of the EN sig...",
+        "image": "papers/2008-a-high-output-impedance-current-microstimulator-for-anatomical-rewiring-of-cortical-circuitry/figures/figure_10.png"
+      },
+      {
+        "figure_number": "9",
+        "caption": "Measured stimulus output current versus DAC input codes.",
+        "image": "papers/2008-a-high-output-impedance-current-microstimulator-for-anatomical-rewiring-of-cortical-circuitry/figures/figure_09.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": "I",
+        "caption": "Summary",
+        "image": "papers/2008-a-high-output-impedance-current-microstimulator-for-anatomical-rewiring-of-cortical-circuitry/tables/table_01.png",
+        "md_file": "papers/2008-a-high-output-impedance-current-microstimulator-for-anatomical-rewiring-of-cortical-circuitry/tables/table_01.md"
+      },
+      {
+        "table_number": "II",
+        "caption": "Summary",
+        "image": "papers/2008-a-high-output-impedance-current-microstimulator-for-anatomical-rewiring-of-cortical-circuitry/tables/table_01.png",
+        "md_file": "papers/2008-a-high-output-impedance-current-microstimulator-for-anatomical-rewiring-of-cortical-circuitry/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2008-a-high-output-impedance-current-microstimulator-for-anatomical-rewiring-of-cortical-circuitry/analysis.md",
+    "paper_md_path": "papers/2008-a-high-output-impedance-current-microstimulator-for-anatomical-rewiring-of-cortical-circuitry/paper.md",
+    "pdf_path": "papers/2008-a-high-output-impedance-current-microstimulator-for-anatomical-rewiring-of-cortical-circuitry/paper.pdf"
+  },
+  {
+    "slug": "2008-a-neural-stimulator-output-stage-for-dodecapolar-electrodes",
+    "title": "A Neural Stimulator Output Stage for Dodecapolar Electrodes",
+    "authors": "F. Soulier, J.-B. Lerat, L. Gouyet, S. Bernard, G. Cathébras",
+    "affiliations": "LIRMM, Université Montpellier II - CNRS - INRIA, 161 rue Ada, 34392 Montpellier, France",
+    "publication": "IEEE Computer Society Annual Symposium on VLSI (ISVLSI)",
+    "year": 2008,
+    "doi": "10.1109/ISVLSI.2008.84",
+    "tldr": "- **Problem:** Multipolar cuff electrodes with 12 independent poles (subdivided cathode and anodes) require a stimulation output stage that can distribute/amplify current across all poles, reverse polarity (cathode/anode), support synchronous, sequential, and asynchronous waveforms, and maintain fast transients across an 8-bit (48 dB) current range.\n- **Method:** The authors evolve a basic N-type current-divider mirror into a reversible N/P-type wide-swing cascode current divider driven by an 8-bit DAC and 430-bit control bus, boosted at the mirror inputs with voltage-follower op-amps and stabilized as an active-input regulated cascode using one differential-pair op-amp per 4-branch partition.\n- **Key specifications:** Drives 12 independent electrode poles with per-pole programmable current multiplication $N \\in [1, 16]$ ($I_k = N_k \\times I_{\\text{dac}}$), 48 dB (8-bit) DAC dynamic range, 39 dB / 2 MHz stabilization differential pair supplying up to 5 µA, and four-phase biphasic/discharge waveforms (10 µs–1 ms stimulation, 100 µs neutral phase, ≤20 ms active+passive discharge).\n- **Why it matters:** Enables spatially selective functional electrical stimulation (FES) in the DEMAR project with arbitrary per-pole polarity and timing while remaining generic enough for cochlear or bladder implants.",
+    "structured_digest": {
+      "problem": "Multipolar cuff electrodes with 12 independent poles (subdivided cathode and anodes) require a stimulation output stage that can distribute/amplify current across all poles, reverse polarity (cathode/anode), support synchronous, sequential, and asynchronous waveforms, and maintain fast transients across an 8-bit (48 dB) current range.",
+      "method": "The authors evolve a basic N-type current-divider mirror into a reversible N/P-type wide-swing cascode current divider driven by an 8-bit DAC and 430-bit control bus, boosted at the mirror inputs with voltage-follower op-amps and stabilized as an active-input regulated cascode using one differential-pair op-amp per 4-branch partition.\n- **Key specifications:** Drives 12 independent electrode poles with per-pole programmable current multiplication $N \\in [1, 16]$ ($I_k = N_k \\times I_{\\text{dac}}$), 48 dB (8-bit) DAC dynamic range, 39 dB / 2 MHz stabilization differential pair supplying up to 5 µA, and four-phase biphasic/discharge waveforms (10 µs–1 ms stimulation, 100 µs neutral phase, ≤20 ms active+passive discharge).\n- **Why it matters:** Enables spatially selective functional electrical stimulation (FES) in the DEMAR project with arbitrary per-pole polarity and timing while remaining generic enough for cochlear or bladder implants."
+    },
+    "archetype": {
+      "id": "ccs",
+      "name": "Current-Controlled Stimulator (CCS)",
+      "badge": "Current-Mode",
+      "color": "#3b82f6",
+      "description": "Current-DAC or current-source output stages delivering programmable biphasic/monophasic rectangular current pulses with active or passive charge balancing."
+    },
+    "technology": "CMOS (Integrated Circuit)",
+    "voltage_compliance": "Not reported",
+    "supply_voltage": "Not reported",
+    "max_current": "5 µA",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Active discharge",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "Bench Electrical",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Typical current waveforms on twochannels of a stimulator.",
+        "image": "papers/2008-a-neural-stimulator-output-stage-for-dodecapolar-electrodes/figures/figure_01.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Simpliﬁed current divider principle.",
+        "image": "papers/2008-a-neural-stimulator-output-stage-for-dodecapolar-electrodes/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Reversible structure driving a singlepole of the electrode.",
+        "image": "papers/2008-a-neural-stimulator-output-stage-for-dodecapolar-electrodes/figures/figure_04.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Active part of the stimulation device.",
+        "image": "papers/2008-a-neural-stimulator-output-stage-for-dodecapolar-electrodes/figures/figure_02.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Wide-swing current mirror driving asingle pole.",
+        "image": "papers/2008-a-neural-stimulator-output-stage-for-dodecapolar-electrodes/figures/figure_05.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "Stabilization of the boosted currentdivider (P-type current sources).",
+        "image": "papers/2008-a-neural-stimulator-output-stage-for-dodecapolar-electrodes/figures/figure_08.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Current mirror with a boosted input.",
+        "image": "papers/2008-a-neural-stimulator-output-stage-for-dodecapolar-electrodes/figures/figure_06.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Stabilization of the boosted current divider (N-type current sources).",
+        "image": "papers/2008-a-neural-stimulator-output-stage-for-dodecapolar-electrodes/figures/figure_07.png"
+      },
+      {
+        "figure_number": "9",
+        "caption": "Control of the distribution of current.",
+        "image": "papers/2008-a-neural-stimulator-output-stage-for-dodecapolar-electrodes/figures/figure_09.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2008-a-neural-stimulator-output-stage-for-dodecapolar-electrodes/analysis.md",
+    "paper_md_path": "papers/2008-a-neural-stimulator-output-stage-for-dodecapolar-electrodes/paper.md",
+    "pdf_path": "papers/2008-a-neural-stimulator-output-stage-for-dodecapolar-electrodes/paper.pdf"
+  },
+  {
     "slug": "2008-a-partial-current-steering-biphasic-stimulation-driver-for-vestibular-prostheses",
     "title": "A Partial-Current-Steering Biphasic Stimulation Driver for Vestibular Prostheses",
     "authors": "Timothy G. Constandinou (Member, IEEE), Julius Georgiou (Member, IEEE), and Christofer Toumazou (Fellow, IEEE)",
@@ -2697,6 +2999,79 @@
     "analysis_path": "papers/2008-a-partial-current-steering-biphasic-stimulation-driver-for-vestibular-prostheses/analysis.md",
     "paper_md_path": "papers/2008-a-partial-current-steering-biphasic-stimulation-driver-for-vestibular-prostheses/paper.md",
     "pdf_path": "papers/2008-a-partial-current-steering-biphasic-stimulation-driver-for-vestibular-prostheses/paper.pdf"
+  },
+  {
+    "slug": "2008-adjusting-the-neurons-models-in-neuromimetic-ics-using-the-voltage-clamp-technique",
+    "title": "Adjusting the Neurons Models in Neuromimetic ICs using the Voltage-Clamp Technique",
+    "authors": "Sylvain Saïghi, Laure Buhry, Yannick Bornat, Gilles N'Kaoua, Jean Tomas, and Sylvie Renaud",
+    "affiliations": "IMS Laboratory – Engineering of Neuromorphic Systems, University of Bordeaux 1 – ENSEIRB / CNRS, Talence, France",
+    "publication": "2008 IEEE International Symposium on Circuits and Systems (ISCAS)",
+    "year": 2008,
+    "doi": "10.1109/ISCAS.2008.4541539",
+    "tldr": "- **Problem:** Analog neuromimetic ASICs implementing conductance-based Hodgkin-Huxley neuron models suffer from fabrication process dispersion, device mismatch, and electronic environment effects, making behavioral-level oscillation checks too imprecise to verify the actual equations computed on silicon.\n- **Method:** Applies the electrophysiology \"voltage-clamp\" technique directly on the *Pamina* neuromimetic ASIC by opening the membrane capacitance feedback loop, clamping $V_{\\text{mem}}$ with step inputs, and isolating individual ionic current generators (K, Na, Leak) via a digital topology bus to extract conductance, reversal potential, sigmoid, and time-constant parameters.\n- **Main result:** Extracted 15 biophysical parameters for a Fast Spiking (FS) inhibitory neuron from *Pamina* hardware, translated them into biological units ($C_{\\text{mem}} = 1\\ \\mu\\text{F/cm}^2$, surface $22\\times 10^{-5}\\ \\text{cm}^2$), and showed close agreement between hardware measurements and NEURON software simulations at 44.3 Hz spiking and across $F(I)$ curves ($I_{\\text{STIM}} \\in [1.5, 2.5]\\ \\text{nA}$).\n- **Why it matters:** Enables post-fabrication model extraction, closed-loop parameter tuning on analog-memory neuromorphic chips, and faster designer feedback than low-level transistor simulations.",
+    "structured_digest": {
+      "problem": "Analog neuromimetic ASICs implementing conductance-based Hodgkin-Huxley neuron models suffer from fabrication process dispersion, device mismatch, and electronic environment effects, making behavioral-level oscillation checks too imprecise to verify the actual equations computed on silicon.",
+      "method": "Applies the electrophysiology \"voltage-clamp\" technique directly on the *Pamina* neuromimetic ASIC by opening the membrane capacitance feedback loop, clamping $V_{\\text{mem}}$ with step inputs, and isolating individual ionic current generators (K, Na, Leak) via a digital topology bus to extract conductance, reversal potential, sigmoid, and time-constant parameters.",
+      "result": "Extracted 15 biophysical parameters for a Fast Spiking (FS) inhibitory neuron from *Pamina* hardware, translated them into biological units ($C_{\\text{mem}} = 1\\ \\mu\\text{F/cm}^2$, surface $22\\times 10^{-5}\\ \\text{cm}^2$), and showed close agreement between hardware measurements and NEURON software simulations at 44.3 Hz spiking and across $F(I)$ curves ($I_{\\text{STIM}} \\in [1.5, 2.5]\\ \\text{nA}$).\n- **Why it matters:** Enables post-fabrication model extraction, closed-loop parameter tuning on analog-memory neuromorphic chips, and faster designer feedback than low-level transistor simulations."
+    },
+    "archetype": {
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
+    },
+    "technology": "0.35 µm",
+    "voltage_compliance": "Not reported",
+    "supply_voltage": "Not reported",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "Bench Electrical",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Neuron electrical equivalent circuit",
+        "image": "papers/2008-adjusting-the-neurons-models-in-neuromimetic-ics-using-the-voltage-clamp-technique/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Analog computation core of the ASIC Pamina",
+        "image": "papers/2008-adjusting-the-neurons-models-in-neuromimetic-ics-using-the-voltage-clamp-technique/figures/figure_02.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Measurements on the Sodium channel. A) represents the response of Sodium channel activation. B) represents the response ofSodium channel inactivation. Both currents are multiplied per 113.6 from biological value in th...",
+        "image": "papers/2008-adjusting-the-neurons-models-in-neuromimetic-ics-using-the-voltage-clamp-technique/figures/figure_04.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Illustration of the voltage-clamp method on the ASIC, applied to the Potassium channel. A) Vmem input steps. During the experiment, steps are applied successively, with a resting period of 50 ms. Y axis scale: Vmem_AS...",
+        "image": "papers/2008-adjusting-the-neurons-models-in-neuromimetic-ics-using-the-voltage-clamp-technique/figures/figure_03.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "A) Hardware and software membrane voltages when neurons spiking at 44.3 Hz. B) Frequencies versus stimulation current curves from hardware and software simulations.",
+        "image": "papers/2008-adjusting-the-neurons-models-in-neuromimetic-ics-using-the-voltage-clamp-technique/figures/figure_05.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": "I",
+        "caption": "EXTRACTED MODEL PARAMETERS (FS NEURON)",
+        "image": "papers/2008-adjusting-the-neurons-models-in-neuromimetic-ics-using-the-voltage-clamp-technique/tables/table_01.png",
+        "md_file": "papers/2008-adjusting-the-neurons-models-in-neuromimetic-ics-using-the-voltage-clamp-technique/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2008-adjusting-the-neurons-models-in-neuromimetic-ics-using-the-voltage-clamp-technique/analysis.md",
+    "paper_md_path": "papers/2008-adjusting-the-neurons-models-in-neuromimetic-ics-using-the-voltage-clamp-technique/paper.md",
+    "pdf_path": "papers/2008-adjusting-the-neurons-models-in-neuromimetic-ics-using-the-voltage-clamp-technique/paper.pdf"
   },
   {
     "slug": "2008-an-integrated-implantable-stimulator-that-is-fail-safe-without-off-chip-blocking-capacitors",
@@ -2887,6 +3262,285 @@
     "pdf_path": "papers/2008-an-integrated-implantable-stimulator-that-is-fail-safe-without-off-chip-blocking-capacitors/paper.pdf"
   },
   {
+    "slug": "2008-cmos-lsi-based-multi-chip-flexible-retinal-prosthesis-device-for-subretinal-implantation",
+    "title": "CMOS LSI-based multi-chip flexible retinal prosthesis device for subretinal implantation",
+    "authors": "T. Tokuda¹, S. Sawamura¹, Y. Terasawa², Y. Tano³, and J. Ohta¹",
+    "affiliations": "¹ Graduate School of Materials Science, Nara Institute of Science and Technology (NAIST), Takayama-cho 8916-5, Ikoma, Nara, 630-0192, JAPAN; ² Vision Institute, R&D Div., NIDEK Co., Ltd., Hama 73-1, Gamagori, Aichi, JAPAN; ³ Graduate School of Medicine, Osaka University, 2-15 Yamadaoka, Suita, Osaka 565-0871, JAPAN",
+    "publication": "IEEE 2008 Custom Integrated Circuits Conference (CICC)",
+    "year": 2008,
+    "doi": "",
+    "tldr": "- Problem: High-channel-count retinal prostheses (1000+ channels) cannot be built without LSI multiplexing, yet rigid monolithic CMOS dies cannot conform to the curvature of the eyeball, and subretinal light-controlled stimulation typically requires extra control lines.\n- Method: A \"multi-chip flexible stimulator\" places an array of 600 μm × 600 μm 0.35 μm CMOS unit chips (each with 9 stimulation electrodes and a 4-wire bus: `VDD`, `GND`, `CONT`, `STIM`) on a polyimide flexible substrate, separated by Deep RIE; an active pixel sensor (APS) with an inverter and latch is added per electrode using the `CONT` addressing pulse width to set integration time.\n- Main result: A 1 × 4 unit-chip stimulator (12 electrodes) demonstrated sufficient flexibility to fit a rabbit eye, evoked clear electrically evoked potentials (EEPs) in rabbit visual cortex at ≥ 100 μA (500 μs anodic pulse), and achieved light-gated stimulation with adjustable threshold intensity (~55 μW at 0.3 ms down to ~5.6 μW at 6 ms accumulation time) without additional input lines.\n- Why it matters: Combines mechanical conformability of distributed small CMOS chiplets with single-wire-multiplexed addressing and adjustable-sensitivity local photosensing for subretinal implantation.",
+    "structured_digest": {
+      "problem": "High-channel-count retinal prostheses (1000+ channels) cannot be built without LSI multiplexing, yet rigid monolithic CMOS dies cannot conform to the curvature of the eyeball, and subretinal light-controlled stimulation typically requires extra control lines.\n- Method: A \"multi-chip flexible stimulator\" places an array of 600 μm × 600 μm 0.35 μm CMOS unit chips (each with 9 stimulation electrodes and a 4-wire bus: `VDD`, `GND`, `CONT`, `STIM`) on a polyimide flexible substrate, separated by Deep RIE; an active pixel sensor (APS) with an inverter and latch is added per electrode using the `CONT` addressing pulse width to set integration time.\n- Main result: A 1 × 4 unit-chip stimulator (12 electrodes) demonstrated sufficient flexibility to fit a rabbit eye, evoked clear electrically evoked potentials (EEPs) in rabbit visual cortex at ≥ 100 μA (500 μs anodic pulse), and achieved light-gated stimulation with adjustable threshold intensity (~55 μW at 0.3 ms down to ~5.6 μW at 6 ms accumulation time) without additional input lines.\n- Why it matters: Combines mechanical conformability of distributed small CMOS chiplets with single-wire-multiplexed addressing and adjustable-sensitivity local photosensing for subretinal implantation.",
+      "method": "A \"multi-chip flexible stimulator\" places an array of 600 μm × 600 μm 0.35 μm CMOS unit chips (each with 9 stimulation electrodes and a 4-wire bus: `VDD`, `GND`, `CONT`, `STIM`) on a polyimide flexible substrate, separated by Deep RIE; an active pixel sensor (APS) with an inverter and latch is added per electrode using the `CONT` addressing pulse width to set integration time.\n- Main result: A 1 × 4 unit-chip stimulator (12 electrodes) demonstrated sufficient flexibility to fit a rabbit eye, evoked clear electrically evoked potentials (EEPs) in rabbit visual cortex at ≥ 100 μA (500 μs anodic pulse), and achieved light-gated stimulation with adjustable threshold intensity (~55 μW at 0.3 ms down to ~5.6 μW at 6 ms accumulation time) without additional input lines.\n- Why it matters: Combines mechanical conformability of distributed small CMOS chiplets with single-wire-multiplexed addressing and adjustable-sensitivity local photosensing for subretinal implantation.",
+      "result": "A 1 × 4 unit-chip stimulator (12 electrodes) demonstrated sufficient flexibility to fit a rabbit eye, evoked clear electrically evoked potentials (EEPs) in rabbit visual cortex at ≥ 100 μA (500 μs anodic pulse), and achieved light-gated stimulation with adjustable threshold intensity (~55 μW at 0.3 ms down to ~5.6 μW at 6 ms accumulation time) without additional input lines.\n- Why it matters: Combines mechanical conformability of distributed small CMOS chiplets with single-wire-multiplexed addressing and adjustable-sensitivity local photosensing for subretinal implantation."
+    },
+    "archetype": {
+      "id": "ccs",
+      "name": "Current-Controlled Stimulator (CCS)",
+      "badge": "Current-Mode",
+      "color": "#3b82f6",
+      "description": "Current-DAC or current-source output stages delivering programmable biphasic/monophasic rectangular current pulses with active or passive charge balancing."
+    },
+    "technology": "0.35 µm CMOS",
+    "voltage_compliance": "Not reported",
+    "supply_voltage": "Not reported",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "12",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "In-Vivo Biological",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Concept of multi-chip flexible retinal stimulator.",
+        "image": "papers/2008-cmos-lsi-based-multi-chip-flexible-retinal-prosthesis-device-for-subretinal-implantation/figures/figure_01.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Multi-chip retinal stimulator with 1 x 4 configuration",
+        "image": "papers/2008-cmos-lsi-based-multi-chip-flexible-retinal-prosthesis-device-for-subretinal-implantation/figures/figure_04.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "(a) Block diagram and (b) layout of the unit chip.",
+        "image": "papers/2008-cmos-lsi-based-multi-chip-flexible-retinal-prosthesis-device-for-subretinal-implantation/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Structure of the multi-chip flexible retinal sitmulator.",
+        "image": "papers/2008-cmos-lsi-based-multi-chip-flexible-retinal-prosthesis-device-for-subretinal-implantation/figures/figure_03.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Retinal stimulator inserted on rabbit’s sclera",
+        "image": "papers/2008-cmos-lsi-based-multi-chip-flexible-retinal-prosthesis-device-for-subretinal-implantation/figures/figure_05.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "EEP signals evoked by the stimulation with the multi-chip",
+        "image": "papers/2008-cmos-lsi-based-multi-chip-flexible-retinal-prosthesis-device-for-subretinal-implantation/figures/figure_06.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "Photosensing circuitry implemened on the retinal stimulator",
+        "image": "papers/2008-cmos-lsi-based-multi-chip-flexible-retinal-prosthesis-device-for-subretinal-implantation/figures/figure_08.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "EEP signals evoked by the stimulation with the multi-chip",
+        "image": "papers/2008-cmos-lsi-based-multi-chip-flexible-retinal-prosthesis-device-for-subretinal-implantation/figures/figure_07.png"
+      },
+      {
+        "figure_number": "9",
+        "caption": "Sitnal tranfer demonstrations in illuminated / dark situations",
+        "image": "papers/2008-cmos-lsi-based-multi-chip-flexible-retinal-prosthesis-device-for-subretinal-implantation/figures/figure_09.png"
+      },
+      {
+        "figure_number": "10",
+        "caption": "Threshold light intensity of the photosensing function",
+        "image": "papers/2008-cmos-lsi-based-multi-chip-flexible-retinal-prosthesis-device-for-subretinal-implantation/figures/figure_10.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2008-cmos-lsi-based-multi-chip-flexible-retinal-prosthesis-device-for-subretinal-implantation/analysis.md",
+    "paper_md_path": "papers/2008-cmos-lsi-based-multi-chip-flexible-retinal-prosthesis-device-for-subretinal-implantation/paper.md",
+    "pdf_path": "papers/2008-cmos-lsi-based-multi-chip-flexible-retinal-prosthesis-device-for-subretinal-implantation/paper.pdf"
+  },
+  {
+    "slug": "2008-ic-for-neural-signal-regeneration",
+    "title": "IC for Neural Signal Regeneration",
+    "authors": "LI Wenyuan, WANG Zhigong",
+    "affiliations": "Institute of RF- & OE-ICs, Southeast University, Nanjing, Jiangsu 210096, China",
+    "publication": "2008 9th International Conference on Solid-State and Integrated-Circuit Technology (ICSICT)",
+    "year": 2008,
+    "doi": "10.1109/ICSICT.2008.4734892",
+    "tldr": "- Problem: Injured central or peripheral nerve bundles lose signal continuity; prior discrete-component 4-channel neural signal regeneration modules are too bulky for implantable use.\n- Method: A 6-channel neural signal regenerating IC in CSMC 0.6 μm CMOS integrating an AC-coupled RC network, a three-op-amp instrumentation amplifier with adjustable gain, a unity-gain buffer, and a rail-to-rail differential-phase FES output stage with over-current limiting.\n- Main results: On-wafer measurements under ±2.5 V supplies show <50 mW total DC power, 50–90 dB variable gain, >30 kHz 3 dB bandwidth, and 118 mΩ output resistance in a 2.82 mm × 2.00 mm die; packaged chips regenerated neural signals in vivo on rat sciatic nerve bundles and spinal cords.\n- Why it matters: Demonstrates an early multi-channel monolithic CMOS \"electronic neural bridge\" (recording-to-FES regeneration) validated both on-wafer and in vivo in animal models.",
+    "structured_digest": {
+      "problem": "Injured central or peripheral nerve bundles lose signal continuity; prior discrete-component 4-channel neural signal regeneration modules are too bulky for implantable use.\n- Method: A 6-channel neural signal regenerating IC in CSMC 0.6 μm CMOS integrating an AC-coupled RC network, a three-op-amp instrumentation amplifier with adjustable gain, a unity-gain buffer, and a rail-to-rail differential-phase FES output stage with over-current limiting.\n- Main results: On-wafer measurements under ±2.5 V supplies show <50 mW total DC power, 50–90 dB variable gain, >30 kHz 3 dB bandwidth, and 118 mΩ output resistance in a 2.82 mm × 2.00 mm die; packaged chips regenerated neural signals in vivo on rat sciatic nerve bundles and spinal cords.\n- Why it matters: Demonstrates an early multi-channel monolithic CMOS \"electronic neural bridge\" (recording-to-FES regeneration) validated both on-wafer and in vivo in animal models.",
+      "method": "A 6-channel neural signal regenerating IC in CSMC 0.6 μm CMOS integrating an AC-coupled RC network, a three-op-amp instrumentation amplifier with adjustable gain, a unity-gain buffer, and a rail-to-rail differential-phase FES output stage with over-current limiting.\n- Main results: On-wafer measurements under ±2.5 V supplies show <50 mW total DC power, 50–90 dB variable gain, >30 kHz 3 dB bandwidth, and 118 mΩ output resistance in a 2.82 mm × 2.00 mm die; packaged chips regenerated neural signals in vivo on rat sciatic nerve bundles and spinal cords.\n- Why it matters: Demonstrates an early multi-channel monolithic CMOS \"electronic neural bridge\" (recording-to-FES regeneration) validated both on-wafer and in vivo in animal models.",
+      "result": "On-wafer measurements under ±2.5 V supplies show <50 mW total DC power, 50–90 dB variable gain, >30 kHz 3 dB bandwidth, and 118 mΩ output resistance in a 2.82 mm × 2.00 mm die; packaged chips regenerated neural signals in vivo on rat sciatic nerve bundles and spinal cords.\n- Why it matters: Demonstrates an early multi-channel monolithic CMOS \"electronic neural bridge\" (recording-to-FES regeneration) validated both on-wafer and in vivo in animal models."
+    },
+    "archetype": {
+      "id": "ccs",
+      "name": "Current-Controlled Stimulator (CCS)",
+      "badge": "Current-Mode",
+      "color": "#3b82f6",
+      "description": "Current-DAC or current-source output stages delivering programmable biphasic/monophasic rectangular current pulses with active or passive charge balancing."
+    },
+    "technology": "0.6 µm CMOS",
+    "voltage_compliance": "Bounded by supply (±2.5 V)",
+    "supply_voltage": "±2.5 V dual supply",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "4",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "2.82 mm × 2.00 mm (6 identical channels integrated on one die)",
+    "standby_power": "Not reported",
+    "validation_model": "In-Vivo Biological",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "3",
+        "caption": "Structure ofthe FES circuit",
+        "image": "papers/2008-ic-for-neural-signal-regeneration/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Photograph ofthe chip",
+        "image": "papers/2008-ic-for-neural-signal-regeneration/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Output signal when input 1 Hz sine signal",
+        "image": "papers/2008-ic-for-neural-signal-regeneration/figures/figure_05.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2008-ic-for-neural-signal-regeneration/analysis.md",
+    "paper_md_path": "papers/2008-ic-for-neural-signal-regeneration/paper.md",
+    "pdf_path": "papers/2008-ic-for-neural-signal-regeneration/paper.pdf"
+  },
+  {
+    "slug": "2008-implantable-packaging-technique-featuring-through-wafer-interconnects-and-low-temperature-direct-bond",
+    "title": "Implantable Packaging Technique Featuring Through Wafer Interconnects and Low Temperature Direct Bond",
+    "authors": "James Lee",
+    "affiliations": "Applied Microengineering Ltd (AML), Didcot, Oxfordshire, UK (packages fabricated at AML Bondcentre facility, Combined Microstructure Facility (CMF), Rutherford Appleton Laboratories, Didcot, UK)",
+    "publication": "Not reported in PDF (archived in IEEE Xplore)",
+    "year": 2008,
+    "doi": "",
+    "tldr": "- Problem: Implantable smart neural systems require compact, biocompatible, hermetic packaging for CMOS ASICs because water diffuses through silicone rubber (PDMS), yet CMOS circuits cannot tolerate high-temperature wafer-bonding anneals.\n- Method: A chip-to-wafer (C2W) wafer-level packaging flow bonds gold-bumped known-good 2-channel mixed-signal CMOS ASICs onto solid gold electroplated through-wafer interconnects (aspect ratio 5, 350 μm depth), hermetically seals them with a 1000 μm cap wafer via free-radical-activated silicon–silicon direct bonding annealed at 200 °C, and forms flexible platinum-metallised PDMS nerve cuffs via excimer laser ablation and autocatalytic plating.\n- Main result: Demonstrates a 7-device-per-100 mm wafer C2W packaging architecture for the EU FP6 IMANE vagus nerve stimulation cuff, exposing only biocompatible PDMS and platinum to tissue while isolating the ASIC and interconnects inside a hermetic silicon cavity.\n- Why it matters: Enables industrial-scale, low-temperature (<200 °C) hermetic CMOS packaging with low-impedance through-wafer vias, avoiding wafer-to-wafer (W2W) yield loss and CMOS real-estate wastage on multi-project wafers.",
+    "structured_digest": {
+      "problem": "Implantable smart neural systems require compact, biocompatible, hermetic packaging for CMOS ASICs because water diffuses through silicone rubber (PDMS), yet CMOS circuits cannot tolerate high-temperature wafer-bonding anneals.\n- Method: A chip-to-wafer (C2W) wafer-level packaging flow bonds gold-bumped known-good 2-channel mixed-signal CMOS ASICs onto solid gold electroplated through-wafer interconnects (aspect ratio 5, 350 μm depth), hermetically seals them with a 1000 μm cap wafer via free-radical-activated silicon–silicon direct bonding annealed at 200 °C, and forms flexible platinum-metallised PDMS nerve cuffs via excimer laser ablation and autocatalytic plating.\n- Main result: Demonstrates a 7-device-per-100 mm wafer C2W packaging architecture for the EU FP6 IMANE vagus nerve stimulation cuff, exposing only biocompatible PDMS and platinum to tissue while isolating the ASIC and interconnects inside a hermetic silicon cavity.\n- Why it matters: Enables industrial-scale, low-temperature (<200 °C) hermetic CMOS packaging with low-impedance through-wafer vias, avoiding wafer-to-wafer (W2W) yield loss and CMOS real-estate wastage on multi-project wafers.",
+      "method": "A chip-to-wafer (C2W) wafer-level packaging flow bonds gold-bumped known-good 2-channel mixed-signal CMOS ASICs onto solid gold electroplated through-wafer interconnects (aspect ratio 5, 350 μm depth), hermetically seals them with a 1000 μm cap wafer via free-radical-activated silicon–silicon direct bonding annealed at 200 °C, and forms flexible platinum-metallised PDMS nerve cuffs via excimer laser ablation and autocatalytic plating.\n- Main result: Demonstrates a 7-device-per-100 mm wafer C2W packaging architecture for the EU FP6 IMANE vagus nerve stimulation cuff, exposing only biocompatible PDMS and platinum to tissue while isolating the ASIC and interconnects inside a hermetic silicon cavity.\n- Why it matters: Enables industrial-scale, low-temperature (<200 °C) hermetic CMOS packaging with low-impedance through-wafer vias, avoiding wafer-to-wafer (W2W) yield loss and CMOS real-estate wastage on multi-project wafers.",
+      "result": "Demonstrates a 7-device-per-100 mm wafer C2W packaging architecture for the EU FP6 IMANE vagus nerve stimulation cuff, exposing only biocompatible PDMS and platinum to tissue while isolating the ASIC and interconnects inside a hermetic silicon cavity.\n- Why it matters: Enables industrial-scale, low-temperature (<200 °C) hermetic CMOS packaging with low-impedance through-wafer vias, avoiding wafer-to-wafer (W2W) yield loss and CMOS real-estate wastage on multi-project wafers."
+    },
+    "archetype": {
+      "id": "ccs",
+      "name": "Current-Controlled Stimulator (CCS)",
+      "badge": "Current-Mode",
+      "color": "#3b82f6",
+      "description": "Current-DAC or current-source output stages delivering programmable biphasic/monophasic rectangular current pulses with active or passive charge balancing."
+    },
+    "technology": "CMOS (Integrated Circuit)",
+    "voltage_compliance": "Not reported",
+    "supply_voltage": "Not reported",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "2",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "In-Vivo Biological",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "IMANE system for vagus nerve stimulation [2] The cuff comprises a mixed signal ASIC hermetically sealed within a biocompatible package, connected via hermetic through wafer interconnects to a miniature nerve electrode...",
+        "image": "papers/2008-implantable-packaging-technique-featuring-through-wafer-interconnects-and-low-temperature-direct-bond/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Schematic view of the proposed package.",
+        "image": "papers/2008-implantable-packaging-technique-featuring-through-wafer-interconnects-and-low-temperature-direct-bond/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Wafer level package showing 7 devices on a 100mm wafer Pins of the ASIC chip are electrically connected to cuff electrodes and master unit. The ASIC must be protected from the body, and the body protected from the cuff.",
+        "image": "papers/2008-implantable-packaging-technique-featuring-through-wafer-interconnects-and-low-temperature-direct-bond/figures/figure_03.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2008-implantable-packaging-technique-featuring-through-wafer-interconnects-and-low-temperature-direct-bond/analysis.md",
+    "paper_md_path": "papers/2008-implantable-packaging-technique-featuring-through-wafer-interconnects-and-low-temperature-direct-bond/paper.md",
+    "pdf_path": "papers/2008-implantable-packaging-technique-featuring-through-wafer-interconnects-and-low-temperature-direct-bond/paper.pdf"
+  },
+  {
+    "slug": "2008-multi-finger-structure-and-pulsed-powering-operation-scheme-for-cmos-lsi-based-flexible-stimulator-for-retinal-prosthesis",
+    "title": "Multi-finger structure and pulsed-powering operation scheme for CMOS LSI-based flexible stimulator for retinal prosthesis",
+    "authors": "T. Tokuda, R. Asano, K. Hiyama, Y. Terasawa, K. Nishida, Y. Kitaguchi, T. Fujikado, Y. Tano, and J. Ohta",
+    "affiliations": "T. Tokuda, R. Asano, K. Hiyama, J. Ohta: Nara Institute of Science and Technology (printed as Nara Institute Science and Technology), Ikoma, Nara, Japan; Y. Terasawa: Vision Institute, R&D Div., NIDEK Co., Ltd., Gamagori, Aichi, Japan; K. Nishida, Y. Kitaguchi, T. Fujikado, Y. Tano: Graduate School of Medicine, Osaka University, Suita, Osaka, Japan",
+    "publication": "30th Annual International IEEE EMBS Conference (Vancouver, British Columbia, Canada, August 20–24, 2008)",
+    "year": 2008,
+    "doi": "",
+    "tldr": "- Problem: Single-finger multi-chip CMOS retinal stimulators have limited two-dimensional conformability to the nearly spherical retina, and continuous DC powering poses biological safety risks if electrical/mechanical leakage occurs between the DC supply and tissue.\n- Method: The authors propose (1) a branched multi-finger flexible polyimide substrate architecture (no cross-connections between fingers) carrying 600 µm-wide 9-electrode CMOS unit chips, and (2) a pulsed-powering operation scheme using an on-chip NMOS unidirectional power switch, a 1 pF poly-capacitor (`Cpoly`), and an NMOS STIM-line safety switch to sustain internal supply (`VDDInt`) during a powerless stimulation phase.\n- Main results: A fabricated dual-finger stimulator (8 unit chips, ~50 mm finger length) was implanted in rabbit sclera pockets (suprachoroidal transretinal stimulation, STS) and evoked clear electrically evoked potentials (EEPs) in the visual cortex across electrodes on both fingers under 500 µA, 500 µs anodic monophasic stimulation. Analog circuit simulations with a 20 kΩ load showed `VDDInt` decays on the order of 10 ms after `VDDExt` (5 V) is pulled down, supporting 1 mA / 1 ms biphasic pulse pairs for 20 ms (first two pulse pairs).\n- Why it matters: Enables 2D-conformable high-resolution retinal arrays without inter-finger cross-wiring and provides a low-overhead, fail-safe powerless stimulation mode that automatically disconnects failed unit chips when `VDDInt` drops.",
+    "structured_digest": {
+      "problem": "Single-finger multi-chip CMOS retinal stimulators have limited two-dimensional conformability to the nearly spherical retina, and continuous DC powering poses biological safety risks if electrical/mechanical leakage occurs between the DC supply and tissue.\n- Method: The authors propose (1) a branched multi-finger flexible polyimide substrate architecture (no cross-connections between fingers) carrying 600 µm-wide 9-electrode CMOS unit chips, and (2) a pulsed-powering operation scheme using an on-chip NMOS unidirectional power switch, a 1 pF poly-capacitor (`Cpoly`), and an NMOS STIM-line safety switch to sustain internal supply (`VDDInt`) during a powerless stimulation phase.\n- Main results: A fabricated dual-finger stimulator (8 unit chips, ~50 mm finger length) was implanted in rabbit sclera pockets (suprachoroidal transretinal stimulation, STS) and evoked clear electrically evoked potentials (EEPs) in the visual cortex across electrodes on both fingers under 500 µA, 500 µs anodic monophasic stimulation. Analog circuit simulations with a 20 kΩ load showed `VDDInt` decays on the order of 10 ms after `VDDExt` (5 V) is pulled down, supporting 1 mA / 1 ms biphasic pulse pairs for 20 ms (first two pulse pairs).\n- Why it matters: Enables 2D-conformable high-resolution retinal arrays without inter-finger cross-wiring and provides a low-overhead, fail-safe powerless stimulation mode that automatically disconnects failed unit chips when `VDDInt` drops.",
+      "method": "The authors propose (1) a branched multi-finger flexible polyimide substrate architecture (no cross-connections between fingers) carrying 600 µm-wide 9-electrode CMOS unit chips, and (2) a pulsed-powering operation scheme using an on-chip NMOS unidirectional power switch, a 1 pF poly-capacitor (`Cpoly`), and an NMOS STIM-line safety switch to sustain internal supply (`VDDInt`) during a powerless stimulation phase.\n- Main results: A fabricated dual-finger stimulator (8 unit chips, ~50 mm finger length) was implanted in rabbit sclera pockets (suprachoroidal transretinal stimulation, STS) and evoked clear electrically evoked potentials (EEPs) in the visual cortex across electrodes on both fingers under 500 µA, 500 µs anodic monophasic stimulation. Analog circuit simulations with a 20 kΩ load showed `VDDInt` decays on the order of 10 ms after `VDDExt` (5 V) is pulled down, supporting 1 mA / 1 ms biphasic pulse pairs for 20 ms (first two pulse pairs).\n- Why it matters: Enables 2D-conformable high-resolution retinal arrays without inter-finger cross-wiring and provides a low-overhead, fail-safe powerless stimulation mode that automatically disconnects failed unit chips when `VDDInt` drops.",
+      "result": "A fabricated dual-finger stimulator (8 unit chips, ~50 mm finger length) was implanted in rabbit sclera pockets (suprachoroidal transretinal stimulation, STS) and evoked clear electrically evoked potentials (EEPs) in the visual cortex across electrodes on both fingers under 500 µA, 500 µs anodic monophasic stimulation. Analog circuit simulations with a 20 kΩ load showed `VDDInt` decays on the order of 10 ms after `VDDExt` (5 V) is pulled down, supporting 1 mA / 1 ms biphasic pulse pairs for 20 ms (first two pulse pairs).\n- Why it matters: Enables 2D-conformable high-resolution retinal arrays without inter-finger cross-wiring and provides a low-overhead, fail-safe powerless stimulation mode that automatically disconnects failed unit chips when `VDDInt` drops."
+    },
+    "archetype": {
+      "id": "ccs",
+      "name": "Current-Controlled Stimulator (CCS)",
+      "badge": "Current-Mode",
+      "color": "#3b82f6",
+      "description": "Current-DAC or current-source output stages delivering programmable biphasic/monophasic rectangular current pulses with active or passive charge balancing."
+    },
+    "technology": "CMOS (Integrated Circuit)",
+    "voltage_compliance": "Not reported",
+    "supply_voltage": "Not reported",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "9",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "In-Vivo Biological",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "4",
+        "caption": "Wiring pattern of multi-finger retinal stimulator",
+        "image": "papers/2008-multi-finger-structure-and-pulsed-powering-operation-scheme-for-cmos-lsi-based-flexible-stimulator-for-retinal-prosthesis/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Fabricated dual-finger retinal stimulator",
+        "image": "papers/2008-multi-finger-structure-and-pulsed-powering-operation-scheme-for-cmos-lsi-based-flexible-stimulator-for-retinal-prosthesis/figures/figure_05.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "(a) Block diagram and (b) layout of the unit chip.",
+        "image": "papers/2008-multi-finger-structure-and-pulsed-powering-operation-scheme-for-cmos-lsi-based-flexible-stimulator-for-retinal-prosthesis/figures/figure_02.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Insertion position of the dual-finger stimulator",
+        "image": "papers/2008-multi-finger-structure-and-pulsed-powering-operation-scheme-for-cmos-lsi-based-flexible-stimulator-for-retinal-prosthesis/figures/figure_06.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Operating sequences of the multi-chip stimulator; (a) normal (continuous-powering) operation, and (b) pulsed-powering operation",
+        "image": "papers/2008-multi-finger-structure-and-pulsed-powering-operation-scheme-for-cmos-lsi-based-flexible-stimulator-for-retinal-prosthesis/figures/figure_03.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "EEP traces obtained by the stimulation using the fabricated dual-finger stimulator.",
+        "image": "papers/2008-multi-finger-structure-and-pulsed-powering-operation-scheme-for-cmos-lsi-based-flexible-stimulator-for-retinal-prosthesis/figures/figure_07.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "Configuration for pulsed-powering operation.",
+        "image": "papers/2008-multi-finger-structure-and-pulsed-powering-operation-scheme-for-cmos-lsi-based-flexible-stimulator-for-retinal-prosthesis/figures/figure_08.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2008-multi-finger-structure-and-pulsed-powering-operation-scheme-for-cmos-lsi-based-flexible-stimulator-for-retinal-prosthesis/analysis.md",
+    "paper_md_path": "papers/2008-multi-finger-structure-and-pulsed-powering-operation-scheme-for-cmos-lsi-based-flexible-stimulator-for-retinal-prosthesis/paper.md",
+    "pdf_path": "papers/2008-multi-finger-structure-and-pulsed-powering-operation-scheme-for-cmos-lsi-based-flexible-stimulator-for-retinal-prosthesis/paper.pdf"
+  },
+  {
     "slug": "2008-stimulus-artifact-elimination-in-a-multi-electrode-system",
     "title": "Stimulus-Artifact Elimination in a Multi-Electrode System",
     "authors": "Edgar A. Brown (Senior Member, IEEE), James D. Ross (Student Member, IEEE), Richard A. Blum (Student Member, IEEE), Yoonkey Nam (Member, IEEE), Bruce C. Wheeler (Senior Member, IEEE), and Stephen P. DeWeerth (Senior Member, IEEE)",
@@ -3004,6 +3658,170 @@
     "analysis_path": "papers/2008-stimulus-artifact-elimination-in-a-multi-electrode-system/analysis.md",
     "paper_md_path": "papers/2008-stimulus-artifact-elimination-in-a-multi-electrode-system/paper.md",
     "pdf_path": "papers/2008-stimulus-artifact-elimination-in-a-multi-electrode-system/paper.pdf"
+  },
+  {
+    "slug": "2008-systems-design-of-a-high-resolution-retinal-prosthesis",
+    "title": "Systems Design of a High Resolution Retinal Prosthesis",
+    "authors": "James D. Weiland, Wolfgang Fink, Mark S. Humayun, Wentai Liu, Wen Li, Mohanasankar Sivaprakasam, Yu-Chong Tai, Mark A. Tarbell",
+    "affiliations": "1: Doheny Eye Institute, Department of Ophthalmology, Keck School of Medicine, University of Southern California, Los Angeles, CA; 2: Division of Physics, Mathematics and Astronomy, California Institute of Technology, Pasadena, CA, USA; 3: Department of Electrical Engineering, University of California, Santa Cruz, CA, USA; 4: Electrical Engineering, Division of Engineering and Applied Science, California Institute of Technology, Pasadena, CA, USA",
+    "publication": "2008 IEEE International Electron Devices Meeting (IEDM)",
+    "year": 2008,
+    "doi": "10.1109/IEDM.2008.4796682",
+    "tldr": "- Problem: Restoring functional vision (face recognition, reading, unaided mobility) in outer retinal degenerative diseases such as age-related macular degeneration (AMD) and retinitis pigmentosa (RP) is estimated to require 600–1000 electrodes, whereas state-of-the-art implantable neural stimulators had at most 22 tissue contacts.\n- Method: The authors co-design a 1000-channel epiretinal prosthesis integrating (1) a real-time 30 fps Artificial Vision Simulator (AVS) with a TCP/IP data exchange protocol, (2) a dual-band inductive telemetry link (20 MHz DPSK forward data up to 2 Mbps, LSK reverse power feedback), (3) a 30 V-rated deep-submicron high-voltage CMOS stimulator ASIC with dedicated per-electrode current drivers, and (4) a monolithic parylene-C chip-level integrated interconnect (CL-I2) MEMS packaging process.\n- Results: Real-time 30 fps image processing, wireless power/clock/data recovery over dual-band telemetry with a MEMS coil, 6-month in vivo biocompatibility of a 1000-electrode (5 × 6 mm) parylene array, RFID-based CL-I2 coil communication, and accelerated-lifetime testing projecting >60 years of intact parylene packaging at 37 °C are demonstrated.\n- Significance: Establishes an end-to-end system architecture and microfabrication/packaging pathway to scale epiretinal implants from ~22 channels toward 1000-channel functional prosthetic vision.",
+    "structured_digest": {
+      "problem": "Restoring functional vision (face recognition, reading, unaided mobility) in outer retinal degenerative diseases such as age-related macular degeneration (AMD) and retinitis pigmentosa (RP) is estimated to require 600–1000 electrodes, whereas state-of-the-art implantable neural stimulators had at most 22 tissue contacts.\n- Method: The authors co-design a 1000-channel epiretinal prosthesis integrating (1) a real-time 30 fps Artificial Vision Simulator (AVS) with a TCP/IP data exchange protocol, (2) a dual-band inductive telemetry link (20 MHz DPSK forward data up to 2 Mbps, LSK reverse power feedback), (3) a 30 V-rated deep-submicron high-voltage CMOS stimulator ASIC with dedicated per-electrode current drivers, and (4) a monolithic parylene-C chip-level integrated interconnect (CL-I2) MEMS packaging process.\n- Results: Real-time 30 fps image processing, wireless power/clock/data recovery over dual-band telemetry with a MEMS coil, 6-month in vivo biocompatibility of a 1000-electrode (5 × 6 mm) parylene array, RFID-based CL-I2 coil communication, and accelerated-lifetime testing projecting >60 years of intact parylene packaging at 37 °C are demonstrated.\n- Significance: Establishes an end-to-end system architecture and microfabrication/packaging pathway to scale epiretinal implants from ~22 channels toward 1000-channel functional prosthetic vision.",
+      "method": "The authors co-design a 1000-channel epiretinal prosthesis integrating (1) a real-time 30 fps Artificial Vision Simulator (AVS) with a TCP/IP data exchange protocol, (2) a dual-band inductive telemetry link (20 MHz DPSK forward data up to 2 Mbps, LSK reverse power feedback), (3) a 30 V-rated deep-submicron high-voltage CMOS stimulator ASIC with dedicated per-electrode current drivers, and (4) a monolithic parylene-C chip-level integrated interconnect (CL-I2) MEMS packaging process.\n- Results: Real-time 30 fps image processing, wireless power/clock/data recovery over dual-band telemetry with a MEMS coil, 6-month in vivo biocompatibility of a 1000-electrode (5 × 6 mm) parylene array, RFID-based CL-I2 coil communication, and accelerated-lifetime testing projecting >60 years of intact parylene packaging at 37 °C are demonstrated.\n- Significance: Establishes an end-to-end system architecture and microfabrication/packaging pathway to scale epiretinal implants from ~22 channels toward 1000-channel functional prosthetic vision.",
+      "result": "Real-time 30 fps image processing, wireless power/clock/data recovery over dual-band telemetry with a MEMS coil, 6-month in vivo biocompatibility of a 1000-electrode (5 × 6 mm) parylene array, RFID-based CL-I2 coil communication, and accelerated-lifetime testing projecting >60 years of intact parylene packaging at 37 °C are demonstrated.\n- Significance: Establishes an end-to-end system architecture and microfabrication/packaging pathway to scale epiretinal implants from ~22 channels toward 1000-channel functional prosthetic vision.",
+      "significance": "Establishes an end-to-end system architecture and microfabrication/packaging pathway to scale epiretinal implants from ~22 channels toward 1000-channel functional prosthetic vision."
+    },
+    "archetype": {
+      "id": "hv_bcd",
+      "name": "High-Voltage BCD & Output Drivers",
+      "badge": "High-Voltage",
+      "color": "#f59e0b",
+      "description": "High-voltage BCD, DMOS, or stacked CMOS drivers providing >12V to 100V compliance for high-impedance microelectrodes and deep neural tissue."
+    },
+    "technology": "9 V max compliance; 30 V high-voltage deep-submicron CMOS",
+    "voltage_compliance": "30 V",
+    "supply_voltage": "Not reported",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "1000",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "In-Vivo Biological",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Conceptual diagram of retinal prosthesis system. A video camera on a pair of glasses captures information. A wearable computer (not shown) processes video information and transmits it to the implant. Power is also sen...",
+        "image": "papers/2008-systems-design-of-a-high-resolution-retinal-prosthesis/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Artificial Vision Simulator (AVS) [8, 9]: user-defined pixelation and real time image processing of captured camera video stream, (resolution here: 16 x 16): raw camera image of door (left), gray scale enhancement (mi...",
+        "image": "papers/2008-systems-design-of-a-high-resolution-retinal-prosthesis/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "(Top) Dual band telemetry block diagram (Bottom) Demonstration of simultaneous power and data transmission. Note a MEMS coil is used for data receive.",
+        "image": "papers/2008-systems-design-of-a-high-resolution-retinal-prosthesis/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Process flow for CL-I2 A parylene electrode array has been implanted in an animal model to demonstrate its biocompatibility.[15] Fig. 5 shows an array of 1000 individual electrodes on the surface of the retina (as pho...",
+        "image": "papers/2008-systems-design-of-a-high-resolution-retinal-prosthesis/figures/figure_04.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Close of MEMS coil, showing two overlapping metal layers, separated by parylene insulating layer",
+        "image": "papers/2008-systems-design-of-a-high-resolution-retinal-prosthesis/figures/figure_07.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "Package and Coil testing used an RFID chip. (left) RFID with MEMS coil. (right) Test data from RFID reader.",
+        "image": "papers/2008-systems-design-of-a-high-resolution-retinal-prosthesis/figures/figure_08.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "1000 electrode, parylene substrate array implanted on retinal surface. Electrodes covers 5x6 mm area.",
+        "image": "papers/2008-systems-design-of-a-high-resolution-retinal-prosthesis/figures/figure_05.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Diagram of chip with coil packaged using CL-I2 technology",
+        "image": "papers/2008-systems-design-of-a-high-resolution-retinal-prosthesis/figures/figure_06.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2008-systems-design-of-a-high-resolution-retinal-prosthesis/analysis.md",
+    "paper_md_path": "papers/2008-systems-design-of-a-high-resolution-retinal-prosthesis/paper.md",
+    "pdf_path": "papers/2008-systems-design-of-a-high-resolution-retinal-prosthesis/paper.pdf"
+  },
+  {
+    "slug": "2008-wireless-integrated-circuit-for-100-channel-neural-stimulation",
+    "title": "Wireless Integrated Circuit for 100-Channel Neural Stimulation",
+    "authors": "Brandon K. Thurgood, Noah M. Ledbetter, David J. Warren, Gregory A. Clark, and Reid R. Harrison",
+    "affiliations": "University of Utah, Salt Lake City, UT USA",
+    "publication": "IEEE Conference Proceedings (ISBN: 978-1-4244-2879-3/08)",
+    "year": 2008,
+    "doi": "",
+    "tldr": "- Presents INIS1, a 4.6 × 5.4 mm² wireless 100-channel neural stimulation IC fabricated in a commercial 0.6-µm 2P3M BiCMOS process, designed for direct flip-chip bonding to a 10 × 10 Utah Slanted Electrode Array (USEA) or Utah Electrode Array (UEA) at 400-µm pitch.\n- Achieves wireless power, 1.38-MHz system clock, and ASK command reception over a single 2.765-MHz inductive link, requiring only two off-chip components (a 10-nF regulation capacitor and a receive coil).\n- Each of the 100 stimulation sites integrates local registers, an internal FSM, an 8-bit MOSFET R-2R DAC (0.1–25 µA) with a 10× wide-swing cascoded output stage (±2.5-V rails), and a subthreshold OTA-based weak charge-recovery circuit (±235 nA max), coordinated globally by a token-passing scheme to prevent simultaneous firing and limit thermal dissipation.\n- Bench-top testing over a 10-kΩ load verified independent programmability of amplitude (measured 0.85–216 µA vs. nominal 1–255 µA), pulse duration (1.45–370 µs), interphasic delay (1.45–370 µs), and repetition rate (0.66–168 Hz).\n- In-vivo sciatic nerve stimulation in an anesthetized cat using a USEA demonstrated selective motor fiber recruitment across 10/10 tested electrodes (twitches above 15 µA; EMG saturation below 100 µA) and direct sensory fiber activation evoking localized cortical potentials (5-ms onset latency) in primary somatosensory cortex.",
+    "structured_digest": {},
+    "archetype": {
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
+    },
+    "technology": "0.6 µm 2P3M BiCMOS",
+    "voltage_compliance": "Not reported",
+    "supply_voltage": "Not reported",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "100",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "In-Vivo Biological",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Diagram of biphasic current pulse produced by INIS1 chip.",
+        "image": "papers/2008-wireless-integrated-circuit-for-100-channel-neural-stimulation/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Microphotograph of 4.6 × 5.4 mm2 INIS1 wireless neural stimulation chip, fabricated in a commercial 0.6-µm 2P3M BiCMOS process.",
+        "image": "papers/2008-wireless-integrated-circuit-for-100-channel-neural-stimulation/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Block diagram of the master finite state machine, bias generator, power, clock, and command recovery, and electrode contact.",
+        "image": "papers/2008-wireless-integrated-circuit-for-100-channel-neural-stimulation/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Schematic of wide swing cascoded output stage.",
+        "image": "papers/2008-wireless-integrated-circuit-for-100-channel-neural-stimulation/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Stimulation pulses over 10 kΩ resistive load with the following parameters: Electrode 1 programmed with amplitude of 75 μA, duration of 370 μs, and interphasic delay of 30 μs; Electrode 2 programmed with amplitude of...",
+        "image": "papers/2008-wireless-integrated-circuit-for-100-channel-neural-stimulation/figures/figure_05.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Stimulation pulses from Fig. 5 viewed on a wider time scale: Electrodes 1 and 2 were programmed with repetition rates of 88 Hz and 166 Hz, respectively.",
+        "image": "papers/2008-wireless-integrated-circuit-for-100-channel-neural-stimulation/figures/figure_06.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Electrode voltage curves in vivo, captured while stimulating the sciatic nerve of an anesthetized cat.",
+        "image": "papers/2008-wireless-integrated-circuit-for-100-channel-neural-stimulation/figures/figure_07.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "Evoked raw (left) and quantified (right) EMG activity resulting from INIS1 370-µs pulses with amplitudes as indicated.",
+        "image": "papers/2008-wireless-integrated-circuit-for-100-channel-neural-stimulation/figures/figure_08.png"
+      },
+      {
+        "figure_number": "9",
+        "caption": "Wireless stimulation of sciatic nerve evokes potentials localized over primary somatosensory cortex. Each trace represents the averaged EP recorded from one of nine skull screws in a 3×3 grid with ~5-mm spacing.",
+        "image": "papers/2008-wireless-integrated-circuit-for-100-channel-neural-stimulation/figures/figure_09.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2008-wireless-integrated-circuit-for-100-channel-neural-stimulation/analysis.md",
+    "paper_md_path": "papers/2008-wireless-integrated-circuit-for-100-channel-neural-stimulation/paper.md",
+    "pdf_path": "papers/2008-wireless-integrated-circuit-for-100-channel-neural-stimulation/paper.pdf"
   },
   {
     "slug": "2009-a-neural-recording-and-stimulation-technique-using-passivated-electrodes-and-micro-inductors",
