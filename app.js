@@ -38,7 +38,7 @@ async function fetchGitHubStars() {
 
 async function loadCircuitsData() {
   try {
-    const res = await fetch('data/neural_stimulators.json?v=20261206b');
+    const res = await fetch('data/neural_stimulators.json?v=20261206c');
     circuitsData = await res.json();
     filteredData = [...circuitsData];
     updateStatsAndCounts();
@@ -942,9 +942,17 @@ function escapeHtml(str) {
 
 function renderMarkdown(str) {
   if (!str) return '';
-  let s = escapeHtml(str);
+  // Protect LaTeX $...$ and $$...$$ spans before markdown bold/italic formatting
+  const mathTokens = [];
+  let masked = String(str).replace(/\$\$[\s\S]*?\$\$|\$[^\$]+?\$/g, (m) => {
+    const idx = mathTokens.length;
+    mathTokens.push(m);
+    return `@@MATH_${idx}@@`;
+  });
+  let s = escapeHtml(masked);
   s = s.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
   s = s.replace(/\*([^*]+)\*/g, '<em>$1</em>');
   s = s.replace(/^- (.*)$/gm, '&bull; $1');
+  s = s.replace(/@@MATH_(\d+)@@/g, (_, idx) => escapeHtml(mathTokens[Number(idx)]));
   return s;
 }

@@ -13,7 +13,7 @@
   <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/hammerjs@2.0.8/hammer.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-zoom@2.0.1/dist/chartjs-plugin-zoom.min.js"></script>
-  <link rel="stylesheet" href="styles.css?v=20261206b">
+  <link rel="stylesheet" href="styles.css?v=20261206c">
 </head>
 <body>
   <!-- Header Top Bar -->
@@ -122,7 +122,7 @@
               <td>Regulated cascode current DACs</td>
               <td>$1.8\text{–}12\text{ V}$</td>
               <td>$40\%\text{–}65\%$ (limited by cascode dropout)</td>
-              <td>Active PWM trim + passive shorting switch ($< 100\text{ nA}$)</td>
+              <td>Active PWM trim + passive shorting switch ($&lt; 100\text{ nA}$)</td>
               <td>$0.01\text{–}0.08\text{ mm}^2$</td>
               <td>Standard blanking ($> 2\text{ ms}$)</td>
               <td>Cochlear prostheses, spinal cord, DBS</td>
@@ -188,7 +188,7 @@
               <td>$1.8\text{–}5\text{ V}$</td>
               <td>$65\%\text{–}80\%$ (compact current steering)</td>
               <td>Dynamic current copying + micro-shorting</td>
-              <td>$< 0.05\text{ mm}^2$ (pitch-matched)</td>
+              <td>$&lt; 0.05\text{ mm}^2$ (pitch-matched)</td>
               <td>Localized blanking ($1\text{–}3\text{ ms}$)</td>
               <td>Ultra-dense cortical BCI (100–1024+ channels)</td>
               <td style="text-align: center;">
@@ -202,7 +202,7 @@
               <td>$50\%\text{–}75\%$ (AFE + stim balance)</td>
               <td>Active baseline offset tracking + fast discharge</td>
               <td>$0.03\text{–}0.15\text{ mm}^2$</td>
-              <td><strong>$< 1.0\text{ ms}$</strong> (sub-ms auto-recovery)</td>
+              <td><strong>$&lt; 1.0\text{ ms}$</strong> (sub-ms auto-recovery)</td>
               <td>Adaptive epilepsy suppression, closed-loop BCIs</td>
               <td style="text-align: center;">
                 <a id="tbl-view-closed_loop" class="btn-neo btn-blue" href="index.html?archetype=closed_loop" style="padding: 4px 8px; font-size: 0.75rem;">View 122</a>
@@ -1038,7 +1038,7 @@
               <h4>Modular Figure of Merit: $\text{FoM}_{\text{Modular}}$</h4>
             </div>
             <div class="equation-box">
-              $$\text{FoM}_{\text{Modular}} = \frac{N_{\text{channels}} \cdot I_{\text{stim,max}}}{A_{\text{total}} \cdot \Delta T_{\text{thermal}}} \quad \left[\frac{\text{channels} \cdot \text{mA}}{\text{mm}^2 \cdot ^\circ\text{C}}\right]$$
+              $$\text{FoM}_{\text{Modular}} = \frac{N_{\text{channels}} \cdot I_{\text{stim,max}}}{A_{\text{total}} \cdot \Delta T_{\text{thermal}}} \quad \left[\frac{\text{channels} \cdot \text{mA}}{\text{mm}^2 \cdot {}^\circ\text{C}}\right]$$
             </div>
             <p class="fom-desc">
               Normalizes spatial channel integration density and drive current against localized thermal tissue heating dissipation.
@@ -1248,6 +1248,6 @@
     </p>
   </footer>
 
-  <script src="archetypes.js?v=20261206b"></script>
+  <script src="archetypes.js?v=20261206c"></script>
 </body>
 </html>

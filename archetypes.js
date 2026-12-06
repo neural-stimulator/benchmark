@@ -3,13 +3,26 @@
  * Visualizes silicon scatter plots and FoMs across the 7 foundational circuit archetypes.
  */
 
+function renderPageMath(rootEl) {
+  if (window.renderMathInElement && rootEl) {
+    window.renderMathInElement(rootEl, {
+      delimiters: [
+        { left: '$$', right: '$$', display: true },
+        { left: '$', right: '$', display: false }
+      ],
+      throwOnError: false
+    });
+  }
+}
+
 document.addEventListener('DOMContentLoaded', async () => {
   fetchGitHubStars();
+  renderPageMath(document.body);
   if (window.Chart && window.ChartZoom) {
     try { window.Chart.register(window.ChartZoom); } catch (_) { }
   }
   try {
-    const res = await fetch('data/neural_stimulators.json?v=20261206b');
+    const res = await fetch('data/neural_stimulators.json?v=20261206c');
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     const circuits = await res.json();
     updateArchetypePageCounts(circuits);
@@ -17,6 +30,10 @@ document.addEventListener('DOMContentLoaded', async () => {
   } catch (err) {
     console.error('Failed to load neural stimulator benchmark data:', err);
   }
+});
+
+window.addEventListener('load', () => {
+  renderPageMath(document.body);
 });
 
 function updateArchetypePageCounts(circuits) {
@@ -37,15 +54,11 @@ function updateArchetypePageCounts(circuits) {
   const landSub = document.getElementById('arch-landscape-sub');
   if (landSub) {
     landSub.innerHTML = `Interactive 2D map comparing Compliance Voltage ($V_{\\text{comp}}$) against Active Channel Count across all ${total} circuits. Click any circuit point to view its grounded truth.`;
-    if (window.renderMathInElement) {
-      window.renderMathInElement(landSub, {
-        delimiters: [{ left: '$$', right: '$$', display: true }, { left: '$', right: '$', display: false }],
-        throwOnError: false
-      });
-    }
+    renderPageMath(landSub);
   }
   const footerTotal = document.getElementById('arch-footer-total');
   if (footerTotal) footerTotal.textContent = total;
+  renderPageMath(document.body);
 
   const jumpLabels = {
     ccs: '1. CCS',
