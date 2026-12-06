@@ -1540,6 +1540,94 @@
     "pdf_path": "papers/2007-a-neurostimulator-design-for-long-term-animal-experiments/paper.pdf"
   },
   {
+    "slug": "2007-a-new-configuration-of-multipolar-cuff-electrode-and-dedicated-ic-for-afferent-signal-recording",
+    "title": "A New Configuration of Multipolar Cuff Electrode and Dedicated IC for Afferent Signal Recording",
+    "authors": "Lionel Gouyet, Guy Cathébras, Serge Bernard, David Guiraud, and Yves Bertrand",
+    "affiliations": "Laboratoire d'Informatique, Robotique et Microélectronique de Montpellier (LIRMM), Univ. Montpellier 2, CNRS, INRIA, 161 rue Ada, 34392 Montpellier, France",
+    "publication": "Proceedings of the 3rd International IEEE EMBS Conference on Neural Engineering (Kohala Coast, Hawaii, USA, May 2–5, 2007)",
+    "year": 2007,
+    "doi": "",
+    "tldr": "- **Problem:** Conventional tripolar cuff electrodes for electroneurogram (ENG) recording reject external EMG interference but lack spatial selectivity across nerve fascicules, while longitudinal intrafascicular electrodes (LIFE) offer selectivity at the cost of lower chronic stability.\n- **Method:** Proposes a multipolar cuff electrode with poles arranged in a hexagonal tessellation, where each measurement pole is referenced to the average of its six nearest neighbors ($V_0 - \\frac{1}{6}\\sum_{i=1}^6 V_i$), paired with a dedicated 7-channel 0.35-µm CMOS ASIC placed close to the electrode.\n- **Circuit Innovation:** Implements the 7-input weighted difference directly in a custom PMOS differential-pair preamplifier (<20 transistors, 40 dB gain, 20 µA DC current, diode-connected NMOS common-mode clamps) followed by a programmable-gain instrumentation amplifier (6–80 dB).\n- **Main Result:** Monte Carlo post-design simulations in AMS 0.35-µm CMOS achieve 46–120 dB total gain, 80 dB CMRR at 10 kHz, 76 kHz bandwidth, 0.677 µV RMS input-referred noise (1 Hz–3 kHz), and 1.16 mm² active area for 7 channels at 3.3 V supply; a prototype chip was fabricated and awaiting hardware testing.",
+    "structured_digest": {
+      "problem": "Conventional tripolar cuff electrodes for electroneurogram (ENG) recording reject external EMG interference but lack spatial selectivity across nerve fascicules, while longitudinal intrafascicular electrodes (LIFE) offer selectivity at the cost of lower chronic stability.",
+      "method": "Proposes a multipolar cuff electrode with poles arranged in a hexagonal tessellation, where each measurement pole is referenced to the average of its six nearest neighbors ($V_0 - \\frac{1}{6}\\sum_{i=1}^6 V_i$), paired with a dedicated 7-channel 0.35-µm CMOS ASIC placed close to the electrode.\n- **Circuit Innovation:** Implements the 7-input weighted difference directly in a custom PMOS differential-pair preamplifier (<20 transistors, 40 dB gain, 20 µA DC current, diode-connected NMOS common-mode clamps) followed by a programmable-gain instrumentation amplifier (6–80 dB).",
+      "result": "Monte Carlo post-design simulations in AMS 0.35-µm CMOS achieve 46–120 dB total gain, 80 dB CMRR at 10 kHz, 76 kHz bandwidth, 0.677 µV RMS input-referred noise (1 Hz–3 kHz), and 1.16 mm² active area for 7 channels at 3.3 V supply; a prototype chip was fabricated and awaiting hardware testing."
+    },
+    "archetype": {
+      "id": "ccs",
+      "name": "Current-Controlled Stimulator (CCS)",
+      "badge": "Current-Mode",
+      "color": "#3b82f6",
+      "description": "Current-DAC or current-source output stages delivering programmable biphasic/monophasic rectangular current pulses with active or passive charge balancing."
+    },
+    "technology": "0.35 µm CMOS",
+    "voltage_compliance": "Bounded by supply (3.3 V)",
+    "supply_voltage": "3.3 V",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "1.16 mm²",
+    "standby_power": "Not reported",
+    "validation_model": "In-Vivo Biological",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Tripolar cuff and hexagonal electrode models",
+        "image": "papers/2007-a-new-configuration-of-multipolar-cuff-electrode-and-dedicated-ic-for-afferent-signal-recording/figures/figure_01.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Tripolar cuff electrode external sensitivity",
+        "image": "papers/2007-a-new-configuration-of-multipolar-cuff-electrode-and-dedicated-ic-for-afferent-signal-recording/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Hexagonal electrode sensitivity",
+        "image": "papers/2007-a-new-configuration-of-multipolar-cuff-electrode-and-dedicated-ic-for-afferent-signal-recording/figures/figure_04.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Longitudinal and radial sensitivities of a tripolar cuff electrode",
+        "image": "papers/2007-a-new-configuration-of-multipolar-cuff-electrode-and-dedicated-ic-for-afferent-signal-recording/figures/figure_02.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Multipolar cuff electrode with hexagonal distribution",
+        "image": "papers/2007-a-new-configuration-of-multipolar-cuff-electrode-and-dedicated-ic-for-afferent-signal-recording/figures/figure_05.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "One full ampliﬁcation channel",
+        "image": "papers/2007-a-new-configuration-of-multipolar-cuff-electrode-and-dedicated-ic-for-afferent-signal-recording/figures/figure_07.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Seven input preampliﬁer",
+        "image": "papers/2007-a-new-configuration-of-multipolar-cuff-electrode-and-dedicated-ic-for-afferent-signal-recording/figures/figure_06.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "Microphotograph of the seven-channel prototype",
+        "image": "papers/2007-a-new-configuration-of-multipolar-cuff-electrode-and-dedicated-ic-for-afferent-signal-recording/figures/figure_08.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": "I",
+        "caption": "Summary",
+        "image": "papers/2007-a-new-configuration-of-multipolar-cuff-electrode-and-dedicated-ic-for-afferent-signal-recording/tables/table_01.png",
+        "md_file": "papers/2007-a-new-configuration-of-multipolar-cuff-electrode-and-dedicated-ic-for-afferent-signal-recording/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2007-a-new-configuration-of-multipolar-cuff-electrode-and-dedicated-ic-for-afferent-signal-recording/analysis.md",
+    "paper_md_path": "papers/2007-a-new-configuration-of-multipolar-cuff-electrode-and-dedicated-ic-for-afferent-signal-recording/paper.md",
+    "pdf_path": "papers/2007-a-new-configuration-of-multipolar-cuff-electrode-and-dedicated-ic-for-afferent-signal-recording/paper.pdf"
+  },
+  {
     "slug": "2007-a-novel-fully-integrated-dropless-voltage-cmos-rectifier-for-wirelessly-powered-devices",
     "title": "A Novel Fully-Integrated Dropless Voltage CMOS Rectifier for Wirelessly Powered Devices",
     "authors": "Saeid Hashemi, Mohamad Sawan, Yvon Savaria",
@@ -1918,6 +2006,365 @@
     "analysis_path": "papers/2007-an-integrated-system-for-simultaneous-multichannel-neuronal-stimulation-and-recording/analysis.md",
     "paper_md_path": "papers/2007-an-integrated-system-for-simultaneous-multichannel-neuronal-stimulation-and-recording/paper.md",
     "pdf_path": "papers/2007-an-integrated-system-for-simultaneous-multichannel-neuronal-stimulation-and-recording/paper.pdf"
+  },
+  {
+    "slug": "2007-design-for-a-simplified-cochlear-implant-system",
+    "title": "Design for a Simplified Cochlear Implant System",
+    "authors": "Soon Kwan An, Se-Ik Park, Sang Beom Jun, Choong Jae Lee, Kyung Min Byun, Jung Hyun Sung, Blake S. Wilson, Stephen J. Rebscher, Seung Ha Oh, Sung June Kim",
+    "affiliations": "School of Electrical Engineering and Computer Science & Nano Bioelectronics and Systems Research Center (NBS-ERC), Seoul National University (An, Park, Jun, Lee, Byun, Oh, Kim); Nurobiosys Corporation, Seoul (Park, Sung); BioSpine Co., Ltd, Seoul (Sung); RTI International & Department of Surgery, Duke University Medical Center (Wilson); Epstein Laboratory, Department of Otolaryngology, University of California, San Francisco (Rebscher); Department of Otolaryngology, Seoul National University Hospital (Oh)",
+    "publication": "IEEE Transactions on Biomedical Engineering",
+    "year": 2007,
+    "doi": "10.1109/TBME.2007.895372",
+    "tldr": "- Problem: Commercial multichannel cochlear implants (CIs) cost ~25,000 USD (implant alone), making them unaffordable for ~80% of the world's hearing-impaired population living in developing countries.\n- Method: The authors design a simplified, lower-cost 8-channel CI system using a commercial DSP chip (FFT-based Continuous Interleaved Sampling, CIS), a single inductive link with PWM/ASK forward telemetry (2.5 MHz, pulse-counting demodulation) and load-modulation back telemetry, a custom receiver-stimulator IC with switched single-set current sources and blocking capacitors, a titanium hermetic package sealed with nano-sized SiO_2 sol-gel, and a 16-ball Pt/Ir intracochlear electrode array molded with a disposable micromachined silicon insert.\n- Main result: Bench tests confirm interleaved charge-balanced biphasic stimulation at 1000 pulses/s/electrode (7.3 µA–1.8 mA, 8.3–58.1 µs), forward telemetry BER < 1 × 10-6 up to 13 mm coil separation, 105 mA total system current draw (17 h on an 1800 mAh Li-ion battery), helium leak rate < 1 × 10-10 sccs, and zero cytotoxicity (grade 0) plus 90-day rabbit implantation biocompatibility and atraumatic 360° human temporal bone insertion (n = 6).\n- Why it matters: Demonstrates a complete, manufacturable, active-implant CI architecture that addresses the bulkiness, voltage-mode stimulation, and lack of telemetry of the earlier 1993 Zheng-Zhou passive 4-channel design while keeping component and packaging costs low.",
+    "structured_digest": {
+      "problem": "Commercial multichannel cochlear implants (CIs) cost ~25,000 USD (implant alone), making them unaffordable for ~80% of the world's hearing-impaired population living in developing countries.\n- Method: The authors design a simplified, lower-cost 8-channel CI system using a commercial DSP chip (FFT-based Continuous Interleaved Sampling, CIS), a single inductive link with PWM/ASK forward telemetry (2.5 MHz, pulse-counting demodulation) and load-modulation back telemetry, a custom receiver-stimulator IC with switched single-set current sources and blocking capacitors, a titanium hermetic package sealed with nano-sized SiO_2 sol-gel, and a 16-ball Pt/Ir intracochlear electrode array molded with a disposable micromachined silicon insert.\n- Main result: Bench tests confirm interleaved charge-balanced biphasic stimulation at 1000 pulses/s/electrode (7.3 µA–1.8 mA, 8.3–58.1 µs), forward telemetry BER < 1 × 10-6 up to 13 mm coil separation, 105 mA total system current draw (17 h on an 1800 mAh Li-ion battery), helium leak rate < 1 × 10-10 sccs, and zero cytotoxicity (grade 0) plus 90-day rabbit implantation biocompatibility and atraumatic 360° human temporal bone insertion (n = 6).\n- Why it matters: Demonstrates a complete, manufacturable, active-implant CI architecture that addresses the bulkiness, voltage-mode stimulation, and lack of telemetry of the earlier 1993 Zheng-Zhou passive 4-channel design while keeping component and packaging costs low.",
+      "method": "The authors design a simplified, lower-cost 8-channel CI system using a commercial DSP chip (FFT-based Continuous Interleaved Sampling, CIS), a single inductive link with PWM/ASK forward telemetry (2.5 MHz, pulse-counting demodulation) and load-modulation back telemetry, a custom receiver-stimulator IC with switched single-set current sources and blocking capacitors, a titanium hermetic package sealed with nano-sized SiO_2 sol-gel, and a 16-ball Pt/Ir intracochlear electrode array molded with a disposable micromachined silicon insert.\n- Main result: Bench tests confirm interleaved charge-balanced biphasic stimulation at 1000 pulses/s/electrode (7.3 µA–1.8 mA, 8.3–58.1 µs), forward telemetry BER < 1 × 10-6 up to 13 mm coil separation, 105 mA total system current draw (17 h on an 1800 mAh Li-ion battery), helium leak rate < 1 × 10-10 sccs, and zero cytotoxicity (grade 0) plus 90-day rabbit implantation biocompatibility and atraumatic 360° human temporal bone insertion (n = 6).\n- Why it matters: Demonstrates a complete, manufacturable, active-implant CI architecture that addresses the bulkiness, voltage-mode stimulation, and lack of telemetry of the earlier 1993 Zheng-Zhou passive 4-channel design while keeping component and packaging costs low.",
+      "result": "Bench tests confirm interleaved charge-balanced biphasic stimulation at 1000 pulses/s/electrode (7.3 µA–1.8 mA, 8.3–58.1 µs), forward telemetry BER < 1 × 10-6 up to 13 mm coil separation, 105 mA total system current draw (17 h on an 1800 mAh Li-ion battery), helium leak rate < 1 × 10-10 sccs, and zero cytotoxicity (grade 0) plus 90-day rabbit implantation biocompatibility and atraumatic 360° human temporal bone insertion (n = 6).\n- Why it matters: Demonstrates a complete, manufacturable, active-implant CI architecture that addresses the bulkiness, voltage-mode stimulation, and lack of telemetry of the earlier 1993 Zheng-Zhou passive 4-channel design while keeping component and packaging costs low."
+    },
+    "archetype": {
+      "id": "vcs",
+      "name": "Voltage-Controlled Stimulator (VCS)",
+      "badge": "Voltage-Mode",
+      "color": "#8b5cf6",
+      "description": "Direct voltage-pulse stimulation, active pulse-clamp discharge, or H-bridge switched stimulus drivers."
+    },
+    "technology": "Discrete / Board-Level PCB",
+    "voltage_compliance": "Not reported",
+    "supply_voltage": "Not reported",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "8",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "In-Vitro Saline / MEA",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Block diagram of the CI system. (a) External speech processor, (b) implantable unit.",
+        "image": "papers/2007-design-for-a-simplified-cochlear-implant-system/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Functional block diagram of the signal processing performed within the DSP hardware.",
+        "image": "papers/2007-design-for-a-simplified-cochlear-implant-system/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Data formats. (a) Data frame for pulse duration and stimulation modesetting (Frame-A), (b) data frame for stimulation electrode and pulse amplitudesetting, and (c) sequence of data frames for multichannel stimulation.",
+        "image": "papers/2007-design-for-a-simplified-cochlear-implant-system/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Block diagram of the receiver-stimulator chip with its peripheral circuit.",
+        "image": "papers/2007-design-for-a-simplified-cochlear-implant-system/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Concept diagram of the stimulator.",
+        "image": "papers/2007-design-for-a-simplified-cochlear-implant-system/figures/figure_05.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Metal-silicon hybrid mold for the molding ball type intracochlear electrode array.",
+        "image": "papers/2007-design-for-a-simplified-cochlear-implant-system/figures/figure_06.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Waveforms at various points in the system. Top trace in each panelshows a speech input measured at an output node of the analog preprocessor,and the bottom three traces in each panel show stimuli for the three of the...",
+        "image": "papers/2007-design-for-a-simplified-cochlear-implant-system/figures/figure_07.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "Photographs of external (a) and implanted (b) components.",
+        "image": "papers/2007-design-for-a-simplified-cochlear-implant-system/figures/figure_08.png"
+      },
+      {
+        "figure_number": "9",
+        "caption": "Overall helium leak rate. Insets show micro gaps surrounding a feedthrough (a) and the ﬁlling of such gaps with the crystallized SiO",
+        "image": "papers/2007-design-for-a-simplified-cochlear-implant-system/figures/figure_09.png"
+      },
+      {
+        "figure_number": "10",
+        "caption": "Array of intracochlear electrodes. The electrodes are shaped as ballsand protrude slightly from the surface of the silastic carrier, as illustrated in theinset.",
+        "image": "papers/2007-design-for-a-simplified-cochlear-implant-system/figures/figure_10.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": "I",
+        "caption": "REACTIVITY GRADES FOR ELUTION TEST",
+        "image": "papers/2007-design-for-a-simplified-cochlear-implant-system/tables/table_01.png",
+        "md_file": "papers/2007-design-for-a-simplified-cochlear-implant-system/tables/table_01.md"
+      },
+      {
+        "table_number": "II",
+        "caption": "RESULT OF CYTOTOXICITY SCORE TREATED WITHEXTRACTION OF THE IMPLANTABLE UNIT",
+        "image": "papers/2007-design-for-a-simplified-cochlear-implant-system/tables/table_01.png",
+        "md_file": "papers/2007-design-for-a-simplified-cochlear-implant-system/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2007-design-for-a-simplified-cochlear-implant-system/analysis.md",
+    "paper_md_path": "papers/2007-design-for-a-simplified-cochlear-implant-system/paper.md",
+    "pdf_path": "papers/2007-design-for-a-simplified-cochlear-implant-system/paper.pdf"
+  },
+  {
+    "slug": "2007-in-vivo-stimulation-on-rabbit-retina-using-cmos-lsi-based-multi-chip-flexible-stimulator-for-retinal-prosthesis",
+    "title": "In vivo Stimulation on Rabbit Retina using CMOS LSI-based Multi-Chip Flexible Stimulator for Retinal Prosthesis",
+    "authors": "T. Tokuda, R. Asano, S. Sugitani, Y. Terasawa, M. Nunoshita, K. Nakauchi, T. Fujikado, Y. Tano, and J. Ohta",
+    "affiliations": "Nara Institute of Science and Technology (Tokuda, Asano, Sugitani, Nunoshita, Ohta); Vision Institute, R&D Div., NIDEK Co., Ltd. (Terasawa); Graduate School of Medicine, Osaka University (Nakauchi, Fujikado, Tano)",
+    "publication": "Proceedings of the 29th Annual International Conference of the IEEE EMBS (Cité Internationale, Lyon, France, August 23–26, 2007), SaP2D1.6",
+    "year": 2007,
+    "doi": "",
+    "tldr": "- Problem: Rigid single-chip CMOS LSI retinal stimulators cannot conform to the curved retina, while passive multi-electrode arrays without on-chip multiplexing require prohibitive numbers of interconnections.\n- Method: Developed an improved 0.35 µm CMOS LSI \"unit chip\" (`600 µm × 600 µm`, 9 electrodes, 10-bit pulse-counting address buffer supporting up to 64 chips / 576 electrodes) assembled onto a polyimide flexible substrate with bulk Pt bump electrodes (`1 × 4` rabbit-scale array, 250–350 µm thick) and driven by an optically isolated computer-controlled V-I stimulation system.\n- Main result: Successfully implanted the `1 × 4` multi-chip flexible stimulator into a rabbit scleral pocket (suprachoroidal transretinal stimulation, STS) and recorded clear electrically evoked potentials (EEPs) in the visual cortex with a minimum threshold current of 100 µA (~790 µC/cm² at 500 µs anodic monophasic pulse) across all 4 unit chips (electrodes 1–12).\n- Why it matters: Demonstrates in vivo functional feasibility of a modular, bus-wired CMOS multi-chip flexible stimulator architecture capable of conforming to small-animal (<10 mm diameter) retinal curvature.",
+    "structured_digest": {
+      "problem": "Rigid single-chip CMOS LSI retinal stimulators cannot conform to the curved retina, while passive multi-electrode arrays without on-chip multiplexing require prohibitive numbers of interconnections.\n- Method: Developed an improved 0.35 µm CMOS LSI \"unit chip\" (`600 µm × 600 µm`, 9 electrodes, 10-bit pulse-counting address buffer supporting up to 64 chips / 576 electrodes) assembled onto a polyimide flexible substrate with bulk Pt bump electrodes (`1 × 4` rabbit-scale array, 250–350 µm thick) and driven by an optically isolated computer-controlled V-I stimulation system.\n- Main result: Successfully implanted the `1 × 4` multi-chip flexible stimulator into a rabbit scleral pocket (suprachoroidal transretinal stimulation, STS) and recorded clear electrically evoked potentials (EEPs) in the visual cortex with a minimum threshold current of 100 µA (~790 µC/cm² at 500 µs anodic monophasic pulse) across all 4 unit chips (electrodes 1–12).\n- Why it matters: Demonstrates in vivo functional feasibility of a modular, bus-wired CMOS multi-chip flexible stimulator architecture capable of conforming to small-animal (<10 mm diameter) retinal curvature.",
+      "method": "Developed an improved 0.35 µm CMOS LSI \"unit chip\" (`600 µm × 600 µm`, 9 electrodes, 10-bit pulse-counting address buffer supporting up to 64 chips / 576 electrodes) assembled onto a polyimide flexible substrate with bulk Pt bump electrodes (`1 × 4` rabbit-scale array, 250–350 µm thick) and driven by an optically isolated computer-controlled V-I stimulation system.\n- Main result: Successfully implanted the `1 × 4` multi-chip flexible stimulator into a rabbit scleral pocket (suprachoroidal transretinal stimulation, STS) and recorded clear electrically evoked potentials (EEPs) in the visual cortex with a minimum threshold current of 100 µA (~790 µC/cm² at 500 µs anodic monophasic pulse) across all 4 unit chips (electrodes 1–12).\n- Why it matters: Demonstrates in vivo functional feasibility of a modular, bus-wired CMOS multi-chip flexible stimulator architecture capable of conforming to small-animal (<10 mm diameter) retinal curvature.",
+      "result": "Successfully implanted the `1 × 4` multi-chip flexible stimulator into a rabbit scleral pocket (suprachoroidal transretinal stimulation, STS) and recorded clear electrically evoked potentials (EEPs) in the visual cortex with a minimum threshold current of 100 µA (~790 µC/cm² at 500 µs anodic monophasic pulse) across all 4 unit chips (electrodes 1–12).\n- Why it matters: Demonstrates in vivo functional feasibility of a modular, bus-wired CMOS multi-chip flexible stimulator architecture capable of conforming to small-animal (<10 mm diameter) retinal curvature."
+    },
+    "archetype": {
+      "id": "modular",
+      "name": "High-Density & Distributed Modular",
+      "badge": "High-Density",
+      "color": "#ec4899",
+      "description": "Pad-pitch matched output stages (<0.05 mm²/ch), wireless micro-implants (ultrasound/RF/optical), and scalable 64-1024+ channel stimulators."
+    },
+    "technology": "0.35 µm CMOS",
+    "voltage_compliance": "Bounded by supply (5 V)",
+    "supply_voltage": "5 V and 0 V",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "9",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "In-Vivo Biological",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "2",
+        "caption": "Layout and block diagram of the unit chip. TABLE I SPECIFICATIONS OF THE RETINAL STIMULATOR",
+        "image": "papers/2007-in-vivo-stimulation-on-rabbit-retina-using-cmos-lsi-based-multi-chip-flexible-stimulator-for-retinal-prosthesis/figures/figure_02.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Structure of the multi-chip flexible retinal stimulator. Fig. 4 shows structure of the multi-chip flexible retinal stimulator. A polyimide flexible substrate with a metal patterned layer is used to supply signals to t...",
+        "image": "papers/2007-in-vivo-stimulation-on-rabbit-retina-using-cmos-lsi-based-multi-chip-flexible-stimulator-for-retinal-prosthesis/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Photographs of a fabricated multi-chip retinal stimulator.",
+        "image": "papers/2007-in-vivo-stimulation-on-rabbit-retina-using-cmos-lsi-based-multi-chip-flexible-stimulator-for-retinal-prosthesis/figures/figure_05.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Experimental setup for in vivo stimulation on rabbit retina In the present work, the stimulation was performed in anodic, monophasic current-controlled conditions. The current amplitude was varied from 50µA to 500µA,...",
+        "image": "papers/2007-in-vivo-stimulation-on-rabbit-retina-using-cmos-lsi-based-multi-chip-flexible-stimulator-for-retinal-prosthesis/figures/figure_07.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Block diagram of device control and stimulation system.",
+        "image": "papers/2007-in-vivo-stimulation-on-rabbit-retina-using-cmos-lsi-based-multi-chip-flexible-stimulator-for-retinal-prosthesis/figures/figure_06.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "EEP signals evoked by the stimulation with the multi-chip stimulator. The electrode 2 (see Fig. 5) was fixed for stimulation",
+        "image": "papers/2007-in-vivo-stimulation-on-rabbit-retina-using-cmos-lsi-based-multi-chip-flexible-stimulator-for-retinal-prosthesis/figures/figure_08.png"
+      },
+      {
+        "figure_number": "9",
+        "caption": "EEP signals evoked by the stimulation with the multi-chip stimulator. Electrodes 1-12 (see Fig. 5) were used.",
+        "image": "papers/2007-in-vivo-stimulation-on-rabbit-retina-using-cmos-lsi-based-multi-chip-flexible-stimulator-for-retinal-prosthesis/figures/figure_09.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2007-in-vivo-stimulation-on-rabbit-retina-using-cmos-lsi-based-multi-chip-flexible-stimulator-for-retinal-prosthesis/analysis.md",
+    "paper_md_path": "papers/2007-in-vivo-stimulation-on-rabbit-retina-using-cmos-lsi-based-multi-chip-flexible-stimulator-for-retinal-prosthesis/paper.md",
+    "pdf_path": "papers/2007-in-vivo-stimulation-on-rabbit-retina-using-cmos-lsi-based-multi-chip-flexible-stimulator-for-retinal-prosthesis/paper.pdf"
+  },
+  {
+    "slug": "2007-long-term-monitoring-of-electrochemical-parameters-from-stimulated-neural-tissues",
+    "title": "Long-term monitoring of electrochemical parameters from stimulated neural tissues",
+    "authors": "Fayçal Mounaim, Guillaume Lesbros, Mohamad Sawan",
+    "affiliations": "Polystim Neurotechnologies Laboratory, Montreal, Canada (`http://www.polystim.ca`, `faycal.mounaim@polymtl.ca`)",
+    "publication": "2007 IEEE Biomedical Circuits and Systems Conference (BioCAS)",
+    "year": 2007,
+    "doi": "10.1109/BIOCAS.2007.4463300",
+    "tldr": "- **Problem:** Long-term implantable neural stimulators and sensors suffer from time-varying electrode-tissue interface (ETI) degradation, yet conventional electrochemical characterization requires bulky benchtop instruments and percutaneous wires unsuitable for chronic implantation.\n- **Method:** The authors present a wireless implantable telemetry system built around a full-custom mixed-signal CMOS 0.18 µm IC (`ICFPMETM`) featuring a 6-bit thermometer-coded current-steering DAC stimulation stage and a 6-bit Flash ADC + instrumentation amplifier (IA) acquisition stage.\n- **Capabilities:** The system supports four ETI/neural characterization modes—electrochemical impedance spectroscopy (4 Hz–230 kHz), cyclic voltammetry, galvanostatic double-pulse measurement, and nerve excitability (rheobase/chronaxy)—using biphasic symmetric waveforms and 256-sample RAM recording per measurement.\n- **Main Result:** Fabricated in 0.18 µm CMOS (2 mm² total area with I/O pads, 1 mm² effective core, 2.9 mW power, tested up to 30 MHz), the system achieves a maximum error of 1.46% in impedance magnitude and 3.03% in phase relative to a HIOKI 3522 LCR meter in 0.9% NaCl in-vitro tests, extracting $C_{dl} = 1.73\\text{ nF}$ and $R_{CT} = 39.52\\text{ k}\\Omega$.",
+    "structured_digest": {
+      "problem": "Long-term implantable neural stimulators and sensors suffer from time-varying electrode-tissue interface (ETI) degradation, yet conventional electrochemical characterization requires bulky benchtop instruments and percutaneous wires unsuitable for chronic implantation.",
+      "method": "The authors present a wireless implantable telemetry system built around a full-custom mixed-signal CMOS 0.18 µm IC (`ICFPMETM`) featuring a 6-bit thermometer-coded current-steering DAC stimulation stage and a 6-bit Flash ADC + instrumentation amplifier (IA) acquisition stage.\n- **Capabilities:** The system supports four ETI/neural characterization modes—electrochemical impedance spectroscopy (4 Hz–230 kHz), cyclic voltammetry, galvanostatic double-pulse measurement, and nerve excitability (rheobase/chronaxy)—using biphasic symmetric waveforms and 256-sample RAM recording per measurement.",
+      "result": "Fabricated in 0.18 µm CMOS (2 mm² total area with I/O pads, 1 mm² effective core, 2.9 mW power, tested up to 30 MHz), the system achieves a maximum error of 1.46% in impedance magnitude and 3.03% in phase relative to a HIOKI 3522 LCR meter in 0.9% NaCl in-vitro tests, extracting $C_{dl} = 1.73\\text{ nF}$ and $R_{CT} = 39.52\\text{ k}\\Omega$."
+    },
+    "archetype": {
+      "id": "ccs",
+      "name": "Current-Controlled Stimulator (CCS)",
+      "badge": "Current-Mode",
+      "color": "#3b82f6",
+      "description": "Current-DAC or current-source output stages delivering programmable biphasic/monophasic rectangular current pulses with active or passive charge balancing."
+    },
+    "technology": "0.18 µm CMOS",
+    "voltage_compliance": "Not reported",
+    "supply_voltage": "Not reported",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": ">2 mm² total (1 mm² effective)",
+    "standby_power": "2.9 mW",
+    "validation_model": "In-Vitro Saline / MEA",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Electrical equivalent model for a bipolar electrode-tissues interface",
+        "image": "papers/2007-long-term-monitoring-of-electrochemical-parameters-from-stimulated-neural-tissues/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Overview of the implantable monitoring system.",
+        "image": "papers/2007-long-term-monitoring-of-electrochemical-parameters-from-stimulated-neural-tissues/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Block diagram of the ICFPMETM integrated circuit.",
+        "image": "papers/2007-long-term-monitoring-of-electrochemical-parameters-from-stimulated-neural-tissues/figures/figure_03.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "ETI impedance spectrum: monitoring system versus HIOKI impedance meter.",
+        "image": "papers/2007-long-term-monitoring-of-electrochemical-parameters-from-stimulated-neural-tissues/figures/figure_05.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "In-vitro impedance spectroscopy from 200Hz to 5 kHz.",
+        "image": "papers/2007-long-term-monitoring-of-electrochemical-parameters-from-stimulated-neural-tissues/figures/figure_04.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "Charge transfer resistance (RCT) measurement.",
+        "image": "papers/2007-long-term-monitoring-of-electrochemical-parameters-from-stimulated-neural-tissues/figures/figure_08.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Intensiostatic pulse response.",
+        "image": "papers/2007-long-term-monitoring-of-electrochemical-parameters-from-stimulated-neural-tissues/figures/figure_06.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Cyclic voltammetry measurement: 4 cycles with a slope of 429.6µA/s.",
+        "image": "papers/2007-long-term-monitoring-of-electrochemical-parameters-from-stimulated-neural-tissues/figures/figure_07.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2007-long-term-monitoring-of-electrochemical-parameters-from-stimulated-neural-tissues/analysis.md",
+    "paper_md_path": "papers/2007-long-term-monitoring-of-electrochemical-parameters-from-stimulated-neural-tissues/paper.md",
+    "pdf_path": "papers/2007-long-term-monitoring-of-electrochemical-parameters-from-stimulated-neural-tissues/paper.pdf"
+  },
+  {
+    "slug": "2007-si-lsi-based-stimulators-for-retinal-prosthesis",
+    "title": "Si-LSI Based Stimulators for Retinal Prosthesis",
+    "authors": "J. Ohta, T. Tokuda, K. Kagawa, A. Uehara, Y. Terasawa, K. Nakauchi, T. Fujikado, Y. Tano",
+    "affiliations": "Graduate School of Materials Science, Nara Institute of Science & Technology (J. Ohta, T. Tokuda, K. Kagawa); Vision Institute, Nidek Co. Ltd. (A. Uehara, Y. Terasawa); Department of Applied Visual Science, Osaka University Graduate School of Medicine (K. Nakauchi, T. Fujikado); Department of Ophthalmology, Osaka University Graduate School of Medicine (Y. Tano)",
+    "publication": "Proceedings of International Joint Conference on Neural Networks (IJCNN), Orlando, Florida, USA, August 12–17, 2007",
+    "year": 2007,
+    "doi": "",
+    "tldr": "- Problem: Implantable Si-LSI retinal prostheses suffer from degraded pulse-frequency-modulation (PFM) photosensor characteristics at low supply voltages (~1 V), limited spatial resolution (< 30 × 30 electrodes) requiring on-chip image preprocessing, and mechanical rigidity / biocompatibility / I/O-pin bottlenecks of monolithic silicon dies.\n- Method: The authors introduce (1) a capacitive-feedback PFM photosensor in 0.35 µm CMOS operating down to 1.0–1.25 V, (2) a 32 × 32-pixel 1-bit pulse-domain spatial-filtering image sensor without adders or multipliers, and (3) a flexible, daisy-chainable multi-microchip stimulator (500 µm × 500 µm CMOS chips in 0.6 µm CMOS flip-chip bonded onto a ~200 µm-thick polyimide substrate with Pt/Au bump electrodes) controlled by only two signal lines (`CTRL`, `STIM`) plus `VDD`/`GND`.\n- Main result: The capacitive-feedback PFM sensor operates down to 1.0 V (33 dB dynamic range at 1.0 V, 70 dB at 1.2 V, 88 dB at 1.4 V, 101 dB at 1.6 V) and consumes 0.16 µW/pixel at 1.25 V (26 kfps, dark); the 32 × 32 chip demonstrates blurring, edge enhancement, and edge detection; and a 4-microchip (36-electrode) flexible stimulator implanted in a rabbit eye via suprachoroidal transretinal stimulation (STS) evokes a clear electrically evoked potential (EEP) at electrode #9 (500 µs, 500 µA anodic pulse).\n- Why it matters: Combines ultra-low-voltage pulse-domain sensing/preprocessing with a mechanically bendable, modular multi-chip packaging architecture that scales to large electrode counts (> 1000) with minimal lead wires.",
+    "structured_digest": {
+      "problem": "Implantable Si-LSI retinal prostheses suffer from degraded pulse-frequency-modulation (PFM) photosensor characteristics at low supply voltages (~1 V), limited spatial resolution (< 30 × 30 electrodes) requiring on-chip image preprocessing, and mechanical rigidity / biocompatibility / I/O-pin bottlenecks of monolithic silicon dies.\n- Method: The authors introduce (1) a capacitive-feedback PFM photosensor in 0.35 µm CMOS operating down to 1.0–1.25 V, (2) a 32 × 32-pixel 1-bit pulse-domain spatial-filtering image sensor without adders or multipliers, and (3) a flexible, daisy-chainable multi-microchip stimulator (500 µm × 500 µm CMOS chips in 0.6 µm CMOS flip-chip bonded onto a ~200 µm-thick polyimide substrate with Pt/Au bump electrodes) controlled by only two signal lines (`CTRL`, `STIM`) plus `VDD`/`GND`.\n- Main result: The capacitive-feedback PFM sensor operates down to 1.0 V (33 dB dynamic range at 1.0 V, 70 dB at 1.2 V, 88 dB at 1.4 V, 101 dB at 1.6 V) and consumes 0.16 µW/pixel at 1.25 V (26 kfps, dark); the 32 × 32 chip demonstrates blurring, edge enhancement, and edge detection; and a 4-microchip (36-electrode) flexible stimulator implanted in a rabbit eye via suprachoroidal transretinal stimulation (STS) evokes a clear electrically evoked potential (EEP) at electrode #9 (500 µs, 500 µA anodic pulse).\n- Why it matters: Combines ultra-low-voltage pulse-domain sensing/preprocessing with a mechanically bendable, modular multi-chip packaging architecture that scales to large electrode counts (> 1000) with minimal lead wires.",
+      "method": "The authors introduce (1) a capacitive-feedback PFM photosensor in 0.35 µm CMOS operating down to 1.0–1.25 V, (2) a 32 × 32-pixel 1-bit pulse-domain spatial-filtering image sensor without adders or multipliers, and (3) a flexible, daisy-chainable multi-microchip stimulator (500 µm × 500 µm CMOS chips in 0.6 µm CMOS flip-chip bonded onto a ~200 µm-thick polyimide substrate with Pt/Au bump electrodes) controlled by only two signal lines (`CTRL`, `STIM`) plus `VDD`/`GND`.\n- Main result: The capacitive-feedback PFM sensor operates down to 1.0 V (33 dB dynamic range at 1.0 V, 70 dB at 1.2 V, 88 dB at 1.4 V, 101 dB at 1.6 V) and consumes 0.16 µW/pixel at 1.25 V (26 kfps, dark); the 32 × 32 chip demonstrates blurring, edge enhancement, and edge detection; and a 4-microchip (36-electrode) flexible stimulator implanted in a rabbit eye via suprachoroidal transretinal stimulation (STS) evokes a clear electrically evoked potential (EEP) at electrode #9 (500 µs, 500 µA anodic pulse).\n- Why it matters: Combines ultra-low-voltage pulse-domain sensing/preprocessing with a mechanically bendable, modular multi-chip packaging architecture that scales to large electrode counts (> 1000) with minimal lead wires.",
+      "result": "The capacitive-feedback PFM sensor operates down to 1.0 V (33 dB dynamic range at 1.0 V, 70 dB at 1.2 V, 88 dB at 1.4 V, 101 dB at 1.6 V) and consumes 0.16 µW/pixel at 1.25 V (26 kfps, dark); the 32 × 32 chip demonstrates blurring, edge enhancement, and edge detection; and a 4-microchip (36-electrode) flexible stimulator implanted in a rabbit eye via suprachoroidal transretinal stimulation (STS) evokes a clear electrically evoked potential (EEP) at electrode #9 (500 µs, 500 µA anodic pulse).\n- Why it matters: Combines ultra-low-voltage pulse-domain sensing/preprocessing with a mechanically bendable, modular multi-chip packaging architecture that scales to large electrode counts (> 1000) with minimal lead wires."
+    },
+    "archetype": {
+      "id": "modular",
+      "name": "High-Density & Distributed Modular",
+      "badge": "High-Density",
+      "color": "#ec4899",
+      "description": "Pad-pitch matched output stages (<0.05 mm²/ch), wireless micro-implants (ultrasound/RF/optical), and scalable 64-1024+ channel stimulators."
+    },
+    "technology": "0.35 µm CMOS (2-poly 3-metal)",
+    "voltage_compliance": "Bounded by supply (1.25 V)",
+    "supply_voltage": "1.25 V (core), 3.3 V (peripheral)",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "30",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "4.9 × 4.9 mm²",
+    "standby_power": "0.16 µW/pixel @1.25 V, 26 kfps, dark",
+    "validation_model": "In-Vivo Biological",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Schematics of (a) conventional PFM-photosensor, and (b) PFM-photosensor with a capacitive feedback.",
+        "image": "papers/2007-si-lsi-based-stimulators-for-retinal-prosthesis/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Experimental results of the dependence of (a) output pulse frequencyand (b) power dissipation on the illumination, and (c) the dependence ofpulse width and saturation frequency on the power supply voltage.",
+        "image": "papers/2007-si-lsi-based-stimulators-for-retinal-prosthesis/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Concept of image processing in 1-bit pulse domain using a PFMphotosensor.",
+        "image": "papers/2007-si-lsi-based-stimulators-for-retinal-prosthesis/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Pixel circuits of PFM-based photosensor with image processingfunction.",
+        "image": "papers/2007-si-lsi-based-stimulators-for-retinal-prosthesis/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Image processing results taken by the fabricated sensor. The kernelvalues used are also shown.",
+        "image": "papers/2007-si-lsi-based-stimulators-for-retinal-prosthesis/figures/figure_05.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Illustration of a multiple microchip-based stimulator. It can be bendeasily.",
+        "image": "papers/2007-si-lsi-based-stimulators-for-retinal-prosthesis/figures/figure_06.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Block diagram of a microchip.Controlsignal (CTRL)consists of",
+        "image": "papers/2007-si-lsi-based-stimulators-for-retinal-prosthesis/figures/figure_07.png"
+      },
+      {
+        "figure_number": "9",
+        "caption": "A Fabricated stimulator with 4 microchips. The top surface (a) andthe backside (b). The stimulator can easily bent (c) so that it can fit alongthe eye ball.",
+        "image": "papers/2007-si-lsi-based-stimulators-for-retinal-prosthesis/figures/figure_09.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "The microphotograph of the microchip array, which is a chipcontaining with 16 microchips (a). The stimulator with 4 microchips (b).Each microchip has 9 electrodes.",
+        "image": "papers/2007-si-lsi-based-stimulators-for-retinal-prosthesis/figures/figure_08.png"
+      },
+      {
+        "figure_number": "10",
+        "caption": "Experimental results of electrical evoked potentials with thestimulator employed with 9 electrodes. An anodic pulse stimulation wasused with the pulse duration of 500 ,us and the pulse amplitude of 500 ,uA.",
+        "image": "papers/2007-si-lsi-based-stimulators-for-retinal-prosthesis/figures/figure_10.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": "I",
+        "caption": "Summary",
+        "image": "papers/2007-si-lsi-based-stimulators-for-retinal-prosthesis/tables/table_01.png",
+        "md_file": "papers/2007-si-lsi-based-stimulators-for-retinal-prosthesis/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2007-si-lsi-based-stimulators-for-retinal-prosthesis/analysis.md",
+    "paper_md_path": "papers/2007-si-lsi-based-stimulators-for-retinal-prosthesis/paper.md",
+    "pdf_path": "papers/2007-si-lsi-based-stimulators-for-retinal-prosthesis/paper.pdf"
   },
   {
     "slug": "2007-towards-a-reconfigurable-sense-and-stimulate-neural-interface-generating-biphasic-interleaved-stimulus",
