@@ -6837,6 +6837,293 @@
     "pdf_path": "papers/2010-parylene-c-based-flexible-interface-for-neuroprosthetic-applications/paper.pdf"
   },
   {
+    "slug": "2011-256-site-active-neural-probe-and-64-channel-responsive-cortical-stimulator",
+    "title": "256-site Active Neural Probe and 64-channel Responsive Cortical Stimulator",
+    "authors": "R. Shulyzki, K. Abdelhalim, A. Bagheri, C. M. Florez, P. L. Carlen, R. Genov",
+    "affiliations": "Department of Electrical and Computer Engineering, University of Toronto, Toronto, Canada; Department of Physiology, University of Toronto and Toronto Western Hospital, Toronto, Canada",
+    "publication": "IEEE Custom Integrated Circuits Conference (CICC)",
+    "year": 2011,
+    "doi": "10.1109/CICC.2011.6055371",
+    "tldr": "- Problem: Conventional neural stimulators modulate brain activity continuously rather than responsively, increasing implant size, shortening battery/implant lifetime, and yielding suboptimal efficacy; moreover, connecting high-density microelectrode arrays (such as Utah Electrode Arrays) via off-chip wires introduces bulk and noise.\n- Method: A 0.35 µm double-poly CMOS active neural probe integrates 256 fully differential neural recording channels (each with a two-stage telescopic/folded-cascode bandpass amplifier and an 8-bit in-channel single-slope ADC) interleaved with 64 current-mode biphasic stimulation channels that reuse a single OTA per channel for both current sampling and current driving, flip-chip bonded directly to a 64-shank Utah Electrode Array (UEA).\n- Main Result: Fabricated in a 3.5 mm × 3.65 mm die dissipating 13.5 mW from a 3.0 V supply (52 µW per recording channel, 2.6 µW quiescent power per stimulation channel), the recording front-end achieves 7.99 µVrms input-referred noise (10 Hz–5 kHz, NEF 8.9, 60 dB CMRR), the stimulator delivers 20–250 µA, and the UEA-bonded prototype records epileptic spikes in an intact mouse hippocampus in vitro.\n- Why It Matters: Demonstrates tight 3-D flip-chip co-integration of a high-density 256-site recording and 64-channel stimulation CMOS array directly onto a 400 µm-pitch UEA, eliminating bulky interconnects while keeping per-channel area (0.035 mm² recording, 0.02 mm² stimulation) compact for cortical coverage.",
+    "structured_digest": {
+      "problem": "Conventional neural stimulators modulate brain activity continuously rather than responsively, increasing implant size, shortening battery/implant lifetime, and yielding suboptimal efficacy; moreover, connecting high-density microelectrode arrays (such as Utah Electrode Arrays) via off-chip wires introduces bulk and noise.\n- Method: A 0.35 µm double-poly CMOS active neural probe integrates 256 fully differential neural recording channels (each with a two-stage telescopic/folded-cascode bandpass amplifier and an 8-bit in-channel single-slope ADC) interleaved with 64 current-mode biphasic stimulation channels that reuse a single OTA per channel for both current sampling and current driving, flip-chip bonded directly to a 64-shank Utah Electrode Array (UEA).\n- Main Result: Fabricated in a 3.5 mm × 3.65 mm die dissipating 13.5 mW from a 3.0 V supply (52 µW per recording channel, 2.6 µW quiescent power per stimulation channel), the recording front-end achieves 7.99 µVrms input-referred noise (10 Hz–5 kHz, NEF 8.9, 60 dB CMRR), the stimulator delivers 20–250 µA, and the UEA-bonded prototype records epileptic spikes in an intact mouse hippocampus in vitro.\n- Why It Matters: Demonstrates tight 3-D flip-chip co-integration of a high-density 256-site recording and 64-channel stimulation CMOS array directly onto a 400 µm-pitch UEA, eliminating bulky interconnects while keeping per-channel area (0.035 mm² recording, 0.02 mm² stimulation) compact for cortical coverage.",
+      "method": "A 0.35 µm double-poly CMOS active neural probe integrates 256 fully differential neural recording channels (each with a two-stage telescopic/folded-cascode bandpass amplifier and an 8-bit in-channel single-slope ADC) interleaved with 64 current-mode biphasic stimulation channels that reuse a single OTA per channel for both current sampling and current driving, flip-chip bonded directly to a 64-shank Utah Electrode Array (UEA).\n- Main Result: Fabricated in a 3.5 mm × 3.65 mm die dissipating 13.5 mW from a 3.0 V supply (52 µW per recording channel, 2.6 µW quiescent power per stimulation channel), the recording front-end achieves 7.99 µVrms input-referred noise (10 Hz–5 kHz, NEF 8.9, 60 dB CMRR), the stimulator delivers 20–250 µA, and the UEA-bonded prototype records epileptic spikes in an intact mouse hippocampus in vitro.\n- Why It Matters: Demonstrates tight 3-D flip-chip co-integration of a high-density 256-site recording and 64-channel stimulation CMOS array directly onto a 400 µm-pitch UEA, eliminating bulky interconnects while keeping per-channel area (0.035 mm² recording, 0.02 mm² stimulation) compact for cortical coverage.",
+      "result": "Fabricated in a 3.5 mm × 3.65 mm die dissipating 13.5 mW from a 3.0 V supply (52 µW per recording channel, 2.6 µW quiescent power per stimulation channel), the recording front-end achieves 7.99 µVrms input-referred noise (10 Hz–5 kHz, NEF 8.9, 60 dB CMRR), the stimulator delivers 20–250 µA, and the UEA-bonded prototype records epileptic spikes in an intact mouse hippocampus in vitro.\n- Why It Matters: Demonstrates tight 3-D flip-chip co-integration of a high-density 256-site recording and 64-channel stimulation CMOS array directly onto a 400 µm-pitch UEA, eliminating bulky interconnects while keeping per-channel area (0.035 mm² recording, 0.02 mm² stimulation) compact for cortical coverage."
+    },
+    "archetype": {
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
+    },
+    "technology": "0.35 µm CMOS",
+    "voltage_compliance": "Bounded by supply (3.0 V)",
+    "supply_voltage": "3.0 V",
+    "max_current": "20–250 µA",
+    "efficiency": "Not reported",
+    "num_channels": "64",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "0.035 mm² and dissipate 52 µW/channel (amplifier + 8-bit ADC). Stimulation channels occupy 0.02 mm² and dissipate 2.6 µW/ch",
+    "standby_power": "13.5 mW",
+    "validation_model": "In-Vivo Biological",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Implantable responsive neural stimulation system.",
+        "image": "papers/2011-256-site-active-neural-probe-and-64-channel-responsive-cortical-stimulator/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "VLSI architecture and circuit implementation.",
+        "image": "papers/2011-256-site-active-neural-probe-and-64-channel-responsive-cortical-stimulator/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "(a) Telescopic ampliﬁer in the ﬁrst stage of the recording channel.(b) Folded-cascode ampliﬁer in the second stage of the recording channel.",
+        "image": "papers/2011-256-site-active-neural-probe-and-64-channel-responsive-cortical-stimulator/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Circuit implementation of the neural stimulator. (a) Current storingphase, and (b) current driver phase.",
+        "image": "papers/2011-256-site-active-neural-probe-and-64-channel-responsive-cortical-stimulator/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "(a) shows a prototype fabricated in a stan-dard 0.35µm double-poly CMOS technology. The 3.5mm x",
+        "image": "papers/2011-256-site-active-neural-probe-and-64-channel-responsive-cortical-stimulator/figures/figure_05.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "(a) Experimentally measured amplitude frequency response of theneural ampliﬁer. (b) Experimentally measured noise of the neural ampliﬁer.",
+        "image": "papers/2011-256-site-active-neural-probe-and-64-channel-responsive-cortical-stimulator/figures/figure_06.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "(a) Experimental neural stimulator transfer characteristic. (b)Experimental neural stimulator output current for a varying load.",
+        "image": "papers/2011-256-site-active-neural-probe-and-64-channel-responsive-cortical-stimulator/figures/figure_07.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "(a) Neural activity in a mouse hippocampus recorded by the chipthrough four on-chip UEA electrodes. (b) One neural spike from (a).",
+        "image": "papers/2011-256-site-active-neural-probe-and-64-channel-responsive-cortical-stimulator/figures/figure_08.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": "I",
+        "caption": "Summary",
+        "image": "papers/2011-256-site-active-neural-probe-and-64-channel-responsive-cortical-stimulator/tables/table_01.png",
+        "md_file": "papers/2011-256-site-active-neural-probe-and-64-channel-responsive-cortical-stimulator/tables/table_01.md"
+      },
+      {
+        "table_number": "II",
+        "caption": "Summary",
+        "image": "papers/2011-256-site-active-neural-probe-and-64-channel-responsive-cortical-stimulator/tables/table_01.png",
+        "md_file": "papers/2011-256-site-active-neural-probe-and-64-channel-responsive-cortical-stimulator/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2011-256-site-active-neural-probe-and-64-channel-responsive-cortical-stimulator/analysis.md",
+    "paper_md_path": "papers/2011-256-site-active-neural-probe-and-64-channel-responsive-cortical-stimulator/paper.md",
+    "pdf_path": "papers/2011-256-site-active-neural-probe-and-64-channel-responsive-cortical-stimulator/paper.pdf"
+  },
+  {
+    "slug": "2011-a-0-8v-64-64-cmos-imager-with-integrated-sense-and-stimulus-pixel-for-artificial-retina-applications",
+    "title": "A 0.8V 64x64 CMOS Imager with Integrated Sense-and-Stimulus Pixel for Artificial Retina Applications",
+    "authors": "Chih-Lin Lee, Chih-Cheng Hsieh",
+    "affiliations": "Signal Sensing and Application Laboratory, Department of Electrical Engineering, National Tsing Hua University, Hsinchu, Taiwan, R.O.C",
+    "publication": "IEEE Asian Solid-State Circuits Conference (A-SSCC), November 14–16, 2011, Jeju, Korea",
+    "year": 2011,
+    "doi": "",
+    "tldr": "- Proposes a 0.8 V, 64×64 (4,096-pixel) CMOS image sensor (CIS) array with integrated sense-and-stimulus (SAS) pixels for artificial retina prostheses, fabricated in TSMC 0.18 μm CIS technology (3 mm × 3 mm die, 30 μm × 30 μm pixel, 33.3% fill factor).\n- Replaces prior inverter-based pulse-frequency-modulation (PFM) photosensors with a comparator-based PFM photosensor to improve array uniformity and enable tunable front-stage gain via comparator threshold `Vth`.\n- Integrates an in-pixel frequency-to-voltage (F-V) converter, level shifter (`Mpsf`), balanced biphasic current source/sink driver, and reference pullback switch (`SWref`) for charge-balanced neural stimulation.\n- Supports two operation modes: Programming (PG) mode (14 I/Os, external pattern addressing for retinal stimulus experiments) and Implantation (IP) mode (4 I/Os: power, ground, system clock, and biphasic reference voltage, with progressive row-by-row stimulation).\n- Achieves 19.5 fps, 13.8 Hz/lux PFM conversion gain (0.01 μA/lux overall photon-to-current gain in abstract), ±10 μA biphasic stimulation current into a 10 kΩ electrode model, and >9.6 mW full-chip power at 0.8 V (vs. 8 Hz/lux, ±50 μA, and >20 mW at 1.8 V).",
+    "structured_digest": {},
+    "archetype": {
+      "id": "ccs",
+      "name": "Current-Controlled Stimulator (CCS)",
+      "badge": "Current-Mode",
+      "color": "#3b82f6",
+      "description": "Current-DAC or current-source output stages delivering programmable biphasic/monophasic rectangular current pulses with active or passive charge balancing."
+    },
+    "technology": "TSMC 0.18 µm CIS technology",
+    "voltage_compliance": "Bounded by supply (1.8 V)",
+    "supply_voltage": "1.8 V",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "In-Vivo Biological",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Block diagram of the proposed chip",
+        "image": "papers/2011-a-0-8v-64-64-cmos-imager-with-integrated-sense-and-stimulus-pixel-for-artificial-retina-applications/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "An example of programming mode B. Implantation Mode For the applications of artificial retina, in vivo operation is inevitable. Therefore, a retina chip has to be realized with a minimum number of input/output (I/O) n...",
+        "image": "papers/2011-a-0-8v-64-64-cmos-imager-with-integrated-sense-and-stimulus-pixel-for-artificial-retina-applications/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Basic circuit of the SAS pixel",
+        "image": "papers/2011-a-0-8v-64-64-cmos-imager-with-integrated-sense-and-stimulus-pixel-for-artificial-retina-applications/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Microphotograph of the fabricated chip",
+        "image": "papers/2011-a-0-8v-64-64-cmos-imager-with-integrated-sense-and-stimulus-pixel-for-artificial-retina-applications/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Pixel layout",
+        "image": "papers/2011-a-0-8v-64-64-cmos-imager-with-integrated-sense-and-stimulus-pixel-for-artificial-retina-applications/figures/figure_05.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Sensitivity of the PFM photosensor",
+        "image": "papers/2011-a-0-8v-64-64-cmos-imager-with-integrated-sense-and-stimulus-pixel-for-artificial-retina-applications/figures/figure_06.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Output current of the biphasic current generator",
+        "image": "papers/2011-a-0-8v-64-64-cmos-imager-with-integrated-sense-and-stimulus-pixel-for-artificial-retina-applications/figures/figure_07.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "The captured image from prototype chip (a) Vdd=1.8V (b) Vdd=0.8V",
+        "image": "papers/2011-a-0-8v-64-64-cmos-imager-with-integrated-sense-and-stimulus-pixel-for-artificial-retina-applications/figures/figure_08.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": "II",
+        "caption": "Summary",
+        "image": "papers/2011-a-0-8v-64-64-cmos-imager-with-integrated-sense-and-stimulus-pixel-for-artificial-retina-applications/tables/table_01.png",
+        "md_file": "papers/2011-a-0-8v-64-64-cmos-imager-with-integrated-sense-and-stimulus-pixel-for-artificial-retina-applications/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2011-a-0-8v-64-64-cmos-imager-with-integrated-sense-and-stimulus-pixel-for-artificial-retina-applications/analysis.md",
+    "paper_md_path": "papers/2011-a-0-8v-64-64-cmos-imager-with-integrated-sense-and-stimulus-pixel-for-artificial-retina-applications/paper.md",
+    "pdf_path": "papers/2011-a-0-8v-64-64-cmos-imager-with-integrated-sense-and-stimulus-pixel-for-artificial-retina-applications/paper.pdf"
+  },
+  {
+    "slug": "2011-a-10v-neuron-stimulator-in-0-18-m-cmos-process-with-voltage-clothing-and-folding-voltage-techniques",
+    "title": "A 10V Neuron Stimulator in 0.18μm CMOS Process with Voltage Clothing and Folding Voltage Techniques",
+    "authors": "Lee-Ying Lin, Chien-Chih Chen, Kea-Tiong Tang (Member, IEEE)",
+    "affiliations": "Not listed on title page (National Science Council of Taiwan Contract No. NSC 100-2220-E-007-011 and National Chip Implementation Center (CIC) acknowledged)",
+    "publication": "2nd International Symposium on Bioelectronics and Bioinformatics (ISBB)",
+    "year": 2011,
+    "doi": "",
+    "tldr": "- Problem: Bi-phasic current-mode neural stimulation across high electrode-tissue impedances (up to 10 kΩ) at up to 1 mA requires ~20 V voltage compliance, which exceeds the 3.3 V safe operating voltage of standard 0.18 μm CMOS transistors.\n- Method: Combines a folded voltage architecture (switching the electrode reference between `0 V`, `1/2 VDD`, and `VDD` based on required compliance) with a floating voltage mechanism (pre-charged gate-drain coupling capacitors and series-connected protection diodes across stacked MOSFETs).\n- Results: Fabricated in TSMC 0.18 μm 1P6M standard CMOS (`0.933 mm²` chip area); tested with a `10 kΩ || 20 pF` load at `VDD = 9 V` (delivering ~400 μA) and `VDD = 10 V` (delivering up to `800 μA` with `±8 V` bi-phasic swing).\n- Significance: Achieves 10 V-supply / ±8 V-swing bi-phasic stimulation in a low-cost standard 0.18 μm CMOS process without needing thick-oxide or high-voltage (HV) CMOS processes.",
+    "structured_digest": {
+      "problem": "Bi-phasic current-mode neural stimulation across high electrode-tissue impedances (up to 10 kΩ) at up to 1 mA requires ~20 V voltage compliance, which exceeds the 3.3 V safe operating voltage of standard 0.18 μm CMOS transistors.\n- Method: Combines a folded voltage architecture (switching the electrode reference between `0 V`, `1/2 VDD`, and `VDD` based on required compliance) with a floating voltage mechanism (pre-charged gate-drain coupling capacitors and series-connected protection diodes across stacked MOSFETs).\n- Results: Fabricated in TSMC 0.18 μm 1P6M standard CMOS (`0.933 mm²` chip area); tested with a `10 kΩ || 20 pF` load at `VDD = 9 V` (delivering ~400 μA) and `VDD = 10 V` (delivering up to `800 μA` with `±8 V` bi-phasic swing).\n- Significance: Achieves 10 V-supply / ±8 V-swing bi-phasic stimulation in a low-cost standard 0.18 μm CMOS process without needing thick-oxide or high-voltage (HV) CMOS processes.",
+      "method": "Combines a folded voltage architecture (switching the electrode reference between `0 V`, `1/2 VDD`, and `VDD` based on required compliance) with a floating voltage mechanism (pre-charged gate-drain coupling capacitors and series-connected protection diodes across stacked MOSFETs).\n- Results: Fabricated in TSMC 0.18 μm 1P6M standard CMOS (`0.933 mm²` chip area); tested with a `10 kΩ || 20 pF` load at `VDD = 9 V` (delivering ~400 μA) and `VDD = 10 V` (delivering up to `800 μA` with `±8 V` bi-phasic swing).\n- Significance: Achieves 10 V-supply / ±8 V-swing bi-phasic stimulation in a low-cost standard 0.18 μm CMOS process without needing thick-oxide or high-voltage (HV) CMOS processes.",
+      "result": "Fabricated in TSMC 0.18 μm 1P6M standard CMOS (`0.933 mm²` chip area); tested with a `10 kΩ || 20 pF` load at `VDD = 9 V` (delivering ~400 μA) and `VDD = 10 V` (delivering up to `800 μA` with `±8 V` bi-phasic swing).\n- Significance: Achieves 10 V-supply / ±8 V-swing bi-phasic stimulation in a low-cost standard 0.18 μm CMOS process without needing thick-oxide or high-voltage (HV) CMOS processes.",
+      "significance": "Achieves 10 V-supply / ±8 V-swing bi-phasic stimulation in a low-cost standard 0.18 μm CMOS process without needing thick-oxide or high-voltage (HV) CMOS processes."
+    },
+    "archetype": {
+      "id": "hv_bcd",
+      "name": "High-Voltage BCD & Output Drivers",
+      "badge": "High-Voltage",
+      "color": "#f59e0b",
+      "description": "High-voltage BCD, DMOS, or stacked CMOS drivers providing >12V to 100V compliance for high-impedance microelectrodes and deep neural tissue."
+    },
+    "technology": "0.18µm",
+    "voltage_compliance": "3.3 V",
+    "supply_voltage": "10 V",
+    "max_current": "1 mA",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "Bench Electrical (Dummy Load)",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "(a) anodic phase: small current; (b) anodic phase: large current",
+        "image": "papers/2011-a-10v-neuron-stimulator-in-0-18-m-cmos-process-with-voltage-clothing-and-folding-voltage-techniques/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "The floating voltage mechanism",
+        "image": "papers/2011-a-10v-neuron-stimulator-in-0-18-m-cmos-process-with-voltage-clothing-and-folding-voltage-techniques/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Architecture of stimulation circuit",
+        "image": "papers/2011-a-10v-neuron-stimulator-in-0-18-m-cmos-process-with-voltage-clothing-and-folding-voltage-techniques/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Architecture of anodic and cathodic current mirror",
+        "image": "papers/2011-a-10v-neuron-stimulator-in-0-18-m-cmos-process-with-voltage-clothing-and-folding-voltage-techniques/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Circuit architecture of output driver stage",
+        "image": "papers/2011-a-10v-neuron-stimulator-in-0-18-m-cmos-process-with-voltage-clothing-and-folding-voltage-techniques/figures/figure_05.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Circuit architecture of Sensing Stage",
+        "image": "papers/2011-a-10v-neuron-stimulator-in-0-18-m-cmos-process-with-voltage-clothing-and-folding-voltage-techniques/figures/figure_06.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "High-voltage switches",
+        "image": "papers/2011-a-10v-neuron-stimulator-in-0-18-m-cmos-process-with-voltage-clothing-and-folding-voltage-techniques/figures/figure_07.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "Leakage path that cancels residual charge",
+        "image": "papers/2011-a-10v-neuron-stimulator-in-0-18-m-cmos-process-with-voltage-clothing-and-folding-voltage-techniques/figures/figure_08.png"
+      },
+      {
+        "figure_number": "9",
+        "caption": "Die photo of this work",
+        "image": "papers/2011-a-10v-neuron-stimulator-in-0-18-m-cmos-process-with-voltage-clothing-and-folding-voltage-techniques/figures/figure_09.png"
+      },
+      {
+        "figure_number": "10",
+        "caption": "Bi-Phase output waveform of circuit under 9V supply voltage",
+        "image": "papers/2011-a-10v-neuron-stimulator-in-0-18-m-cmos-process-with-voltage-clothing-and-folding-voltage-techniques/figures/figure_10.png"
+      },
+      {
+        "figure_number": "11",
+        "caption": "9V anodic current, cathode current V.S. DAC digital code",
+        "image": "papers/2011-a-10v-neuron-stimulator-in-0-18-m-cmos-process-with-voltage-clothing-and-folding-voltage-techniques/figures/figure_11.png"
+      },
+      {
+        "figure_number": "12",
+        "caption": "Output voltages at two terminals of an electrode under 10V environment",
+        "image": "papers/2011-a-10v-neuron-stimulator-in-0-18-m-cmos-process-with-voltage-clothing-and-folding-voltage-techniques/figures/figure_12.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": "I",
+        "caption": "PERFORMANCE BENCHMARK",
+        "image": "papers/2011-a-10v-neuron-stimulator-in-0-18-m-cmos-process-with-voltage-clothing-and-folding-voltage-techniques/tables/table_01.png",
+        "md_file": "papers/2011-a-10v-neuron-stimulator-in-0-18-m-cmos-process-with-voltage-clothing-and-folding-voltage-techniques/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2011-a-10v-neuron-stimulator-in-0-18-m-cmos-process-with-voltage-clothing-and-folding-voltage-techniques/analysis.md",
+    "paper_md_path": "papers/2011-a-10v-neuron-stimulator-in-0-18-m-cmos-process-with-voltage-clothing-and-folding-voltage-techniques/paper.md",
+    "pdf_path": "papers/2011-a-10v-neuron-stimulator-in-0-18-m-cmos-process-with-voltage-clothing-and-folding-voltage-techniques/paper.pdf"
+  },
+  {
     "slug": "2011-a-battery-powered-activity-dependent-intracortical-microstimulation-ic-for-brain-machine-brain-interface",
     "title": "A Battery-Powered Activity-Dependent Intracortical Microstimulation IC for Brain-Machine-Brain Interface",
     "authors": "Meysam Azin, David J. Guggenmos, Scott Barbay, Randolph J. Nudo, and Pedram Mohseni",
