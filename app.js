@@ -38,7 +38,7 @@ async function fetchGitHubStars() {
 
 async function loadCircuitsData() {
   try {
-    const res = await fetch('data/neural_stimulators.json');
+    const res = await fetch('data/neural_stimulators.json?v=20261206b');
     circuitsData = await res.json();
     filteredData = [...circuitsData];
     updateStatsAndCounts();
@@ -319,7 +319,7 @@ function parseValidationRank(c) {
   const text = (String(c.tldr || '') + ' ' + JSON.stringify(c.figures || [])).toLowerCase();
   if (val.includes('in-vivo') || val.includes('in vivo') || val.includes('animal') || val.includes('clinical') || text.includes('in vivo') || text.includes('in-vivo')) return 4;
   if (val.includes('in-vitro') || val.includes('in vitro') || val.includes('saline') || val.includes('mea') || text.includes('saline') || text.includes('in vitro')) return 3;
-  if (text.includes('simulation only') || text.includes('simulated only') || (text.includes('simulation') && !text.includes('measured') && !text.includes('fabricated') && !text.includes('micrograph'))) return 1;
+  if (val.includes('simulation') || val.includes('review') || text.includes('simulation only') || text.includes('simulated only') || (text.includes('simulation') && !text.includes('measured') && !text.includes('fabricated') && !text.includes('micrograph'))) return 1;
   return 2;
 }
 
@@ -465,8 +465,11 @@ function getFabricationBadge(c) {
   if (val.includes('in-vitro') || val.includes('in vitro') || val.includes('saline') || val.includes('mea') || text.includes('saline') || text.includes('in vitro')) {
     return `<span class="tag-neo tag-cyan" style="font-size: 0.72rem;" title="Fabricated silicon characterized in saline load, PBS bath, or MEA">✓ Fabricated: Saline</span>`;
   }
-  if (text.includes('simulation only') || text.includes('simulated only') || (text.includes('simulation') && !text.includes('measured') && !text.includes('fabricated') && !text.includes('micrograph'))) {
+  if (val.includes('simulation') || text.includes('simulation only') || text.includes('simulated only') || (text.includes('simulation') && !text.includes('measured') && !text.includes('fabricated') && !text.includes('micrograph'))) {
     return `<span class="tag-neo tag-coral" style="font-size: 0.72rem;" title="Circuit design study or simulation results without silicon fabrication">⚠ Simulation Only</span>`;
+  }
+  if (val.includes('review')) {
+    return `<span class="tag-neo tag-coral" style="font-size: 0.72rem;" title="Review or comparative analytical survey paper">Review / Survey</span>`;
   }
   return `<span class="tag-neo tag-yellow" style="font-size: 0.72rem;" title="Fabricated silicon tested with electronic dummy load / oscilloscope">✓ Fabricated: Bench</span>`;
 }

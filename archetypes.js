@@ -9,7 +9,7 @@ document.addEventListener('DOMContentLoaded', async () => {
     try { window.Chart.register(window.ChartZoom); } catch (_) { }
   }
   try {
-    const res = await fetch('data/neural_stimulators.json');
+    const res = await fetch('data/neural_stimulators.json?v=20261206b');
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     const circuits = await res.json();
     updateArchetypePageCounts(circuits);
@@ -35,7 +35,15 @@ function updateArchetypePageCounts(circuits) {
   const landTitle = document.getElementById('arch-landscape-title');
   if (landTitle) landTitle.textContent = `The 7 Archetypes Silicon Landscape (${total} Circuits)`;
   const landSub = document.getElementById('arch-landscape-sub');
-  if (landSub) landSub.innerHTML = `Interactive 2D map comparing Compliance Voltage ($V_{\\text{comp}}$) against Active Channel Count across all ${total} circuits. Click any circuit point to view its grounded truth.`;
+  if (landSub) {
+    landSub.innerHTML = `Interactive 2D map comparing Compliance Voltage ($V_{\\text{comp}}$) against Active Channel Count across all ${total} circuits. Click any circuit point to view its grounded truth.`;
+    if (window.renderMathInElement) {
+      window.renderMathInElement(landSub, {
+        delimiters: [{ left: '$$', right: '$$', display: true }, { left: '$', right: '$', display: false }],
+        throwOnError: false
+      });
+    }
+  }
   const footerTotal = document.getElementById('arch-footer-total');
   if (footerTotal) footerTotal.textContent = total;
 
@@ -214,11 +222,21 @@ function getFabricationStatus(c) {
       pointStyle: 'rectRot'
     };
   }
-  if (text.includes('simulation only') || text.includes('simulated only') || (text.includes('simulation') && !text.includes('measured') && !text.includes('fabricated') && !text.includes('micrograph'))) {
+  if (val.includes('simulation') || text.includes('simulation only') || text.includes('simulated only') || (text.includes('simulation') && !text.includes('measured') && !text.includes('fabricated') && !text.includes('micrograph'))) {
     return {
       status: 'simulation',
       label: 'Simulation Only (No Tapeout)',
       badge: '⚠ Simulation Only',
+      tagClass: 'tag-coral',
+      color: '#f38469',
+      pointStyle: 'crossRot'
+    };
+  }
+  if (val.includes('review')) {
+    return {
+      status: 'simulation',
+      label: 'Literature Review / Analytical',
+      badge: 'Review / Analytical',
       tagClass: 'tag-coral',
       color: '#f38469',
       pointStyle: 'crossRot'
