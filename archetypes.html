@@ -13,7 +13,7 @@
   <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/hammerjs@2.0.8/hammer.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-zoom@2.0.1/dist/chartjs-plugin-zoom.min.js"></script>
-  <link rel="stylesheet" href="styles.css?v=20261129">
+  <link rel="stylesheet" href="styles.css?v=20261206">
 </head>
 <body>
   <!-- Header Top Bar -->
@@ -59,31 +59,31 @@
         The 7 Foundational Circuit Archetypes of <span class="score-highlight">Neural Stimulators</span>
       </h1>
       <p class="hero-desc">
-        Across <strong>224 verified silicon implementations</strong> from the IEEE solid-state (JSSC, ISSCC), bio-circuits (TBioCAS, BioCAS), and neural engineering literature, neural interface front-ends partition into <strong>exactly 7 foundational circuit archetypes</strong>. Each archetype reflects a fundamental design choice balancing compliance voltage, energy efficiency, charge balancing safety, channel integration density, and stimulation artifact recovery.
+        Across <strong id="arch-hero-total">245 verified silicon &amp; bio-interface implementations</strong> from the IEEE solid-state (JSSC, ISSCC), bio-circuits (TBioCAS, BioCAS), and neural engineering literature, neural interface front-ends partition into <strong>exactly 7 foundational circuit archetypes</strong>. Each archetype reflects a fundamental design choice balancing compliance voltage, energy efficiency, charge balancing safety, channel integration density, and stimulation artifact recovery.
       </p>
 
       <!-- Statistical Archetype Jump Bar -->
       <div style="margin-top: 20px; display: flex; flex-wrap: wrap; gap: 10px;">
-        <a class="tag-neo tag-yellow" href="#archetype-ccs" style="text-decoration:none; font-weight:800; padding:6px 12px;">
-          1. CCS (38 Circuits &bull; 17.0%)
+        <a id="jump-ccs" class="tag-neo tag-yellow" href="#archetype-ccs" style="text-decoration:none; font-weight:800; padding:6px 12px;">
+          1. CCS (52 Circuits &bull; 21.2%)
         </a>
-        <a class="tag-neo tag-lime" href="#archetype-dvs" style="text-decoration:none; font-weight:800; padding:6px 12px;">
-          2. DVS &amp; Adiabatic (15 Circuits &bull; 6.7%)
+        <a id="jump-dvs" class="tag-neo tag-lime" href="#archetype-dvs" style="text-decoration:none; font-weight:800; padding:6px 12px;">
+          2. DVS &amp; Adiabatic (15 Circuits &bull; 6.1%)
         </a>
-        <a class="tag-neo tag-coral" href="#archetype-hv" style="text-decoration:none; font-weight:800; padding:6px 12px;">
-          3. HV BCD &amp; Stacked (39 Circuits &bull; 17.4%)
+        <a id="jump-hv_bcd" class="tag-neo tag-coral" href="#archetype-hv" style="text-decoration:none; font-weight:800; padding:6px 12px;">
+          3. HV BCD &amp; Stacked (40 Circuits &bull; 16.3%)
         </a>
-        <a class="tag-neo tag-cyan" href="#archetype-vcs" style="text-decoration:none; font-weight:800; padding:6px 12px;">
-          4. VCS &amp; Voltage-Mode (4 Circuits &bull; 1.8%)
+        <a id="jump-vcs" class="tag-neo tag-cyan" href="#archetype-vcs" style="text-decoration:none; font-weight:800; padding:6px 12px;">
+          4. VCS &amp; Voltage-Mode (4 Circuits &bull; 1.6%)
         </a>
-        <a class="tag-neo tag-purple" href="#archetype-qcs" style="text-decoration:none; font-weight:800; padding:6px 12px;">
-          5. QCS Switched-Cap (6 Circuits &bull; 2.7%)
+        <a id="jump-qcs" class="tag-neo tag-purple" href="#archetype-qcs" style="text-decoration:none; font-weight:800; padding:6px 12px;">
+          5. QCS Switched-Cap (8 Circuits &bull; 3.3%)
         </a>
-        <a class="tag-neo tag-teal" href="#archetype-density" style="text-decoration:none; font-weight:800; padding:6px 12px;">
-          6. High-Density Modular (2 Circuits &bull; 0.9%)
+        <a id="jump-modular" class="tag-neo tag-teal" href="#archetype-density" style="text-decoration:none; font-weight:800; padding:6px 12px;">
+          6. High-Density Modular (4 Circuits &bull; 1.6%)
         </a>
-        <a class="tag-neo tag-blue" href="#archetype-closedloop" style="text-decoration:none; font-weight:800; padding:6px 12px;">
-          7. Closed-Loop &amp; Artifact (120 Circuits &bull; 53.6%)
+        <a id="jump-closed_loop" class="tag-neo tag-blue" href="#archetype-closedloop" style="text-decoration:none; font-weight:800; padding:6px 12px;">
+          7. Closed-Loop &amp; Artifact (122 Circuits &bull; 49.8%)
         </a>
         <a class="tag-neo" href="#scaling-laws" style="text-decoration:none; font-weight:800; padding:6px 12px; background: #fff; border: 2px solid var(--ink);">
           📈 Silicon Scaling Laws (2006–2026)
@@ -98,7 +98,7 @@
           <h2 style="font-size: 1.35rem; font-weight: 900; margin: 0;">Master Architectural Trade-off Matrix</h2>
           <p style="font-size: 0.85rem; color: var(--ink-muted); margin: 4px 0 0;">Comprehensive cross-archetype comparison across physics, power, compliance, safety, and clinical application.</p>
         </div>
-        <span class="tag-neo tag-yellow" style="font-size: 0.8rem;">224 Silicon ASICs Analyzed</span>
+        <span id="arch-table-total" class="tag-neo tag-yellow" style="font-size: 0.8rem;">245 Circuits Analyzed</span>
       </div>
 
       <div class="table-wrap">
@@ -127,7 +127,7 @@
               <td>Standard blanking ($> 2\text{ ms}$)</td>
               <td>Cochlear prostheses, spinal cord, DBS</td>
               <td style="text-align: center;">
-                <a class="btn-neo btn-yellow" href="index.html?archetype=ccs" style="padding: 4px 8px; font-size: 0.75rem;">View 38</a>
+                <a id="tbl-view-ccs" class="btn-neo btn-yellow" href="index.html?archetype=ccs" style="padding: 4px 8px; font-size: 0.75rem;">View 52</a>
               </td>
             </tr>
             <tr>
@@ -140,7 +140,7 @@
               <td>Moderate ($1\text{–}2\text{ ms}$)</td>
               <td>High-channel retinal &amp; visual implants</td>
               <td style="text-align: center;">
-                <a class="btn-neo btn-lime" href="index.html?archetype=dvs" style="padding: 4px 8px; font-size: 0.75rem;">View 15</a>
+                <a id="tbl-view-dvs" class="btn-neo btn-lime" href="index.html?archetype=dvs" style="padding: 4px 8px; font-size: 0.75rem;">View 15</a>
               </td>
             </tr>
             <tr>
@@ -153,7 +153,7 @@
               <td>Slow ($> 5\text{ ms}$)</td>
               <td>Deep brain stimulation, peripheral nerve, TENS</td>
               <td style="text-align: center;">
-                <a class="btn-neo btn-coral" href="index.html?archetype=hv_bcd" style="padding: 4px 8px; font-size: 0.75rem;">View 39</a>
+                <a id="tbl-view-hv_bcd" class="btn-neo btn-coral" href="index.html?archetype=hv_bcd" style="padding: 4px 8px; font-size: 0.75rem;">View 40</a>
               </td>
             </tr>
             <tr>
@@ -166,7 +166,7 @@
               <td>Sub-millisecond pulse clamp</td>
               <td>Impedance tracking, pain relief, wireless motes</td>
               <td style="text-align: center;">
-                <a class="btn-neo btn-cyan" href="index.html?archetype=vcs" style="padding: 4px 8px; font-size: 0.75rem;">View 4</a>
+                <a id="tbl-view-vcs" class="btn-neo btn-cyan" href="index.html?archetype=vcs" style="padding: 4px 8px; font-size: 0.75rem;">View 4</a>
               </td>
             </tr>
             <tr>
@@ -179,7 +179,7 @@
               <td>Inherent zero-residual settling</td>
               <td>Opto-electrical DBS, safe retinal arrays</td>
               <td style="text-align: center;">
-                <a class="btn-neo btn-purple" href="index.html?archetype=qcs" style="padding: 4px 8px; font-size: 0.75rem;">View 6</a>
+                <a id="tbl-view-qcs" class="btn-neo btn-purple" href="index.html?archetype=qcs" style="padding: 4px 8px; font-size: 0.75rem;">View 8</a>
               </td>
             </tr>
             <tr>
@@ -192,7 +192,7 @@
               <td>Localized blanking ($1\text{–}3\text{ ms}$)</td>
               <td>Ultra-dense cortical BCI (100–1024+ channels)</td>
               <td style="text-align: center;">
-                <a class="btn-neo btn-teal" href="index.html?archetype=modular" style="padding: 4px 8px; font-size: 0.75rem;">View 2</a>
+                <a id="tbl-view-modular" class="btn-neo btn-teal" href="index.html?archetype=modular" style="padding: 4px 8px; font-size: 0.75rem;">View 4</a>
               </td>
             </tr>
             <tr>
@@ -205,7 +205,7 @@
               <td><strong>$< 1.0\text{ ms}$</strong> (sub-ms auto-recovery)</td>
               <td>Adaptive epilepsy suppression, closed-loop BCIs</td>
               <td style="text-align: center;">
-                <a class="btn-neo btn-blue" href="index.html?archetype=closed_loop" style="padding: 4px 8px; font-size: 0.75rem;">View 120</a>
+                <a id="tbl-view-closed_loop" class="btn-neo btn-blue" href="index.html?archetype=closed_loop" style="padding: 4px 8px; font-size: 0.75rem;">View 122</a>
               </td>
             </tr>
           </tbody>
@@ -217,8 +217,8 @@
     <section class="neo-card" style="margin-bottom: 32px;">
       <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; flex-wrap: wrap; gap: 8px;">
         <div>
-          <h2 style="font-size: 1.35rem; font-weight: 900; margin: 0;">The 7 Archetypes Silicon Landscape (224 Circuits)</h2>
-          <p style="font-size: 0.85rem; color: var(--ink-muted); margin: 4px 0 0;">Interactive 2D map comparing Compliance Voltage ($V_{\text{comp}}$) against Active Channel Count across all 224 circuits. Click any circuit point to view its grounded truth.</p>
+          <h2 id="arch-landscape-title" style="font-size: 1.35rem; font-weight: 900; margin: 0;">The 7 Archetypes Silicon Landscape (245 Circuits)</h2>
+          <p id="arch-landscape-sub" style="font-size: 0.85rem; color: var(--ink-muted); margin: 4px 0 0;">Interactive 2D map comparing Compliance Voltage ($V_{\text{comp}}$) against Active Channel Count across all 245 circuits. Click any circuit point to view its grounded truth.</p>
         </div>
         <div style="display: flex; gap: 8px; align-items: center; flex-wrap: wrap;">
           <span class="tag-neo tag-cyan" style="font-size: 0.8rem;">Double-Logarithmic Scale</span>
@@ -295,7 +295,7 @@
             <span class="tag-neo tag-coral" style="font-size: 0.7rem;">Electrochemical</span>
           </div>
           <div style="background: var(--bg); padding: 10px; border: var(--border-ink); border-radius: var(--radius-sm); margin-bottom: 8px; font-size: 0.95rem; text-align: center;">
-            $$\log(D) = 1.75 - \log(A) \implies Q_{\text{inj}} < 10^{1.75} \cdot A^{0.5}$$
+            $$\log(D) = 1.75 - 0.5\log(A) \implies Q_{\text{inj}} < 10^{1.75} \cdot A^{0.5}$$
           </div>
           <p style="font-size: 0.82rem; color: var(--ink-muted); margin: 0; line-height: 1.45;">
             As microelectrode geometry shrinks from $1\text{ mm}^2$ to $< 400\ \mu\text{m}^2$, per-site safe charge drops, forcing modern high-channel ICs from single-site monophasic pulses to multi-site cooperative current steering.
@@ -374,7 +374,7 @@
             <span>Current-Controlled Stimulators (CCS)</span>
           </div>
           <div style="display:flex; align-items:center; gap:8px;">
-            <span class="tag-neo">38 Grounded Silicon ASICs</span>
+            <span id="card-count-ccs" class="tag-neo">52 Grounded Circuits</span>
             <a class="btn-neo btn-yellow" href="index.html?archetype=ccs" style="padding:4px 10px; font-size:0.8rem;">Explore in Leaderboard &rarr;</a>
           </div>
         </div>
@@ -496,7 +496,7 @@
             <span>Dynamic Voltage Supply &amp; Adiabatic (DVS)</span>
           </div>
           <div style="display:flex; align-items:center; gap:8px;">
-            <span class="tag-neo">15 Grounded Silicon ASICs</span>
+            <span id="card-count-dvs" class="tag-neo">15 Grounded Circuits</span>
             <a class="btn-neo btn-lime" href="index.html?archetype=dvs" style="padding:4px 10px; font-size:0.8rem;">Explore in Leaderboard &rarr;</a>
           </div>
         </div>
@@ -618,7 +618,7 @@
             <span>High-Voltage BCD &amp; Output Drivers</span>
           </div>
           <div style="display:flex; align-items:center; gap:8px;">
-            <span class="tag-neo">39 Grounded Silicon ASICs</span>
+            <span id="card-count-hv_bcd" class="tag-neo">40 Grounded Circuits</span>
             <a class="btn-neo btn-coral" href="index.html?archetype=hv_bcd" style="padding:4px 10px; font-size:0.8rem;">Explore in Leaderboard &rarr;</a>
           </div>
         </div>
@@ -740,7 +740,7 @@
             <span>Voltage-Controlled Stimulators (VCS)</span>
           </div>
           <div style="display:flex; align-items:center; gap:8px;">
-            <span class="tag-neo">4 Grounded Silicon ASICs</span>
+            <span id="card-count-vcs" class="tag-neo">4 Grounded Circuits</span>
             <a class="btn-neo btn-cyan" href="index.html?archetype=vcs" style="padding:4px 10px; font-size:0.8rem;">Explore in Leaderboard &rarr;</a>
           </div>
         </div>
@@ -854,7 +854,7 @@
             <span>Charge-Controlled &amp; Switched-Capacitor (QCS)</span>
           </div>
           <div style="display:flex; align-items:center; gap:8px;">
-            <span class="tag-neo">6 Grounded Silicon ASICs</span>
+            <span id="card-count-qcs" class="tag-neo">8 Grounded Circuits</span>
             <a class="btn-neo btn-purple" href="index.html?archetype=qcs" style="padding:4px 10px; font-size:0.8rem;">Explore in Leaderboard &rarr;</a>
           </div>
         </div>
@@ -968,7 +968,7 @@
             <span>High-Density &amp; Distributed Modular</span>
           </div>
           <div style="display:flex; align-items:center; gap:8px;">
-            <span class="tag-neo">2 Grounded Silicon ASICs</span>
+            <span id="card-count-modular" class="tag-neo">4 Grounded Circuits</span>
             <a class="btn-neo btn-teal" href="index.html?archetype=modular" style="padding:4px 10px; font-size:0.8rem;">Explore in Leaderboard &rarr;</a>
           </div>
         </div>
@@ -1074,7 +1074,7 @@
             <span>Bidirectional Closed-Loop &amp; Artifact-Tolerant</span>
           </div>
           <div style="display:flex; align-items:center; gap:8px;">
-            <span class="tag-neo">120 Grounded Silicon ASICs (Dominant Paradigm)</span>
+            <span id="card-count-closed_loop" class="tag-neo">122 Grounded Circuits (Dominant Paradigm)</span>
             <a class="btn-neo btn-blue" href="index.html?archetype=closed_loop" style="padding:4px 10px; font-size:0.8rem;">Explore in Leaderboard &rarr;</a>
           </div>
         </div>
@@ -1244,10 +1244,10 @@
   <!-- Footer -->
   <footer class="site-footer">
     <p>
-      <strong>NS-BENCH</strong> — Open Neural Stimulation Benchmark Platform &bull; Developed by <a href="https://github.com/neural-stimulator" target="_blank" rel="noopener noreferrer">neural-stimulator</a> &bull; Grounded on 224+ Silicon Implementations.
+      <strong>NS-BENCH</strong> — Open Neural Stimulation Benchmark Platform &bull; Developed by <a href="https://github.com/neural-stimulator" target="_blank" rel="noopener noreferrer">neural-stimulator</a> &bull; Grounded on <span id="arch-footer-total">245</span>+ Silicon &amp; Bio-Interface Implementations.
     </p>
   </footer>
 
-  <script src="archetypes.js?v=20261129"></script>
+  <script src="archetypes.js?v=20261206"></script>
 </body>
 </html>

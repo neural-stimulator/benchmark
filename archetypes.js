@@ -5,15 +5,63 @@
 
 document.addEventListener('DOMContentLoaded', async () => {
   fetchGitHubStars();
+  if (window.Chart && window.ChartZoom) {
+    try { window.Chart.register(window.ChartZoom); } catch (_) { }
+  }
   try {
     const res = await fetch('data/neural_stimulators.json');
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     const circuits = await res.json();
+    updateArchetypePageCounts(circuits);
     initArchetypeCharts(circuits);
   } catch (err) {
     console.error('Failed to load neural stimulator benchmark data:', err);
   }
 });
+
+function updateArchetypePageCounts(circuits) {
+  const total = circuits.length;
+  const counts = { ccs: 0, dvs: 0, hv_bcd: 0, vcs: 0, qcs: 0, modular: 0, closed_loop: 0 };
+  circuits.forEach(c => {
+    const id = c.archetype ? c.archetype.id : 'ccs';
+    if (counts[id] !== undefined) counts[id]++;
+  });
+  const pct = (n) => total > 0 ? ((n / total) * 100).toFixed(1) : '0.0';
+
+  const heroTotal = document.getElementById('arch-hero-total');
+  if (heroTotal) heroTotal.textContent = `${total} verified silicon & bio-interface implementations`;
+  const tblTotal = document.getElementById('arch-table-total');
+  if (tblTotal) tblTotal.textContent = `${total} Circuits Analyzed`;
+  const landTitle = document.getElementById('arch-landscape-title');
+  if (landTitle) landTitle.textContent = `The 7 Archetypes Silicon Landscape (${total} Circuits)`;
+  const landSub = document.getElementById('arch-landscape-sub');
+  if (landSub) landSub.innerHTML = `Interactive 2D map comparing Compliance Voltage ($V_{\\text{comp}}$) against Active Channel Count across all ${total} circuits. Click any circuit point to view its grounded truth.`;
+  const footerTotal = document.getElementById('arch-footer-total');
+  if (footerTotal) footerTotal.textContent = total;
+
+  const jumpLabels = {
+    ccs: '1. CCS',
+    dvs: '2. DVS & Adiabatic',
+    hv_bcd: '3. HV BCD & Stacked',
+    vcs: '4. VCS & Voltage-Mode',
+    qcs: '5. QCS Switched-Cap',
+    modular: '6. High-Density Modular',
+    closed_loop: '7. Closed-Loop & Artifact'
+  };
+  Object.keys(counts).forEach(k => {
+    const n = counts[k];
+    const jEl = document.getElementById(`jump-${k}`);
+    if (jEl) jEl.textContent = `${jumpLabels[k]} (${n} Circuits • ${pct(n)}%)`;
+    const tEl = document.getElementById(`tbl-view-${k}`);
+    if (tEl) tEl.textContent = `View ${n}`;
+    const cEl = document.getElementById(`card-count-${k}`);
+    if (cEl) {
+      cEl.textContent = k === 'closed_loop'
+        ? `${n} Grounded Circuits (Dominant Paradigm)`
+        : `${n} Grounded Circuits`;
+    }
+  });
+}
 
 async function fetchGitHubStars() {
   try {
@@ -29,64 +77,116 @@ async function fetchGitHubStars() {
 
 // Utility parsers for grounded metrics
 function parseCompliance(item) {
-  const str = String(item.voltage_compliance || '');
-  if (!str || str === 'Not reported' || str === 'N/A') return null;
+  const str = String(item.voltage_compliance || '').trim();
+  if (!str || str === 'Not reported' || str === 'N/A' || str === '—') return null;
+  const matches = [...str.matchAll(/([0-9]+(?:\.[0-9]+)?)\s*V\b/gi)];
+  if (matches.length > 0) {
+    const maxV = Math.max(...matches.map(m => parseFloat(m[1])));
+    return maxV > 0 ? maxV : null;
+  }
   const m = str.match(/([0-9]+(?:\.[0-9]+)?)/);
-  return m ? parseFloat(m[1]) : null;
+  const v = m ? parseFloat(m[1]) : null;
+  return v && v > 0 ? v : null;
 }
 
 function parseCurrentUa(item) {
-  const str = String(item.max_current || '');
-  if (!str || str === 'Not reported' || str === 'N/A') return null;
-  const isMa = /mA\b/i.test(str);
-  const m = str.match(/([0-9]+(?:\.[0-9]+)?)/);
-  if (!m) return null;
-  const val = parseFloat(m[1]);
-  return isMa ? val * 1000 : val;
+  const str = String(item.max_current || '').trim();
+  if (!str || str === 'Not reported' || str === 'N/A' || str === '—') return null;
+  const trailingUnitM = str.match(/\b(mA|µA|uA|nA|pA|A)\b/gi);
+  const defaultUnit = trailingUnitM ? trailingUnitM[trailingUnitM.length - 1].toLowerCase() : 'ua';
+  const matches = [...str.matchAll(/([0-9]+(?:\.[0-9]+)?)\s*(mA|µA|uA|nA|pA|A)?\b/gi)];
+  const vals = [];
+  for (const m of matches) {
+    const val = parseFloat(m[1]);
+    if (isNaN(val)) continue;
+    const u = (m[2] || defaultUnit).toLowerCase();
+    let ua = val;
+    if (u === 'a') ua = val * 1e6;
+    else if (u === 'ma') ua = val * 1e3;
+    else if (u === 'na') ua = val / 1e3;
+    else if (u === 'pa') ua = val / 1e6;
+    if (ua > 0) vals.push(ua);
+  }
+  return vals.length > 0 ? Math.max(...vals) : null;
 }
 
 function parseChannels(item) {
-  const str = String(item.num_channels || '1');
-  const m = str.match(/^([0-9]+)/);
-  return m ? parseInt(m[1], 10) : 1;
+  const str = String(item.num_channels || '1').trim();
+  const m = str.match(/([0-9]+)/);
+  const ch = m ? parseInt(m[1], 10) : 1;
+  return ch > 0 ? ch : 1;
 }
 
 function parseEfficiency(item) {
   const str = String(item.efficiency || '');
   const m = str.match(/([0-9]+(?:\.[0-9]+)?)\s*%/);
-  return m ? parseFloat(m[1]) : null;
+  const val = m ? parseFloat(m[1]) : null;
+  return val && val > 0 ? val : null;
 }
 
 function parseArtifactMs(item) {
   const str = String(item.artifact_tolerance || '');
   if (!str || str.startsWith('N/A')) return null;
-  const m = str.match(/([0-9]+(?:\.[0-9]+)?)\s*(ms|µs|us)/i);
+  const m = str.match(/([0-9]+(?:\.[0-9]+)?)\s*(ms|µs|us)\b/i);
   if (!m) return null;
   const val = parseFloat(m[1]);
+  if (!val || val <= 0) return null;
   return m[2].toLowerCase() === 'ms' ? val : val / 1000.0;
 }
 
 function parsePowerMw(item) {
-  const str = String(item.standby_power || '');
-  if (!str || str === 'Not reported' || str === 'N/A') return null;
-  const m = str.match(/([0-9]+(?:\.[0-9]+)?)/);
+  const str = String(item.standby_power || '').trim();
+  if (!str || str === 'Not reported' || str === 'N/A' || str === '—') return null;
+  const m = str.match(/([0-9]+(?:\.[0-9]+)?)\s*(mW|µW|uW|nW|W)?\b/i);
   if (!m) return null;
   const val = parseFloat(m[1]);
-  const s = str.toLowerCase();
+  if (!val || val <= 0) return null;
+  const s = (m[2] || str).toLowerCase();
   if (s.includes('nw')) return val / 1e6;
   if (s.includes('uw') || s.includes('µw')) return val / 1000.0;
   return val;
 }
 
-function parseAreaMm2(item) {
-  const str = String(item.area_per_channel || '');
-  if (!str || str === 'Not reported' || str === 'N/A') return null;
-  const m = str.match(/([0-9]+(?:\.[0-9]+)?)/);
-  if (!m) return null;
+function parseAreaInfo(item) {
+  const str = String(item.area_per_channel || '').trim();
+  if (!str || str === 'Not reported' || str === 'N/A' || str === '—') return { perChMm2: null, isTotalDie: false };
+  // Strip process-node prefix like "0.35 µm HV CMOS"
+  const cleaned = str.replace(/\b\d+(?:\.\d+)?\s*(?:µm|um|nm)\s+(?:HV-?CMOS|CMOS|BCD|FDSOI|BiCMOS|SOI)[^,;]*/gi, '');
+  // 1. Explicit per-channel area
+  const perChM = cleaned.match(/([0-9]+(?:\.[0-9]+)?)\s*(mm²|mm2|µm²|µm2|um²|um2)\s*(?:per\s+(?:stim(?:ulation|ulator)?\s+)?channel|\/ch|\/channel)/i);
+  if (perChM) {
+    const v = parseFloat(perChM[1]);
+    const mm2 = perChM[2].toLowerCase().startsWith('mm') ? v : v / 1e6;
+    return { perChMm2: mm2 > 0 ? mm2 : null, isTotalDie: false };
+  }
+  // 2. Explicit square unit area
+  const areaM = cleaned.match(/([0-9]+(?:\.[0-9]+)?)\s*(mm²|mm2|µm²|µm2|um²|um2)\b/i);
+  if (areaM) {
+    const v = parseFloat(areaM[1]);
+    const mm2 = areaM[2].toLowerCase().startsWith('mm') ? v : v / 1e6;
+    const isTotal = /die|total|core|chip/i.test(cleaned);
+    return { perChMm2: mm2 > 0 ? mm2 : null, isTotalDie: isTotal };
+  }
+  // 3. W × H dimensions
+  const dimM = cleaned.match(/([0-9]+(?:\.[0-9]+)?)\s*(mm|µm|um)?\s*[×x]\s*([0-9]+(?:\.[0-9]+)?)\s*(mm|µm|um)\b/i);
+  if (dimM) {
+    const w = parseFloat(dimM[1]);
+    const h = parseFloat(dimM[3]);
+    const u1 = (dimM[2] || dimM[4]).toLowerCase();
+    const u2 = dimM[4].toLowerCase();
+    const mm2 = (u1 === 'mm' ? w : w / 1000.0) * (u2 === 'mm' ? h : h / 1000.0);
+    return { perChMm2: mm2 > 0 ? mm2 : null, isTotalDie: true };
+  }
+  // 4. Bare numeric fallback
+  const m = cleaned.match(/([0-9]+(?:\.[0-9]+)?)/);
+  if (!m) return { perChMm2: null, isTotalDie: false };
   const val = parseFloat(m[1]);
-  const s = str.toLowerCase();
-  if (s.includes('um') || s.includes('µm')) return val / 1e6;
-  return val;
+  const mm2 = /\b(?:um|µm)\b/i.test(cleaned) ? val / 1e6 : val;
+  return { perChMm2: mm2 > 0 ? mm2 : null, isTotalDie: false };
+}
+
+function parseAreaMm2(item) {
+  return parseAreaInfo(item).perChMm2;
 }
 
 // Grounded Fabrication & Silicon Measurement Status Parser
@@ -225,19 +325,23 @@ window.zoomChart = function(canvasId, factor) {
   if (!chart) return;
 
   if (typeof chart.zoom === 'function') {
+    const prevLvl = typeof chart.getZoomLevel === 'function'
+      ? chart.getZoomLevel()
+      : (window.CHART_ZOOM_LEVELS[canvasId] || 1.0);
+    // Clamp zoom-out to >= 25% so log scales stay bounded & clean
+    if (factor < 1 && prevLvl <= 0.25) return;
     chart.zoom({ x: factor, y: factor });
-    const current = (window.CHART_ZOOM_LEVELS[canvasId] || 1.0) * factor;
-    window.CHART_ZOOM_LEVELS[canvasId] = current;
-    const lbl = document.getElementById(`${canvasId}-zoom-lbl`);
-    if (lbl) lbl.textContent = `${Math.round(current * 100)}%`;
+    updateZoomLabel(canvasId, chart);
   } else {
     // Fallback: programmatic scale adjustment for both X and Y
     ['x', 'y'].forEach(axis => {
       const scale = chart.scales[axis];
       if (scale) {
         if (scale.type === 'logarithmic') {
-          const minLog = Math.log10(scale.min);
-          const maxLog = Math.log10(scale.max);
+          const safeMin = Math.max(scale.min, 1e-9);
+          const safeMax = Math.max(scale.max, safeMin * 1.1);
+          const minLog = Math.log10(safeMin);
+          const maxLog = Math.log10(safeMax);
           const center = (minLog + maxLog) / 2;
           const span = (maxLog - minLog) / factor;
           scale.options.min = Math.pow(10, center - span / 2);
@@ -311,8 +415,9 @@ window.exportChartSvg = function(canvasId, filename) {
 
   const svg = `<?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}">
-  <rect width="${w}" height="${h}" rx="8" fill="#fffaf0" stroke="#151b20" stroke-width="2"/>
-  <image width="${w}" height="${h}" xlink:href="${dataUrl}"/>
+  <rect width="${w}" height="${h}" rx="8" fill="#fffaf0"/>
+  <image x="2" y="2" width="${Math.max(1, w - 4)}" height="${Math.max(1, h - 4)}" xlink:href="${dataUrl}"/>
+  <rect x="1" y="1" width="${Math.max(1, w - 2)}" height="${Math.max(1, h - 2)}" rx="8" fill="none" stroke="#151b20" stroke-width="2"/>
 </svg>`;
 
   const blob = new Blob([svg], { type: 'image/svg+xml;charset=utf-8' });
@@ -380,10 +485,19 @@ function getCommonOptions(xLabel, yLabel, xType = 'linear', yType = 'linear', sh
         callbacks: {
           title: function(items) {
             const raw = items[0].raw;
-            return raw.title ? raw.title.slice(0, 52) + (raw.title.length > 52 ? '...' : '') : 'Circuit';
+            if (raw && raw.isTrendline) {
+              return 'Stevenson Scaling Frontier (~3.2 yr doubling)';
+            }
+            return raw && raw.title ? raw.title.slice(0, 52) + (raw.title.length > 52 ? '...' : '') : 'Circuit';
           },
           label: function(item) {
             const raw = item.raw;
+            if (raw && raw.isTrendline) {
+              return [
+                `Year: ${raw.x}`,
+                `Frontier Projection: ${raw.y} channels`
+              ];
+            }
             const lines = [
               `Tech: ${raw.tech || 'CMOS'} (${raw.year || '—'})`,
               `Evidence: ${raw.fabLabel || 'Fabricated Silicon'}`
@@ -397,6 +511,9 @@ function getCommonOptions(xLabel, yLabel, xType = 'linear', yType = 'linear', sh
             }
             if (raw.specs) {
               lines.push(`Specs: ${raw.specs}`);
+            }
+            if (raw.estimatedNote) {
+              lines.push(`Note: ${raw.estimatedNote}`);
             }
             return lines;
           }
@@ -431,7 +548,7 @@ function getCommonOptions(xLabel, yLabel, xType = 'linear', yType = 'linear', sh
       if (elements && elements.length > 0) {
         const first = elements[0];
         const point = chart.data.datasets[first.datasetIndex].data[first.index];
-        if (point && point.slug) {
+        if (point && !point.isTrendline && point.slug) {
           window.location.href = `index.html?compare=${point.slug}`;
         }
       }
@@ -459,7 +576,7 @@ function initArchetypeCharts(circuits) {
       filtered.forEach(c => {
         const v = parseCompliance(c);
         const ch = parseChannels(c);
-        if (v !== null && ch !== null) {
+        if (v !== null && v > 0 && ch !== null && ch > 0) {
           const fab = getFabricationStatus(c);
           points.push({
             x: ch,
@@ -507,23 +624,13 @@ function initArchetypeCharts(circuits) {
   // 0B. Scaling Law Chart: Publication Year vs. Channel Count
   const ctxScaling = document.getElementById('chart-scaling-law')?.getContext('2d');
   if (ctxScaling) {
-    const points = [];
-    circuits.forEach(c => {
+    const scatterDatasets = groupPointsByFabrication(circuits, c => {
       const yr = parseInt(c.year, 10);
       const ch = parseChannels(c);
-      if (yr >= 2006 && yr <= 2026 && ch) {
-        const fab = getFabricationStatus(c);
-        points.push({
-          x: yr,
-          y: ch,
-          title: c.title,
-          tech: c.technology,
-          year: yr,
-          slug: c.slug,
-          fabStatus: fab.status,
-          fabLabel: fab.label
-        });
+      if (yr >= 2005 && yr <= 2026 && ch > 0) {
+        return { x: yr, y: ch };
       }
+      return null;
     });
 
     // Stevenson's Scaling Law Trendline: N(t) = 16 * 2^((t - 2006) / 3.2)
@@ -531,38 +638,31 @@ function initArchetypeCharts(circuits) {
     for (let y = 2006; y <= 2026; y += 2) {
       trendline.push({
         x: y,
-        y: Math.round(16 * Math.pow(2, (y - 2006) / 3.2))
+        y: Math.round(16 * Math.pow(2, (y - 2006) / 3.2)),
+        isTrendline: true
       });
     }
 
-    const scalingOpts = getCommonOptions('Publication Year (2006–2026)', 'Active Channel Count (Log Scale)', 'linear', 'logarithmic');
-    scalingOpts.scales.x.min = 2005;
+    const scalingOpts = getCommonOptions('Publication Year (2005–2026)', 'Active Channel Count (Log Scale)', 'linear', 'logarithmic');
+    scalingOpts.scales.x.min = 2004;
     scalingOpts.scales.x.max = 2027;
     scalingOpts.scales.x.ticks = { stepSize: 2, font: { family: monoFontFamily, size: 10 }, color: inkColor };
     scalingOpts.plugins.legend = {
       display: true,
       position: 'top',
       labels: {
-        font: { family: chartFontFamily, size: 11, weight: 'bold' },
+        font: { family: chartFontFamily, size: 10, weight: 'bold' },
         color: inkColor,
-        boxWidth: 12,
-        padding: 12
+        boxWidth: 10,
+        padding: 10,
+        usePointStyle: true
       }
     };
 
     window.CHART_INSTANCES['chart-scaling-law'] = new Chart(ctxScaling, {
       data: {
         datasets: [
-          {
-            type: 'scatter',
-            label: 'Silicon Implemented ICs (n=224)',
-            data: points,
-            backgroundColor: 'rgba(21, 27, 32, 0.75)',
-            borderColor: '#ffc83e',
-            borderWidth: 1.5,
-            pointRadius: 5,
-            pointHoverRadius: 8
-          },
+          ...scatterDatasets,
           {
             type: 'line',
             label: 'Frontier Scaling Law (Doubling ~3.2 yrs)',
@@ -571,7 +671,8 @@ function initArchetypeCharts(circuits) {
             borderWidth: 3,
             borderDash: [5, 4],
             fill: false,
-            pointRadius: 0
+            pointRadius: 0,
+            pointHoverRadius: 5
           }
         ]
       },
@@ -584,16 +685,30 @@ function initArchetypeCharts(circuits) {
   if (ctxCCS) {
     const ccsCircuits = circuits.filter(c => c.archetype && c.archetype.id === 'ccs');
     const datasets = groupPointsByFabrication(ccsCircuits, c => {
-      const v_comp = parseCompliance(c) || 3.3;
-      const i_ma = parseCurrentUa(c) ? parseCurrentUa(c) / 1000.0 : 1.0;
-      const p_mw = parsePowerMw(c) || 0.05;
-      const a_mm2 = parseAreaMm2(c) || 0.02;
+      const vParsed = parseCompliance(c);
+      const iUaParsed = parseCurrentUa(c);
+      const pMwParsed = parsePowerMw(c);
+      const aMm2Parsed = parseAreaMm2(c);
+
+      const est = [];
+      if (vParsed === null) est.push('V_comp');
+      if (iUaParsed === null) est.push('I_max');
+      if (pMwParsed === null) est.push('P_sb');
+      if (aMm2Parsed === null) est.push('Area');
+
+      const v_comp = vParsed !== null ? vParsed : 3.3;
+      const i_ma = iUaParsed !== null ? iUaParsed / 1000.0 : 1.0;
+      const p_mw = pMwParsed !== null ? pMwParsed : 0.05;
+      const a_mm2 = aMm2Parsed !== null ? aMm2Parsed : 0.02;
       const fom = (i_ma * v_comp) / (p_mw * a_mm2);
+      if (!Number.isFinite(v_comp) || v_comp <= 0 || !Number.isFinite(fom) || fom <= 0) return null;
+
       return {
         x: v_comp,
         y: fom,
         fomFormatted: (fom >= 1e4 || fom < 0.1 ? fom.toExponential(2) : fom.toFixed(1)) + ' mA·V/(mW·mm²)',
-        specs: `I_max: ${(i_ma * 1000).toFixed(0)} µA, P_sb: ${(p_mw * 1000).toFixed(0)} µW, Area: ${a_mm2.toFixed(3)} mm²`
+        specs: `I_max: ${(i_ma * 1000).toFixed(0)} µA, P_sb: ${(p_mw * 1000).toFixed(0)} µW, Area: ${a_mm2.toFixed(3)} mm²`,
+        estimatedNote: est.length ? `Nominal baseline for unreported ${est.join(', ')}` : ''
       };
     });
 
@@ -610,15 +725,24 @@ function initArchetypeCharts(circuits) {
   if (ctxDVS) {
     const dvsCircuits = circuits.filter(c => c.archetype && c.archetype.id === 'dvs');
     const datasets = groupPointsByFabrication(dvsCircuits, c => {
-      const v_comp = parseCompliance(c) || 3.3;
-      const eff = parseEfficiency(c) || (v_comp > 10 ? 86.0 : 68.0);
+      const vParsed = parseCompliance(c);
+      const effParsed = parseEfficiency(c);
+      const est = [];
+      if (vParsed === null) est.push('V_comp');
+      if (effParsed === null) est.push('η_peak');
+
+      const v_comp = vParsed !== null ? vParsed : 3.3;
+      const eff = effParsed !== null ? effParsed : (v_comp > 10 ? 86.0 : 68.0);
       const v_sat = 0.4;
       const fom = eff * (1.0 - Math.min(0.8, v_sat / Math.max(0.5, v_comp))) * 0.75;
+      if (!Number.isFinite(v_comp) || !Number.isFinite(fom)) return null;
+
       return {
         x: v_comp,
         y: parseFloat(fom.toFixed(2)),
         fomFormatted: fom.toFixed(1) + ' %',
-        specs: `Peak η: ${eff.toFixed(1)}%, Headroom: ${v_sat} V, Tracking: Dynamic`
+        specs: `Peak η: ${eff.toFixed(1)}%, Headroom: ${v_sat} V, Tracking: Dynamic`,
+        estimatedNote: est.length ? `Nominal baseline for unreported ${est.join(', ')}` : ''
       };
     });
 
@@ -637,17 +761,29 @@ function initArchetypeCharts(circuits) {
   if (ctxHV) {
     const hvCircuits = circuits.filter(c => c.archetype && c.archetype.id === 'hv_bcd');
     const datasets = groupPointsByFabrication(hvCircuits, c => {
-      const v_comp = parseCompliance(c) || 15.0;
-      const i_ma = parseCurrentUa(c) ? parseCurrentUa(c) / 1000.0 : 1.0;
+      const vParsed = parseCompliance(c);
+      const iUaParsed = parseCurrentUa(c);
+      const aMm2Parsed = parseAreaMm2(c);
       const ch = parseChannels(c);
-      const a_mm2 = parseAreaMm2(c) || 0.15;
+
+      const est = [];
+      if (vParsed === null) est.push('V_comp');
+      if (iUaParsed === null) est.push('I_max');
+      if (aMm2Parsed === null) est.push('Area');
+
+      const v_comp = vParsed !== null ? vParsed : 15.0;
+      const i_ma = iUaParsed !== null ? iUaParsed / 1000.0 : 1.0;
+      const a_mm2 = aMm2Parsed !== null ? aMm2Parsed : 0.15;
       const v_bd = v_comp > 15 ? 40.0 : 20.0;
       const fom = (Math.pow(v_comp, 2) * i_ma) / (a_mm2 * v_bd);
+      if (!Number.isFinite(ch) || ch <= 0 || !Number.isFinite(fom) || fom <= 0) return null;
+
       return {
         x: ch,
         y: fom,
         fomFormatted: (fom >= 1e4 || fom < 0.1 ? fom.toExponential(2) : fom.toFixed(1)) + ' V·mA/mm²',
-        specs: `V_comp: ${v_comp.toFixed(1)} V, I_stim: ${i_ma.toFixed(2)} mA, Area/ch: ${a_mm2.toFixed(3)} mm²`
+        specs: `V_comp: ${v_comp.toFixed(1)} V, I_stim: ${i_ma.toFixed(2)} mA, Area: ${a_mm2.toFixed(3)} mm²`,
+        estimatedNote: est.length ? `Nominal baseline for unreported ${est.join(', ')}` : ''
       };
     });
 
@@ -664,16 +800,26 @@ function initArchetypeCharts(circuits) {
   if (ctxVCS) {
     const vcsCircuits = circuits.filter(c => c.archetype && c.archetype.id === 'vcs');
     const datasets = groupPointsByFabrication(vcsCircuits, c => {
-      const v_swing = parseCompliance(c) || 3.3;
-      const p_mw = parsePowerMw(c) || 0.02;
+      const vParsed = parseCompliance(c);
+      const pMwParsed = parsePowerMw(c);
+      const est = [];
+      if (vParsed === null) est.push('V_swing');
+      if (pMwParsed === null) est.push('P_afe');
+      est.push('T_clamp=5µs');
+
+      const v_swing = vParsed !== null ? vParsed : 3.3;
+      const p_mw = pMwParsed !== null ? pMwParsed : 0.02;
       const p_uw = p_mw * 1000.0;
       const t_clamp = 5.0; // us
       const fom = v_swing / (t_clamp * Math.max(1.0, p_uw));
+      if (!Number.isFinite(v_swing) || !Number.isFinite(fom)) return null;
+
       return {
         x: v_swing,
         y: fom,
         fomFormatted: (fom < 0.01 ? fom.toExponential(2) : fom.toFixed(4)) + ' V/(µs·µW)',
-        specs: `V_swing: ${v_swing.toFixed(1)} V, P_afe: ${p_uw.toFixed(1)} µW, T_clamp: 5 µs`
+        specs: `V_swing: ${v_swing.toFixed(1)} V, P_afe: ${p_uw.toFixed(1)} µW, T_clamp: 5 µs`,
+        estimatedNote: `Nominal baseline for ${est.join(', ')}`
       };
     });
 
@@ -690,16 +836,25 @@ function initArchetypeCharts(circuits) {
   if (ctxQCS) {
     const qcsCircuits = circuits.filter(c => c.archetype && c.archetype.id === 'qcs');
     const datasets = groupPointsByFabrication(qcsCircuits, c => {
-      const i_ua = parseCurrentUa(c) || 50.0;
-      const a_mm2 = parseAreaMm2(c) || 0.01;
+      const iUaParsed = parseCurrentUa(c);
+      const aMm2Parsed = parseAreaMm2(c);
+      const est = [];
+      if (iUaParsed === null) est.push('I_quanta');
+      if (aMm2Parsed === null) est.push('Area');
+
+      const i_ua = iUaParsed !== null ? iUaParsed : 50.0;
+      const a_mm2 = aMm2Parsed !== null ? aMm2Parsed : 0.01;
       const q_nc = i_ua * 0.1;
       const q_err_pc = 2.0;
       const fom = q_nc / (a_mm2 * q_err_pc);
+      if (!Number.isFinite(i_ua) || !Number.isFinite(fom) || fom <= 0) return null;
+
       return {
         x: i_ua,
         y: fom,
         fomFormatted: (fom >= 1e4 ? fom.toExponential(2) : fom.toFixed(1)) + ' nC/(mm²·pC)',
-        specs: `Quanta: ${i_ua.toFixed(1)} µA, Q_packet: ${q_nc.toFixed(2)} nC, Cap Area: ${a_mm2.toFixed(3)} mm²`
+        specs: `Quanta: ${i_ua.toFixed(1)} µA, Q_packet: ${q_nc.toFixed(2)} nC, Cap Area: ${a_mm2.toFixed(3)} mm²`,
+        estimatedNote: est.length ? `Nominal baseline for unreported ${est.join(', ')}` : ''
       };
     });
 
@@ -717,15 +872,26 @@ function initArchetypeCharts(circuits) {
     const modularCircuits = circuits.filter(c => c.archetype && c.archetype.id === 'modular');
     const datasets = groupPointsByFabrication(modularCircuits, c => {
       const ch = parseChannels(c);
-      const i_ma = parseCurrentUa(c) ? parseCurrentUa(c) / 1000.0 : 0.5;
-      const a_mm2 = parseAreaMm2(c) || 0.05;
+      const iUaParsed = parseCurrentUa(c);
+      const areaInfo = parseAreaInfo(c);
+      const est = [];
+      if (iUaParsed === null) est.push('I_max');
+      if (areaInfo.perChMm2 === null) est.push('Area');
+
+      const i_ma = iUaParsed !== null ? iUaParsed / 1000.0 : 0.5;
+      const aTotal = areaInfo.perChMm2 !== null
+        ? (areaInfo.isTotalDie ? areaInfo.perChMm2 : areaInfo.perChMm2 * ch)
+        : 0.05 * ch;
       const dt = 0.8; // deg C
-      const fom = (ch * i_ma) / (a_mm2 * ch * dt);
+      const fom = (ch * i_ma) / (Math.max(1e-4, aTotal) * dt);
+      if (!Number.isFinite(ch) || !Number.isFinite(fom)) return null;
+
       return {
         x: ch,
         y: parseFloat(fom.toFixed(2)),
         fomFormatted: fom.toFixed(2) + ' ch·mA/(mm²·°C)',
-        specs: `Channels: ${ch}, I_ch: ${(i_ma * 1000).toFixed(0)} µA, Area/ch: ${a_mm2.toFixed(3)} mm²`
+        specs: `Channels: ${ch}, I_ch: ${(i_ma * 1000).toFixed(0)} µA, Total Area: ${aTotal.toFixed(2)} mm²`,
+        estimatedNote: est.length ? `Nominal baseline for unreported ${est.join(', ')}` : ''
       };
     });
 
@@ -742,18 +908,27 @@ function initArchetypeCharts(circuits) {
   if (ctxClosedLoop) {
     const clCircuits = circuits.filter(c => c.archetype && c.archetype.id === 'closed_loop');
     const datasets = groupPointsByFabrication(clCircuits, c => {
-      const t_rec = parseArtifactMs(c) || 1.0;
-      const p_mw = parsePowerMw(c) || 0.04;
+      const tParsed = parseArtifactMs(c);
+      const pMwParsed = parsePowerMw(c);
+      const est = [];
+      if (tParsed === null) est.push('T_rec');
+      if (pMwParsed === null) est.push('P_afe');
+
+      const t_rec = tParsed !== null ? tParsed : 1.0;
+      const p_mw = pMwParsed !== null ? pMwParsed : 0.04;
       const p_afe_uw = p_mw * 1000.0 * 0.3;
       const anr = 75.0;
       const dr_stim = 60.0;
       const nef = 3.2;
       const fom = (anr * dr_stim * 1000.0) / (Math.max(0.05, t_rec) * Math.pow(nef, 2) * Math.max(1.0, p_afe_uw));
+      if (!Number.isFinite(t_rec) || t_rec <= 0 || !Number.isFinite(fom) || fom <= 0) return null;
+
       return {
         x: t_rec,
         y: fom,
         fomFormatted: (fom >= 1e4 || fom < 0.1 ? fom.toExponential(2) : fom.toFixed(1)) + ' dB²/(ms·µW)',
-        specs: `T_rec: ${t_rec.toFixed(2)} ms, P_afe: ${p_afe_uw.toFixed(1)} µW, ANR: ${anr} dB`
+        specs: `T_rec: ${t_rec.toFixed(2)} ms, P_afe: ${p_afe_uw.toFixed(1)} µW, ANR: ${anr} dB`,
+        estimatedNote: est.length ? `Nominal baseline for unreported ${est.join(', ')}` : ''
       };
     });
 

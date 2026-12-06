@@ -10,7 +10,7 @@
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js" onload="if (window.renderMathInElement) renderMathInElement(document.body, {delimiters: [{left: '$$', right: '$$', display: true}, {left: '$', right: '$', display: false}], throwOnError: false});"></script>
-  <link rel="stylesheet" href="styles.css?v=20261129">
+  <link rel="stylesheet" href="styles.css?v=20261206">
 </head>
 <body>
   <!-- Header Top Bar -->
@@ -56,10 +56,10 @@
       <div class="hero-header">
         <div>
           <h1 class="hero-title">
-            Open Neural Stimulation Benchmark: <span class="score-highlight">224 Circuits Across 7 Archetypes</span>
+            Open Neural Stimulation Benchmark: <span class="score-highlight" id="hero-total-highlight">245 Circuits Across 7 Archetypes</span>
           </h1>
           <p class="hero-desc">
-            A grounded-truth open benchmark platform systematically extracting, classifying, and comparing <strong>224 silicon-verified neural stimulator and bio-interface ASICs</strong>. Built directly from IEEE solid-state, bio-circuits, and neural engineering publications with 100% verified analytical digests.
+            A grounded-truth open benchmark platform systematically extracting, classifying, and comparing <strong id="hero-desc-count">245 silicon &amp; bio-interface neural stimulator designs</strong>. Built directly from IEEE solid-state, bio-circuits, and neural engineering publications with 100% verified analytical digests.
           </p>
         </div>
       </div>
@@ -67,7 +67,7 @@
       <!-- Stats KPI Grid -->
       <div class="stats-grid">
         <div class="stat-card">
-          <div id="stat-total-circuits" class="stat-val">224</div>
+          <div id="stat-total-circuits" class="stat-val">245</div>
           <div class="stat-label">Verified Circuits</div>
         </div>
         <div class="stat-card">
@@ -79,11 +79,11 @@
           <div class="stat-label">High Compliance (&gt;10V)</div>
         </div>
         <div class="stat-card">
-          <div id="stat-closed-loop" class="stat-val" style="color: var(--blue);">120</div>
+          <div id="stat-closed-loop" class="stat-val" style="color: var(--blue);">122</div>
           <div class="stat-label">Closed-Loop Interfaces</div>
         </div>
         <div class="stat-card">
-          <div id="stat-in-vivo" class="stat-val" style="color: var(--lime);">90+</div>
+          <div id="stat-in-vivo" class="stat-val" style="color: var(--lime);">95+</div>
           <div class="stat-label">In-Vivo Validated</div>
         </div>
       </div>
@@ -93,7 +93,7 @@
     <section class="section-card">
       <div class="section-title-wrap">
         <h2 class="section-title">Verified Circuit Leaderboard</h2>
-        <span class="tag-neo tag-yellow" id="table-count-badge">Showing 224 Circuits</span>
+        <span class="tag-neo tag-yellow" id="table-count-badge">Showing 245 Circuits</span>
       </div>
 
       <!-- Toolbar & Filters -->
@@ -104,12 +104,12 @@
         <div class="archetype-pills">
           <button class="pill-btn active" data-archetype="all">
             <span>All Circuits</span>
-            <span class="pill-count" id="count-all">224</span>
+            <span class="pill-count" id="count-all">245</span>
           </button>
           <button class="pill-btn" data-archetype="ccs">
             <span class="dot dot-ccs"></span>
             <span>CCS (Current-Controlled)</span>
-            <span class="pill-count" id="count-ccs">38</span>
+            <span class="pill-count" id="count-ccs">52</span>
           </button>
           <button class="pill-btn" data-archetype="dvs">
             <span class="dot dot-dvs"></span>
@@ -119,7 +119,7 @@
           <button class="pill-btn" data-archetype="hv_bcd">
             <span class="dot dot-hv"></span>
             <span>High-Voltage BCD</span>
-            <span class="pill-count" id="count-hv">39</span>
+            <span class="pill-count" id="count-hv_bcd">40</span>
           </button>
           <button class="pill-btn" data-archetype="vcs">
             <span class="dot dot-vcs"></span>
@@ -129,17 +129,17 @@
           <button class="pill-btn" data-archetype="qcs">
             <span class="dot dot-qcs"></span>
             <span>QCS (Charge-Controlled)</span>
-            <span class="pill-count" id="count-qcs">6</span>
+            <span class="pill-count" id="count-qcs">8</span>
           </button>
           <button class="pill-btn" data-archetype="modular">
             <span class="dot dot-density"></span>
             <span>High-Density Modular</span>
-            <span class="pill-count" id="count-modular">2</span>
+            <span class="pill-count" id="count-modular">4</span>
           </button>
           <button class="pill-btn" data-archetype="closed_loop">
             <span class="dot dot-closedloop"></span>
             <span>Bidirectional Closed-Loop</span>
-            <span class="pill-count" id="count-closedloop">120</span>
+            <span class="pill-count" id="count-closed_loop">122</span>
           </button>
         </div>
       </div>
@@ -231,10 +231,10 @@
   <!-- Footer -->
   <footer class="site-footer">
     <p>
-      <strong>NS-BENCH</strong> — Open Neural Stimulation Benchmark Platform &bull; Developed by <a href="https://github.com/neural-stimulator" target="_blank" rel="noopener noreferrer">neural-stimulator</a> &bull; Grounded on 224+ Silicon Implementations.
+      <strong>NS-BENCH</strong> — Open Neural Stimulation Benchmark Platform &bull; Developed by <a href="https://github.com/neural-stimulator" target="_blank" rel="noopener noreferrer">neural-stimulator</a> &bull; Grounded on <span id="footer-circuit-count">245</span>+ Silicon &amp; Bio-Interface Implementations.
     </p>
   </footer>
 
-  <script src="app.js?v=20261129"></script>
+  <script src="app.js?v=20261206"></script>
 </body>
 </html>

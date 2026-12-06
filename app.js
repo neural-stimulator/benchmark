@@ -15,7 +15,13 @@ document.addEventListener('DOMContentLoaded', async () => {
   await loadCircuitsData();
   setupEventListeners();
   checkUrlParams();
+  sortData();
+  updateSortHeaderClasses();
   renderLeaderboard();
+  const countBadge = document.getElementById('table-count-badge');
+  if (countBadge) {
+    countBadge.textContent = `Showing ${filteredData.length} Circuits`;
+  }
 });
 
 async function fetchGitHubStars() {
@@ -46,6 +52,15 @@ function updateStatsAndCounts() {
   const statTotal = document.getElementById('stat-total-circuits');
   if (statTotal) statTotal.textContent = total;
 
+  const heroHi = document.getElementById('hero-total-highlight');
+  if (heroHi) heroHi.textContent = `${total} Circuits Across 7 Archetypes`;
+
+  const heroDesc = document.getElementById('hero-desc-count');
+  if (heroDesc) heroDesc.textContent = `${total} silicon & bio-interface neural stimulator designs`;
+
+  const footerCount = document.getElementById('footer-circuit-count');
+  if (footerCount) footerCount.textContent = total;
+
   // Archetype counts
   const counts = {
     all: total,
@@ -65,8 +80,8 @@ function updateStatsAndCounts() {
     const arch = c.archetype ? c.archetype.id : 'ccs';
     if (counts[arch] !== undefined) counts[arch]++;
 
-    const compNum = parseFloat((c.voltage_compliance || '').replace(/[^0-9\.]/g, ''));
-    if (!isNaN(compNum) && compNum >= 10.0) highComp++;
+    const compNum = parseComplianceV(c);
+    if (compNum !== null && compNum >= 10.0) highComp++;
 
     if ((c.validation_model || '').toLowerCase().includes('in-vivo')) inVivo++;
   });
@@ -81,11 +96,15 @@ function updateStatsAndCounts() {
   const statInVivo = document.getElementById('stat-in-vivo');
   if (statInVivo) statInVivo.textContent = `${inVivo}+`;
 
-  // Update filter pill counts
+  // Update filter pill counts (support both canonical IDs and legacy aliases)
   Object.keys(counts).forEach(key => {
     const el = document.getElementById(`count-${key}`);
     if (el) el.textContent = counts[key];
   });
+  const hvAlias = document.getElementById('count-hv');
+  if (hvAlias) hvAlias.textContent = counts.hv_bcd;
+  const clAlias = document.getElementById('count-closedloop');
+  if (clAlias) clAlias.textContent = counts.closed_loop;
 }
 
 function setupEventListeners() {
@@ -215,6 +234,8 @@ function checkUrlParams() {
       if (compareList.length > 0) {
         openCompareModal();
       }
+    } else if (window.location.hash === '#comparator') {
+      openCompareModal();
     }
   } catch (e) {}
 }
@@ -244,6 +265,73 @@ function applyFilters(query) {
   }
 }
 
+function parseComplianceV(c) {
+  const s = String(c.voltage_compliance || '').trim();
+  if (!s || s === 'Not reported' || s === 'N/A' || s === '—') return null;
+  const matches = [...s.matchAll(/([0-9]+(?:\.[0-9]+)?)\s*V\b/gi)];
+  if (matches.length > 0) {
+    return Math.max(...matches.map(m => parseFloat(m[1])));
+  }
+  const numM = s.match(/([0-9]+(?:\.[0-9]+)?)/);
+  return numM ? parseFloat(numM[1]) : null;
+}
+
+function parseMaxSupplyV(c) {
+  const s = String(c.supply_voltage || '').trim();
+  if (!s || s === 'Not reported' || s === 'N/A' || s === '—') return null;
+  const matches = [...s.matchAll(/([0-9]+(?:\.[0-9]+)?)\s*V\b/gi)];
+  if (matches.length > 0) {
+    return Math.max(...matches.map(m => parseFloat(m[1])));
+  }
+  return null;
+}
+
+function parseCurrentUaForSort(c) {
+  const s = String(c.max_current || c.current_range || '').trim();
+  if (!s || s === 'Not reported' || s === 'N/A' || s === '—') return null;
+  // Parse all current tokens with explicit units; fallback trailing unit if omitted in ranges like "0 to 735 µA"
+  const trailingUnitM = s.match(/\b(mA|µA|uA|nA|pA|A)\b/gi);
+  const defaultUnit = trailingUnitM ? trailingUnitM[trailingUnitM.length - 1].toLowerCase() : 'ua';
+  const matches = [...s.matchAll(/([0-9]+(?:\.[0-9]+)?)\s*(mA|µA|uA|nA|pA|A)?\b/gi)];
+  const vals = [];
+  for (const m of matches) {
+    const val = parseFloat(m[1]);
+    if (isNaN(val)) continue;
+    const u = (m[2] || defaultUnit).toLowerCase();
+    let ua = val;
+    if (u === 'a') ua = val * 1e6;
+    else if (u === 'ma') ua = val * 1e3;
+    else if (u === 'na') ua = val / 1e3;
+    else if (u === 'pa') ua = val / 1e6;
+    vals.push(ua);
+  }
+  return vals.length > 0 ? Math.max(...vals) : null;
+}
+
+function parseChannelsForSort(c) {
+  const s = String(c.num_channels || c.channels || '1').trim();
+  const m = s.match(/([0-9]+)/);
+  return m ? parseInt(m[1], 10) : 1;
+}
+
+function parseValidationRank(c) {
+  const val = String(c.validation_model || '').toLowerCase();
+  const text = (String(c.tldr || '') + ' ' + JSON.stringify(c.figures || [])).toLowerCase();
+  if (val.includes('in-vivo') || val.includes('in vivo') || val.includes('animal') || val.includes('clinical') || text.includes('in vivo') || text.includes('in-vivo')) return 4;
+  if (val.includes('in-vitro') || val.includes('in vitro') || val.includes('saline') || val.includes('mea') || text.includes('saline') || text.includes('in vitro')) return 3;
+  if (text.includes('simulation only') || text.includes('simulated only') || (text.includes('simulation') && !text.includes('measured') && !text.includes('fabricated') && !text.includes('micrograph'))) return 1;
+  return 2;
+}
+
+function sortNumericMissingLast(va, vb, factor) {
+  const aMissing = va === null || va === undefined || !Number.isFinite(va);
+  const bMissing = vb === null || vb === undefined || !Number.isFinite(vb);
+  if (aMissing && bMissing) return 0;
+  if (aMissing) return 1;
+  if (bMissing) return -1;
+  return (va - vb) * factor;
+}
+
 function sortData() {
   const { field, dir } = currentSort;
   const factor = dir === 'asc' ? 1 : -1;
@@ -256,33 +344,27 @@ function sortData() {
       va = a.archetype ? a.archetype.name : '';
       vb = b.archetype ? b.archetype.name : '';
     } else if (field === 'voltage') {
-      va = parseFloat((a.voltage_compliance || '0').replace(/[^0-9\.]/g, '')) || 0;
-      vb = parseFloat((b.voltage_compliance || '0').replace(/[^0-9\.]/g, '')) || 0;
-      return (va - vb) * factor;
+      return sortNumericMissingLast(parseComplianceV(a), parseComplianceV(b), factor);
+    } else if (field === 'current') {
+      return sortNumericMissingLast(parseCurrentUaForSort(a), parseCurrentUaForSort(b), factor);
     } else if (field === 'year') {
       va = parseInt(a.year, 10) || 0;
       vb = parseInt(b.year, 10) || 0;
       return (va - vb) * factor;
     } else if (field === 'channels') {
-      va = parseInt((a.num_channels || a.channels || '0').replace(/[^0-9]/g, ''), 10) || 0;
-      vb = parseInt((b.num_channels || b.channels || '0').replace(/[^0-9]/g, ''), 10) || 0;
-      return (va - vb) * factor;
+      return (parseChannelsForSort(a) - parseChannelsForSort(b)) * factor;
     } else if (field === 'chip_area') {
-      va = parseAreaMm2(a);
-      vb = parseAreaMm2(b);
-      return (va - vb) * factor;
+      return sortNumericMissingLast(parseAreaMm2(a), parseAreaMm2(b), factor);
     } else if (field === 'supply_count') {
-      va = getSupplyVoltageSummary(a).count;
-      vb = getSupplyVoltageSummary(b).count;
-      return (va - vb) * factor;
+      return sortNumericMissingLast(parseMaxSupplyV(a), parseMaxSupplyV(b), factor);
     } else if (field === 'supply_rails') {
       va = getSupplyVoltageSummary(a).count;
       vb = getSupplyVoltageSummary(b).count;
-      return (va - vb) * factor;
+      return sortNumericMissingLast(va === 0 ? null : va, vb === 0 ? null : vb, factor);
     } else if (field === 'residual') {
-      va = parseResidualForSort(getResidualChargeAfterBalancing(a));
-      vb = parseResidualForSort(getResidualChargeAfterBalancing(b));
-      return (va - vb) * factor;
+      return sortNumericMissingLast(parseResidualForSort(getResidualChargeAfterBalancing(a)), parseResidualForSort(getResidualChargeAfterBalancing(b)), factor);
+    } else if (field === 'validation') {
+      return (parseValidationRank(a) - parseValidationRank(b)) * factor;
     }
 
     return va.toString().localeCompare(vb.toString()) * factor;
@@ -348,7 +430,7 @@ function renderLeaderboard() {
       <td class="mono col-tech">${escapeHtml(c.area_per_channel || '—')}</td>
       <td class="mono col-electrical">${getSupplyVoltageSummary(c).count || '—'}</td>
       <td class="mono col-electrical">${escapeHtml(getSupplyVoltageDisplay(c))}</td>
-      <td class="mono col-electrical" style="font-weight: 700; color: ${parseFloat(c.voltage_compliance) > 10 ? 'var(--coral)' : 'inherit'};">
+      <td class="mono col-electrical" style="font-weight: 700; color: ${(parseComplianceV(c) || 0) > 10 ? 'var(--coral)' : 'inherit'};">
         ${escapeHtml(c.voltage_compliance || '—')}
       </td>
       <td class="mono col-electrical">${escapeHtml(c.max_current || c.current_range || '—')}</td>
@@ -396,9 +478,19 @@ function getResidualChargeAfterBalancing(c) {
 
 function parseResidualForSort(v) {
   const s = String(v || '').trim();
-  if (!s || s === '—' || s === 'Not reported' || s === 'N/A') return Number.POSITIVE_INFINITY;
-  const m = s.match(/([0-9]+(?:\.[0-9]+)?)/);
-  return m ? parseFloat(m[1]) : Number.POSITIVE_INFINITY;
+  if (!s || s === '—' || s === 'Not reported' || s === 'N/A') return null;
+  const m = s.match(/([0-9]+(?:\.[0-9]+)?)\s*(pC|nC|µC|uC|mC|pA|nA|µA|uA|mV|%)?/i);
+  if (!m) return null;
+  const val = parseFloat(m[1]);
+  const unit = (m[2] || '').toLowerCase();
+  if (unit === 'pc') return val * 1e-3; // nC-equivalent
+  if (unit === 'nc') return val;
+  if (unit === 'µc' || unit === 'uc') return val * 1e3;
+  if (unit === 'mc') return val * 1e6;
+  if (unit === 'pa') return val * 1e-3; // nA-equivalent
+  if (unit === 'na') return val;
+  if (unit === 'µa' || unit === 'ua') return val * 1e3;
+  return val;
 }
 
 function renderResidualLeaderboardCell(c) {
@@ -418,15 +510,39 @@ function renderResidualLeaderboardCell(c) {
 
 function parseAreaMm2(c) {
   const s = String(c.area_per_channel || '').trim();
-  if (!s || s === 'Not reported' || s === 'N/A') return Number.POSITIVE_INFINITY;
-  const m = s.match(/([0-9]+(?:\.[0-9]+)?)/);
-  if (!m) return Number.POSITIVE_INFINITY;
-  const val = parseFloat(m[1]);
-  const sl = s.toLowerCase();
-  if (sl.includes('um2') || sl.includes('µm2') || sl.includes('um²') || sl.includes('µm²')) {
-    return val / 1e6;
+  if (!s || s === 'Not reported' || s === 'N/A') return null;
+  // Strip process-node prefix like "0.35 µm HV CMOS"
+  const cleaned = s.replace(/\b\d+(?:\.\d+)?\s*(?:µm|um|nm)\s+(?:HV-?CMOS|CMOS|BCD|FDSOI|BiCMOS|SOI)[^,;]*/gi, '');
+  // 1. Prefer explicit per-channel area
+  const perChM = cleaned.match(/([0-9]+(?:\.[0-9]+)?)\s*(mm²|mm2|µm²|µm2|um²|um2)\s*(?:per\s+(?:stim(?:ulation|ulator)?\s+)?channel|\/ch|\/channel)/i);
+  if (perChM) {
+    const val = parseFloat(perChM[1]);
+    return perChM[2].toLowerCase().includes('m²') || perChM[2].toLowerCase().includes('m2')
+      ? (perChM[2].toLowerCase().startsWith('mm') ? val : val / 1e6)
+      : val;
   }
-  return val;
+  // 2. Explicit area with square units (avoid false-positive 'um' substring in 'summary'/'columns')
+  const areaM = cleaned.match(/([0-9]+(?:\.[0-9]+)?)\s*(mm²|mm2|µm²|µm2|um²|um2)\b/i);
+  if (areaM) {
+    const val = parseFloat(areaM[1]);
+    return areaM[2].toLowerCase().startsWith('mm') ? val : val / 1e6;
+  }
+  // 3. W × H dimensions
+  const dimM = cleaned.match(/([0-9]+(?:\.[0-9]+)?)\s*(mm|µm|um)?\s*[×x]\s*([0-9]+(?:\.[0-9]+)?)\s*(mm|µm|um)\b/i);
+  if (dimM) {
+    const w = parseFloat(dimM[1]);
+    const h = parseFloat(dimM[3]);
+    const u1 = (dimM[2] || dimM[4]).toLowerCase();
+    const u2 = dimM[4].toLowerCase();
+    const wMm = u1 === 'mm' ? w : w / 1000.0;
+    const hMm = u2 === 'mm' ? h : h / 1000.0;
+    return wMm * hMm;
+  }
+  // 4. Bare number fallback
+  const m = cleaned.match(/([0-9]+(?:\.[0-9]+)?)/);
+  if (!m) return null;
+  const val = parseFloat(m[1]);
+  return /\b(?:um|µm)\b/i.test(cleaned) ? val / 1e6 : val;
 }
 
 function getSupplyVoltageSummary(c) {
@@ -459,7 +575,7 @@ function getMetricConfidence(rawValue, kind) {
   const hasNum = /[0-9]/.test(v);
 
   if (kind === 'supply' || kind === 'compliance') {
-    if (/(?:^|[\s(])[±+\-]?\d+(?:\.\d+)?\s*V\b/i.test(v)) {
+    if (/(?:^|[\s(<>≤≥±~])[±+\-]?\d+(?:\.\d+)?\s*V\b/i.test(v)) {
       return { level: 'verified', label: 'verified' };
     }
     if (hasNum || low.includes('bounded by supply')) {
@@ -469,7 +585,7 @@ function getMetricConfidence(rawValue, kind) {
   }
 
   if (kind === 'current') {
-    if (/(?:^|[\s(])\d+(?:\.\d+)?\s*(?:mA|µA|uA|nA|pA|A)\b/.test(v)) {
+    if (/(?:^|[\s(<>≤≥±~])\d+(?:\.\d+)?\s*(?:mA|µA|uA|nA|pA|A)\b/.test(v)) {
       return { level: 'verified', label: 'verified' };
     }
     if (hasNum) {
@@ -479,7 +595,7 @@ function getMetricConfidence(rawValue, kind) {
   }
 
   if (kind === 'area') {
-    if (/(?:^|[\s(])\d+(?:\.\d+)?\s*(?:mm2|mm²|µm2|µm²|um2|um²)\b/i.test(v) || /mm\s*[×x]\s*\d/i.test(v)) {
+    if (/(?:^|[\s(<>≤≥±~])\d+(?:\.\d+)?\s*(?:mm2|mm²|µm2|µm²|um2|um²)\b/i.test(v) || /\d\s*(?:mm|µm|um)?\s*[×x]\s*\d/i.test(v)) {
       return { level: 'verified', label: 'verified' };
     }
     if (hasNum) {
@@ -489,7 +605,7 @@ function getMetricConfidence(rawValue, kind) {
   }
 
   if (kind === 'residual') {
-    if (/(?:^|[\s(])\d+(?:\.\d+)?\s*(?:nA|pA|µA|uA|A|pC|nC|µC|uC)\b/i.test(v)) {
+    if (/(?:^|[\s(<>≤≥±])\d+(?:\.\d+)?\s*(?:nA|pA|µA|uA|A|pC|nC|µC|uC|mV|%)\b/i.test(v) || /%/.test(v)) {
       return { level: 'verified', label: 'verified' };
     }
     if (hasNum) {
@@ -657,6 +773,13 @@ function renderCompareMatrix() {
       </tr>
     `;
   }).join('');
+
+  if (window.renderMathInElement) {
+    window.renderMathInElement(tbody, {
+      delimiters: [{ left: '$$', right: '$$', display: true }, { left: '$', right: '$', display: false }],
+      throwOnError: false
+    });
+  }
 }
 
 function openCircuitDetail(c) {
@@ -722,11 +845,13 @@ function openCircuitDetail(c) {
     `;
   }
 
+  const validDoi = c.doi && /^10\.\d{4,9}\/\S+$/.test(String(c.doi).trim()) ? String(c.doi).trim() : '';
+
   body.innerHTML = `
     <div style="font-size:0.85rem; color:var(--ink-muted); margin-bottom:12px;">
       <strong>Authors:</strong> ${escapeHtml(c.authors || '—')}<br>
-      <strong>Publication:</strong> ${escapeHtml(c.publication || '—')} (${c.year}) &bull; 
-      ${c.doi ? `<strong>DOI:</strong> <a href="https://doi.org/${c.doi}" target="_blank" rel="noopener noreferrer" style="color:var(--blue); font-weight:700;">${c.doi}</a>` : ''}
+      <strong>Publication:</strong> ${escapeHtml(c.publication || '—')} (${c.year})
+      ${validDoi ? ` &bull; <strong>DOI:</strong> <a href="https://doi.org/${encodeURI(validDoi)}" target="_blank" rel="noopener noreferrer" style="color:var(--blue); font-weight:700;">${escapeHtml(validDoi)}</a>` : ''}
     </div>
 
     <div class="detail-grid-metrics">
@@ -778,6 +903,13 @@ function openCircuitDetail(c) {
       </a>
     </div>
   `;
+
+  if (window.renderMathInElement) {
+    window.renderMathInElement(body, {
+      delimiters: [{ left: '$$', right: '$$', display: true }, { left: '$', right: '$', display: false }],
+      throwOnError: false
+    });
+  }
 
   modal.classList.add('active');
 }
