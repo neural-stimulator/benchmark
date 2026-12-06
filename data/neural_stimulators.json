@@ -5578,6 +5578,685 @@
     "pdf_path": "papers/2010-a-dc-isolated-fine-controlled-neural-stimulator/paper.pdf"
   },
   {
+    "slug": "2010-a-dual-mode-neural-stimulator-capable-of-delivering-constant-current-in-current-mode-and-high-stimulus-charge-in-semi-voltage-mode",
+    "title": "A Dual-Mode Neural Stimulator Capable of Delivering Constant Current in Current-Mode and High Stimulus Charge in Semi-Voltage-Mode",
+    "authors": "Xiao Liu, Andreas Demosthenous, Nick Donaldson",
+    "affiliations": "1: Department of Electronic and Electrical Engineering, University College London, London WC1E 7JE, UK (X. Liu, A. Demosthenous); 2: Deparment of Medical Physics and Bioengineering, University College London, WC1E 6BT, UK (N. Donaldson)",
+    "publication": "IEEE Conference Proceedings (ISBN 978-1-4244-5309-2)",
+    "year": 2010,
+    "doi": "",
+    "tldr": "- **Problem:** Conventional cascode current-mode neural stimulators lose current accuracy and suffer exponential drops in output impedance once the load voltage exceeds the headroom $V_{\\text{hr}} = (V_{\\text{DD}} - V_{\\text{SS}}) - V_{\\text{cm}}$, limiting the maximum deliverable stimulus charge $Q_{\\max}$ unless supply voltages are raised.\n- **Method:** The authors propose a dual-mode stimulator in a 0.6-μm CMOS process that operates as a standard constant-current cascode stimulator ($I_{\\text{stim}} = 50 \\times I_{\\text{bias}}$) for small/medium charge, and enables a current-monitoring feedback loop (via $M_{27}$, $M_{28}$, $A_1$, $M_{26}$, and $M_{17}$) to dynamically scale $I_{\\text{bias}}$ to $\\frac{1}{50} I_{\\text{stim}}$ when the output stage leaves saturation, keeping $M_{12}$ and $M_{14}$ in saturation.\n- **Main Result:** In 0.6-μm CMOS simulations with a 4 kΩ + 400 nF load and $I_{\\text{DAC}} = 20\\,\\mu\\text{A}$ (1 mA nominal), the dynamic-bias stimulator delivers 1.5 μC in semi-voltage-mode (vs. 0.79 μC in current-mode above 10 kΩ output impedance) and maintains output impedance above 44 kΩ (44,112–47,480 Ω) across 500–950 μA, compared to 543–7,595 Ω without feedback.\n- **Why It Matters:** High-charge stimulation (e.g., for electrode charge-density calibration, high-charge nerve stimulation, and safety analysis in FES) is achieved without increasing power supply rails while preserving high output impedance for controllable charge delivery.",
+    "structured_digest": {
+      "problem": "Conventional cascode current-mode neural stimulators lose current accuracy and suffer exponential drops in output impedance once the load voltage exceeds the headroom $V_{\\text{hr}} = (V_{\\text{DD}} - V_{\\text{SS}}) - V_{\\text{cm}}$, limiting the maximum deliverable stimulus charge $Q_{\\max}$ unless supply voltages are raised.",
+      "method": "The authors propose a dual-mode stimulator in a 0.6-μm CMOS process that operates as a standard constant-current cascode stimulator ($I_{\\text{stim}} = 50 \\times I_{\\text{bias}}$) for small/medium charge, and enables a current-monitoring feedback loop (via $M_{27}$, $M_{28}$, $A_1$, $M_{26}$, and $M_{17}$) to dynamically scale $I_{\\text{bias}}$ to $\\frac{1}{50} I_{\\text{stim}}$ when the output stage leaves saturation, keeping $M_{12}$ and $M_{14}$ in saturation.",
+      "result": "In 0.6-μm CMOS simulations with a 4 kΩ + 400 nF load and $I_{\\text{DAC}} = 20\\,\\mu\\text{A}$ (1 mA nominal), the dynamic-bias stimulator delivers 1.5 μC in semi-voltage-mode (vs. 0.79 μC in current-mode above 10 kΩ output impedance) and maintains output impedance above 44 kΩ (44,112–47,480 Ω) across 500–950 μA, compared to 543–7,595 Ω without feedback.\n- **Why It Matters:** High-charge stimulation (e.g., for electrode charge-density calibration, high-charge nerve stimulation, and safety analysis in FES) is achieved without increasing power supply rails while preserving high output impedance for controllable charge delivery."
+    },
+    "archetype": {
+      "id": "vcs",
+      "name": "Voltage-Controlled Stimulator (VCS)",
+      "badge": "Voltage-Mode",
+      "color": "#8b5cf6",
+      "description": "Direct voltage-pulse stimulation, active pulse-clamp discharge, or H-bridge switched stimulus drivers."
+    },
+    "technology": "0.6 µm CMOS",
+    "voltage_compliance": "Bounded by supply (5.7 V)",
+    "supply_voltage": "5.7 V",
+    "max_current": "1 mA",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "Bench Electrical (Dummy Load)",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "2",
+        "caption": "A current-mode stimulator circuit in a cascode structure.",
+        "image": "papers/2010-a-dual-mode-neural-stimulator-capable-of-delivering-constant-current-in-current-mode-and-high-stimulus-charge-in-semi-voltage-mode/figures/figure_02.png"
+      },
+      {
+        "figure_number": "1",
+        "caption": "A current-mode stimulator output stage with driving signals andoutput waveforms.",
+        "image": "papers/2010-a-dual-mode-neural-stimulator-capable-of-delivering-constant-current-in-current-mode-and-high-stimulus-charge-in-semi-voltage-mode/figures/figure_01.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Circuit diagram of the proposed stimulator.",
+        "image": "papers/2010-a-dual-mode-neural-stimulator-capable-of-delivering-constant-current-in-current-mode-and-high-stimulus-charge-in-semi-voltage-mode/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "(a) The stimulus current from a conventional current-mode stimulator with constant bias current; (b) A detailed view of (a); (c) The stimulus current from the proposed current-mode stimulator with controlled bias curr...",
+        "image": "papers/2010-a-dual-mode-neural-stimulator-capable-of-delivering-constant-current-in-current-mode-and-high-stimulus-charge-in-semi-voltage-mode/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "The controlled bias current vs. the stimulus current.",
+        "image": "papers/2010-a-dual-mode-neural-stimulator-capable-of-delivering-constant-current-in-current-mode-and-high-stimulus-charge-in-semi-voltage-mode/figures/figure_05.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": "I",
+        "caption": "Dimensions of the transistors in Figure 3.",
+        "image": "papers/2010-a-dual-mode-neural-stimulator-capable-of-delivering-constant-current-in-current-mode-and-high-stimulus-charge-in-semi-voltage-mode/tables/table_01.png",
+        "md_file": "papers/2010-a-dual-mode-neural-stimulator-capable-of-delivering-constant-current-in-current-mode-and-high-stimulus-charge-in-semi-voltage-mode/tables/table_01.md"
+      },
+      {
+        "table_number": "II",
+        "caption": "Simulated output impedance of the stimulator with and without feedback",
+        "image": "papers/2010-a-dual-mode-neural-stimulator-capable-of-delivering-constant-current-in-current-mode-and-high-stimulus-charge-in-semi-voltage-mode/tables/table_01.png",
+        "md_file": "papers/2010-a-dual-mode-neural-stimulator-capable-of-delivering-constant-current-in-current-mode-and-high-stimulus-charge-in-semi-voltage-mode/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2010-a-dual-mode-neural-stimulator-capable-of-delivering-constant-current-in-current-mode-and-high-stimulus-charge-in-semi-voltage-mode/analysis.md",
+    "paper_md_path": "papers/2010-a-dual-mode-neural-stimulator-capable-of-delivering-constant-current-in-current-mode-and-high-stimulus-charge-in-semi-voltage-mode/paper.md",
+    "pdf_path": "papers/2010-a-dual-mode-neural-stimulator-capable-of-delivering-constant-current-in-current-mode-and-high-stimulus-charge-in-semi-voltage-mode/paper.pdf"
+  },
+  {
+    "slug": "2010-a-least-voltage-drop-high-output-resistance-current-source-for-neural-stimulation",
+    "title": "A Least-Voltage Drop High Output Resistance Current Source for Neural Stimulation",
+    "authors": "Chutham Sawigun, Wannaya Ngamkham, Marijn van Dongen, and Wouter A. Serdijn",
+    "affiliations": "Biomedical Electronics Group, Electronics Research Laboratory, Delft University of Technology, the Netherlands",
+    "publication": "2010 IEEE Biomedical Circuits and Systems Conference (BioCAS)",
+    "year": 2010,
+    "doi": "10.1109/BIOCAS.2010.5709583",
+    "tldr": "- **Problem:** Conventional cascode and regulated low-voltage cascode current sources for implantable neural stimulators require at least $V_{SG} + V_{eff}$ or $2V_{eff}$ of voltage compliance ($V_{cm}$), which limits the voltage headroom ($V_L$) across the electrode-tissue load and reduces the deliverable charge.\n- **Method:** The authors propose a dual-loop negative feedback PMOS current source where an internal regulated-cascode-like loop accurately downscales $I_{stim}$ by $n$ ($n = 20$), and an external global feedback loop compares the downscaled current against $I_{DAC}$ via a common-gate transimpedance amplifier ($Z_m \\cong r_{o4}$) to drive the output transistor gate directly, reducing $V_{cm}$ to a single $V_{eff}$.\n- **Main result:** Transient simulations in $0.35\\ \\mu\\text{m}$ AMIS I3T25 high-voltage CMOS ($V_{DD} = 18\\text{ V}$, $I_{stim} = 1\\text{ mA}$, $Z_L = 10\\text{ k}\\Omega + 10\\text{ nF}$) show that the proposed stimulator maintains constant $1\\text{ mA}$ output current longer during the positive stimulation phase ($2.04\\text{ ms} \\le t \\le 2.1\\text{ ms}$) and achieves a higher load voltage than both simple cascode and low-voltage regulated cascode current sources.\n- **Significance:** Reducing the current source drop to a single $V_{eff}$ allows either more charge to be delivered to the tissue for a given supply voltage or a lower supply voltage for the same required charge, directly benefiting implantable power and size budgets.",
+    "structured_digest": {
+      "problem": "Conventional cascode and regulated low-voltage cascode current sources for implantable neural stimulators require at least $V_{SG} + V_{eff}$ or $2V_{eff}$ of voltage compliance ($V_{cm}$), which limits the voltage headroom ($V_L$) across the electrode-tissue load and reduces the deliverable charge.",
+      "method": "The authors propose a dual-loop negative feedback PMOS current source where an internal regulated-cascode-like loop accurately downscales $I_{stim}$ by $n$ ($n = 20$), and an external global feedback loop compares the downscaled current against $I_{DAC}$ via a common-gate transimpedance amplifier ($Z_m \\cong r_{o4}$) to drive the output transistor gate directly, reducing $V_{cm}$ to a single $V_{eff}$.",
+      "result": "Transient simulations in $0.35\\ \\mu\\text{m}$ AMIS I3T25 high-voltage CMOS ($V_{DD} = 18\\text{ V}$, $I_{stim} = 1\\text{ mA}$, $Z_L = 10\\text{ k}\\Omega + 10\\text{ nF}$) show that the proposed stimulator maintains constant $1\\text{ mA}$ output current longer during the positive stimulation phase ($2.04\\text{ ms} \\le t \\le 2.1\\text{ ms}$) and achieves a higher load voltage than both simple cascode and low-voltage regulated cascode current sources.",
+      "significance": "Reducing the current source drop to a single $V_{eff}$ allows either more charge to be delivered to the tissue for a given supply voltage or a lower supply voltage for the same required charge, directly benefiting implantable power and size budgets."
+    },
+    "archetype": {
+      "id": "hv_bcd",
+      "name": "High-Voltage BCD & Output Drivers",
+      "badge": "High-Voltage",
+      "color": "#f59e0b",
+      "description": "High-voltage BCD, DMOS, or stacked CMOS drivers providing >12V to 100V compliance for high-impedance microelectrodes and deep neural tissue."
+    },
+    "technology": "0.35 µm high-voltage CMOS",
+    "voltage_compliance": "Not reported",
+    "supply_voltage": "Not reported",
+    "max_current": "1 mA",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "Bench Electrical (Dummy Load)",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Biphasic current stimulation concept",
+        "image": "papers/2010-a-least-voltage-drop-high-output-resistance-current-source-for-neural-stimulation/figures/figure_01.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Proposed circuit",
+        "image": "papers/2010-a-least-voltage-drop-high-output-resistance-current-source-for-neural-stimulation/figures/figure_03.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Cascode current sources a) simple cascode b) regulated cascode",
+        "image": "papers/2010-a-least-voltage-drop-high-output-resistance-current-source-for-neural-stimulation/figures/figure_02.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Feedback block diagram of the proposed circuit",
+        "image": "papers/2010-a-least-voltage-drop-high-output-resistance-current-source-for-neural-stimulation/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Current stimulator",
+        "image": "papers/2010-a-least-voltage-drop-high-output-resistance-current-source-for-neural-stimulation/figures/figure_05.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Stimulation current waveforms",
+        "image": "papers/2010-a-least-voltage-drop-high-output-resistance-current-source-for-neural-stimulation/figures/figure_06.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Magnified stimulation current waveforms",
+        "image": "papers/2010-a-least-voltage-drop-high-output-resistance-current-source-for-neural-stimulation/figures/figure_07.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "Voltages across loads",
+        "image": "papers/2010-a-least-voltage-drop-high-output-resistance-current-source-for-neural-stimulation/figures/figure_08.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": "I",
+        "caption": "TRANSISTOR DIMENSIONS",
+        "image": "papers/2010-a-least-voltage-drop-high-output-resistance-current-source-for-neural-stimulation/tables/table_01.png",
+        "md_file": "papers/2010-a-least-voltage-drop-high-output-resistance-current-source-for-neural-stimulation/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2010-a-least-voltage-drop-high-output-resistance-current-source-for-neural-stimulation/analysis.md",
+    "paper_md_path": "papers/2010-a-least-voltage-drop-high-output-resistance-current-source-for-neural-stimulation/paper.md",
+    "pdf_path": "papers/2010-a-least-voltage-drop-high-output-resistance-current-source-for-neural-stimulation/paper.pdf"
+  },
+  {
+    "slug": "2010-a-low-power-implantable-device-for-epileptic-seizure-detection-and-neurostimulation",
+    "title": "A Low-power Implantable Device for Epileptic Seizure Detection and Neurostimulation",
+    "authors": "Muhammad Tariqus Salam, Dang Khoa Nguyen, and Mohamad Sawan",
+    "affiliations": "1. Polystim Neurotechnologies Laboratory, École Polytechnique de Montréal, Québec; 2. Neurology Service, Department of Medicine, Notre-Dame Hospital (Centre Hospitalier de l'Université de Montréal), Québec",
+    "publication": "IEEE Conference Proceedings (ISBN 978-1-4244-7270-3/10)",
+    "year": 2010,
+    "doi": "",
+    "tldr": "- **Problem:** ~30% of the ~50 million people with epilepsy remain refractory to drugs, resective surgery, and vagus nerve stimulation; existing seizure detection algorithms are too computationally heavy for low-power implantable microchips, and chronic electrical stimulation requires safe, patient-tunable parameters.\n- **Method:** A 0.18-µm CMOS closed-loop neurostimulator (CLNS) integrating an 80 dB chopper-stabilized neural preamplifier, a low-voltage fast-activity seizure-onset detector, a 6-bit binary-to-inverse-thermometer current-mode DAC stimuli generator (60 × 16 µA), a 4-counter/decoder frequency generator, and a charge-balanced asymmetric biphasic ($I_{STIM1} = 4 I_{STIM2}$) bipolar output stage.\n- **Main result:** Tested on pre-recorded iEEG from a 24-year-old male with refractory right-hippocampal partial epilepsy, the CLNS detected seizure onset at 28 s (3 s after the epileptologist-marked 25 s onset) and delivered programmable biphasic stimulation (0–12 mA in gray matter at 200 µA resolution, up to 58 mA total $I_{STIM1}$) to a dummy tissue load.\n- **Power / longevity:** Under the highest stimulation setting ($I_{GM} = 12\\ \\text{mA}$, $T_4 = 1\\ \\text{sec}$ as stated in text, 3 stimulations/week), simulated power consumption supports >8 years of operation on a rechargeable Li-ion button cell (LIR2025, 20 × 2.8 mm).",
+    "structured_digest": {
+      "problem": "~30% of the ~50 million people with epilepsy remain refractory to drugs, resective surgery, and vagus nerve stimulation; existing seizure detection algorithms are too computationally heavy for low-power implantable microchips, and chronic electrical stimulation requires safe, patient-tunable parameters.",
+      "method": "A 0.18-µm CMOS closed-loop neurostimulator (CLNS) integrating an 80 dB chopper-stabilized neural preamplifier, a low-voltage fast-activity seizure-onset detector, a 6-bit binary-to-inverse-thermometer current-mode DAC stimuli generator (60 × 16 µA), a 4-counter/decoder frequency generator, and a charge-balanced asymmetric biphasic ($I_{STIM1} = 4 I_{STIM2}$) bipolar output stage.",
+      "result": "Tested on pre-recorded iEEG from a 24-year-old male with refractory right-hippocampal partial epilepsy, the CLNS detected seizure onset at 28 s (3 s after the epileptologist-marked 25 s onset) and delivered programmable biphasic stimulation (0–12 mA in gray matter at 200 µA resolution, up to 58 mA total $I_{STIM1}$) to a dummy tissue load.\n- **Power / longevity:** Under the highest stimulation setting ($I_{GM} = 12\\ \\text{mA}$, $T_4 = 1\\ \\text{sec}$ as stated in text, 3 stimulations/week), simulated power consumption supports >8 years of operation on a rechargeable Li-ion button cell (LIR2025, 20 × 2.8 mm)."
+    },
+    "archetype": {
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
+    },
+    "technology": "0.18 µm CMOS",
+    "voltage_compliance": "Bounded by supply (3.3 V)",
+    "supply_voltage": "3.3 V",
+    "max_current": "58 mA",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "Bench Electrical (Dummy Load)",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Invasive EEG recordings of a patient with refractory focalepilepsy and signals analysis: (a) start of seizure activity ischaracterized by low-amplitude fast activity, (b) frequency analysisof the iEEG, (c) mean absolu...",
+        "image": "papers/2010-a-low-power-implantable-device-for-epileptic-seizure-detection-and-neurostimulation/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "The biphasic stimulation parameters: (a) two subsequent burst of stimulations, (b) the biphasic stimulation, (c) the stimulation waveform profile, and (d) ) limitation of maximum pulse width with injected current of b...",
+        "image": "papers/2010-a-low-power-implantable-device-for-epileptic-seizure-detection-and-neurostimulation/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "The electrical stimulations are delivered in close proximity to the seizure onset, directly to anterior thalamic nucleus by depth electrodes and the inset shows the stimulations are delivered to epileptogenic tissue b...",
+        "image": "papers/2010-a-low-power-implantable-device-for-epileptic-seizure-detection-and-neurostimulation/figures/figure_03.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Schematic diagrams of the electrical stimulator: stimuli generator, output stage and frequency generator.",
+        "image": "papers/2010-a-low-power-implantable-device-for-epileptic-seizure-detection-and-neurostimulation/figures/figure_05.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Timing process of two biphasic stimulation burstsgeneration.",
+        "image": "papers/2010-a-low-power-implantable-device-for-epileptic-seizure-detection-and-neurostimulation/figures/figure_06.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "The proposed integrated CLNS: (a) the implant configuration, (b) block diagram, and (c) flowchart of the system.",
+        "image": "papers/2010-a-low-power-implantable-device-for-epileptic-seizure-detection-and-neurostimulation/figures/figure_04.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "Output current of the stimulator for binary encoded amplitude.",
+        "image": "papers/2010-a-low-power-implantable-device-for-epileptic-seizure-detection-and-neurostimulation/figures/figure_08.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "The iEEG recordings of a patient with refractory focalepilepsy and zoom inset output of the seizure detector.",
+        "image": "papers/2010-a-low-power-implantable-device-for-epileptic-seizure-detection-and-neurostimulation/figures/figure_07.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2010-a-low-power-implantable-device-for-epileptic-seizure-detection-and-neurostimulation/analysis.md",
+    "paper_md_path": "papers/2010-a-low-power-implantable-device-for-epileptic-seizure-detection-and-neurostimulation/paper.md",
+    "pdf_path": "papers/2010-a-low-power-implantable-device-for-epileptic-seizure-detection-and-neurostimulation/paper.pdf"
+  },
+  {
+    "slug": "2010-cmos-current-copying-neural-stimulator-with-ota-sharing",
+    "title": "CMOS Current-Copying Neural Stimulator with OTA-Sharing",
+    "authors": "Ruslana Shulyzki, Karim Abdelhalim, Roman Genov",
+    "affiliations": "Department of Electrical and Computer Engineering, University of Toronto, Toronto, Canada",
+    "publication": "Proceedings of 2010 IEEE International Symposium on Circuits and Systems (ISCAS)",
+    "year": 2010,
+    "doi": "10.1109/ISCAS.2010.5537284",
+    "tldr": "- **Problem:** Multi-channel implantable neural stimulators typically require a dedicated DAC and digital memory per channel, inflating silicon area and power consumption, or rely on time-multiplexing that prevents simultaneous multi-site stimulation.\n- **Method:** A current-mode biphasic stimulator in 0.35 µm CMOS that reuses a single folded-cascode OTA in two switched configurations: a constant-$V_{DS}$ current-copying storage mode (storing the gate voltage on a 200 fF analog memory capacitor $C_{\\text{mem}}$) and a gain-boosted cascode current-sink stimulation mode.\n- **Main result:** Occupies $0.02\\text{ mm}^2$ ($50\\ \\mu\\text{m} \\times 400\\ \\mu\\text{m}$), delivers 10–250 µA with 2.6 V voltage compliance (at 3.3 V supply; 3 V listed in Table II), and consumes 2.76 µW quiescent power in text (2.6 µW in Table II; 0.88 µA OTA bias).\n- **Why it matters:** Enables shared-DAC multi-channel arrays with per-channel analog current memory, supporting arbitrary programmable waveforms and simultaneous multi-site stimulation without per-channel DACs.",
+    "structured_digest": {
+      "problem": "Multi-channel implantable neural stimulators typically require a dedicated DAC and digital memory per channel, inflating silicon area and power consumption, or rely on time-multiplexing that prevents simultaneous multi-site stimulation.",
+      "method": "A current-mode biphasic stimulator in 0.35 µm CMOS that reuses a single folded-cascode OTA in two switched configurations: a constant-$V_{DS}$ current-copying storage mode (storing the gate voltage on a 200 fF analog memory capacitor $C_{\\text{mem}}$) and a gain-boosted cascode current-sink stimulation mode.",
+      "result": "Occupies $0.02\\text{ mm}^2$ ($50\\ \\mu\\text{m} \\times 400\\ \\mu\\text{m}$), delivers 10–250 µA with 2.6 V voltage compliance (at 3.3 V supply; 3 V listed in Table II), and consumes 2.76 µW quiescent power in text (2.6 µW in Table II; 0.88 µA OTA bias).\n- **Why it matters:** Enables shared-DAC multi-channel arrays with per-channel analog current memory, supporting arbitrary programmable waveforms and simultaneous multi-site stimulation without per-channel DACs."
+    },
+    "archetype": {
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
+    },
+    "technology": "0.35 µm CMOS",
+    "voltage_compliance": "2.6 V",
+    "supply_voltage": "3 V",
+    "max_current": "10–250 µA",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "0.02 mm²",
+    "standby_power": "2.6 µW",
+    "validation_model": "Bench Electrical (Dummy Load)",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Envisioned stimulation array.",
+        "image": "papers/2010-cmos-current-copying-neural-stimulator-with-ota-sharing/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "A general implementation of biphasic stimulation.",
+        "image": "papers/2010-cmos-current-copying-neural-stimulator-with-ota-sharing/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Neural stimulator architecture.",
+        "image": "papers/2010-cmos-current-copying-neural-stimulator-with-ota-sharing/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Timing diagram for implementing a biphasic stimulus.",
+        "image": "papers/2010-cmos-current-copying-neural-stimulator-with-ota-sharing/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Current sink conﬁgured in (a) storage mode and (b) stimulationmode.",
+        "image": "papers/2010-cmos-current-copying-neural-stimulator-with-ota-sharing/figures/figure_05.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Folded-cascode OTA in the stimulator current sink.",
+        "image": "papers/2010-cmos-current-copying-neural-stimulator-with-ota-sharing/figures/figure_06.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Transfer characteristic of the current driver for 10kΩ load.",
+        "image": "papers/2010-cmos-current-copying-neural-stimulator-with-ota-sharing/figures/figure_07.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "Output of the current driver under variable load conditions.",
+        "image": "papers/2010-cmos-current-copying-neural-stimulator-with-ota-sharing/figures/figure_08.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": "I",
+        "caption": "STIMULATOR OTA TRANSISTOR SIZING",
+        "image": "papers/2010-cmos-current-copying-neural-stimulator-with-ota-sharing/tables/table_01.png",
+        "md_file": "papers/2010-cmos-current-copying-neural-stimulator-with-ota-sharing/tables/table_01.md"
+      },
+      {
+        "table_number": "II",
+        "caption": "STIMULATOR EXPERIMENTAL CHARACTERISTICS",
+        "image": "papers/2010-cmos-current-copying-neural-stimulator-with-ota-sharing/tables/table_01.png",
+        "md_file": "papers/2010-cmos-current-copying-neural-stimulator-with-ota-sharing/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2010-cmos-current-copying-neural-stimulator-with-ota-sharing/analysis.md",
+    "paper_md_path": "papers/2010-cmos-current-copying-neural-stimulator-with-ota-sharing/paper.md",
+    "pdf_path": "papers/2010-cmos-current-copying-neural-stimulator-with-ota-sharing/paper.pdf"
+  },
+  {
+    "slug": "2010-design-and-experiment-of-a-neural-signal-detection-using-a-fes-driving-system",
+    "title": "Design and experiment of a neural signal detection using a FES driving system",
+    "authors": "Huang Zonghao (Student Member, IEEE), Wang Zhigong (Senior Member, IEEE, corresponding author), Lü Xiaoying, Li Wenyuan, Shen Xiaoyan, Zhao Xintai, Xie Shushan, Pan Haixian, Zhu Cunliang",
+    "affiliations": "Institute of RF- & OE-ICs, Southeast University, Nanjing, P. R. China (Huang Zonghao, Wang Zhigong, Li Wenyuan, Shen Xiaoyan, Zhao Xintai, Xie Shushan, Zhu Cunliang); State Key Laboratory of Bioelectronics, Southeast University, Nanjing, P. R. China (Lü Xiaoying, Pan Haixian)",
+    "publication": "32nd Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBS), Buenos Aires, Argentina, August 31 – September 4, 2010",
+    "year": 2010,
+    "doi": "",
+    "tldr": "- Problem: Injured peripheral nerves require channel bridging and signal regeneration, but cuff-electrode neural recordings are weak (tens to hundreds of microvolts, ~−60 dB SNR) and contaminated by EMG, biological background noise, and electrode thermal noise.\n- Method: Presents a discrete PCB-based neural signal detection and functional electrical stimulation (NSD-FES) driving system using MicroProbes cuff electrodes, an ultra-low-noise FET-input headstage (`OPA132`), an RFI-suppressing differential low-pass filter, an instrumentation amplifier (`AD8221`) with integrator-based high-pass feedback (`OP1177`), a two-stage main amplifier, and a voltage-to-current (V-I) FES driver (`OPA227`).\n- Simulation & Bench Results: SPICE simulation of the analog front-end achieves 39.9 dB gain, 128 dB CMRR at 1 kHz, 120 dB PSRR, 8 nV/√Hz input-referred voltage noise at 1 kHz, 9.98×10¹¹ Ω input impedance, and 46.8 mW power from ±3 V; bench testing with an attenuated ECG signal (40 dB attenuation of 20 mV, total gain 8000) confirms waveform recovery.\n- In-Vivo Validation: In a two-toad sciatic-nerve bridging experiment, acetic-acid-evoked neural signals from the first toad's right sciatic nerve were detected, amplified, and used to stimulate the second toad's right sciatic nerve, reproducing leg contraction and correlated EMG activity.",
+    "structured_digest": {
+      "problem": "Injured peripheral nerves require channel bridging and signal regeneration, but cuff-electrode neural recordings are weak (tens to hundreds of microvolts, ~−60 dB SNR) and contaminated by EMG, biological background noise, and electrode thermal noise.\n- Method: Presents a discrete PCB-based neural signal detection and functional electrical stimulation (NSD-FES) driving system using MicroProbes cuff electrodes, an ultra-low-noise FET-input headstage (`OPA132`), an RFI-suppressing differential low-pass filter, an instrumentation amplifier (`AD8221`) with integrator-based high-pass feedback (`OP1177`), a two-stage main amplifier, and a voltage-to-current (V-I) FES driver (`OPA227`).\n- Simulation & Bench Results: SPICE simulation of the analog front-end achieves 39.9 dB gain, 128 dB CMRR at 1 kHz, 120 dB PSRR, 8 nV/√Hz input-referred voltage noise at 1 kHz, 9.98×10¹¹ Ω input impedance, and 46.8 mW power from ±3 V; bench testing with an attenuated ECG signal (40 dB attenuation of 20 mV, total gain 8000) confirms waveform recovery.\n- In-Vivo Validation: In a two-toad sciatic-nerve bridging experiment, acetic-acid-evoked neural signals from the first toad's right sciatic nerve were detected, amplified, and used to stimulate the second toad's right sciatic nerve, reproducing leg contraction and correlated EMG activity.",
+      "method": "Presents a discrete PCB-based neural signal detection and functional electrical stimulation (NSD-FES) driving system using MicroProbes cuff electrodes, an ultra-low-noise FET-input headstage (`OPA132`), an RFI-suppressing differential low-pass filter, an instrumentation amplifier (`AD8221`) with integrator-based high-pass feedback (`OP1177`), a two-stage main amplifier, and a voltage-to-current (V-I) FES driver (`OPA227`).\n- Simulation & Bench Results: SPICE simulation of the analog front-end achieves 39.9 dB gain, 128 dB CMRR at 1 kHz, 120 dB PSRR, 8 nV/√Hz input-referred voltage noise at 1 kHz, 9.98×10¹¹ Ω input impedance, and 46.8 mW power from ±3 V; bench testing with an attenuated ECG signal (40 dB attenuation of 20 mV, total gain 8000) confirms waveform recovery.\n- In-Vivo Validation: In a two-toad sciatic-nerve bridging experiment, acetic-acid-evoked neural signals from the first toad's right sciatic nerve were detected, amplified, and used to stimulate the second toad's right sciatic nerve, reproducing leg contraction and correlated EMG activity.",
+      "result": "SPICE simulation of the analog front-end achieves 39.9 dB gain, 128 dB CMRR at 1 kHz, 120 dB PSRR, 8 nV/√Hz input-referred voltage noise at 1 kHz, 9.98×10¹¹ Ω input impedance, and 46.8 mW power from ±3 V; bench testing with an attenuated ECG signal (40 dB attenuation of 20 mV, total gain 8000) confirms waveform recovery.\n- In-Vivo Validation: In a two-toad sciatic-nerve bridging experiment, acetic-acid-evoked neural signals from the first toad's right sciatic nerve were detected, amplified, and used to stimulate the second toad's right sciatic nerve, reproducing leg contraction and correlated EMG activity."
+    },
+    "archetype": {
+      "id": "ccs",
+      "name": "Current-Controlled Stimulator (CCS)",
+      "badge": "Current-Mode",
+      "color": "#3b82f6",
+      "description": "Current-DAC or current-source output stages delivering programmable biphasic/monophasic rectangular current pulses with active or passive charge balancing."
+    },
+    "technology": "Discrete / Board-Level PCB",
+    "voltage_compliance": "Bounded by supply (±3 V)",
+    "supply_voltage": "±3 V",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "2",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "In-Vivo Biological",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "The block diagram of NSD-FES",
+        "image": "papers/2010-design-and-experiment-of-a-neural-signal-detection-using-a-fes-driving-system/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Schematic of the analog front circuit The head stage is used as the first stage of the system which is against the high and unstable resistance of the signal source. Two key points are considered here: (1) providing a...",
+        "image": "papers/2010-design-and-experiment-of-a-neural-signal-detection-using-a-fes-driving-system/figures/figure_02.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "The photograph of two channel NSD-FES driving system",
+        "image": "papers/2010-design-and-experiment-of-a-neural-signal-detection-using-a-fes-driving-system/figures/figure_04.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "FES driving circuit OPA227 from Texas Instruments was selected as OPA5，OPA6, and OPA7. The V-I conversion circuit includes OPA6, OPA7, R4, R5, R6, R7, R8. Then, we have relationships of the circuit parameters:",
+        "image": "papers/2010-design-and-experiment-of-a-neural-signal-detection-using-a-fes-driving-system/figures/figure_03.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Input waveform (a) and output waveform (b)",
+        "image": "papers/2010-design-and-experiment-of-a-neural-signal-detection-using-a-fes-driving-system/figures/figure_05.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Illustration of the experiment of toad neural signal regeneration. The waveform of the EMG signals from the same muscle of the toads was monitored, and the neural signals from the sciatic nerve of the first toad was m...",
+        "image": "papers/2010-design-and-experiment-of-a-neural-signal-detection-using-a-fes-driving-system/figures/figure_06.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "(a) EMG signals of the first toad; (b) sciatic neural signals of the first toad; (c) EMG signals of the second toad.",
+        "image": "papers/2010-design-and-experiment-of-a-neural-signal-detection-using-a-fes-driving-system/figures/figure_07.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": "1",
+        "caption": "stimulation result of the circuit",
+        "image": "papers/2010-design-and-experiment-of-a-neural-signal-detection-using-a-fes-driving-system/tables/table_01.png",
+        "md_file": "papers/2010-design-and-experiment-of-a-neural-signal-detection-using-a-fes-driving-system/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2010-design-and-experiment-of-a-neural-signal-detection-using-a-fes-driving-system/analysis.md",
+    "paper_md_path": "papers/2010-design-and-experiment-of-a-neural-signal-detection-using-a-fes-driving-system/paper.md",
+    "pdf_path": "papers/2010-design-and-experiment-of-a-neural-signal-detection-using-a-fes-driving-system/paper.pdf"
+  },
+  {
+    "slug": "2010-design-of-a-current-steering-implantable-stimulator-with-electric-field-shifting-for-deep-brain-stimulation",
+    "title": "Design of a Current-Steering Implantable Stimulator with Electric Field Shifting for Deep Brain Stimulation",
+    "authors": "Virgilio Valente, Andreas Demosthenous, Richard Bayford",
+    "affiliations": "Department of Electronic Engineering, University College of London, London, UK (V. Valente, A. Demosthenous); Department of Natural Sciences, Middlesex University, Middlesex, UK (R. Bayford)",
+    "publication": "2010 IEEE Biomedical Circuits and Systems Conference (BioCAS)",
+    "year": 2010,
+    "doi": "",
+    "tldr": "- **Problem:** Clinical deep brain stimulation (DBS) suffers from poor neural selectivity and side effects caused by stimulating non-target regions, and standard bipolar square pulses cause anodal break excitation.\n- **Method:** A tripolar current-steering stimulator (central cathode $E_2$, two lateral anodes $E_1, E_3$ carrying $I\\alpha$ and $I(1-\\alpha)$) implemented in AMS $0.35\\ \\mu\\text{m}$ CMOS using a high-voltage ($12\\text{ V}$) regulated-cascode voltage-to-current converter (VCC), a triode-region 4-bit multibias DAC, and a switched $RC$ decay network for exponential/quasi-trapezoidal anodal-blocking pulses.\n- **Results:** Cadence Virtuoso Spectre simulations show anodic output current $I_{\\text{an}}$ from $32\\ \\mu\\text{A}$ to $1.1\\text{ mA}$ ($V_{\\text{in}} = 10\\text{–}150\\text{ mV}$, code `1111`), output compliance of $6.1\\text{–}11.15\\text{ V}$ on a $12\\text{ V}$ supply, average source/sink mismatch of $0.43\\%$ ($0.07\\%\\text{–}1\\%$), and transistor count reduced from $60$ to $16$ compared to conventional DACs.\n- **Significance:** Combines spatial electric-field steering with anodal-blocking pulse shaping in a compact HV CMOS output stage for DBS.",
+    "structured_digest": {
+      "problem": "Clinical deep brain stimulation (DBS) suffers from poor neural selectivity and side effects caused by stimulating non-target regions, and standard bipolar square pulses cause anodal break excitation.",
+      "method": "A tripolar current-steering stimulator (central cathode $E_2$, two lateral anodes $E_1, E_3$ carrying $I\\alpha$ and $I(1-\\alpha)$) implemented in AMS $0.35\\ \\mu\\text{m}$ CMOS using a high-voltage ($12\\text{ V}$) regulated-cascode voltage-to-current converter (VCC), a triode-region 4-bit multibias DAC, and a switched $RC$ decay network for exponential/quasi-trapezoidal anodal-blocking pulses.",
+      "result": "Cadence Virtuoso Spectre simulations show anodic output current $I_{\\text{an}}$ from $32\\ \\mu\\text{A}$ to $1.1\\text{ mA}$ ($V_{\\text{in}} = 10\\text{–}150\\text{ mV}$, code `1111`), output compliance of $6.1\\text{–}11.15\\text{ V}$ on a $12\\text{ V}$ supply, average source/sink mismatch of $0.43\\%$ ($0.07\\%\\text{–}1\\%$), and transistor count reduced from $60$ to $16$ compared to conventional DACs.",
+      "significance": "Combines spatial electric-field steering with anodal-blocking pulse shaping in a compact HV CMOS output stage for DBS."
+    },
+    "archetype": {
+      "id": "hv_bcd",
+      "name": "High-Voltage BCD & Output Drivers",
+      "badge": "High-Voltage",
+      "color": "#f59e0b",
+      "description": "High-voltage BCD, DMOS, or stacked CMOS drivers providing >12V to 100V compliance for high-impedance microelectrodes and deep neural tissue."
+    },
+    "technology": "0.35 µm CMOS",
+    "voltage_compliance": "12 V",
+    "supply_voltage": "12 V",
+    "max_current": "1.5 mA",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": "0.43% mismatch",
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "Simulation Only",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Tripolar electrode conﬁguration applied to a DBS electrode. Thestandard DBS electrode consists of four contacts labeled 𝐸1−𝐸4. A cathodiccurrent is applied to one contact (−𝐼) and two adjacent anodes are set to 𝐼𝛼and...",
+        "image": "papers/2010-design-of-a-current-steering-implantable-stimulator-with-electric-field-shifting-for-deep-brain-stimulation/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Tripolar electrode conﬁguration. 2D spatial extent of the potentialﬁeld distribution and current streamline for values of 𝛼of 0.2, 0.5 and 0.8.The ﬁeld strength is represented by the colorbar. The streamlines represen...",
+        "image": "papers/2010-design-of-a-current-steering-implantable-stimulator-with-electric-field-shifting-for-deep-brain-stimulation/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Detailed schematic of the VCC with speciﬁc timing control.",
+        "image": "papers/2010-design-of-a-current-steering-implantable-stimulator-with-electric-field-shifting-for-deep-brain-stimulation/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Design principle of a multibias DAC with transistors operating inthe triode region.",
+        "image": "papers/2010-design-of-a-current-steering-implantable-stimulator-with-electric-field-shifting-for-deep-brain-stimulation/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "DC analysis of the VCC",
+        "image": "papers/2010-design-of-a-current-steering-implantable-stimulator-with-electric-field-shifting-for-deep-brain-stimulation/figures/figure_05.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Transient characteristic output current for different values of thedecay time costant RC, with C=10pF.",
+        "image": "papers/2010-design-of-a-current-steering-implantable-stimulator-with-electric-field-shifting-for-deep-brain-stimulation/figures/figure_06.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Chip layout.",
+        "image": "papers/2010-design-of-a-current-steering-implantable-stimulator-with-electric-field-shifting-for-deep-brain-stimulation/figures/figure_07.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": "I",
+        "caption": "Summary",
+        "image": "papers/2010-design-of-a-current-steering-implantable-stimulator-with-electric-field-shifting-for-deep-brain-stimulation/tables/table_01.png",
+        "md_file": "papers/2010-design-of-a-current-steering-implantable-stimulator-with-electric-field-shifting-for-deep-brain-stimulation/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2010-design-of-a-current-steering-implantable-stimulator-with-electric-field-shifting-for-deep-brain-stimulation/analysis.md",
+    "paper_md_path": "papers/2010-design-of-a-current-steering-implantable-stimulator-with-electric-field-shifting-for-deep-brain-stimulation/paper.md",
+    "pdf_path": "papers/2010-design-of-a-current-steering-implantable-stimulator-with-electric-field-shifting-for-deep-brain-stimulation/paper.pdf"
+  },
+  {
+    "slug": "2010-design-of-a-low-power-100-db-dynamic-range-integrator-for-an-implantable-neural-stimulator",
+    "title": "Design of a low power 100 dB dynamic range integrator for an implantable neural stimulator",
+    "authors": "Marijn N. van Dongen, Wouter A. Serdijn",
+    "affiliations": "Electronics Research Laboratory, Delft University of Technology, The Netherlands",
+    "publication": "2010 IEEE Biomedical Circuits and Systems Conference (BioCAS 2010)",
+    "year": 2010,
+    "doi": "",
+    "tldr": "- **Problem:** A voltage-steered implantable neural stimulator with indirect $1:N$ ($N=100$) current feedback requires a current integrator capable of handling stimulation currents from $10\\text{ }\\mu\\text{A}$ to $10\\text{ mA}$ (integrator input $100\\text{ nA}$ to $100\\text{ }\\mu\\text{A}$) and pulse widths from $10\\text{ }\\mu\\text{s}$ to $1\\text{ ms}$ (up to 5 decades / $100\\text{ dB}$ dynamic range) under tight implantable power and area budgets.\n- **Method:** The authors combine input current scaling (via a $1/100$ current divider) with voltage-to-frequency conversion using a passive $10\\text{ pF}$ capacitor, a current-mirror polarity-flipping loop, and a novel Schmitt trigger built from an asymmetrically sized $V_{th}$-compensated CMOS inverter.\n- **Key modification:** Making the current-starving output-branch transistors ($M_5, M_6$) much shorter ($L = 1\\text{ }\\mu\\text{m}$) than the reference-branch transistors ($M_7, M_8$, $L = 20\\text{ }\\mu\\text{m}$) reduces static power while preserving switching speed and keeping threshold deviations below $20\\%$ near $V_{dd}$ and $\\text{gnd}$.\n- **Main result:** Simulated in AMIS $0.35\\text{ }\\mu\\text{m}$ HV (25 V) I3T25 CMOS at $V_{dd} = 3\\text{ V}$, the integrator achieves $100\\text{ dB}$ output dynamic range ($Q_{min} = 40\\text{ pC}$ to $Q_{max} = 4.1\\text{ }\\mu\\text{C}$ with a 10-bit counter), linear frequency scaling ($288\\text{ Hz}$ at $10\\text{ nA}$, $2.88\\text{ kHz}$ at $100\\text{ nA}$, $28.6\\text{ kHz}$ at $1\\text{ }\\mu\\text{A}$), and $171\\text{ nW}$ ($57\\text{ nA}$) static reset power.",
+    "structured_digest": {
+      "problem": "A voltage-steered implantable neural stimulator with indirect $1:N$ ($N=100$) current feedback requires a current integrator capable of handling stimulation currents from $10\\text{ }\\mu\\text{A}$ to $10\\text{ mA}$ (integrator input $100\\text{ nA}$ to $100\\text{ }\\mu\\text{A}$) and pulse widths from $10\\text{ }\\mu\\text{s}$ to $1\\text{ ms}$ (up to 5 decades / $100\\text{ dB}$ dynamic range) under tight implantable power and area budgets.",
+      "method": "The authors combine input current scaling (via a $1/100$ current divider) with voltage-to-frequency conversion using a passive $10\\text{ pF}$ capacitor, a current-mirror polarity-flipping loop, and a novel Schmitt trigger built from an asymmetrically sized $V_{th}$-compensated CMOS inverter.\n- **Key modification:** Making the current-starving output-branch transistors ($M_5, M_6$) much shorter ($L = 1\\text{ }\\mu\\text{m}$) than the reference-branch transistors ($M_7, M_8$, $L = 20\\text{ }\\mu\\text{m}$) reduces static power while preserving switching speed and keeping threshold deviations below $20\\%$ near $V_{dd}$ and $\\text{gnd}$.",
+      "result": "Simulated in AMIS $0.35\\text{ }\\mu\\text{m}$ HV (25 V) I3T25 CMOS at $V_{dd} = 3\\text{ V}$, the integrator achieves $100\\text{ dB}$ output dynamic range ($Q_{min} = 40\\text{ pC}$ to $Q_{max} = 4.1\\text{ }\\mu\\text{C}$ with a 10-bit counter), linear frequency scaling ($288\\text{ Hz}$ at $10\\text{ nA}$, $2.88\\text{ kHz}$ at $100\\text{ nA}$, $28.6\\text{ kHz}$ at $1\\text{ }\\mu\\text{A}$), and $171\\text{ nW}$ ($57\\text{ nA}$) static reset power."
+    },
+    "archetype": {
+      "id": "ccs",
+      "name": "Current-Controlled Stimulator (CCS)",
+      "badge": "Current-Mode",
+      "color": "#3b82f6",
+      "description": "Current-DAC or current-source output stages delivering programmable biphasic/monophasic rectangular current pulses with active or passive charge balancing."
+    },
+    "technology": "0.35 µm HV (25 V) I3T25 CMOS",
+    "voltage_compliance": "Not reported",
+    "supply_voltage": "Not reported",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "171 nW",
+    "validation_model": "Simulation Only",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Overview of the stimulator system",
+        "image": "papers/2010-design-of-a-low-power-100-db-dynamic-range-integrator-for-an-implantable-neural-stimulator/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Integrator system architecture",
+        "image": "papers/2010-design-of-a-low-power-100-db-dynamic-range-integrator-for-an-implantable-neural-stimulator/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Threshold compensated inverter circuit and its application",
+        "image": "papers/2010-design-of-a-low-power-100-db-dynamic-range-integrator-for-an-implantable-neural-stimulator/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "DC response of the Vt compensated inverter for a symmetric (solidlines) and non symmetric design (dashed lines)",
+        "image": "papers/2010-design-of-a-low-power-100-db-dynamic-range-integrator-for-an-implantable-neural-stimulator/figures/figure_04.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Capacitor and output voltage of the integrator",
+        "image": "papers/2010-design-of-a-low-power-100-db-dynamic-range-integrator-for-an-implantable-neural-stimulator/figures/figure_06.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Complete circuit of the integrator",
+        "image": "papers/2010-design-of-a-low-power-100-db-dynamic-range-integrator-for-an-implantable-neural-stimulator/figures/figure_05.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2010-design-of-a-low-power-100-db-dynamic-range-integrator-for-an-implantable-neural-stimulator/analysis.md",
+    "paper_md_path": "papers/2010-design-of-a-low-power-100-db-dynamic-range-integrator-for-an-implantable-neural-stimulator/paper.md",
+    "pdf_path": "papers/2010-design-of-a-low-power-100-db-dynamic-range-integrator-for-an-implantable-neural-stimulator/paper.pdf"
+  },
+  {
+    "slug": "2010-design-of-a-stimulator-asic-for-an-implantable-vestibular-neural-prosthesis",
+    "title": "Design of a Stimulator ASIC for an Implantable Vestibular Neural Prosthesis",
+    "authors": "Dai Jiang, Andreas Demosthenous, Dominik Cirmirakis, Timothy A. Perkins, Nick Donaldson",
+    "affiliations": "Department of Electronic and Electrical Engineering, University College London, London, United Kingdom (D. Jiang, A. Demosthenous, D. Cirmirakis); Department of Medical Physics and Bioengineering, University College London, London, United Kingdom (T. A. Perkins, N. Donaldson)",
+    "publication": "IEEE Conference Proceedings (ISBN: 978-1-4244-7270-3)",
+    "year": 2010,
+    "doi": "",
+    "tldr": "- Presents a multichannel stimulator ASIC in 0.6 µm HV CMOS for an implantable 3-D vestibular neural prosthesis targeting the three semicircular canals.\n- Combines an inductive wireless power/data link, an asynchronous dual-clock stimulation management unit (`DCLK` at 100 kHz, `SCLK` at 1 MHz), an 8-bit segmented current DAC (0–63.75 µA), a 1:16 active-feedback current mirror, and an H-bridge output stage with passive electrode discharge.\n- Delivers programmable biphasic current pulses from 0 to 1.02 mA (4 µA step), 0–500 µs phase width, and 1–500 pps pulse rate.\n- Post-layout Cadence Spectre simulations on an 8.19 mm² single-canal prototype show > 10 MΩ output impedance, 1.1 V minimum compliance headroom at 1.02 mA, and asymmetric charge-balanced pulses (65.536 nC/phase at 500 pps).",
+    "structured_digest": {},
+    "archetype": {
+      "id": "vcs",
+      "name": "Voltage-Controlled Stimulator (VCS)",
+      "badge": "Voltage-Mode",
+      "color": "#8b5cf6",
+      "description": "Direct voltage-pulse stimulation, active pulse-clamp discharge, or H-bridge switched stimulus drivers."
+    },
+    "technology": "0.6 µm High-Voltage (HV) CMOS",
+    "voltage_compliance": "Not reported",
+    "supply_voltage": "Not reported",
+    "max_current": "1.02 mA",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "Bench Electrical (Dummy Load)",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [],
+    "tables": [],
+    "analysis_path": "papers/2010-design-of-a-stimulator-asic-for-an-implantable-vestibular-neural-prosthesis/analysis.md",
+    "paper_md_path": "papers/2010-design-of-a-stimulator-asic-for-an-implantable-vestibular-neural-prosthesis/paper.md",
+    "pdf_path": "papers/2010-design-of-a-stimulator-asic-for-an-implantable-vestibular-neural-prosthesis/paper.pdf"
+  },
+  {
+    "slug": "2010-design-of-a-versatile-voltage-based-output-stage-for-implantable-neural-stimulators",
+    "title": "Design of a versatile voltage based output stage for implantable neural stimulators",
+    "authors": "Marijn N. van Dongen, Wouter A. Serdijn",
+    "affiliations": "Electronics Research Laboratory, Delft University of Technology, The Netherlands",
+    "publication": "2010 IEEE Latin American Symposium on Circuits and Systems (LASCAS)",
+    "year": 2010,
+    "doi": "",
+    "tldr": "- Existing implantable neural stimulators are mostly current-steered, which restricts stimulation to block-shaped pulses, suffers from lower power efficiency, and limits battery-constrained skull implantability.\n- The authors propose a single-ended-supply voltage-steered output stage employing **double-loop negative feedback**: direct voltage feedback (with 10× attenuation) to enforce arbitrary tissue voltage waveforms, and **indirect current feedback** via a scaled PMOS transistor pair (N:1) feeding a grounded low-voltage current integrator for charge metering.\n- A switch array reverses current direction across the tissue using only a single-ended high-voltage supply ($V_{DD,\\text{high}} = 15\\text{ V}$) while keeping most signal-processing blocks on a low-voltage supply ($V_{DD,\\text{low}} = 3\\text{ V}$).\n- Cadence Spectre simulations in AMIS I3T80U 0.35 µm HV (80 V) CMOS demonstrate arbitrary waveform generation (tonic sinusoid, tonic asymmetric block, burst block, burst triangle), < 15 µW quiescent power, ~1% (1.5 nC) raw charge mismatch (projected 0.1% after integrator/delay improvements), and robust operation across $1\\text{ k}\\Omega < R_{\\text{tissue}} < 100\\text{ k}\\Omega$, $10\\text{ nF} < C_{\\text{tissue}} < 100\\text{ }\\mu\\text{F}$, and all process corners/mismatch.",
+    "structured_digest": {},
+    "archetype": {
+      "id": "hv_bcd",
+      "name": "High-Voltage BCD & Output Drivers",
+      "badge": "High-Voltage",
+      "color": "#f59e0b",
+      "description": "High-voltage BCD, DMOS, or stacked CMOS drivers providing >12V to 100V compliance for high-impedance microelectrodes and deep neural tissue."
+    },
+    "technology": "0.35 µm high-voltage (80 V) CMOS",
+    "voltage_compliance": "Bounded by supply (3 V)",
+    "supply_voltage": "3 V",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": "1.5 nC",
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "Simulation Only",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "2",
+        "caption": "Three fundamental system architectures",
+        "image": "papers/2010-design-of-a-versatile-voltage-based-output-stage-for-implantable-neural-stimulators/figures/figure_02.png"
+      },
+      {
+        "figure_number": "1",
+        "caption": "Models for the Electrode-tissue interface",
+        "image": "papers/2010-design-of-a-versatile-voltage-based-output-stage-for-implantable-neural-stimulators/figures/figure_01.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Blockdiagram of the output stage employing double loop negativefeedback",
+        "image": "papers/2010-design-of-a-versatile-voltage-based-output-stage-for-implantable-neural-stimulators/figures/figure_04.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Indirect current feedback with direct voltage feedback principle",
+        "image": "papers/2010-design-of-a-versatile-voltage-based-output-stage-for-implantable-neural-stimulators/figures/figure_03.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Illustration of the ﬂexible waveform possibilities",
+        "image": "papers/2010-design-of-a-versatile-voltage-based-output-stage-for-implantable-neural-stimulators/figures/figure_05.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2010-design-of-a-versatile-voltage-based-output-stage-for-implantable-neural-stimulators/analysis.md",
+    "paper_md_path": "papers/2010-design-of-a-versatile-voltage-based-output-stage-for-implantable-neural-stimulators/paper.md",
+    "pdf_path": "papers/2010-design-of-a-versatile-voltage-based-output-stage-for-implantable-neural-stimulators/paper.pdf"
+  },
+  {
     "slug": "2010-development-and-in-vivo-demonstration-of-cmos-based-multichip-retinal-stimulator-with-simultaneous-multisite-stimulation-capability",
     "title": "Development and in vivo Demonstration of CMOS-Based Multichip Retinal Stimulator With Simultaneous Multisite Stimulation Capability",
     "authors": "Takashi Tokuda, Member, IEEE, Yoichi Takeuchi, Yuki Sagawa, Toshihiko Noda, Kiyotaka Sasagawa, Member, IEEE, Kentaro Nishida, Takashi Fujikado, and Jun Ohta, Member, IEEE",
@@ -5692,6 +6371,205 @@
     "analysis_path": "papers/2010-development-and-in-vivo-demonstration-of-cmos-based-multichip-retinal-stimulator-with-simultaneous-multisite-stimulation-capability/analysis.md",
     "paper_md_path": "papers/2010-development-and-in-vivo-demonstration-of-cmos-based-multichip-retinal-stimulator-with-simultaneous-multisite-stimulation-capability/paper.md",
     "pdf_path": "papers/2010-development-and-in-vivo-demonstration-of-cmos-based-multichip-retinal-stimulator-with-simultaneous-multisite-stimulation-capability/paper.pdf"
+  },
+  {
+    "slug": "2010-engineering-hope-with-biomimetic-microelectronic-systems",
+    "title": "Engineering Hope with Biomimetic Microelectronic Systems",
+    "authors": "Wentai Liu, Zhi Yang",
+    "affiliations": "Department of Electrical Engineering, University of California at Santa Cruz, Santa Cruz, CA, USA (Wentai Liu, Zhi Yang); Department of Electrical and Computer Engineering, National University of Singapore, Singapore (Zhi Yang)",
+    "publication": "2010 Proceedings of ESSCIRC (European Solid-State Circuits Conference) — Invited Paper",
+    "year": 2010,
+    "doi": "10.1109/ESSCIRC.2010.5619865",
+    "tldr": "- **Problem:** Implantable biomimetic neuroprosthetics require seamless on-chip integration and miniaturization of four heterogeneous blocks—stimulation, recording, signal processing, and wireless telemetry—under strict size, power, safety, and regulatory constraints.\n- **System & Circuit Solutions:** Demonstrates mixed-voltage (0.18 µm 32 V CMOS) 256-channel epiretinal stimulation (±12 V / ±1.8 V, 100 mW, 2 Mbps, >50 Hz refresh) and closed-loop FPGA/stimulator eyelid reanimation (±4.6 V, 3–4 mA, 31.3 mW, >90% detection accuracy, 60–100 ms latency).\n- **Recording & Noise Insight:** In-vivo rat hippocampus recordings with paired tungsten and carbon-nanotube (CNT) electrodes show that neural background noise (500–600 µV²) dominates over electrode-interface (~80 µV²) and electronic+bulk noise (<37 µV², ~5% of total), challenging aggressive low-NEF amplifier over-design.\n- **On-Chip Processing:** Combines adaptive bandpass filtering, fractional-derivative noise shaping (>3 dB SNR gain), informative-sample feature extraction in a 0.35 µm CMOS DSP (93 µW at 40 kHz, 1.62 × 1.62 mm², 96.1% sorting accuracy vs. 78.4% PCA and 73.6% wavelets), and evolving mean shift (EMS) clustering.\n- **Wireless Telemetry:** Presents a dual-band inductive architecture with closed-form coil $Q$-peak frequency optimization ($f_{\\text{peak}}$) and a 0.35 µm CMOS non-coherent DPSK data demodulator (2 Mbps, 6.2 mW at 5 V, tolerating -9 dB signal-to-interference ratio).",
+    "structured_digest": {
+      "problem": "Implantable biomimetic neuroprosthetics require seamless on-chip integration and miniaturization of four heterogeneous blocks—stimulation, recording, signal processing, and wireless telemetry—under strict size, power, safety, and regulatory constraints.\n- **System & Circuit Solutions:** Demonstrates mixed-voltage (0.18 µm 32 V CMOS) 256-channel epiretinal stimulation (±12 V / ±1.8 V, 100 mW, 2 Mbps, >50 Hz refresh) and closed-loop FPGA/stimulator eyelid reanimation (±4.6 V, 3–4 mA, 31.3 mW, >90% detection accuracy, 60–100 ms latency).\n- **Recording & Noise Insight:** In-vivo rat hippocampus recordings with paired tungsten and carbon-nanotube (CNT) electrodes show that neural background noise (500–600 µV²) dominates over electrode-interface (~80 µV²) and electronic+bulk noise (<37 µV², ~5% of total), challenging aggressive low-NEF amplifier over-design.\n- **On-Chip Processing:** Combines adaptive bandpass filtering, fractional-derivative noise shaping (>3 dB SNR gain), informative-sample feature extraction in a 0.35 µm CMOS DSP (93 µW at 40 kHz, 1.62 × 1.62 mm², 96.1% sorting accuracy vs. 78.4% PCA and 73.6% wavelets), and evolving mean shift (EMS) clustering.\n- **Wireless Telemetry:** Presents a dual-band inductive architecture with closed-form coil $Q$-peak frequency optimization ($f_{\\text{peak}}$) and a 0.35 µm CMOS non-coherent DPSK data demodulator (2 Mbps, 6.2 mW at 5 V, tolerating -9 dB signal-to-interference ratio)."
+    },
+    "archetype": {
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
+    },
+    "technology": "0.18 µm 32 V CMOS",
+    "voltage_compliance": "±4.6 V",
+    "supply_voltage": "±12 V",
+    "max_current": "6 mA",
+    "efficiency": "35.4% peak",
+    "num_channels": "256",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "In-Vivo Biological",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Illustration of epiretinal stimulation. An array of electrodes are implanted inside the eyeball and hatched on the surface of the retina. Natural signalpath of photoreceptor to retinal ganglion neuron is blocked due t...",
+        "image": "papers/2010-engineering-hope-with-biomimetic-microelectronic-systems/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Die photographs of previous and current generations of retinal prosthesis chips designed by Liu’s group. (a) previous generations chips. Upperleft: ASK demodulator with hysteresis for reliable data recovery. Achieving...",
+        "image": "papers/2010-engineering-hope-with-biomimetic-microelectronic-systems/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "System architecture of a muscle stimulator for eyelid reanimation.It includes a wireless recorder for EMG, an FPGA for blink detection , anda current stimulator for pulse generation up to 6mA [22].",
+        "image": "papers/2010-engineering-hope-with-biomimetic-microelectronic-systems/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Animal test results from a female New Zealand white rabbit withdenervated orbicularis oculi muscle. (a) Before electrical stimulation. (b)Triggered blink by electrical stimulation.",
+        "image": "papers/2010-engineering-hope-with-biomimetic-microelectronic-systems/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Noise model for extracellular spikes.",
+        "image": "papers/2010-engineering-hope-with-biomimetic-microelectronic-systems/figures/figure_05.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "In-vivo recording for identifying noise sources. (a) 5-minute recordingsegment capturing the decay of background activities. (b) Traces of theestimated noise vs. time are plotted. Black ■curve represents the noisereco...",
+        "image": "papers/2010-engineering-hope-with-biomimetic-microelectronic-systems/figures/figure_06.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Bandpass ﬁltered (a few hundred Hz to 6𝐾𝐻𝑧to remove lowfrequency ﬁeld potential) in-vivo recordings. (a) Data recorded shortly afterdrug injection. (b) Data recorded after the drug takes effect. (The experimentprocedu...",
+        "image": "papers/2010-engineering-hope-with-biomimetic-microelectronic-systems/figures/figure_07.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "Left: uncoated tungsten microelectrode. Middle: carbon nanotubecoated microelectrode. Right: recordings from two closely separated elec-trodes. One is uncoated tungsten electrode and the other is carbon nanotubecoated...",
+        "image": "papers/2010-engineering-hope-with-biomimetic-microelectronic-systems/figures/figure_08.png"
+      },
+      {
+        "figure_number": "9",
+        "caption": "In-vivo experiment of evaluating the proposed adaptive bandpass ﬁlter.(a) Detected spikes are aligned and superimposed. (b) Example waveforms thathave distinguished widths are plotted. (c) Feature extraction results u...",
+        "image": "papers/2010-engineering-hope-with-biomimetic-microelectronic-systems/figures/figure_09.png"
+      },
+      {
+        "figure_number": "11",
+        "caption": "feature extraction results using the proposed algorithm and compet-ing algorithms. (a) - (d) display the extracted features using a subset of samplesincludes the peaks of the spike derivative and spike height (impleme...",
+        "image": "papers/2010-engineering-hope-with-biomimetic-microelectronic-systems/figures/figure_11.png"
+      },
+      {
+        "figure_number": "10",
+        "caption": "Spike feature extraction IC and its test setup. Upper: standalone spikefeature extractor reported in [36]. Bottom left: neural recording frontend withintegrated spike feature extractor [33]. Bottom right: stimulator w...",
+        "image": "papers/2010-engineering-hope-with-biomimetic-microelectronic-systems/figures/figure_10.png"
+      },
+      {
+        "figure_number": "14",
+        "caption": "Linearized Circuits model for the power telemetry link.",
+        "image": "papers/2010-engineering-hope-with-biomimetic-microelectronic-systems/figures/figure_14.png"
+      },
+      {
+        "figure_number": "12",
+        "caption": "Illustration of EMS iterations. (a) - (d), snapshots of a randomlygenerated data set under EMS iteration. The data set include 6000 points.(a) - (d) are the 0𝑡ℎ, 1506𝑡ℎ, 3694𝑡ℎ, 9037𝑡ℎoperation of data points. Thestop...",
+        "image": "papers/2010-engineering-hope-with-biomimetic-microelectronic-systems/figures/figure_12.png"
+      },
+      {
+        "figure_number": "15",
+        "caption": "Coil Q vs. frequency curve.",
+        "image": "papers/2010-engineering-hope-with-biomimetic-microelectronic-systems/figures/figure_15.png"
+      },
+      {
+        "figure_number": "16",
+        "caption": "(a) Die photograph of a DPSK data demodulator chip. (b) Measuredwaveforms of the DPSK chip data input and output [39].",
+        "image": "papers/2010-engineering-hope-with-biomimetic-microelectronic-systems/figures/figure_16.png"
+      },
+      {
+        "figure_number": "13",
+        "caption": "Dual Band telemetry architecture for biomedical applications.",
+        "image": "papers/2010-engineering-hope-with-biomimetic-microelectronic-systems/figures/figure_13.png"
+      },
+      {
+        "figure_number": "17",
+        "caption": "Demonstration of dualband power and data telemetry: image dataare wirelessly transmitted through a DPSK data link via a pair of data coils.Energy to power secondary electronics is delivered through a different pair of...",
+        "image": "papers/2010-engineering-hope-with-biomimetic-microelectronic-systems/figures/figure_17.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2010-engineering-hope-with-biomimetic-microelectronic-systems/analysis.md",
+    "paper_md_path": "papers/2010-engineering-hope-with-biomimetic-microelectronic-systems/paper.md",
+    "pdf_path": "papers/2010-engineering-hope-with-biomimetic-microelectronic-systems/paper.pdf"
+  },
+  {
+    "slug": "2010-functional-regeneration-of-severed-peripheral-nerve-using-an-implantable-electrical-stimulator",
+    "title": "Functional Regeneration of Severed Peripheral Nerve using an Implantable Electrical Stimulator",
+    "authors": "Tae Hyung Lee, Hui Pan, In Sook Kim, Soon Jung Hwang, and Sung June Kim",
+    "affiliations": "School of Electrical Engineering and Computer Science (T. H. Lee, S. J. Kim); Department of Oral and Maxillofacial Surgery, School of Dentistry (H. Pan, S. J. Hwang); Dental Research Institute (I. S. Kim), Seoul National University, Seoul, Republic of Korea",
+    "publication": "32nd Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC), Buenos Aires, Argentina",
+    "year": 2010,
+    "doi": "",
+    "tldr": "- Problem: Prior peripheral nerve electrical stimulation studies focused on crush or directly sutured transected injuries, leaving the effect of stimulation duration on large-gap severed nerves (requiring conduits) unexplored in vivo.\n- Method: Fabricated a 0.18 µm CMOS biphasic current-pulse stimulation chip (20 µA, 100 µs, 20 Hz), packaged it with a coin battery in silicone elastomer (20 mm diameter), and integrated it with a collagen-coated porous polyimide conduit electrode (1.5 mm diameter, 15 mm length).\n- Experiment: Implanted the device across a 7 mm right sciatic nerve gap in 16 adult rats (4 groups of 4: Control, 1-week, 2-week, and 4-week continuous stimulation) and evaluated recovery at 4 weeks post-operation.\n- Main result: Evoked neural responses appeared in all stimulated groups (none in Control), with 2-week stimulation (Group II) achieving the lowest stimulation threshold (1.0 ± 0.141 mA, vs. 0.11 ± 0.036 mA normal), lowest latency among stimulated groups (1.51 ± 0.403 ms), and best SFI (-90.86 ± 2.575 vs. -95.05 ± 2.537 Control).\n- Significance: Demonstrates that continuous implantable electrical stimulation—particularly for a 2-week duration—accelerates functional regeneration across a 7 mm peripheral nerve defect.",
+    "structured_digest": {
+      "problem": "Prior peripheral nerve electrical stimulation studies focused on crush or directly sutured transected injuries, leaving the effect of stimulation duration on large-gap severed nerves (requiring conduits) unexplored in vivo.\n- Method: Fabricated a 0.18 µm CMOS biphasic current-pulse stimulation chip (20 µA, 100 µs, 20 Hz), packaged it with a coin battery in silicone elastomer (20 mm diameter), and integrated it with a collagen-coated porous polyimide conduit electrode (1.5 mm diameter, 15 mm length).\n- Experiment: Implanted the device across a 7 mm right sciatic nerve gap in 16 adult rats (4 groups of 4: Control, 1-week, 2-week, and 4-week continuous stimulation) and evaluated recovery at 4 weeks post-operation.\n- Main result: Evoked neural responses appeared in all stimulated groups (none in Control), with 2-week stimulation (Group II) achieving the lowest stimulation threshold (1.0 ± 0.141 mA, vs. 0.11 ± 0.036 mA normal), lowest latency among stimulated groups (1.51 ± 0.403 ms), and best SFI (-90.86 ± 2.575 vs. -95.05 ± 2.537 Control).\n- Significance: Demonstrates that continuous implantable electrical stimulation—particularly for a 2-week duration—accelerates functional regeneration across a 7 mm peripheral nerve defect.",
+      "method": "Fabricated a 0.18 µm CMOS biphasic current-pulse stimulation chip (20 µA, 100 µs, 20 Hz), packaged it with a coin battery in silicone elastomer (20 mm diameter), and integrated it with a collagen-coated porous polyimide conduit electrode (1.5 mm diameter, 15 mm length).\n- Experiment: Implanted the device across a 7 mm right sciatic nerve gap in 16 adult rats (4 groups of 4: Control, 1-week, 2-week, and 4-week continuous stimulation) and evaluated recovery at 4 weeks post-operation.\n- Main result: Evoked neural responses appeared in all stimulated groups (none in Control), with 2-week stimulation (Group II) achieving the lowest stimulation threshold (1.0 ± 0.141 mA, vs. 0.11 ± 0.036 mA normal), lowest latency among stimulated groups (1.51 ± 0.403 ms), and best SFI (-90.86 ± 2.575 vs. -95.05 ± 2.537 Control).\n- Significance: Demonstrates that continuous implantable electrical stimulation—particularly for a 2-week duration—accelerates functional regeneration across a 7 mm peripheral nerve defect.",
+      "result": "Evoked neural responses appeared in all stimulated groups (none in Control), with 2-week stimulation (Group II) achieving the lowest stimulation threshold (1.0 ± 0.141 mA, vs. 0.11 ± 0.036 mA normal), lowest latency among stimulated groups (1.51 ± 0.403 ms), and best SFI (-90.86 ± 2.575 vs. -95.05 ± 2.537 Control).\n- Significance: Demonstrates that continuous implantable electrical stimulation—particularly for a 2-week duration—accelerates functional regeneration across a 7 mm peripheral nerve defect.",
+      "significance": "Demonstrates that continuous implantable electrical stimulation—particularly for a 2-week duration—accelerates functional regeneration across a 7 mm peripheral nerve defect."
+    },
+    "archetype": {
+      "id": "ccs",
+      "name": "Current-Controlled Stimulator (CCS)",
+      "badge": "Current-Mode",
+      "color": "#3b82f6",
+      "description": "Current-DAC or current-source output stages delivering programmable biphasic/monophasic rectangular current pulses with active or passive charge balancing."
+    },
+    "technology": "0.18 µm CMOS",
+    "voltage_compliance": "Not reported",
+    "supply_voltage": "Not reported",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "In-Vivo Biological",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "2",
+        "caption": "The electrode placement on the nerve was shown in the diagram (A) and the picture of the animal experiment; normal sciatic nerve (B), nerve defect model with 7 mm gap (C), and the conduit electrode placement in the ne...",
+        "image": "papers/2010-functional-regeneration-of-severed-peripheral-nerve-using-an-implantable-electrical-stimulator/figures/figure_02.png"
+      },
+      {
+        "figure_number": "1",
+        "caption": "An implantable stimulation system with polymer-based conduit electrode and stimulation chip was packaged with coin battery using silicone elastomer; block diagram (A) and photograph (B) of the system.",
+        "image": "papers/2010-functional-regeneration-of-severed-peripheral-nerve-using-an-implantable-electrical-stimulator/figures/figure_01.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Neural responses in the regenerated nerves were measured. The threshold, the amplitude of evoked stimulus at first evoked potential, was calculated at four weeks after implementation in each group. The stimulus thresh...",
+        "image": "papers/2010-functional-regeneration-of-severed-peripheral-nerve-using-an-implantable-electrical-stimulator/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Latency of the neural response was measured from stimulus artifact to the first positive peak in each group. The latency of the normal group was 1.19 ± 0.077 ms, and that of the experimental groups are a little higher...",
+        "image": "papers/2010-functional-regeneration-of-severed-peripheral-nerve-using-an-implantable-electrical-stimulator/figures/figure_04.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": "I",
+        "caption": "EXPERIMENTAL GROUPS CLASSIFICATIONS",
+        "image": "papers/2010-functional-regeneration-of-severed-peripheral-nerve-using-an-implantable-electrical-stimulator/tables/table_01.png",
+        "md_file": "papers/2010-functional-regeneration-of-severed-peripheral-nerve-using-an-implantable-electrical-stimulator/tables/table_01.md"
+      },
+      {
+        "table_number": "II",
+        "caption": "WALKING TRACK ASSESSMENT",
+        "image": "papers/2010-functional-regeneration-of-severed-peripheral-nerve-using-an-implantable-electrical-stimulator/tables/table_01.png",
+        "md_file": "papers/2010-functional-regeneration-of-severed-peripheral-nerve-using-an-implantable-electrical-stimulator/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2010-functional-regeneration-of-severed-peripheral-nerve-using-an-implantable-electrical-stimulator/analysis.md",
+    "paper_md_path": "papers/2010-functional-regeneration-of-severed-peripheral-nerve-using-an-implantable-electrical-stimulator/paper.md",
+    "pdf_path": "papers/2010-functional-regeneration-of-severed-peripheral-nerve-using-an-implantable-electrical-stimulator/paper.pdf"
   },
   {
     "slug": "2010-high-power-integrated-stimulator-output-stages-with-floating-discharge-over-a-wide-voltage-range-for-nerve-stimulation",
@@ -5819,6 +6697,144 @@
     "analysis_path": "papers/2010-high-power-integrated-stimulator-output-stages-with-floating-discharge-over-a-wide-voltage-range-for-nerve-stimulation/analysis.md",
     "paper_md_path": "papers/2010-high-power-integrated-stimulator-output-stages-with-floating-discharge-over-a-wide-voltage-range-for-nerve-stimulation/paper.md",
     "pdf_path": "papers/2010-high-power-integrated-stimulator-output-stages-with-floating-discharge-over-a-wide-voltage-range-for-nerve-stimulation/paper.pdf"
+  },
+  {
+    "slug": "2010-implantable-stimulator-for-bipolar-stimulation-without-charge-balancing-circuits",
+    "title": "Implantable Stimulator For Bipolar Stimulation Without Charge Balancing Circuits",
+    "authors": "Hosung Chun, Torsten Lehmann, and Yuanyuan Yang",
+    "affiliations": "School of Electrical Engineering and Telecommunications, University of New South Wales, Sydney, Australia",
+    "publication": "IEEE Conference Proceedings (ISBN 978-1-4244-7270-3/10)",
+    "year": 2010,
+    "doi": "",
+    "tldr": "- Problem: Biphasic neural stimulators suffer from cathodic/anodic current mismatch caused by process variations in copied DAC currents and finite output resistance, risking residual DC currents above the 100 nA tissue-damage threshold; conventional fixes (off-chip DC blocking capacitors or active charge-balancing/calibration circuits) consume excessive area or power for high-density implants such as retinal prostheses.\n- Method: Proposes a 0.35 μm HV CMOS (20 V supply) bipolar stimulator combining a Self-Programmable Current Copier (SPCC) (resistor-string + opamp negative feedback) with a dynamic current-copying output driver and active cascodes, eliminating both DC blocking capacitors and dedicated charge-balancing circuits.\n- Main Result: In simulation (0.1 ms cathodic/anodic phases, 3 ms period, 1 mA full-scale), Monte-Carlo analysis shows maximum cathodic–anodic mismatch `< 0.4 μA` (11-bit accuracy at 1 mA), charge error `< 40 pC` (`37 pC` max), and residual DC current `< 1 nA` (`0.62 nA` max) with electrode shorting enabled, at `< 10 μW` standby core power and `~0.04 mm²` estimated area.\n- Why It Matters: Demonstrates that dynamic current copying from a single self-programmable reference can achieve blocking-capacitor-equivalent charge balance in a compact, low-power footprint suitable for time-multiplexed, multi-hundred-electrode retinal prostheses (e.g., 14 stimulators for 98 hexagonal-array electrodes).",
+    "structured_digest": {
+      "problem": "Biphasic neural stimulators suffer from cathodic/anodic current mismatch caused by process variations in copied DAC currents and finite output resistance, risking residual DC currents above the 100 nA tissue-damage threshold; conventional fixes (off-chip DC blocking capacitors or active charge-balancing/calibration circuits) consume excessive area or power for high-density implants such as retinal prostheses.\n- Method: Proposes a 0.35 μm HV CMOS (20 V supply) bipolar stimulator combining a Self-Programmable Current Copier (SPCC) (resistor-string + opamp negative feedback) with a dynamic current-copying output driver and active cascodes, eliminating both DC blocking capacitors and dedicated charge-balancing circuits.\n- Main Result: In simulation (0.1 ms cathodic/anodic phases, 3 ms period, 1 mA full-scale), Monte-Carlo analysis shows maximum cathodic–anodic mismatch `< 0.4 μA` (11-bit accuracy at 1 mA), charge error `< 40 pC` (`37 pC` max), and residual DC current `< 1 nA` (`0.62 nA` max) with electrode shorting enabled, at `< 10 μW` standby core power and `~0.04 mm²` estimated area.\n- Why It Matters: Demonstrates that dynamic current copying from a single self-programmable reference can achieve blocking-capacitor-equivalent charge balance in a compact, low-power footprint suitable for time-multiplexed, multi-hundred-electrode retinal prostheses (e.g., 14 stimulators for 98 hexagonal-array electrodes).",
+      "method": "Proposes a 0.35 μm HV CMOS (20 V supply) bipolar stimulator combining a Self-Programmable Current Copier (SPCC) (resistor-string + opamp negative feedback) with a dynamic current-copying output driver and active cascodes, eliminating both DC blocking capacitors and dedicated charge-balancing circuits.\n- Main Result: In simulation (0.1 ms cathodic/anodic phases, 3 ms period, 1 mA full-scale), Monte-Carlo analysis shows maximum cathodic–anodic mismatch `< 0.4 μA` (11-bit accuracy at 1 mA), charge error `< 40 pC` (`37 pC` max), and residual DC current `< 1 nA` (`0.62 nA` max) with electrode shorting enabled, at `< 10 μW` standby core power and `~0.04 mm²` estimated area.\n- Why It Matters: Demonstrates that dynamic current copying from a single self-programmable reference can achieve blocking-capacitor-equivalent charge balance in a compact, low-power footprint suitable for time-multiplexed, multi-hundred-electrode retinal prostheses (e.g., 14 stimulators for 98 hexagonal-array electrodes).",
+      "result": "In simulation (0.1 ms cathodic/anodic phases, 3 ms period, 1 mA full-scale), Monte-Carlo analysis shows maximum cathodic–anodic mismatch `< 0.4 μA` (11-bit accuracy at 1 mA), charge error `< 40 pC` (`37 pC` max), and residual DC current `< 1 nA` (`0.62 nA` max) with electrode shorting enabled, at `< 10 μW` standby core power and `~0.04 mm²` estimated area.\n- Why It Matters: Demonstrates that dynamic current copying from a single self-programmable reference can achieve blocking-capacitor-equivalent charge balance in a compact, low-power footprint suitable for time-multiplexed, multi-hundred-electrode retinal prostheses (e.g., 14 stimulators for 98 hexagonal-array electrodes)."
+    },
+    "archetype": {
+      "id": "hv_bcd",
+      "name": "High-Voltage BCD & Output Drivers",
+      "badge": "High-Voltage",
+      "color": "#f59e0b",
+      "description": "High-voltage BCD, DMOS, or stacked CMOS drivers providing >12V to 100V compliance for high-impedance microelectrodes and deep neural tissue."
+    },
+    "technology": "0.35 µm HV",
+    "voltage_compliance": "Bounded by supply (0 V)",
+    "supply_voltage": "0 V~ 20 V",
+    "max_current": "1 mA",
+    "efficiency": "Not reported",
+    "num_channels": "98",
+    "charge_balancing": "Dynamic current copying",
+    "residual_charge_after_charge_balancing": "37 pC",
+    "residual_dc_current_error_after_charge_balancing": "< 1 nA",
+    "area_per_channel": "Not reported",
+    "standby_power": "< 10 µW",
+    "validation_model": "Bench Electrical (Dummy Load)",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "(a) Typical biphasic current pulse, (b) circuit model for electrodeand tissue interface, (c) bipolar stimulation with shorting, (d) correspondingswitching sequence , and (e) matching characteristics between current so...",
+        "image": "papers/2010-implantable-stimulator-for-bipolar-stimulation-without-charge-balancing-circuits/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "(a) Schematic of the proposed self programmable dynamic currentcopier, (b) control switching sequence, and (c) signal ﬂow diagram",
+        "image": "papers/2010-implantable-stimulator-for-bipolar-stimulation-without-charge-balancing-circuits/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "(a)Schematic of the proposed implantable stimulator, (b)switchingsequence, and (c)transistor symbols",
+        "image": "papers/2010-implantable-stimulator-for-bipolar-stimulation-without-charge-balancing-circuits/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Simulated Biphasic Current Pulse(top), Charge delivered andrecovered (middle), and Voltage across electrodes(bottom)",
+        "image": "papers/2010-implantable-stimulator-for-bipolar-stimulation-without-charge-balancing-circuits/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Charge Error according to Stimulation Current (a)0.05mA-0.5mAand (b)0.1mA-1.0mA",
+        "image": "papers/2010-implantable-stimulator-for-bipolar-stimulation-without-charge-balancing-circuits/figures/figure_05.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2010-implantable-stimulator-for-bipolar-stimulation-without-charge-balancing-circuits/analysis.md",
+    "paper_md_path": "papers/2010-implantable-stimulator-for-bipolar-stimulation-without-charge-balancing-circuits/paper.md",
+    "pdf_path": "papers/2010-implantable-stimulator-for-bipolar-stimulation-without-charge-balancing-circuits/paper.pdf"
+  },
+  {
+    "slug": "2010-parylene-c-based-flexible-interface-for-neuroprosthetic-applications",
+    "title": "Parylene C-Based Flexible Interface for Neuroprosthetic Applications",
+    "authors": "Rajmohan Bhandari, Sandeep Negi, R. Van Wagenen, Florian Solzbacher",
+    "affiliations": "1: Blackrock Microsystems, Suite G, 391 Chipeta Way, SLC, UT-84108; 2: Electrical and Computer Engineering, University of Utah, 50 S. Central Campus Drive, SLC, UT-84112-9206",
+    "publication": "2010 Electronic Components and Technology Conference (ECTC)",
+    "year": 2010,
+    "doi": "",
+    "tldr": "- Presents a monolithic integration technology using vapor-deposited Parylene-C to form a flexible micro-ribbon cable linking a 100-electrode Utah Electrode Array (UEA) to a 100-channel implantable connector system (ICS-96), eliminating manual wire bonding and silicone potting.\n- Replaces the existing PTFE-insulated Au/Pd wire bundle (~0.6 mm diameter, 34% metal cross-sectional area) with a 4 mm × 0.01 mm Parylene-C ribbon containing 100 lithographically patterned Au traces (~250 nm thick × 20 µm wide on 40 µm pitch, ~1% metal area), achieving a 7:1 reduction in total cable cross-sectional area and a 192:1 reduction in metal cross-sectional area.\n- Enables planar batch MEMS photolithography across 3D out-of-plane components by flush-mounting the UEA and ICS-96 in diametrically opposed recesses of a 100-mm-diameter (~4-inch), ~3-mm-thick aluminum holder plate.\n- Demonstrates bilayer Parylene-C adhesion (O2 plasma activation and N2 thermal treatment) surviving ~92 °C boiling saline, 500 nm Au step coverage over a 3 µm Parylene-C step, 3 weeks of room-temperature PBS soak stability (ongoing), and a monolithic UEA–ribbon–ICS-96 prototype supporting 100-channel, 30 kb/s full-bandwidth data streaming.",
+    "structured_digest": {},
+    "archetype": {
+      "id": "ccs",
+      "name": "Current-Controlled Stimulator (CCS)",
+      "badge": "Current-Mode",
+      "color": "#3b82f6",
+      "description": "Current-DAC or current-source output stages delivering programmable biphasic/monophasic rectangular current pulses with active or passive charge balancing."
+    },
+    "technology": "Discrete / Board-Level PCB",
+    "voltage_compliance": "Not reported",
+    "supply_voltage": "Not reported",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "100",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "In-Vitro Saline / MEA",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Utah electrode array (UEA) linked to the ICS 96 connector via the 100 wire bundle.",
+        "image": "papers/2010-parylene-c-based-flexible-interface-for-neuroprosthetic-applications/figures/figure_01.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "SEM image (120 X) of a cross-section ( ~ 0.6 mm diameter) of the present composite wire-bundle. Here 100 Au wires are insulated with PTFE Teflon embedded in silicone elastomer. Note that the distance between the wires...",
+        "image": "papers/2010-parylene-c-based-flexible-interface-for-neuroprosthetic-applications/figures/figure_03.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Geometrical comparison of proposed Parylene-C ribbon cable (A) and present wire-bundle (B).",
+        "image": "papers/2010-parylene-c-based-flexible-interface-for-neuroprosthetic-applications/figures/figure_02.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Key process flow steps for monolithic integration of the UEA with the ICS 96 connector via a monolithic Parylene C ribbon cable.",
+        "image": "papers/2010-parylene-c-based-flexible-interface-for-neuroprosthetic-applications/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Cross-section SEM image at 10,000 X magnification of the 500 nm gold trace layer partially bridging the gap between the bonding pad (left) and the 3 μm thick Parylene C base layer (right).",
+        "image": "papers/2010-parylene-c-based-flexible-interface-for-neuroprosthetic-applications/figures/figure_05.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Photograph of the first Parylene C based micro-ribbon cable monolithically integrated to the Utah electrode array (UEA) and a 100 channel connector (ICS-96).",
+        "image": "papers/2010-parylene-c-based-flexible-interface-for-neuroprosthetic-applications/figures/figure_07.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Optical image of a Parylene ribbon cable test structure with ten 500 nm thick gold traces sandwiched between two Parylene C layers. The Parylene is etched away from the bond pad area to provide for electrical contact.",
+        "image": "papers/2010-parylene-c-based-flexible-interface-for-neuroprosthetic-applications/figures/figure_06.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2010-parylene-c-based-flexible-interface-for-neuroprosthetic-applications/analysis.md",
+    "paper_md_path": "papers/2010-parylene-c-based-flexible-interface-for-neuroprosthetic-applications/paper.md",
+    "pdf_path": "papers/2010-parylene-c-based-flexible-interface-for-neuroprosthetic-applications/paper.pdf"
   },
   {
     "slug": "2011-a-battery-powered-activity-dependent-intracortical-microstimulation-ic-for-brain-machine-brain-interface",
