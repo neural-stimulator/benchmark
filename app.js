@@ -394,6 +394,20 @@ function getArchetypeBadgeClass(archId) {
   }
 }
 
+function getArchetypeTitleClass(archId) {
+  switch (archId) {
+    case 'ccs': return 'title-arch-ccs';
+    case 'dvs': return 'title-arch-dvs';
+    case 'hv_bcd': return 'title-arch-hv';
+    case 'vcs': return 'title-arch-vcs';
+    case 'qcs': return 'title-arch-qcs';
+    case 'modular':
+    case 'high_density': return 'title-arch-modular';
+    case 'closed_loop': return 'title-arch-closedloop';
+    default: return 'title-arch-ccs';
+  }
+}
+
 function renderLeaderboard() {
   const tbody = document.getElementById('table-body');
   if (!tbody) return;
@@ -401,7 +415,7 @@ function renderLeaderboard() {
   tbody.innerHTML = '';
 
   if (filteredData.length === 0) {
-    tbody.innerHTML = `<tr><td colspan="13" style="text-align:center; padding: 32px; color: var(--ink-muted); font-weight:700;">No circuits matching your search criteria.</td></tr>`;
+    tbody.innerHTML = `<tr><td colspan="12" style="text-align:center; padding: 32px; color: var(--ink-muted); font-weight:700;">No circuits matching your search criteria.</td></tr>`;
     return;
   }
 
@@ -412,7 +426,7 @@ function renderLeaderboard() {
 
     const archId = c.archetype ? c.archetype.id : 'ccs';
     const archName = c.archetype ? c.archetype.name : 'CCS';
-    const tagClass = getArchetypeBadgeClass(archId);
+    const titleArchClass = getArchetypeTitleClass(archId);
 
     tr.innerHTML = `
       <td style="text-align: center;" onclick="event.stopPropagation();">
@@ -420,11 +434,8 @@ function renderLeaderboard() {
       </td>
       <td class="mono col-meta" style="font-weight: 700;">${c.year || '—'}</td>
       <td class="col-meta">
-        <div class="circuit-title">${escapeHtml(c.title || c.slug)}</div>
+        <div class="circuit-title ${titleArchClass}" title="Archetype: ${escapeHtml(archName)}">${escapeHtml(c.title || c.slug)}</div>
         <div class="circuit-authors">${escapeHtml((c.authors || '').slice(0, 55))} &bull; <em>${escapeHtml(c.publication || '')}</em></div>
-      </td>
-      <td class="col-meta">
-        <span class="tag-neo ${tagClass}">${archName}</span>
       </td>
       <td class="mono col-tech">${escapeHtml(c.technology || 'CMOS')}</td>
       <td class="mono col-tech">${escapeHtml(c.area_per_channel || '—')}</td>
