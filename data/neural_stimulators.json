@@ -7017,17 +7017,17 @@
   {
     "slug": "2011-a-10v-neuron-stimulator-in-0-18-m-cmos-process-with-voltage-clothing-and-folding-voltage-techniques",
     "title": "A 10V Neuron Stimulator in 0.18μm CMOS Process with Voltage Clothing and Folding Voltage Techniques",
-    "authors": "Lee-Ying Lin, Chien-Chih Chen, Kea-Tiong Tang (Member, IEEE)",
-    "affiliations": "Not listed on title page (National Science Council of Taiwan Contract No. NSC 100-2220-E-007-011 and National Chip Implementation Center (CIC) acknowledged)",
-    "publication": "2nd International Symposium on Bioelectronics and Bioinformatics (ISBB)",
+    "authors": "Lee-Ying Lin, Chien-Chih Chen, Kea-Tiong Tang",
+    "affiliations": "National Tsing Hua University (inferred from NSC 100-2220-E-007-011; not printed in paper header)",
+    "publication": "2011 International Symposium on Bioelectronics and Bioinformatics (ISBB)",
     "year": 2011,
-    "doi": "",
-    "tldr": "- Problem: Bi-phasic current-mode neural stimulation across high electrode-tissue impedances (up to 10 kΩ) at up to 1 mA requires ~20 V voltage compliance, which exceeds the 3.3 V safe operating voltage of standard 0.18 μm CMOS transistors.\n- Method: Combines a folded voltage architecture (switching the electrode reference between `0 V`, `1/2 VDD`, and `VDD` based on required compliance) with a floating voltage mechanism (pre-charged gate-drain coupling capacitors and series-connected protection diodes across stacked MOSFETs).\n- Results: Fabricated in TSMC 0.18 μm 1P6M standard CMOS (`0.933 mm²` chip area); tested with a `10 kΩ || 20 pF` load at `VDD = 9 V` (delivering ~400 μA) and `VDD = 10 V` (delivering up to `800 μA` with `±8 V` bi-phasic swing).\n- Significance: Achieves 10 V-supply / ±8 V-swing bi-phasic stimulation in a low-cost standard 0.18 μm CMOS process without needing thick-oxide or high-voltage (HV) CMOS processes.",
+    "doi": "10.1109/ISBB.2011.6107633",
+    "tldr": "- Problem: Bi-phasic neural stimulation across high electrode-tissue impedances (up to 10 kΩ) and large currents (up to 1 mA) conventionally requires ≥20 V supply compliance, which exceeds the 3.3 V safe operating limit of standard 0.18 μm CMOS transistors.\n- Method: Proposes a folded voltage architecture that dynamically switches the electrode reference terminal among `0 V`, `1/2 VDD`, and `VDD` (halving the required supply from 20 V to 10 V), combined with a floating voltage (\"voltage clothing\") output driver and level-shifted high-voltage switches using diode-capacitor stacks to keep every MOSFET within safe terminal voltage limits.\n- Results: Fabricated in TSMC 0.18 μm 1P6M standard CMOS (chip area 0.933 mm²), delivering up to 800 μA output current into a 10 kΩ ∥ 20 pF load under a 10 V supply (±8 V bi-phasic swing) and ~400 μA under a 9 V supply, with a leakage-path circuit for residual charge cancellation.\n- Significance: Demonstrates high-voltage (±8 V bi-phasic) current-mode neural stimulation in a standard 0.18 μm CMOS process without expensive high-voltage (HV) or thick-oxide process options.",
     "structured_digest": {
-      "problem": "Bi-phasic current-mode neural stimulation across high electrode-tissue impedances (up to 10 kΩ) at up to 1 mA requires ~20 V voltage compliance, which exceeds the 3.3 V safe operating voltage of standard 0.18 μm CMOS transistors.\n- Method: Combines a folded voltage architecture (switching the electrode reference between `0 V`, `1/2 VDD`, and `VDD` based on required compliance) with a floating voltage mechanism (pre-charged gate-drain coupling capacitors and series-connected protection diodes across stacked MOSFETs).\n- Results: Fabricated in TSMC 0.18 μm 1P6M standard CMOS (`0.933 mm²` chip area); tested with a `10 kΩ || 20 pF` load at `VDD = 9 V` (delivering ~400 μA) and `VDD = 10 V` (delivering up to `800 μA` with `±8 V` bi-phasic swing).\n- Significance: Achieves 10 V-supply / ±8 V-swing bi-phasic stimulation in a low-cost standard 0.18 μm CMOS process without needing thick-oxide or high-voltage (HV) CMOS processes.",
-      "method": "Combines a folded voltage architecture (switching the electrode reference between `0 V`, `1/2 VDD`, and `VDD` based on required compliance) with a floating voltage mechanism (pre-charged gate-drain coupling capacitors and series-connected protection diodes across stacked MOSFETs).\n- Results: Fabricated in TSMC 0.18 μm 1P6M standard CMOS (`0.933 mm²` chip area); tested with a `10 kΩ || 20 pF` load at `VDD = 9 V` (delivering ~400 μA) and `VDD = 10 V` (delivering up to `800 μA` with `±8 V` bi-phasic swing).\n- Significance: Achieves 10 V-supply / ±8 V-swing bi-phasic stimulation in a low-cost standard 0.18 μm CMOS process without needing thick-oxide or high-voltage (HV) CMOS processes.",
-      "result": "Fabricated in TSMC 0.18 μm 1P6M standard CMOS (`0.933 mm²` chip area); tested with a `10 kΩ || 20 pF` load at `VDD = 9 V` (delivering ~400 μA) and `VDD = 10 V` (delivering up to `800 μA` with `±8 V` bi-phasic swing).\n- Significance: Achieves 10 V-supply / ±8 V-swing bi-phasic stimulation in a low-cost standard 0.18 μm CMOS process without needing thick-oxide or high-voltage (HV) CMOS processes.",
-      "significance": "Achieves 10 V-supply / ±8 V-swing bi-phasic stimulation in a low-cost standard 0.18 μm CMOS process without needing thick-oxide or high-voltage (HV) CMOS processes."
+      "problem": "Bi-phasic neural stimulation across high electrode-tissue impedances (up to 10 kΩ) and large currents (up to 1 mA) conventionally requires ≥20 V supply compliance, which exceeds the 3.3 V safe operating limit of standard 0.18 μm CMOS transistors.\n- Method: Proposes a folded voltage architecture that dynamically switches the electrode reference terminal among `0 V`, `1/2 VDD`, and `VDD` (halving the required supply from 20 V to 10 V), combined with a floating voltage (\"voltage clothing\") output driver and level-shifted high-voltage switches using diode-capacitor stacks to keep every MOSFET within safe terminal voltage limits.\n- Results: Fabricated in TSMC 0.18 μm 1P6M standard CMOS (chip area 0.933 mm²), delivering up to 800 μA output current into a 10 kΩ ∥ 20 pF load under a 10 V supply (±8 V bi-phasic swing) and ~400 μA under a 9 V supply, with a leakage-path circuit for residual charge cancellation.\n- Significance: Demonstrates high-voltage (±8 V bi-phasic) current-mode neural stimulation in a standard 0.18 μm CMOS process without expensive high-voltage (HV) or thick-oxide process options.",
+      "method": "Proposes a folded voltage architecture that dynamically switches the electrode reference terminal among `0 V`, `1/2 VDD`, and `VDD` (halving the required supply from 20 V to 10 V), combined with a floating voltage (\"voltage clothing\") output driver and level-shifted high-voltage switches using diode-capacitor stacks to keep every MOSFET within safe terminal voltage limits.\n- Results: Fabricated in TSMC 0.18 μm 1P6M standard CMOS (chip area 0.933 mm²), delivering up to 800 μA output current into a 10 kΩ ∥ 20 pF load under a 10 V supply (±8 V bi-phasic swing) and ~400 μA under a 9 V supply, with a leakage-path circuit for residual charge cancellation.\n- Significance: Demonstrates high-voltage (±8 V bi-phasic) current-mode neural stimulation in a standard 0.18 μm CMOS process without expensive high-voltage (HV) or thick-oxide process options.",
+      "result": "Fabricated in TSMC 0.18 μm 1P6M standard CMOS (chip area 0.933 mm²), delivering up to 800 μA output current into a 10 kΩ ∥ 20 pF load under a 10 V supply (±8 V bi-phasic swing) and ~400 μA under a 9 V supply, with a leakage-path circuit for residual charge cancellation.\n- Significance: Demonstrates high-voltage (±8 V bi-phasic) current-mode neural stimulation in a standard 0.18 μm CMOS process without expensive high-voltage (HV) or thick-oxide process options.",
+      "significance": "Demonstrates high-voltage (±8 V bi-phasic) current-mode neural stimulation in a standard 0.18 μm CMOS process without expensive high-voltage (HV) or thick-oxide process options."
     },
     "archetype": {
       "id": "hv_bcd",
@@ -7242,6 +7242,87 @@
     "analysis_path": "papers/2011-a-battery-powered-activity-dependent-intracortical-microstimulation-ic-for-brain-machine-brain-interface/analysis.md",
     "paper_md_path": "papers/2011-a-battery-powered-activity-dependent-intracortical-microstimulation-ic-for-brain-machine-brain-interface/paper.md",
     "pdf_path": "papers/2011-a-battery-powered-activity-dependent-intracortical-microstimulation-ic-for-brain-machine-brain-interface/paper.pdf"
+  },
+  {
+    "slug": "2011-a-monolithic-programmable-nerve-muscle-stimulator",
+    "title": "A Monolithic Programmable Nerve/Muscle Stimulator",
+    "authors": "Jason Yi Jun Tan¹, Xu Liu¹, Keng Hoong Wee¹, Shih-Cheng Yen¹, Yong Ping Xu¹, and Ter Chyan Tan²",
+    "affiliations": "¹Department of Electrical and Computer Engineering, National University of Singapore; ²Department of Hand & Reconstructive Microsurgery, National University Health System",
+    "publication": "Proceedings of the 5th International IEEE EMBS Conference on Neural Engineering (NER), Cancun, Mexico",
+    "year": 2011,
+    "doi": "",
+    "tldr": "- **Problem:** Functional Electrical Stimulation (FES) requires programmable, charge-balanced biphasic current pulses to avoid tissue and electrode damage, while avoiding unwanted anodic activation from large anodic currents and allowing an interphasic delay shorter than the ~80 µs monophasic-damage threshold.\n- **Method:** A monolithic single-channel stimulator in 0.35 µm 2P4M AMS CMOS (3 V supply) combines a 10-bit hybrid current-steering DAC (nDAC sink + pDAC source), a digital divide-by-two block with 0.5 LSB anodic compensation ($I_a = I_c/2$, $t_a = 2t_c$), and three binary counters for cathodic, optional interphasic, and anodic phases.\n- **Main results:** Delivers 10 µA to 10 mA cathodic current, 8 µs to 120 µs pulse widths (at 125 kHz clock), 1 Hz to 20 kHz stimulation frequency, optional 24 µs interphasic delay, ~6% current mismatch above 1.5 mA (up to 11% at low currents), and <63 nC worst-case charge mismatch at 10 mA.\n- **In-vivo validation:** Successfully elicited hind-leg movement in an anesthetized Wistar rat (gastrocnemius muscle) at 640 µA threshold using the on-chip ~134 kHz clock.",
+    "structured_digest": {
+      "problem": "Functional Electrical Stimulation (FES) requires programmable, charge-balanced biphasic current pulses to avoid tissue and electrode damage, while avoiding unwanted anodic activation from large anodic currents and allowing an interphasic delay shorter than the ~80 µs monophasic-damage threshold.",
+      "method": "A monolithic single-channel stimulator in 0.35 µm 2P4M AMS CMOS (3 V supply) combines a 10-bit hybrid current-steering DAC (nDAC sink + pDAC source), a digital divide-by-two block with 0.5 LSB anodic compensation ($I_a = I_c/2$, $t_a = 2t_c$), and three binary counters for cathodic, optional interphasic, and anodic phases.\n- **Main results:** Delivers 10 µA to 10 mA cathodic current, 8 µs to 120 µs pulse widths (at 125 kHz clock), 1 Hz to 20 kHz stimulation frequency, optional 24 µs interphasic delay, ~6% current mismatch above 1.5 mA (up to 11% at low currents), and <63 nC worst-case charge mismatch at 10 mA.\n- **In-vivo validation:** Successfully elicited hind-leg movement in an anesthetized Wistar rat (gastrocnemius muscle) at 640 µA threshold using the on-chip ~134 kHz clock.",
+      "result": "** Delivers 10 µA to 10 mA cathodic current, 8 µs to 120 µs pulse widths (at 125 kHz clock), 1 Hz to 20 kHz stimulation frequency, optional 24 µs interphasic delay, ~6% current mismatch above 1.5 mA (up to 11% at low currents), and <63 nC worst-case charge mismatch at 10 mA.\n- **In-vivo validation:** Successfully elicited hind-leg movement in an anesthetized Wistar rat (gastrocnemius muscle) at 640 µA threshold using the on-chip ~134 kHz clock."
+    },
+    "archetype": {
+      "id": "ccs",
+      "name": "Current-Controlled Stimulator (CCS)",
+      "badge": "Current-Mode",
+      "color": "#3b82f6",
+      "description": "Current-DAC or current-source output stages delivering programmable biphasic/monophasic rectangular current pulses with active or passive charge balancing."
+    },
+    "technology": "0.35µm 2P4M AMS CMOS",
+    "voltage_compliance": "3 V",
+    "supply_voltage": "3 V",
+    "max_current": "10 µA to 10 mA",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": "63 nC",
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "In-Vivo Biological",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "3",
+        "caption": "Simplified schematic of DAC",
+        "image": "papers/2011-a-monolithic-programmable-nerve-muscle-stimulator/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Output stage of DAC number and it only needs to be implemented by a pDAC cell. Three binary counters are responsible for timing control in the stimulator. They are cathodic, anodic, and interphasic counters. Each coun...",
+        "image": "papers/2011-a-monolithic-programmable-nerve-muscle-stimulator/figures/figure_04.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "Current mismatch percentage error TABLE I SPECIFICATIONS OF PROPOSED STIMULATOR",
+        "image": "papers/2011-a-monolithic-programmable-nerve-muscle-stimulator/figures/figure_08.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Microphotograph of the stimulator chip",
+        "image": "papers/2011-a-monolithic-programmable-nerve-muscle-stimulator/figures/figure_05.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Measurement setup",
+        "image": "papers/2011-a-monolithic-programmable-nerve-muscle-stimulator/figures/figure_06.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Output waveform of stimulator",
+        "image": "papers/2011-a-monolithic-programmable-nerve-muscle-stimulator/figures/figure_07.png"
+      },
+      {
+        "figure_number": "9",
+        "caption": "Test set-up for animal experiment on rat.",
+        "image": "papers/2011-a-monolithic-programmable-nerve-muscle-stimulator/figures/figure_09.png"
+      },
+      {
+        "figure_number": "10",
+        "caption": "Output waveforms captured in the animal experiment",
+        "image": "papers/2011-a-monolithic-programmable-nerve-muscle-stimulator/figures/figure_10.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2011-a-monolithic-programmable-nerve-muscle-stimulator/analysis.md",
+    "paper_md_path": "papers/2011-a-monolithic-programmable-nerve-muscle-stimulator/paper.md",
+    "pdf_path": "papers/2011-a-monolithic-programmable-nerve-muscle-stimulator/paper.pdf"
   },
   {
     "slug": "2011-a-neural-stimulator-front-end-with-arbitrary-pulse-shape-hv-compliance-and-adaptive-supply-requiring-0-05mm2-in-0-35-m-hvcmos",
@@ -7715,6 +7796,154 @@
     "analysis_path": "papers/2011-a-stimulator-asic-featuring-versatile-management-for-vestibular-prostheses/analysis.md",
     "paper_md_path": "papers/2011-a-stimulator-asic-featuring-versatile-management-for-vestibular-prostheses/paper.md",
     "pdf_path": "papers/2011-a-stimulator-asic-featuring-versatile-management-for-vestibular-prostheses/paper.pdf"
+  },
+  {
+    "slug": "2011-a-stimulator-asic-with-capability-of-neural-recording-during-inter-phase-delay",
+    "title": "A Stimulator ASIC with Capability of Neural Recording During Inter-Phase Delay",
+    "authors": "Xiao Liu, Andreas Demosthenous, Dai Jiang, Anne Vanhoestenberghe, Nick Donaldson",
+    "affiliations": "Department of Electronic & Electrical Engineering, University College London, London WC1E 7JE, United Kingdom (Xiao Liu, Andreas Demosthenous, Dai Jiang); Department of Medical Physics and Bioengineering, University College London, London WC1E 6BT, United Kingdom (Anne Vanhoestenberghe, Nick Donaldson)",
+    "publication": "2011 Proceedings of the ESSCIRC (ESSCIRC)",
+    "year": 2011,
+    "doi": "10.1109/ESSCIRC.2011.6044903",
+    "tldr": "- Problem: Existing combined neural stimulation-recording ASICs wait until the end of the entire biphasic stimulation cycle (including the passive anodic recuperation phase) before recording, missing short-latency stimulation-induced compound action potentials (CAPs).\n- Method: Fabricated a single-chip stimulator/recorder ASIC in 0.6-µm HV CMOS (18 V supply, 5.3 mm² core area) that floats the stimulator output stage during the inter-phase delay (IPD) and uses a front-end blanking switch array so a current-feedback instrumentation amplifier (IA) can record during the IPD.\n- Main Result: Recording start time is advanced from the end of a complete stimulation cycle to the end of the cathodic phase (>10 ms earlier in low-rate functional electrical stimulation), achieving 53.8 dB gain, 190 Hz–8.4 kHz bandwidth, 2.53 µV rms input-referred noise, and 0.7 mW recording power (42.3 mW stimulation power at 3 mA).\n- Why It Matters: Validated in saline, in-vitro (frog sciatic nerve), and in-vivo (live rat), demonstrating closed-loop-ready CAP capture for implantable spinal and functional electrical stimulation (FES) prostheses.",
+    "structured_digest": {
+      "problem": "Existing combined neural stimulation-recording ASICs wait until the end of the entire biphasic stimulation cycle (including the passive anodic recuperation phase) before recording, missing short-latency stimulation-induced compound action potentials (CAPs).\n- Method: Fabricated a single-chip stimulator/recorder ASIC in 0.6-µm HV CMOS (18 V supply, 5.3 mm² core area) that floats the stimulator output stage during the inter-phase delay (IPD) and uses a front-end blanking switch array so a current-feedback instrumentation amplifier (IA) can record during the IPD.\n- Main Result: Recording start time is advanced from the end of a complete stimulation cycle to the end of the cathodic phase (>10 ms earlier in low-rate functional electrical stimulation), achieving 53.8 dB gain, 190 Hz–8.4 kHz bandwidth, 2.53 µV rms input-referred noise, and 0.7 mW recording power (42.3 mW stimulation power at 3 mA).\n- Why It Matters: Validated in saline, in-vitro (frog sciatic nerve), and in-vivo (live rat), demonstrating closed-loop-ready CAP capture for implantable spinal and functional electrical stimulation (FES) prostheses.",
+      "method": "Fabricated a single-chip stimulator/recorder ASIC in 0.6-µm HV CMOS (18 V supply, 5.3 mm² core area) that floats the stimulator output stage during the inter-phase delay (IPD) and uses a front-end blanking switch array so a current-feedback instrumentation amplifier (IA) can record during the IPD.\n- Main Result: Recording start time is advanced from the end of a complete stimulation cycle to the end of the cathodic phase (>10 ms earlier in low-rate functional electrical stimulation), achieving 53.8 dB gain, 190 Hz–8.4 kHz bandwidth, 2.53 µV rms input-referred noise, and 0.7 mW recording power (42.3 mW stimulation power at 3 mA).\n- Why It Matters: Validated in saline, in-vitro (frog sciatic nerve), and in-vivo (live rat), demonstrating closed-loop-ready CAP capture for implantable spinal and functional electrical stimulation (FES) prostheses.",
+      "result": "Recording start time is advanced from the end of a complete stimulation cycle to the end of the cathodic phase (>10 ms earlier in low-rate functional electrical stimulation), achieving 53.8 dB gain, 190 Hz–8.4 kHz bandwidth, 2.53 µV rms input-referred noise, and 0.7 mW recording power (42.3 mW stimulation power at 3 mA).\n- Why It Matters: Validated in saline, in-vitro (frog sciatic nerve), and in-vivo (live rat), demonstrating closed-loop-ready CAP capture for implantable spinal and functional electrical stimulation (FES) prostheses."
+    },
+    "archetype": {
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
+    },
+    "technology": "0.6 µm HV CMOS",
+    "voltage_compliance": "Bounded by supply (18 V)",
+    "supply_voltage": "18 V",
+    "max_current": "3 mA",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "5.3 mm²",
+    "standby_power": "42.3 mW @ 3 mA stimulus",
+    "validation_model": "In-Vivo Biological",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Waveform illustration of a biphasic stimulation pulse.",
+        "image": "papers/2011-a-stimulator-asic-with-capability-of-neural-recording-during-inter-phase-delay/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Electrode configurations: (a) Shared stimulating and recordingelectrodes; (b) Adjacent stimulating and recording electrodes.",
+        "image": "papers/2011-a-stimulator-asic-with-capability-of-neural-recording-during-inter-phase-delay/figures/figure_02.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Block diagram of the ASIC. The connection to the implantable cableis on the top while the connection to the electrodes is on the left.",
+        "image": "papers/2011-a-stimulator-asic-with-capability-of-neural-recording-during-inter-phase-delay/figures/figure_04.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Simplified system arrangement showing the “blanking switching array” at the amplifier’s input in order to avoid saturation. Resistors R1 and R2 provide biasing and Zeld represent the electrode impedances.",
+        "image": "papers/2011-a-stimulator-asic-with-capability-of-neural-recording-during-inter-phase-delay/figures/figure_03.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Circuit diagram of the IA.",
+        "image": "papers/2011-a-stimulator-asic-with-capability-of-neural-recording-during-inter-phase-delay/figures/figure_05.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "ASIC microphotograph.",
+        "image": "papers/2011-a-stimulator-asic-with-capability-of-neural-recording-during-inter-phase-delay/figures/figure_06.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Oscillogram showing: (a) input data packet on the Data line, (b) theresulting voltage across the stimulating electrodes, and (c) the voltage atthe amplifier output.",
+        "image": "papers/2011-a-stimulator-asic-with-capability-of-neural-recording-during-inter-phase-delay/figures/figure_07.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "Recorded CAPs for different stimulus current amplitudes.",
+        "image": "papers/2011-a-stimulator-asic-with-capability-of-neural-recording-during-inter-phase-delay/figures/figure_08.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2011-a-stimulator-asic-with-capability-of-neural-recording-during-inter-phase-delay/analysis.md",
+    "paper_md_path": "papers/2011-a-stimulator-asic-with-capability-of-neural-recording-during-inter-phase-delay/paper.md",
+    "pdf_path": "papers/2011-a-stimulator-asic-with-capability-of-neural-recording-during-inter-phase-delay/paper.pdf"
+  },
+  {
+    "slug": "2011-addressable-floating-light-activated-micro-electrical-stimulators-for-wireless-neurostimulation",
+    "title": "Addressable Floating Light Activated Micro-Electrical Stimulators for Wireless Neurostimulation",
+    "authors": "David S. Freedman, Philipp S. Spuhler, Elif Cevik, M. Selim Unlu, and Mesut Sahin",
+    "affiliations": "D. S. Freedman, M. Selim Unlu: Department of Electrical Engineering, Boston University, Boston, MA 02215, USA; P. S. Spuhler, E. Cevik, M. Selim Unlu: Department of Biomedical Engineering, Boston University, Boston, MA 02215, USA; M. Sahin: Biomedical Engineering Department, New Jersey Institute of Technology, Newark, NJ 07102, USA",
+    "publication": "Proceedings of the 5th International IEEE EMBS Conference on Neural Engineering (NER), Cancun, Mexico, April 27 - May 1, 2011",
+    "year": 2011,
+    "doi": "",
+    "tldr": "- Problem: Original silicon-on-insulator (SOI) Floating Light Activated Microelectrical Stimulators (FLAMES) activate indiscriminately whenever illuminated with sufficient near-infrared (NIR) optical energy, preventing spatially selective multi-site stimulation without large physical separation in tissue.\n- Method: The authors design \"Smart FLAMES\" in UMC 0.18 µm standard triple-well CMOS: an optically powered, logic-controlled microstimulator (500 µm × 150 µm) that uses triple-well p-well/n-well series photodiodes for stimulation/logic power and a dynamic-logic pulse-counting state machine (`Initial Power` → `Reset` → `Count` → `Stimulate`) to decode one-way optical pulse packets.\n- Main Result: Cadence SPECTRE simulations across photodiode photocurrents from 10 µA to 1 mA verify selective activation of individual device addresses (channels 1, 2, 3, and 99) using ~1.2 V–1.4 V logic supply (4–5 µs wake-up) and ~3.3 V stimulation output.\n- Significance: Replaces exotic SOI etching with standard foundry triple-well CMOS to enable monolithic integration of addressing logic and series photodiodes on wireless, untethered CNS microstimulators, though worst-case 1 mA stimulation at 1 mm CNS depth would require a prohibitively high 20 W/mm² optical flux under conservative 0.05 A/W responsivity assumptions.",
+    "structured_digest": {
+      "problem": "Original silicon-on-insulator (SOI) Floating Light Activated Microelectrical Stimulators (FLAMES) activate indiscriminately whenever illuminated with sufficient near-infrared (NIR) optical energy, preventing spatially selective multi-site stimulation without large physical separation in tissue.\n- Method: The authors design \"Smart FLAMES\" in UMC 0.18 µm standard triple-well CMOS: an optically powered, logic-controlled microstimulator (500 µm × 150 µm) that uses triple-well p-well/n-well series photodiodes for stimulation/logic power and a dynamic-logic pulse-counting state machine (`Initial Power` → `Reset` → `Count` → `Stimulate`) to decode one-way optical pulse packets.\n- Main Result: Cadence SPECTRE simulations across photodiode photocurrents from 10 µA to 1 mA verify selective activation of individual device addresses (channels 1, 2, 3, and 99) using ~1.2 V–1.4 V logic supply (4–5 µs wake-up) and ~3.3 V stimulation output.\n- Significance: Replaces exotic SOI etching with standard foundry triple-well CMOS to enable monolithic integration of addressing logic and series photodiodes on wireless, untethered CNS microstimulators, though worst-case 1 mA stimulation at 1 mm CNS depth would require a prohibitively high 20 W/mm² optical flux under conservative 0.05 A/W responsivity assumptions.",
+      "method": "The authors design \"Smart FLAMES\" in UMC 0.18 µm standard triple-well CMOS: an optically powered, logic-controlled microstimulator (500 µm × 150 µm) that uses triple-well p-well/n-well series photodiodes for stimulation/logic power and a dynamic-logic pulse-counting state machine (`Initial Power` → `Reset` → `Count` → `Stimulate`) to decode one-way optical pulse packets.\n- Main Result: Cadence SPECTRE simulations across photodiode photocurrents from 10 µA to 1 mA verify selective activation of individual device addresses (channels 1, 2, 3, and 99) using ~1.2 V–1.4 V logic supply (4–5 µs wake-up) and ~3.3 V stimulation output.\n- Significance: Replaces exotic SOI etching with standard foundry triple-well CMOS to enable monolithic integration of addressing logic and series photodiodes on wireless, untethered CNS microstimulators, though worst-case 1 mA stimulation at 1 mm CNS depth would require a prohibitively high 20 W/mm² optical flux under conservative 0.05 A/W responsivity assumptions.",
+      "result": "Cadence SPECTRE simulations across photodiode photocurrents from 10 µA to 1 mA verify selective activation of individual device addresses (channels 1, 2, 3, and 99) using ~1.2 V–1.4 V logic supply (4–5 µs wake-up) and ~3.3 V stimulation output.\n- Significance: Replaces exotic SOI etching with standard foundry triple-well CMOS to enable monolithic integration of addressing logic and series photodiodes on wireless, untethered CNS microstimulators, though worst-case 1 mA stimulation at 1 mm CNS depth would require a prohibitively high 20 W/mm² optical flux under conservative 0.05 A/W responsivity assumptions.",
+      "significance": "Replaces exotic SOI etching with standard foundry triple-well CMOS to enable monolithic integration of addressing logic and series photodiodes on wireless, untethered CNS microstimulators, though worst-case 1 mA stimulation at 1 mm CNS depth would require a prohibitively high 20 W/mm² optical flux under conservative 0.05 A/W responsivity assumptions."
+    },
+    "archetype": {
+      "id": "modular",
+      "name": "High-Density & Distributed Modular",
+      "badge": "High-Density",
+      "color": "#ec4899",
+      "description": "Pad-pitch matched output stages (<0.05 mm²/ch), wireless micro-implants (ultrasound/RF/optical), and scalable 64-1024+ channel stimulators."
+    },
+    "technology": "0.18 µm standard triple-well CMOS",
+    "voltage_compliance": "Not reported",
+    "supply_voltage": "Not reported",
+    "max_current": "1 mA",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "Simulation Only",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Illustration of indiscriminate activation of FLAMES devices ascompared to the selective activation of a Smart FLAMES device. FLAMESdevices can only be selectively activated by leaving a large separation inthe the tiss...",
+        "image": "papers/2011-addressable-floating-light-activated-micro-electrical-stimulators-for-wireless-neurostimulation/figures/figure_01.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Floorplan for Smart FLAMES. The anode and cathode contacts areplaced on opposite ends of the device to maximize the stimulation effect inthe neural tissue. The critical circuitry is enclosed in the center and contains...",
+        "image": "papers/2011-addressable-floating-light-activated-micro-electrical-stimulators-for-wireless-neurostimulation/figures/figure_03.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Smart FLAMES state diagram for the different states as wellas example waveforms of the typical optical packet. After initial poweringup from either a short pulse or after a stimulate pulse, the device entersthe reset...",
+        "image": "papers/2011-addressable-floating-light-activated-micro-electrical-stimulators-for-wireless-neurostimulation/figures/figure_02.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Smart FLAMES photodiodes cross-sectional layout (a), overheadlayout (b), and schematic view (c). The photodiodes are isolated by usingtriple-well technology that encloses a p-well inside an n-well. The depletionregion...",
+        "image": "papers/2011-addressable-floating-light-activated-micro-electrical-stimulators-for-wireless-neurostimulation/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Simulated response of Smart FLAMES to a wake-up pulse, followed by ﬁve packets. Packet one, two, and three target Smart FLAMES addressesone, two, and three respectively. The fourth packet activates the 99th address. T...",
+        "image": "papers/2011-addressable-floating-light-activated-micro-electrical-stimulators-for-wireless-neurostimulation/figures/figure_05.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2011-addressable-floating-light-activated-micro-electrical-stimulators-for-wireless-neurostimulation/analysis.md",
+    "paper_md_path": "papers/2011-addressable-floating-light-activated-micro-electrical-stimulators-for-wireless-neurostimulation/paper.md",
+    "pdf_path": "papers/2011-addressable-floating-light-activated-micro-electrical-stimulators-for-wireless-neurostimulation/paper.pdf"
   },
   {
     "slug": "2011-an-implantable-optical-stimulation-delivery-system-for-actuating-an-excitable-biosubstrate",
