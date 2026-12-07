@@ -819,7 +819,7 @@ function openCircuitDetail(c) {
               <span class="tag-neo tag-coral" style="font-size:0.75rem;">Problem</span>
               <span style="font-size:0.72rem; font-weight:700; color:var(--ink-muted);">Clinical &amp; Scaling Bottleneck</span>
             </div>
-            <p class="digest-text">${renderMarkdown(sd.problem)}</p>
+            <div class="digest-text">${renderMarkdown(sd.problem)}</div>
           </div>
         ` : ''}
         ${sd.method ? `
@@ -828,7 +828,7 @@ function openCircuitDetail(c) {
               <span class="tag-neo tag-cyan" style="font-size:0.75rem;">Method</span>
               <span style="font-size:0.72rem; font-weight:700; color:var(--ink-muted);">Silicon &amp; Electrode Architecture</span>
             </div>
-            <p class="digest-text">${renderMarkdown(sd.method)}</p>
+            <div class="digest-text">${renderMarkdown(sd.method)}</div>
           </div>
         ` : ''}
         ${sd.result ? `
@@ -837,7 +837,7 @@ function openCircuitDetail(c) {
               <span class="tag-neo tag-lime" style="font-size:0.75rem;">Main Result</span>
               <span style="font-size:0.72rem; font-weight:700; color:var(--ink-muted);">Silicon Benchmarks &amp; Validation</span>
             </div>
-            <p class="digest-text">${renderMarkdown(sd.result)}</p>
+            <div class="digest-text">${renderMarkdown(sd.result)}</div>
           </div>
         ` : ''}
         ${sd.significance ? `
@@ -846,7 +846,7 @@ function openCircuitDetail(c) {
               <span class="tag-neo tag-yellow" style="font-size:0.75rem;">Significance</span>
               <span style="font-size:0.72rem; font-weight:700; color:var(--ink-muted);">Prosthetic Translation &amp; Impact</span>
             </div>
-            <p class="digest-text">${renderMarkdown(sd.significance)}</p>
+            <div class="digest-text">${renderMarkdown(sd.significance)}</div>
           </div>
         ` : ''}
       </div>
@@ -854,7 +854,7 @@ function openCircuitDetail(c) {
   } else {
     digestHtml = `
       <div style="background:var(--white); padding:16px; border:var(--border-ink); border-radius:var(--radius-sm); box-shadow:var(--hard-shadow-sm); margin-top:14px;">
-        <p class="digest-text">${renderMarkdown(c.tldr || 'No analytical summary available.')}</p>
+        <div class="digest-text">${renderMarkdown(c.tldr || 'No analytical summary available.')}</div>
       </div>
     `;
   }
@@ -962,8 +962,33 @@ function renderMarkdown(str) {
   });
   let s = escapeHtml(masked);
   s = s.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
-  s = s.replace(/\*([^*]+)\*/g, '<em>$1</em>');
-  s = s.replace(/^- (.*)$/gm, '&bull; $1');
+  s = s.replace(/(?<!\*)\*(?!\s)([^*\n]+?)(?<!\s)\*(?!\*)/g, '<em>$1</em>');
+
+  // Group consecutive bullet lines into <ul><li>...</li></ul> and preserve line breaks
+  const lines = s.split(/\r?\n/);
+  const out = [];
+  let inList = false;
+  for (const line of lines) {
+    const bulletMatch = line.match(/^\s*(?:[-*]|&bull;|•)\s+(.*)$/);
+    if (bulletMatch) {
+      if (!inList) {
+        out.push('<ul class="md-list">');
+        inList = true;
+      }
+      out.push(`<li>${bulletMatch[1]}</li>`);
+    } else {
+      if (inList) {
+        out.push('</ul>');
+        inList = false;
+      }
+      if (line.trim() !== '') {
+        out.push(`<span class="md-line">${line}</span>`);
+      }
+    }
+  }
+  if (inList) out.push('</ul>');
+
+  s = out.join('');
   s = s.replace(/@@MATH_(\d+)@@/g, (_, idx) => escapeHtml(mathTokens[Number(idx)]));
   return s;
 }

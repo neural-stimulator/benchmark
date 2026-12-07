@@ -1128,6 +1128,21 @@ a {
   margin: 0;
 }
 
+.md-list {
+  margin: 4px 0 4px 18px;
+  padding: 0;
+  list-style: disc;
+}
+
+.md-list li {
+  margin-bottom: 4px;
+}
+
+.md-line {
+  display: block;
+  margin-bottom: 4px;
+}
+
 .block-problem {
   border-left: 6px solid var(--coral);
 }
