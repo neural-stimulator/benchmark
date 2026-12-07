@@ -10137,6 +10137,432 @@
     "pdf_path": "papers/2012-animal-experiments-with-the-microelectronics-neural-bridge-ic/paper.pdf"
   },
   {
+    "slug": "2012-biphasic-stimulator-circuit-for-a-wide-range-of-electrode-tissue-impedance-dedicated-to-cochlear-implants",
+    "title": "Biphasic Stimulator Circuit for a Wide Range of Electrode-Tissue Impedance Dedicated to Cochlear Implants",
+    "authors": "Wannaya Ngamkham, Marijn N. van Dongen, Wouter A. Serdijn",
+    "affiliations": "Biomedical Electronics Group, Electronics Research Laboratory, Delft University of Technology, the Netherlands",
+    "publication": "2012 IEEE International Symposium on Circuits and Systems (ISCAS)",
+    "year": 2012,
+    "doi": "",
+    "tldr": "- Presents a single-supply, constant-current-mode biphasic neural stimulator circuit for cochlear implants designed in an AMS 0.18 μm high-voltage (HV) CMOS process with an 18 V supply.\n- Uses a double-loop negative feedback current source topology (based on [5]) to achieve high output impedance across a wide electrode-tissue load ($R_L = 1\\text{ k}\\Omega\\text{–}10\\text{ k}\\Omega$, $C_L = 1\\text{ nF–}10\\text{ nF}$) while requiring only a single effective drain-source voltage drop ($V_{\\text{eff}}$).\n- Implements a two-stage binary-weighted DAC (3-bit HV transistor DAC + 4-bit LV transistor DAC, $I_{\\text{ref}} = 10\\text{ }\\mu\\text{A}$) to program stimulation currents from $10\\text{ }\\mu\\text{A}$ to $1.05\\text{ mA}$ in $10\\text{ }\\mu\\text{A}$ steps while minimizing HV transistor area and parasitic capacitance.\n- Solves negative electrode potential substrate-leakage in single-supply H-bridge switching using an isolated Schottky diode ($0.4\\text{ V}$ drop) in series with the NMOS ground switch and back-to-back HV PMOS transistors for passive discharge ($S_3$).\n- Simulations show a charge error of $0.02\\%$ ($3\\text{ nA}$ DC current error) at $1.05\\text{ mA}$ ($10\\text{ }\\mu\\text{s}$ pulse, $600\\text{ }\\mu\\text{s}$ cycle) and $0.006\\%$ ($0.2\\text{ nA}$ DC error) at $10\\text{ }\\mu\\text{A}$ into $10\\text{ k}\\Omega + 10\\text{ nF}$, with $48\\%$ stimulation power efficiency at maximum current and load.",
+    "structured_digest": {},
+    "archetype": {
+      "id": "hv_bcd",
+      "name": "High-Voltage BCD & Output Drivers",
+      "badge": "High-Voltage",
+      "color": "#f59e0b",
+      "description": "High-voltage BCD, DMOS, or stacked CMOS drivers providing >12V to 100V compliance for high-impedance microelectrodes and deep neural tissue."
+    },
+    "technology": "0.18 µm high-voltage (HV) CMOS",
+    "voltage_compliance": "Bounded by supply (18 V)",
+    "supply_voltage": "18 V",
+    "max_current": "10 µA",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": "7.4 pC",
+    "residual_dc_current_error_after_charge_balancing": "0.2 nA",
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "Bench Electrical (Dummy Load)",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "(a) Single supply stimulation scheme (b) Electrode-tissue interface model (c) Biphasic stimulation waveform",
+        "image": "papers/2012-biphasic-stimulator-circuit-for-a-wide-range-of-electrode-tissue-impedance-dedicated-to-cochlear-implants/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Concept of the stimulator circuit",
+        "image": "papers/2012-biphasic-stimulator-circuit-for-a-wide-range-of-electrode-tissue-impedance-dedicated-to-cochlear-implants/figures/figure_02.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Switch array",
+        "image": "papers/2012-biphasic-stimulator-circuit-for-a-wide-range-of-electrode-tissue-impedance-dedicated-to-cochlear-implants/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Differential Amplifier Av",
+        "image": "papers/2012-biphasic-stimulator-circuit-for-a-wide-range-of-electrode-tissue-impedance-dedicated-to-cochlear-implants/figures/figure_05.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Transient simulation waveform of a stimulation current of 500μA with a load of 10kΩ+10nF. (a) Switch control signal S1, (b) Switch control signal S2, (c) Switch control signal S3, (d) stimulation current, (e) electrod...",
+        "image": "papers/2012-biphasic-stimulator-circuit-for-a-wide-range-of-electrode-tissue-impedance-dedicated-to-cochlear-implants/figures/figure_06.png"
+      },
+      {
+        "figure_number": "9",
+        "caption": "The potential at node n (a), and d (b) of the diode terminals during stimulation with Istim=10μA with a load of 1kΩ+1nF.",
+        "image": "papers/2012-biphasic-stimulator-circuit-for-a-wide-range-of-electrode-tissue-impedance-dedicated-to-cochlear-implants/figures/figure_09.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Transient simulation waveforms for Istim=10μA, ta=ti=tc=50μs with (a), (b) maximum load and (c), (d) minimum load.",
+        "image": "papers/2012-biphasic-stimulator-circuit-for-a-wide-range-of-electrode-tissue-impedance-dedicated-to-cochlear-implants/figures/figure_07.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "Transient simulation waveforms for Istim=1.05mA, ta=ti=tc=10μs with (a), (b) maximum load and (c), (d) minimum load.",
+        "image": "papers/2012-biphasic-stimulator-circuit-for-a-wide-range-of-electrode-tissue-impedance-dedicated-to-cochlear-implants/figures/figure_08.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": "I",
+        "caption": "TRANSISTOR DIMENSIONS",
+        "image": "papers/2012-biphasic-stimulator-circuit-for-a-wide-range-of-electrode-tissue-impedance-dedicated-to-cochlear-implants/tables/table_01.png",
+        "md_file": "papers/2012-biphasic-stimulator-circuit-for-a-wide-range-of-electrode-tissue-impedance-dedicated-to-cochlear-implants/tables/table_01.md"
+      },
+      {
+        "table_number": "II",
+        "caption": "THE PERCENTAGES OF CHARGE ERROR",
+        "image": "papers/2012-biphasic-stimulator-circuit-for-a-wide-range-of-electrode-tissue-impedance-dedicated-to-cochlear-implants/tables/table_01.png",
+        "md_file": "papers/2012-biphasic-stimulator-circuit-for-a-wide-range-of-electrode-tissue-impedance-dedicated-to-cochlear-implants/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2012-biphasic-stimulator-circuit-for-a-wide-range-of-electrode-tissue-impedance-dedicated-to-cochlear-implants/analysis.md",
+    "paper_md_path": "papers/2012-biphasic-stimulator-circuit-for-a-wide-range-of-electrode-tissue-impedance-dedicated-to-cochlear-implants/paper.md",
+    "pdf_path": "papers/2012-biphasic-stimulator-circuit-for-a-wide-range-of-electrode-tissue-impedance-dedicated-to-cochlear-implants/paper.pdf"
+  },
+  {
+    "slug": "2012-design-of-a-neural-stimulator-system-with-closed-loop-charge-cancellation",
+    "title": "Design of a Neural Stimulator System with Closed-Loop Charge Cancellation",
+    "authors": "Le Zheng, Sangho Shin, and Sung-Mo Steve Kang",
+    "affiliations": "Department of Electrical Engineering, University of California, Santa Cruz, 1156 High St., Santa Cruz, CA 95064 (lezheng@soe.ucsc.edu)",
+    "publication": "2012 IEEE/IFIP 20th International Conference on VLSI and System-on-Chip (VLSI-SoC)",
+    "year": 2012,
+    "doi": "",
+    "tldr": "- **Problem:** Even charge-balanced biphasic current stimulation ($I_c = I_a$, $T_c = T_a$) causes a net positive steady-state electrode voltage shift because the cathodic phase discharges through the faradaic resistor $R$ for a longer post-pulse interval than the anodic phase; open-loop compensation fails due to electrode-electrolyte model uncertainties.\n- **Method:** A discrete-time closed-loop charge-cancellation architecture that samples the electrode voltage once per stimulation cycle with a three-level window comparator ($\\pm V_{\\mathrm{th}}$), processes the quantized error through a 2nd-order FIR filter $F(z) = 1 + z^{-2}$, an integrator $I(z) = 1/(1 - z^{-1})$, and a loop gain $K$, and adjusts only the anodic pulse (amplitude or width) in the next cycle while preserving the cathodic pulse.\n- **Key result:** Using a $100\\text{ }\\mu\\text{m} \\times 100\\text{ }\\mu\\text{m}$ electrode model ($R = 1\\text{ M}\\Omega$, $C = 1\\text{ nF}$, $T_s = 16.7\\text{ ms}$ at $60\\text{ Hz}$) and a $\\pm 50\\text{ mV}$ safety window, the linearized system achieves a minimum settling time of 7 cycles at $K = 0.4\\mu$, and with the nonlinear three-level comparator at $K = 0.3\\mu$ brings a $500\\text{ mV}$ ($10\\times$ safety window) perturbation back within $\\pm 50\\text{ mV}$ in 9 cycles ($150\\text{ ms}$).\n- **Significance:** Eliminates bulky off-chip DC-blocking capacitors, avoids inter-pulse idle-time power draw or extra compensation pulses that limit stimulation rate, and provides a generalized Z-domain control design methodology for closed-loop neural stimulators.",
+    "structured_digest": {
+      "problem": "Even charge-balanced biphasic current stimulation ($I_c = I_a$, $T_c = T_a$) causes a net positive steady-state electrode voltage shift because the cathodic phase discharges through the faradaic resistor $R$ for a longer post-pulse interval than the anodic phase; open-loop compensation fails due to electrode-electrolyte model uncertainties.",
+      "method": "A discrete-time closed-loop charge-cancellation architecture that samples the electrode voltage once per stimulation cycle with a three-level window comparator ($\\pm V_{\\mathrm{th}}$), processes the quantized error through a 2nd-order FIR filter $F(z) = 1 + z^{-2}$, an integrator $I(z) = 1/(1 - z^{-1})$, and a loop gain $K$, and adjusts only the anodic pulse (amplitude or width) in the next cycle while preserving the cathodic pulse.\n- **Key result:** Using a $100\\text{ }\\mu\\text{m} \\times 100\\text{ }\\mu\\text{m}$ electrode model ($R = 1\\text{ M}\\Omega$, $C = 1\\text{ nF}$, $T_s = 16.7\\text{ ms}$ at $60\\text{ Hz}$) and a $\\pm 50\\text{ mV}$ safety window, the linearized system achieves a minimum settling time of 7 cycles at $K = 0.4\\mu$, and with the nonlinear three-level comparator at $K = 0.3\\mu$ brings a $500\\text{ mV}$ ($10\\times$ safety window) perturbation back within $\\pm 50\\text{ mV}$ in 9 cycles ($150\\text{ ms}$).",
+      "result": "** Using a $100\\text{ }\\mu\\text{m} \\times 100\\text{ }\\mu\\text{m}$ electrode model ($R = 1\\text{ M}\\Omega$, $C = 1\\text{ nF}$, $T_s = 16.7\\text{ ms}$ at $60\\text{ Hz}$) and a $\\pm 50\\text{ mV}$ safety window, the linearized system achieves a minimum settling time of 7 cycles at $K = 0.4\\mu$, and with the nonlinear three-level comparator at $K = 0.3\\mu$ brings a $500\\text{ mV}$ ($10\\times$ safety window) perturbation back within $\\pm 50\\text{ mV}$ in 9 cycles ($150\\text{ ms}$).",
+      "significance": "Eliminates bulky off-chip DC-blocking capacitors, avoids inter-pulse idle-time power draw or extra compensation pulses that limit stimulation rate, and provides a generalized Z-domain control design methodology for closed-loop neural stimulators."
+    },
+    "archetype": {
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
+    },
+    "technology": "Discrete / Board-Level PCB",
+    "voltage_compliance": "Not reported",
+    "supply_voltage": "Not reported",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "Bench Electrical (Dummy Load)",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "3",
+        "caption": "Biphasic stimulation current and electrode voltage",
+        "image": "papers/2012-design-of-a-neural-stimulator-system-with-closed-loop-charge-cancellation/figures/figure_03.png"
+      },
+      {
+        "figure_number": "1",
+        "caption": "Circuit model for electrode-electrolyte interface",
+        "image": "papers/2012-design-of-a-neural-stimulator-system-with-closed-loop-charge-cancellation/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Monophasic cathodic stimulation current and electrode voltage",
+        "image": "papers/2012-design-of-a-neural-stimulator-system-with-closed-loop-charge-cancellation/figures/figure_02.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "System diagram of the proposed neural stimulator",
+        "image": "papers/2012-design-of-a-neural-stimulator-system-with-closed-loop-charge-cancellation/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Detailed system diagram",
+        "image": "papers/2012-design-of-a-neural-stimulator-system-with-closed-loop-charge-cancellation/figures/figure_05.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Simplification on the stimulation pattern",
+        "image": "papers/2012-design-of-a-neural-stimulator-system-with-closed-loop-charge-cancellation/figures/figure_06.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Root locus of the whole system",
+        "image": "papers/2012-design-of-a-neural-stimulator-system-with-closed-loop-charge-cancellation/figures/figure_07.png"
+      },
+      {
+        "figure_number": "9",
+        "caption": "Comparisons on transient response between different loop gains",
+        "image": "papers/2012-design-of-a-neural-stimulator-system-with-closed-loop-charge-cancellation/figures/figure_09.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "System settling time with respect to loop gain",
+        "image": "papers/2012-design-of-a-neural-stimulator-system-with-closed-loop-charge-cancellation/figures/figure_08.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2012-design-of-a-neural-stimulator-system-with-closed-loop-charge-cancellation/analysis.md",
+    "paper_md_path": "papers/2012-design-of-a-neural-stimulator-system-with-closed-loop-charge-cancellation/paper.md",
+    "pdf_path": "papers/2012-design-of-a-neural-stimulator-system-with-closed-loop-charge-cancellation/paper.pdf"
+  },
+  {
+    "slug": "2012-direct-inductive-stimulation-for-energy-efficient-wireless-neural-interfaces",
+    "title": "Direct Inductive Stimulation for Energy-efficient Wireless Neural Interfaces",
+    "authors": "Sohmyung Ha, Massoud L. Khraiche, Gabriel A. Silva, and Gert Cauwenberghs",
+    "affiliations": "Department of Bioengineering (Ha, Khraiche, Silva, Cauwenberghs), Department of Ophthalmology (Khraiche, Silva), Institute for Neural Computation (Cauwenberghs), University of California, San Diego, La Jolla, CA, USA",
+    "publication": "34th Annual International Conference of the IEEE EMBS (EMBC 2012), San Diego, California, USA, 28 August – 1 September, 2012",
+    "year": 2012,
+    "doi": "",
+    "tldr": "- **Problem:** Conventional wireless neural stimulators require complex implanted active circuitry (rectifier, voltage regulator, clock recovery, digital/analog control, and pulse drivers) that consumes power and generates heat risking tissue damage.\n- **Method:** Proposes direct inductive neural stimulation using only passive LC resonant tank components—and an enhanced diode-rectified variant (inductor, capacitor, and diode)—to couple RF inductive bursts directly to electrodes and elicit action potentials via capacitive rectification and low-pass filtering at the electrode-neuron junction.\n- **Main result:** Analytical modeling shows unrectified 100 kHz direct stimulation is impractical ($Q_2 < 0.1$ for a 6 cm, 200 nm gold coil; $\\le 20\\%$ electrode-neuron coupling efficiency), whereas diode-rectified 10 MHz bursts (e.g., 1 ms at $\\pm 5\\text{ V}$ primary) generate controllable monophasic neural pulses; *in vitro* rat retina stimulation via a 64-channel MEA with 5 ms, 160 mV rectified pulses successfully elicited ganglion cell spiking (6 neurons).\n- **Why it matters:** Eliminates active implanted stimulation electronics, enabling ultra-thin, flexible, passive implantable stimulators extensible to high-resolution optically gated retinal prostheses.",
+    "structured_digest": {
+      "problem": "Conventional wireless neural stimulators require complex implanted active circuitry (rectifier, voltage regulator, clock recovery, digital/analog control, and pulse drivers) that consumes power and generates heat risking tissue damage.",
+      "method": "Proposes direct inductive neural stimulation using only passive LC resonant tank components—and an enhanced diode-rectified variant (inductor, capacitor, and diode)—to couple RF inductive bursts directly to electrodes and elicit action potentials via capacitive rectification and low-pass filtering at the electrode-neuron junction.",
+      "result": "Analytical modeling shows unrectified 100 kHz direct stimulation is impractical ($Q_2 < 0.1$ for a 6 cm, 200 nm gold coil; $\\le 20\\%$ electrode-neuron coupling efficiency), whereas diode-rectified 10 MHz bursts (e.g., 1 ms at $\\pm 5\\text{ V}$ primary) generate controllable monophasic neural pulses; *in vitro* rat retina stimulation via a 64-channel MEA with 5 ms, 160 mV rectified pulses successfully elicited ganglion cell spiking (6 neurons).\n- **Why it matters:** Eliminates active implanted stimulation electronics, enabling ultra-thin, flexible, passive implantable stimulators extensible to high-resolution optically gated retinal prostheses."
+    },
+    "archetype": {
+      "id": "ccs",
+      "name": "Current-Controlled Stimulator (CCS)",
+      "badge": "Current-Mode",
+      "color": "#3b82f6",
+      "description": "Current-DAC or current-source output stages delivering programmable biphasic/monophasic rectangular current pulses with active or passive charge balancing."
+    },
+    "technology": "CMOS (Integrated Circuit)",
+    "voltage_compliance": "Not reported",
+    "supply_voltage": "Not reported",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "64",
+    "charge_balancing": "Active pulse",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "In-Vitro Saline / MEA",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Conventional architecture for wireless implanted neural stimulation.",
+        "image": "papers/2012-direct-inductive-stimulation-for-energy-efficient-wireless-neural-interfaces/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Proposed architecture with direct inductive neural stimulation.",
+        "image": "papers/2012-direct-inductive-stimulation-for-energy-efficient-wireless-neural-interfaces/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Circuit model of the direct inductive stimulation.",
+        "image": "papers/2012-direct-inductive-stimulation-for-energy-efficient-wireless-neural-interfaces/figures/figure_03.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Circuit model of electrode-neuron interface for neural stimulation.The parameters are deﬁned in the appendix.",
+        "image": "papers/2012-direct-inductive-stimulation-for-energy-efficient-wireless-neural-interfaces/figures/figure_05.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Dependence of the quality factor Q on (a) coil diameter, (b) metalthickness, and (c) resonance frequency.",
+        "image": "papers/2012-direct-inductive-stimulation-for-energy-efficient-wireless-neural-interfaces/figures/figure_04.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Dependence of the transfer function on (a) diameter of electrodeand (b) gap between electrode and neuron.",
+        "image": "papers/2012-direct-inductive-stimulation-for-energy-efficient-wireless-neural-interfaces/figures/figure_06.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Membrane and junction voltages and currents for 100 kHzstimulation pulses.",
+        "image": "papers/2012-direct-inductive-stimulation-for-energy-efficient-wireless-neural-interfaces/figures/figure_07.png"
+      },
+      {
+        "figure_number": "9",
+        "caption": "Primary and neural voltage waveforms for diode-rectiﬁed directinductive neural stimulation when the primary input signal is 10 MHz sinewave for 1 ms as shown in the bottom graph.",
+        "image": "papers/2012-direct-inductive-stimulation-for-energy-efficient-wireless-neural-interfaces/figures/figure_09.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "Enhanced architecture with diode-rectiﬁed direct inductive neuralstimulation.",
+        "image": "papers/2012-direct-inductive-stimulation-for-energy-efficient-wireless-neural-interfaces/figures/figure_08.png"
+      },
+      {
+        "figure_number": "10",
+        "caption": "The amplitude and width of the delivered stimulation pulses arecontrollable by changing the amplitude and number of inductive stimulationpulses.",
+        "image": "papers/2012-direct-inductive-stimulation-for-energy-efficient-wireless-neural-interfaces/figures/figure_10.png"
+      },
+      {
+        "figure_number": "11",
+        "caption": "Flexible substrate microfabrication of secondary coils for directinductive neural stimulation.",
+        "image": "papers/2012-direct-inductive-stimulation-for-energy-efficient-wireless-neural-interfaces/figures/figure_11.png"
+      },
+      {
+        "figure_number": "12",
+        "caption": "PSTH for 6 neurons ﬁring in response to rectiﬁed stimuli at 5ms duration and 160 mV pulse amplitude. Inset: overlaid recorded spikewaveforms with scale bars at 60 µV and 1.6 ms.",
+        "image": "papers/2012-direct-inductive-stimulation-for-energy-efficient-wireless-neural-interfaces/figures/figure_12.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2012-direct-inductive-stimulation-for-energy-efficient-wireless-neural-interfaces/analysis.md",
+    "paper_md_path": "papers/2012-direct-inductive-stimulation-for-energy-efficient-wireless-neural-interfaces/paper.md",
+    "pdf_path": "papers/2012-direct-inductive-stimulation-for-energy-efficient-wireless-neural-interfaces/paper.pdf"
+  },
+  {
+    "slug": "2012-hybrid-architecture-of-a-dac-for-neurostimulation",
+    "title": "Hybrid Architecture of a DAC for Neurostimulation",
+    "authors": "Mario A. Meza-Cuevas, Karthik Ramesh, Dietmar Schroeder, and Wolfgang H. Krautschneider",
+    "affiliations": "Institute of Nanoelectronics, Hamburg University of Technology, Hamburg, Germany (`meza@tu-harburg.de`)",
+    "publication": "The 2012 Biomedical Engineering International Conference (BMEiCON-2012)",
+    "year": 2012,
+    "doi": "",
+    "tldr": "- Problem: Prior unary current-steering DACs for neurostimulation [23] suffered from large silicon area (255 cells/control lines for 8 bits) and low voltage compliance (1.2 V), limiting multi-channel integration and high-impedance microelectrode driving.\n- Method: A 4-channel 130 nm CMOS neurostimulator ASIC combining a 3-bit unary (7 cells) + 5-bit binary (5 cells) hybrid current-steering DAC with thick-oxide 3.3 V PMOS wide-swing cascode output stages, an H-bridge for bipolar 9-bit-equivalent output, and thin-oxide 1.2 V digital waveform memory (four 128 × 9-bit memories).\n- Main result: Achieves ±3.14 V / ±97.10 µA maximum output (10× current, ~3× voltage vs. [23]) in `0.012 mm²` per DAC+shifter (12× smaller than `0.146 mm²` in [23]), `56.81 µW` standby power, `1.10 mW` active power (976 Hz sine, 10 kΩ load, 1 channel), and verified biphasic rectangular/sinusoidal stimulation on 35.7 µm PEDOT/NaPSS microelectrodes in saline.\n- Why it matters: Demonstrates that segmented (3+5) current-steering DACs with shared biasing and dual-oxide level shifting can drastically shrink per-channel stimulator area while supporting arbitrary energy-efficient non-rectangular waveforms at 3.3 V compliance.",
+    "structured_digest": {
+      "problem": "Prior unary current-steering DACs for neurostimulation [23] suffered from large silicon area (255 cells/control lines for 8 bits) and low voltage compliance (1.2 V), limiting multi-channel integration and high-impedance microelectrode driving.\n- Method: A 4-channel 130 nm CMOS neurostimulator ASIC combining a 3-bit unary (7 cells) + 5-bit binary (5 cells) hybrid current-steering DAC with thick-oxide 3.3 V PMOS wide-swing cascode output stages, an H-bridge for bipolar 9-bit-equivalent output, and thin-oxide 1.2 V digital waveform memory (four 128 × 9-bit memories).\n- Main result: Achieves ±3.14 V / ±97.10 µA maximum output (10× current, ~3× voltage vs. [23]) in `0.012 mm²` per DAC+shifter (12× smaller than `0.146 mm²` in [23]), `56.81 µW` standby power, `1.10 mW` active power (976 Hz sine, 10 kΩ load, 1 channel), and verified biphasic rectangular/sinusoidal stimulation on 35.7 µm PEDOT/NaPSS microelectrodes in saline.\n- Why it matters: Demonstrates that segmented (3+5) current-steering DACs with shared biasing and dual-oxide level shifting can drastically shrink per-channel stimulator area while supporting arbitrary energy-efficient non-rectangular waveforms at 3.3 V compliance.",
+      "method": "A 4-channel 130 nm CMOS neurostimulator ASIC combining a 3-bit unary (7 cells) + 5-bit binary (5 cells) hybrid current-steering DAC with thick-oxide 3.3 V PMOS wide-swing cascode output stages, an H-bridge for bipolar 9-bit-equivalent output, and thin-oxide 1.2 V digital waveform memory (four 128 × 9-bit memories).\n- Main result: Achieves ±3.14 V / ±97.10 µA maximum output (10× current, ~3× voltage vs. [23]) in `0.012 mm²` per DAC+shifter (12× smaller than `0.146 mm²` in [23]), `56.81 µW` standby power, `1.10 mW` active power (976 Hz sine, 10 kΩ load, 1 channel), and verified biphasic rectangular/sinusoidal stimulation on 35.7 µm PEDOT/NaPSS microelectrodes in saline.\n- Why it matters: Demonstrates that segmented (3+5) current-steering DACs with shared biasing and dual-oxide level shifting can drastically shrink per-channel stimulator area while supporting arbitrary energy-efficient non-rectangular waveforms at 3.3 V compliance.",
+      "result": "Achieves ±3.14 V / ±97.10 µA maximum output (10× current, ~3× voltage vs. [23]) in `0.012 mm²` per DAC+shifter (12× smaller than `0.146 mm²` in [23]), `56.81 µW` standby power, `1.10 mW` active power (976 Hz sine, 10 kΩ load, 1 channel), and verified biphasic rectangular/sinusoidal stimulation on 35.7 µm PEDOT/NaPSS microelectrodes in saline.\n- Why it matters: Demonstrates that segmented (3+5) current-steering DACs with shared biasing and dual-oxide level shifting can drastically shrink per-channel stimulator area while supporting arbitrary energy-efficient non-rectangular waveforms at 3.3 V compliance."
+    },
+    "archetype": {
+      "id": "vcs",
+      "name": "Voltage-Controlled Stimulator (VCS)",
+      "badge": "Voltage-Mode",
+      "color": "#8b5cf6",
+      "description": "Direct voltage-pulse stimulation, active pulse-clamp discharge, or H-bridge switched stimulus drivers."
+    },
+    "technology": "130 nm CMOS",
+    "voltage_compliance": "1.2 V",
+    "supply_voltage": "1.85 V",
+    "max_current": "100 µA",
+    "efficiency": "Not reported",
+    "num_channels": "4",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "62 µW/Ch",
+    "validation_model": "In-Vitro Saline / MEA",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "DAC architecture.",
+        "image": "papers/2012-hybrid-architecture-of-a-dac-for-neurostimulation/figures/figure_01.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Micrograph of ASIC and its floorplan.",
+        "image": "papers/2012-hybrid-architecture-of-a-dac-for-neurostimulation/figures/figure_03.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Diagram of the system.",
+        "image": "papers/2012-hybrid-architecture-of-a-dac-for-neurostimulation/figures/figure_02.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Voltage bias circuit output and current output vs change of supply.",
+        "image": "papers/2012-hybrid-architecture-of-a-dac-for-neurostimulation/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Current and voltage on PEDOT microelectrodes.",
+        "image": "papers/2012-hybrid-architecture-of-a-dac-for-neurostimulation/figures/figure_05.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": "I",
+        "caption": "HYBRID DAC ARCHITECTURE ANALYSIS",
+        "image": "papers/2012-hybrid-architecture-of-a-dac-for-neurostimulation/tables/table_01.png",
+        "md_file": "papers/2012-hybrid-architecture-of-a-dac-for-neurostimulation/tables/table_01.md"
+      },
+      {
+        "table_number": "II",
+        "caption": "MEASURED SPECIFICATIONS OF THE ASIC VS UNARY ARRAY",
+        "image": "papers/2012-hybrid-architecture-of-a-dac-for-neurostimulation/tables/table_01.png",
+        "md_file": "papers/2012-hybrid-architecture-of-a-dac-for-neurostimulation/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2012-hybrid-architecture-of-a-dac-for-neurostimulation/analysis.md",
+    "paper_md_path": "papers/2012-hybrid-architecture-of-a-dac-for-neurostimulation/paper.md",
+    "pdf_path": "papers/2012-hybrid-architecture-of-a-dac-for-neurostimulation/paper.pdf"
+  },
+  {
+    "slug": "2012-implantable-biomedical-microsystems-a-new-graduate-course-in-biomedical-circuits-and-systems",
+    "title": "Implantable Biomedical Microsystems: A New Graduate Course in Biomedical Circuits and Systems",
+    "authors": "Amir M. Sodagar (Senior Member, IEEE)",
+    "affiliations": "Research Laboratory for Integrated Circuits and Systems (ICAS), Electrical and Computer Engineering Department, K. N. Toosi University of Technology (KNTU), Tehran, Iran; Polytechnique Montréal, Montréal, QC H3T 1J4, Canada; School of Cognitive Sciences, Institute for Research in Fundamental Sciences, Tehran, Iran",
+    "publication": "IEEE Transactions on Education",
+    "year": 2014,
+    "doi": "10.1109/TE.2013.2264815",
+    "tldr": "- Introduces Implantable Biomedical Microsystems (IBM), a three-credit graduate-level course taught since 2009 at K. N. Toosi University of Technology for M.S. and Ph.D. students in electrical and biomedical engineering.\n- Organizes two decades of implantable microsystem research into a 16-week (32-session) pedagogical curriculum covering microfabrication/IC foundations, wireless power and data telemetry, neural recording (extensively), neural stimulation, cochlear implants, visual prostheses, integration/packaging, and safety issues.\n- Evaluates student learning via 15–20 min seminars (with 5–10 min Q&A and written reports), three 2–3 week short circuit-design projects, a ~2-month telemetry-powered wireless system term project, and a final exam.\n- Multi-year student surveys (2009, 2010, 2012 offerings) show 80%–100% found the multidisciplinary topic diversity interesting and ≥75% were motivated by engineering for patients and people with disabilities, while ~60% consistently requested additional biological background material.",
+    "structured_digest": {},
+    "archetype": {
+      "id": "ccs",
+      "name": "Current-Controlled Stimulator (CCS)",
+      "badge": "Current-Mode",
+      "color": "#3b82f6",
+      "description": "Current-DAC or current-source output stages delivering programmable biphasic/monophasic rectangular current pulses with active or passive charge balancing."
+    },
+    "technology": "Including MEMS) (2 sessions): basic standard CMOS processes and MEMS overview.",
+    "voltage_compliance": "Not reported",
+    "supply_voltage": "Not reported",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "In-Vivo Biological",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Number of scientiﬁc and technical documents published with the words“wearable,” “implantable,” or “microsystem” in their titles, abstracts, or key-words. (Note the last bar of the histogram reports ﬁgures for only a t...",
+        "image": "papers/2012-implantable-biomedical-microsystems-a-new-graduate-course-in-biomedical-circuits-and-systems/figures/figure_01.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Different aspects of the engineering design of microsystems.",
+        "image": "papers/2012-implantable-biomedical-microsystems-a-new-graduate-course-in-biomedical-circuits-and-systems/figures/figure_03.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Implantable biomedical microsystems as a multidisciplinary ﬁeld.",
+        "image": "papers/2012-implantable-biomedical-microsystems-a-new-graduate-course-in-biomedical-circuits-and-systems/figures/figure_02.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Illustration of three different neural recording approaches.",
+        "image": "papers/2012-implantable-biomedical-microsystems-a-new-graduate-course-in-biomedical-circuits-and-systems/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Student survey results. Questions are provided with each individual ﬁgure (a)–(c).",
+        "image": "papers/2012-implantable-biomedical-microsystems-a-new-graduate-course-in-biomedical-circuits-and-systems/figures/figure_05.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": "II",
+        "caption": "BM COURSE SYLLABUS",
+        "image": "papers/2012-implantable-biomedical-microsystems-a-new-graduate-course-in-biomedical-circuits-and-systems/tables/table_01.png",
+        "md_file": "papers/2012-implantable-biomedical-microsystems-a-new-graduate-course-in-biomedical-circuits-and-systems/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2012-implantable-biomedical-microsystems-a-new-graduate-course-in-biomedical-circuits-and-systems/analysis.md",
+    "paper_md_path": "papers/2012-implantable-biomedical-microsystems-a-new-graduate-course-in-biomedical-circuits-and-systems/paper.md",
+    "pdf_path": "papers/2012-implantable-biomedical-microsystems-a-new-graduate-course-in-biomedical-circuits-and-systems/paper.pdf"
+  },
+  {
     "slug": "2013-64-channel-uwb-wireless-neural-vector-analyzer-soc-with-a-closed-loop-phase-synchrony-triggered-neurostimulator",
     "title": "64-Channel UWB Wireless Neural Vector Analyzer SOC With a Closed-Loop Phase Synchrony-Triggered Neurostimulator",
     "authors": "Karim Abdelhalim, Hamed Mazhab Jafari, Larysa Kokarovtseva, Jose Luis Perez Velazquez, Roman Genov",
