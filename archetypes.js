@@ -335,6 +335,55 @@ function groupPointsByFabrication(circuits, mapper) {
   return Object.values(groups).filter(g => g.data.length > 0);
 }
 
+/**
+ * Computes the 2D Pareto-optimal frontier over all scatter datasets and appends
+ * a dashed envelope line dataset.
+ * @param {Array} datasets - Chart.js scatter datasets
+ * @param {'max'|'min'} xDir - Optimization direction for X axis
+ * @param {'max'|'min'} yDir - Optimization direction for Y axis
+ */
+function withParetoEnvelope(datasets, xDir = 'max', yDir = 'max') {
+  const allPts = datasets.flatMap(ds => ds.data || []);
+  if (allPts.length < 2) return datasets;
+
+  const sorted = [...allPts].sort((a, b) => {
+    if (a.x !== b.x) return xDir === 'max' ? b.x - a.x : a.x - b.x;
+    return yDir === 'max' ? b.y - a.y : a.y - b.y;
+  });
+
+  const frontier = [];
+  let bestY = yDir === 'max' ? -Infinity : Infinity;
+  for (const pt of sorted) {
+    const isBetter = yDir === 'max' ? pt.y > bestY : pt.y < bestY;
+    if (isBetter) {
+      frontier.push({ x: pt.x, y: pt.y, isPareto: true });
+      bestY = pt.y;
+    }
+  }
+
+  if (frontier.length < 2) return datasets;
+  if (xDir === 'max') frontier.reverse();
+
+  return [
+    ...datasets,
+    {
+      type: 'line',
+      label: 'Pareto Frontier (Optimal Envelope)',
+      data: frontier,
+      borderColor: '#f38469',
+      borderWidth: 2.5,
+      borderDash: [6, 4],
+      fill: false,
+      pointStyle: 'line',
+      pointRadius: 0,
+      pointHoverRadius: 0,
+      hitRadius: 0,
+      tension: 0,
+      order: 10
+    }
+  ];
+}
+
 // Neo-Brutalist Common Chart Config
 const chartFontFamily = "'Inter', system-ui, -apple-system, sans-serif";
 const monoFontFamily = "'JetBrains Mono', monospace";
@@ -757,7 +806,7 @@ function initArchetypeCharts(circuits) {
     const opts = getCommonOptions('Voltage Compliance (V, Log Scale)', 'CCS Figure of Merit: FoM_CCS [mA·V / (mW·mm²)]', 'logarithmic', 'logarithmic', true);
     window.CHART_INSTANCES['chart-ccs'] = new Chart(ctxCCS, {
       type: 'scatter',
-      data: { datasets },
+      data: { datasets: withParetoEnvelope(datasets, 'max', 'max') },
       options: opts
     });
   }
@@ -793,7 +842,7 @@ function initArchetypeCharts(circuits) {
     opts.scales.y.max = 100;
     window.CHART_INSTANCES['chart-dvs'] = new Chart(ctxDVS, {
       type: 'scatter',
-      data: { datasets },
+      data: { datasets: withParetoEnvelope(datasets, 'max', 'max') },
       options: opts
     });
   }
@@ -832,7 +881,7 @@ function initArchetypeCharts(circuits) {
     const opts = getCommonOptions('Channel Count (Log Scale)', 'HV Power-Density FoM: FoM_HV [V·mA / mm²]', 'logarithmic', 'logarithmic', true);
     window.CHART_INSTANCES['chart-hv'] = new Chart(ctxHV, {
       type: 'scatter',
-      data: { datasets },
+      data: { datasets: withParetoEnvelope(datasets, 'max', 'max') },
       options: opts
     });
   }
@@ -868,7 +917,7 @@ function initArchetypeCharts(circuits) {
     const opts = getCommonOptions('Output Voltage Swing (V)', 'VCS Speed-Power FoM: FoM_VCS [V / (µs·µW)]', 'linear', 'linear', true);
     window.CHART_INSTANCES['chart-vcs'] = new Chart(ctxVCS, {
       type: 'scatter',
-      data: { datasets },
+      data: { datasets: withParetoEnvelope(datasets, 'max', 'max') },
       options: opts
     });
   }
@@ -903,7 +952,7 @@ function initArchetypeCharts(circuits) {
     const opts = getCommonOptions('Injected Current / Quanta (µA)', 'QCS Quantization FoM: FoM_QCS [nC / (mm²·pC)]', 'linear', 'logarithmic', true);
     window.CHART_INSTANCES['chart-qcs'] = new Chart(ctxQCS, {
       type: 'scatter',
-      data: { datasets },
+      data: { datasets: withParetoEnvelope(datasets, 'max', 'max') },
       options: opts
     });
   }
@@ -940,7 +989,7 @@ function initArchetypeCharts(circuits) {
     const opts = getCommonOptions('Channel Count', 'Modular Thermal-Density FoM: FoM_Modular [ch·mA / (mm²·°C)]', 'linear', 'linear', true);
     window.CHART_INSTANCES['chart-density'] = new Chart(ctxDensity, {
       type: 'scatter',
-      data: { datasets },
+      data: { datasets: withParetoEnvelope(datasets, 'max', 'max') },
       options: opts
     });
   }
@@ -977,7 +1026,7 @@ function initArchetypeCharts(circuits) {
     const opts = getCommonOptions('Artifact Recovery Latency (ms, target < 1.0 ms)', 'Closed-Loop FoM: FoM_CL [dB² / (ms·µW)]', 'logarithmic', 'logarithmic', true);
     window.CHART_INSTANCES['chart-closedloop'] = new Chart(ctxClosedLoop, {
       type: 'scatter',
-      data: { datasets },
+      data: { datasets: withParetoEnvelope(datasets, 'min', 'max') },
       options: opts
     });
   }
