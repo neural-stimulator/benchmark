@@ -11567,6 +11567,92 @@
     "pdf_path": "papers/2013-a-7-8v-neurostimulator-based-on-cascoded-low-voltage-silicon-on-sapphire-mos-transistors/paper.pdf"
   },
   {
+    "slug": "2013-a-bidirectional-neural-interface-with-a-hv-stimulator-and-a-lv-neural-amplifier",
+    "title": "A Bidirectional Neural Interface with a HV Stimulator and a LV Neural Amplifier",
+    "authors": "Ulrich Bihr, Thomas Ungru, Hongcheng Xu, Jens Anders, Joachim Becker, and Maurits Ortmanns",
+    "affiliations": "Institute of Microelectronics, University of Ulm, Ulm, Germany",
+    "publication": "IEEE Conference Proceedings (ISBN 978-1-4673-5762-3/13)",
+    "year": 2013,
+    "doi": "",
+    "tldr": "- **Problem:** Combined neural stimulators and recorders sharing a single supply domain suffer a fundamental trade-off: either the stimulator has low voltage compliance (VC) or the low-noise amplifier (LNA) wastes power under an unnecessarily high supply.\n- **Method:** Separate the supply domains—15 V for the current-steering stimulator and 3.3 V ($\\pm 1.65\\text{ V}$ around $V_{\\text{CM}} = 7.5\\text{ V}$, i.e., $V_{\\text{DDLNA}} = 9.15\\text{ V}$ and $V_{\\text{SSLNA}} = 5.85\\text{ V}$ in an isolated n-well)—and bridge them at the shared electrode using a high-voltage (HV) PMOS switch ($W = 50\\,\\mu\\text{m}$, $L = 2.9\\,\\mu\\text{m}$) plus active LV clamping transistors ($\\text{M}_{\\text{P7}}$, $\\text{M}_{\\text{P8}}$) to $V_{\\text{CM}}$.\n- **Main result:** Simulated in an XFAB $0.18\\,\\mu\\text{m}$ HV-CMOS process, the stimulator delivers up to $\\pm 15\\text{ mA}$ (5-bit resolution) with $13\\text{ V}$ voltage compliance (1 V to 14 V), while the LNA consumes $11.8\\,\\mu\\text{W}$ with $5.5\\,\\mu\\text{V}_{\\text{rms}}$ total input-referred noise (1 Hz to 100 kHz), $39\\text{ dB}$ gain, $95\\text{ dB}$ mean PSRR, and $100\\text{ dB}$ mean CMRR.\n- **Why it matters:** Demonstrates that HV stimulation and ultra-low-power LV neural recording can coexist on a single chip sharing the same electrode without sacrificing either voltage compliance or recording power efficiency.",
+    "structured_digest": {
+      "problem": "Combined neural stimulators and recorders sharing a single supply domain suffer a fundamental trade-off: either the stimulator has low voltage compliance (VC) or the low-noise amplifier (LNA) wastes power under an unnecessarily high supply.",
+      "method": "Separate the supply domains—15 V for the current-steering stimulator and 3.3 V ($\\pm 1.65\\text{ V}$ around $V_{\\text{CM}} = 7.5\\text{ V}$, i.e., $V_{\\text{DDLNA}} = 9.15\\text{ V}$ and $V_{\\text{SSLNA}} = 5.85\\text{ V}$ in an isolated n-well)—and bridge them at the shared electrode using a high-voltage (HV) PMOS switch ($W = 50\\,\\mu\\text{m}$, $L = 2.9\\,\\mu\\text{m}$) plus active LV clamping transistors ($\\text{M}_{\\text{P7}}$, $\\text{M}_{\\text{P8}}$) to $V_{\\text{CM}}$.",
+      "result": "Simulated in an XFAB $0.18\\,\\mu\\text{m}$ HV-CMOS process, the stimulator delivers up to $\\pm 15\\text{ mA}$ (5-bit resolution) with $13\\text{ V}$ voltage compliance (1 V to 14 V), while the LNA consumes $11.8\\,\\mu\\text{W}$ with $5.5\\,\\mu\\text{V}_{\\text{rms}}$ total input-referred noise (1 Hz to 100 kHz), $39\\text{ dB}$ gain, $95\\text{ dB}$ mean PSRR, and $100\\text{ dB}$ mean CMRR.\n- **Why it matters:** Demonstrates that HV stimulation and ultra-low-power LV neural recording can coexist on a single chip sharing the same electrode without sacrificing either voltage compliance or recording power efficiency."
+    },
+    "archetype": {
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
+    },
+    "technology": "0.18µm CMOS",
+    "voltage_compliance": "13 V",
+    "supply_voltage": "3.3 V and 15 V",
+    "max_current": "±15 mA",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "11.8 µW (LNA)",
+    "validation_model": "Bench Electrical (Dummy Load)",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Stimulator with HV-supply combined a recorder with LV-supply viaa HV-transistor.",
+        "image": "papers/2013-a-bidirectional-neural-interface-with-a-hv-stimulator-and-a-lv-neural-amplifier/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Basic functionality in the a) Stimulation phase b) Recording phase.",
+        "image": "papers/2013-a-bidirectional-neural-interface-with-a-hv-stimulator-and-a-lv-neural-amplifier/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Schematic of the stimulator.",
+        "image": "papers/2013-a-bidirectional-neural-interface-with-a-hv-stimulator-and-a-lv-neural-amplifier/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Schematic of the low-noise-ampliﬁer with the HV protection circuit.",
+        "image": "papers/2013-a-bidirectional-neural-interface-with-a-hv-stimulator-and-a-lv-neural-amplifier/figures/figure_04.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "On resistance (Ron) of the HV transistor with a drain and sourcepotential of VCM(7.5V) a gate potential of 0V.",
+        "image": "papers/2013-a-bidirectional-neural-interface-with-a-hv-stimulator-and-a-lv-neural-amplifier/figures/figure_06.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Input referred noise of the HV transistor with an ideal noiseless LNAand the added noise of the HV transistor and the real LNA.",
+        "image": "papers/2013-a-bidirectional-neural-interface-with-a-hv-stimulator-and-a-lv-neural-amplifier/figures/figure_05.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Simulated voltage compliance of the stimulator.",
+        "image": "papers/2013-a-bidirectional-neural-interface-with-a-hv-stimulator-and-a-lv-neural-amplifier/figures/figure_07.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "Transferfunction of the LNA with the HV transistor in front of it.",
+        "image": "papers/2013-a-bidirectional-neural-interface-with-a-hv-stimulator-and-a-lv-neural-amplifier/figures/figure_08.png"
+      },
+      {
+        "figure_number": "9",
+        "caption": "Stimulation pulse followed by a recording phase at the same electrode.a) Potential of the electrode; b) Potential between HV transistor and LNA.",
+        "image": "papers/2013-a-bidirectional-neural-interface-with-a-hv-stimulator-and-a-lv-neural-amplifier/figures/figure_09.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2013-a-bidirectional-neural-interface-with-a-hv-stimulator-and-a-lv-neural-amplifier/analysis.md",
+    "paper_md_path": "papers/2013-a-bidirectional-neural-interface-with-a-hv-stimulator-and-a-lv-neural-amplifier/paper.md",
+    "pdf_path": "papers/2013-a-bidirectional-neural-interface-with-a-hv-stimulator-and-a-lv-neural-amplifier/paper.pdf"
+  },
+  {
     "slug": "2013-a-cmos-neurostimulator-with-on-chip-dac-calibration-and-charge-balancing",
     "title": "A CMOS neurostimulator with on-chip DAC calibration and charge balancing",
     "authors": "Elliot Greenwald, Cheng Chen, Nitish Thakor, Christoph Maier, and Gert Cauwenberghs",
@@ -12018,6 +12104,92 @@
     "analysis_path": "papers/2013-a-fully-intraocular-high-density-self-calibrating-epiretinal-prosthesis/analysis.md",
     "paper_md_path": "papers/2013-a-fully-intraocular-high-density-self-calibrating-epiretinal-prosthesis/paper.md",
     "pdf_path": "papers/2013-a-fully-intraocular-high-density-self-calibrating-epiretinal-prosthesis/paper.pdf"
+  },
+  {
+    "slug": "2013-a-multi-channel-neural-stimulator-with-resonance-compensated-inductive-receiver-and-closed-loop-smart-power-management",
+    "title": "A Multi-channel Neural Stimulator with Resonance Compensated Inductive Receiver and Closed-loop Smart Power Management",
+    "authors": "Hongcheng Xu, Ulrich Bihr, Joachim Becker, and Maurits Ortmanns",
+    "affiliations": "Institute of Microelectronics, University of Ulm, Ulm, Germany",
+    "publication": "2013 IEEE International Symposium on Circuits and Systems (ISCAS)",
+    "year": 2013,
+    "doi": "10.1109/ISCAS.2013.6571923",
+    "tldr": "- **Problem:** High-Q inductive power links at 13.56 MHz suffer >70% efficiency loss from small (~10%) secondary capacitance or resonance mismatches, while open-loop power transfer and fixed high-voltage (HV) supplies waste power and cause excessive in-body heat dissipation in high-density epi-retinal implants.\n- **Method:** Combines an on-chip 8-unit inversion-mode HV PMOS varactor bank, a gradient-search resonance compensator (one-shot start-up calibration in <300 µs), transcutaneous closed-loop PA power control (via LSK backward link), and compliance-monitored self-adaptive HV supply (`VDDP`) in AMS 0.35 µm HV CMOS.\n- **Results:** In simulation, the resonance compensation shifts the receiver resonance from 14.1 MHz to 13.5 MHz ($\\Delta f_{\\text{MAX}} = 0.63\\text{ MHz}$) and increases shunt current from 1.12 mA (4.5% initial mismatch) to 2.29 mA, improving inductive link power transmission efficiency by a factor of 2; in measurement, automatic `VDDP` adaptation from 13.1 V to 8 V achieves up to 40% power savings for the implantable circuit.\n- **Why it matters:** Integrating varactor-based secondary resonance trimming with closed-loop PA control and per-load HV supply adaptation addresses both link-side and stimulator-side power dissipation without overstressing switching transistors.",
+    "structured_digest": {
+      "problem": "High-Q inductive power links at 13.56 MHz suffer >70% efficiency loss from small (~10%) secondary capacitance or resonance mismatches, while open-loop power transfer and fixed high-voltage (HV) supplies waste power and cause excessive in-body heat dissipation in high-density epi-retinal implants.",
+      "method": "Combines an on-chip 8-unit inversion-mode HV PMOS varactor bank, a gradient-search resonance compensator (one-shot start-up calibration in <300 µs), transcutaneous closed-loop PA power control (via LSK backward link), and compliance-monitored self-adaptive HV supply (`VDDP`) in AMS 0.35 µm HV CMOS.",
+      "result": "In simulation, the resonance compensation shifts the receiver resonance from 14.1 MHz to 13.5 MHz ($\\Delta f_{\\text{MAX}} = 0.63\\text{ MHz}$) and increases shunt current from 1.12 mA (4.5% initial mismatch) to 2.29 mA, improving inductive link power transmission efficiency by a factor of 2; in measurement, automatic `VDDP` adaptation from 13.1 V to 8 V achieves up to 40% power savings for the implantable circuit.\n- **Why it matters:** Integrating varactor-based secondary resonance trimming with closed-loop PA control and per-load HV supply adaptation addresses both link-side and stimulator-side power dissipation without overstressing switching transistors."
+    },
+    "archetype": {
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
+    },
+    "technology": "0.35 µm HV CMOS",
+    "voltage_compliance": "1.2 V",
+    "supply_voltage": "Not reported",
+    "max_current": "210 µA",
+    "efficiency": "70% efficiency",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "Bench Electrical (Dummy Load)",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Block diagram of the proposed multi-channel neural stimulator.",
+        "image": "papers/2013-a-multi-channel-neural-stimulator-with-resonance-compensated-inductive-receiver-and-closed-loop-smart-power-management/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Equivalent circuit model for an inductive power link with parallelresonant secondary.",
+        "image": "papers/2013-a-multi-channel-neural-stimulator-with-resonance-compensated-inductive-receiver-and-closed-loop-smart-power-management/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "The normalized link efﬁciency against the secondary resonancecapacitor C2 and the load resistor R퐿(a), and the normalized link efﬁciencyagainst C2 at R퐿=5kΩ (b). In the simulation, R1=R2=1Ω, L1=1.48휇H,L2=2.92휇H, f=13....",
+        "image": "papers/2013-a-multi-channel-neural-stimulator-with-resonance-compensated-inductive-receiver-and-closed-loop-smart-power-management/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Inversion mode HV PMOS varactor: circuit schematic (a), and smallsignal C-V characteristic (b).",
+        "image": "papers/2013-a-multi-channel-neural-stimulator-with-resonance-compensated-inductive-receiver-and-closed-loop-smart-power-management/figures/figure_04.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Circuit schematic of the resonance compensator (a) and the timingdiagram (b).",
+        "image": "papers/2013-a-multi-channel-neural-stimulator-with-resonance-compensated-inductive-receiver-and-closed-loop-smart-power-management/figures/figure_06.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Circuit schematic of the HV varactor driver.",
+        "image": "papers/2013-a-multi-channel-neural-stimulator-with-resonance-compensated-inductive-receiver-and-closed-loop-smart-power-management/figures/figure_05.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Simulated link transfer characteristics with the secondary resonancecompensation (unloaded case).",
+        "image": "papers/2013-a-multi-channel-neural-stimulator-with-resonance-compensated-inductive-receiver-and-closed-loop-smart-power-management/figures/figure_07.png"
+      },
+      {
+        "figure_number": "9",
+        "caption": "The voltage waveforms indicating the self-adaptive HV supply. Inthis measurement, stimulus current of 340휇A and 210휇A are applied to twoelectrodes (10kΩ resistor) located in different LSU.",
+        "image": "papers/2013-a-multi-channel-neural-stimulator-with-resonance-compensated-inductive-receiver-and-closed-loop-smart-power-management/figures/figure_09.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "Simulated output characteristics of the inductive receiver during theresonance compensation.",
+        "image": "papers/2013-a-multi-channel-neural-stimulator-with-resonance-compensated-inductive-receiver-and-closed-loop-smart-power-management/figures/figure_08.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2013-a-multi-channel-neural-stimulator-with-resonance-compensated-inductive-receiver-and-closed-loop-smart-power-management/analysis.md",
+    "paper_md_path": "papers/2013-a-multi-channel-neural-stimulator-with-resonance-compensated-inductive-receiver-and-closed-loop-smart-power-management/paper.md",
+    "pdf_path": "papers/2013-a-multi-channel-neural-stimulator-with-resonance-compensated-inductive-receiver-and-closed-loop-smart-power-management/paper.pdf"
   },
   {
     "slug": "2013-a-neural-stimulation-system-model-to-enhance-neural-integrated-circuit-design",
@@ -17279,7 +17451,7 @@
     "num_channels": "8",
     "charge_balancing": "Passive (25 Ω)",
     "residual_charge_after_charge_balancing": null,
-    "residual_dc_current_error_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": "0.034% mismatch",
     "area_per_channel": "Not reported",
     "standby_power": "Not reported",
     "validation_model": "In-Vitro Saline / MEA",
@@ -23765,7 +23937,7 @@
     "technology": "0.18 µm",
     "voltage_compliance": "3.3 V",
     "supply_voltage": "3.3 V",
-    "max_current": "Not reported",
+    "max_current": "60 µA",
     "efficiency": "Not reported",
     "num_channels": "8",
     "charge_balancing": "Passive Shorting",
@@ -24131,13 +24303,13 @@
     },
     "technology": "SMIC 180nm LV CMOS",
     "voltage_compliance": "9.8 V",
-    "supply_voltage": "Not reported",
+    "supply_voltage": "3.3 V (6×VDD = 19.8 V)",
     "max_current": "0~1 mA",
     "efficiency": "Not reported",
     "num_channels": "1",
     "charge_balancing": "Passive Shorting",
     "residual_charge_after_charge_balancing": null,
-    "residual_dc_current_error_after_charge_balancing": "0.225 nA",
+    "residual_dc_current_error_after_charge_balancing": "0.225 nA (@ 100 µA)",
     "area_per_channel": "Not reported",
     "standby_power": "Not reported",
     "validation_model": "Bench Electrical (Dummy Load)",
