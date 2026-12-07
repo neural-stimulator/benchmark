@@ -11567,6 +11567,154 @@
     "pdf_path": "papers/2013-a-7-8v-neurostimulator-based-on-cascoded-low-voltage-silicon-on-sapphire-mos-transistors/paper.pdf"
   },
   {
+    "slug": "2013-a-cmos-neurostimulator-with-on-chip-dac-calibration-and-charge-balancing",
+    "title": "A CMOS neurostimulator with on-chip DAC calibration and charge balancing",
+    "authors": "Elliot Greenwald, Cheng Chen, Nitish Thakor, Christoph Maier, and Gert Cauwenberghs",
+    "affiliations": "Department of Biomedical Engineering, Johns Hopkins University, Baltimore, MD 21218 (Greenwald, Chen, Thakor); Department of Bioengineering, Institute for Neural Computation, University of California - San Diego, La Jolla, CA 92093 (Maier, Cauwenberghs)",
+    "publication": "IEEE Conference Proceedings (ISBN 978-1-4799-1471-5)",
+    "year": 2013,
+    "doi": "",
+    "tldr": "- Presents a multi-channel (8-channel) biphasic neural stimulator fabricated in a 90 nm CMOS process with on-chip DAC calibration and anodic/cathodic current matching.\n- Uses two 16-bit sub-binary radix (MOST R-3R) current-mode DACs per channel and a modified regulated cascode output stage ($2V_{\\text{ds,sat}}$ compliance headroom from each rail).\n- Shares a single on-chip integrator/comparator calibration block across all channels to perform both coarse DAC linearization (8-bit resolution, DNL within $\\pm 0.5$ LSBs across 6 chips except 3 channels) and fine phase matching ($<50$ nA effective mismatch).\n- Demonstrates charge-balanced stimulation on a 10 nF capacitor ($<15$ mV drift over 10 pulses, $<15$ pC/pulse), in 10X PBS with a tungsten microelectrode, and *in-vivo* in rat thalamus/somatosensory cortex showing post-stimulus suppression (~100 ms) followed by rebound firing.",
+    "structured_digest": {},
+    "archetype": {
+      "id": "ccs",
+      "name": "Current-Controlled Stimulator (CCS)",
+      "badge": "Current-Mode",
+      "color": "#3b82f6",
+      "description": "Current-DAC or current-source output stages delivering programmable biphasic/monophasic rectangular current pulses with active or passive charge balancing."
+    },
+    "technology": "90 nm CMOS",
+    "voltage_compliance": "Not reported",
+    "supply_voltage": "Not reported",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "8",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": "1 nA",
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "In-Vivo Biological",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "2",
+        "caption": "(a) Circuit diagram for the R-3R splitter. (b) The calibration circuit consists of an integrator and comparator described previously [12].",
+        "image": "papers/2013-a-cmos-neurostimulator-with-on-chip-dac-calibration-and-charge-balancing/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "A modified regulated cascode, described in [13], serves as the output current source.",
+        "image": "papers/2013-a-cmos-neurostimulator-with-on-chip-dac-calibration-and-charge-balancing/figures/figure_03.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "(a) A train of 10 biphasic current pulses were applied to a capacitor. After 10 pulses, a < 15 m V offset has accumulated compared to baseline. (b) A train of 10 biphasic current pulses were applied to an electrode im...",
+        "image": "papers/2013-a-cmos-neurostimulator-with-on-chip-dac-calibration-and-charge-balancing/figures/figure_06.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Input output relationship of the DAC before (a) and after calibration (b). (c) Linearity is demonstrated by the differential non-linearity (DNL) bounded by ±O.5 LSBs. Plotted is the mean and standard deviation for eac...",
+        "image": "papers/2013-a-cmos-neurostimulator-with-on-chip-dac-calibration-and-charge-balancing/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "(a) Mean and standard deviation across six chips for the anodic and cathodic stimulation currents for the first 15 input codes after calibration. (b) Mean and standard deviation for the current error for the first 15...",
+        "image": "papers/2013-a-cmos-neurostimulator-with-on-chip-dac-calibration-and-charge-balancing/figures/figure_05.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Recording from the primary somatosensory cortex of a rat during stimulation of thalamus. Stimulation begins at t = O. Two unique classes (circles/squares) of spikes were detected.",
+        "image": "papers/2013-a-cmos-neurostimulator-with-on-chip-dac-calibration-and-charge-balancing/figures/figure_07.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "Peri-stimulus time histograms were created for the two detected classes of spikes. (a, c) Data were aligned to the end of all stimulation trains. (b,d) Control histograms were created by aligning all data to stimulati...",
+        "image": "papers/2013-a-cmos-neurostimulator-with-on-chip-dac-calibration-and-charge-balancing/figures/figure_08.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2013-a-cmos-neurostimulator-with-on-chip-dac-calibration-and-charge-balancing/analysis.md",
+    "paper_md_path": "papers/2013-a-cmos-neurostimulator-with-on-chip-dac-calibration-and-charge-balancing/paper.md",
+    "pdf_path": "papers/2013-a-cmos-neurostimulator-with-on-chip-dac-calibration-and-charge-balancing/paper.pdf"
+  },
+  {
+    "slug": "2013-a-current-mode-stimulator-circuit-with-two-step-charge-balancing-background-calibration",
+    "title": "A Current-mode Stimulator Circuit with Two-Step Charge Balancing Background Calibration",
+    "authors": "Anh Tuan Do¹, Yung Sern Tan¹, Gordon M. Xiong¹,², Cleo Choong², Zhi Hui Kong¹, K. S. Yeo¹",
+    "affiliations": "¹VIRTUS, School of EEE, Nanyang Technological University (NTU), Singapore 639798; ²Division of Materials Technology, School of Materials Science, NTU, Singapore 639798",
+    "publication": "2013 IEEE International Symposium on Circuits and Systems (ISCAS)",
+    "year": 2013,
+    "doi": "10.1109/ISCAS.2013.6571867",
+    "tldr": "- **Problem:** Biphasic current-mode neural stimulators suffer from anodic/cathodic current mismatch due to nanoscale CMOS process variations, causing DC residual charge accumulation that damages tissue unless kept below 100 nA (< 0.1% error at 1 mA, 10% duty cycle).\n- **Method:** A two-step background calibration (TBC) scheme first tunes the body-bias voltage ($V_{BB}$) of the output PMOS transistor ($P_x$) via a 6-bit capacitive voltage DAC to reduce current mismatch to < 1%, then periodically toggles between two adjacent DAC codes (`CODE1` and `CODE2`) when an excess charge sensor detects threshold drift ($\\pm 50\\ \\text{mV}$ on a 100 nF load).\n- **Key result:** With 10% $V_{th}$ variation injected on $P_x$ at 1 kHz stimulation (50 µs pulses, ~1.07 mA), the DC error current drops from 240 nA to 1.9 nA after 1 s (1000 cycles) and approaches 0.4 nA (< 0.4 nA) after 10 s.\n- **Why it matters:** Charge balancing is performed silently in the background without dedicated discharge phases, large blocking capacitors ($\\ge 100\\ \\text{nF}$), or complex analog matching circuits, making it suitable for high-density implantable stimulators in scaled CMOS.",
+    "structured_digest": {
+      "problem": "Biphasic current-mode neural stimulators suffer from anodic/cathodic current mismatch due to nanoscale CMOS process variations, causing DC residual charge accumulation that damages tissue unless kept below 100 nA (< 0.1% error at 1 mA, 10% duty cycle).",
+      "method": "A two-step background calibration (TBC) scheme first tunes the body-bias voltage ($V_{BB}$) of the output PMOS transistor ($P_x$) via a 6-bit capacitive voltage DAC to reduce current mismatch to < 1%, then periodically toggles between two adjacent DAC codes (`CODE1` and `CODE2`) when an excess charge sensor detects threshold drift ($\\pm 50\\ \\text{mV}$ on a 100 nF load).\n- **Key result:** With 10% $V_{th}$ variation injected on $P_x$ at 1 kHz stimulation (50 µs pulses, ~1.07 mA), the DC error current drops from 240 nA to 1.9 nA after 1 s (1000 cycles) and approaches 0.4 nA (< 0.4 nA) after 10 s.\n- **Why it matters:** Charge balancing is performed silently in the background without dedicated discharge phases, large blocking capacitors ($\\ge 100\\ \\text{nF}$), or complex analog matching circuits, making it suitable for high-density implantable stimulators in scaled CMOS.",
+      "result": "** With 10% $V_{th}$ variation injected on $P_x$ at 1 kHz stimulation (50 µs pulses, ~1.07 mA), the DC error current drops from 240 nA to 1.9 nA after 1 s (1000 cycles) and approaches 0.4 nA (< 0.4 nA) after 10 s.\n- **Why it matters:** Charge balancing is performed silently in the background without dedicated discharge phases, large blocking capacitors ($\\ge 100\\ \\text{nF}$), or complex analog matching circuits, making it suitable for high-density implantable stimulators in scaled CMOS."
+    },
+    "archetype": {
+      "id": "ccs",
+      "name": "Current-Controlled Stimulator (CCS)",
+      "badge": "Current-Mode",
+      "color": "#3b82f6",
+      "description": "Current-DAC or current-source output stages delivering programmable biphasic/monophasic rectangular current pulses with active or passive charge balancing."
+    },
+    "technology": "CMOS (Integrated Circuit)",
+    "voltage_compliance": "Not reported",
+    "supply_voltage": "Not reported",
+    "max_current": "1 mA",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": "0.4 nA",
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "Bench Electrical (Dummy Load)",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Simplified block diagram of the proposed charge balancing scheme.",
+        "image": "papers/2013-a-current-mode-stimulator-circuit-with-two-step-charge-balancing-background-calibration/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Circuit-level implementation of the current-mode DAC.",
+        "image": "papers/2013-a-current-mode-stimulator-circuit-with-two-step-charge-balancing-background-calibration/figures/figure_02.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Output of the voltage DAC versus different input code.",
+        "image": "papers/2013-a-current-mode-stimulator-circuit-with-two-step-charge-balancing-background-calibration/figures/figure_05.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Circuit-level implementation of the high-voltage output stage.",
+        "image": "papers/2013-a-current-mode-stimulator-circuit-with-two-step-charge-balancing-background-calibration/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Circuit-level implementation of the 6-bit voltage-mode DAC.",
+        "image": "papers/2013-a-current-mode-stimulator-circuit-with-two-step-charge-balancing-background-calibration/figures/figure_04.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Output voltage during a cycle of stimulation when (a) CODE = CODE1; VBB = 4.719 V (b) CODE = CODE2, VBB = 4.71 V.",
+        "image": "papers/2013-a-current-mode-stimulator-circuit-with-two-step-charge-balancing-background-calibration/figures/figure_07.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "Waveforms of several factors of the proposed design after 500 stimulation cycles. Note that the DC current approaches zero as the stimulation time gets longer.",
+        "image": "papers/2013-a-current-mode-stimulator-circuit-with-two-step-charge-balancing-background-calibration/figures/figure_08.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2013-a-current-mode-stimulator-circuit-with-two-step-charge-balancing-background-calibration/analysis.md",
+    "paper_md_path": "papers/2013-a-current-mode-stimulator-circuit-with-two-step-charge-balancing-background-calibration/paper.md",
+    "pdf_path": "papers/2013-a-current-mode-stimulator-circuit-with-two-step-charge-balancing-background-calibration/paper.pdf"
+  },
+  {
     "slug": "2013-a-fully-integrated-high-compliance-voltage-soc-for-epi-retinal-and-neural-prostheses",
     "title": "A Fully-Integrated High-Compliance Voltage SoC for Epi-Retinal and Neural Prostheses",
     "authors": "Yi-Kai Lo, Kuanfu Chen, Po-Min Wang, and Wentai Liu",
@@ -11870,6 +12018,186 @@
     "analysis_path": "papers/2013-a-fully-intraocular-high-density-self-calibrating-epiretinal-prosthesis/analysis.md",
     "paper_md_path": "papers/2013-a-fully-intraocular-high-density-self-calibrating-epiretinal-prosthesis/paper.md",
     "pdf_path": "papers/2013-a-fully-intraocular-high-density-self-calibrating-epiretinal-prosthesis/paper.pdf"
+  },
+  {
+    "slug": "2013-a-neural-stimulation-system-model-to-enhance-neural-integrated-circuit-design",
+    "title": "A Neural Stimulation System Model to Enhance Neural Integrated Circuit Design",
+    "authors": "Hailey DiSpirito (Student Member, IEEE), John Lachapelle (Member, IEEE), Bryan McLaughlin (Member, IEEE), Yitzhak Mendelson (Member, IEEE)",
+    "affiliations": "Worcester Polytechnic Institute, Worcester, MA (H. DiSpirito, Y. Mendelson); Draper Laboratory, Cambridge, MA 02139 (J. Lachapelle, B. McLaughlin)",
+    "publication": "2013 29th Southern Biomedical Engineering Conference (SBEC)",
+    "year": 2013,
+    "doi": "10.1109/SBEC.2013.13",
+    "tldr": "- Problem: Neural stimulation probe, module, and integrated circuit (IC) designs have historically lacked a unified system-to-device modeling approach, contributing to suboptimal in-vivo results.\n- Method: Built an end-to-end time-domain system model in Cadence Virtuoso integrating a biphasic stimulation source/digital control model, a full transistor-level 1-to-32 CMOS multiplexer IC with layout parasitic extraction (IBM 7HV), behavioral electrode/tissue interface models, resistive tissue connection models, and Verilog-A Hodgkin–Huxley neuron models.\n- Main Result: Optimized and fabricated a 1-input, 32-output neural stimulation multiplexer IC in IBM 7HV high-voltage CMOS; bench measurements demonstrate 350 mV P-P output on the addressed channel (CH01) for a 375 mV P-P biphasic input at 200 Hz, with 4 mV P-P leakage on an unaddressed channel (CH02), yielding 87.5 (38 dB) IC channel-to-channel isolation—exceeding the ~10 (20 dB) pad-to-pad isolation of the probe itself.\n- Why it matters: Enables co-optimization of IC switch impedance, chip area, and channel isolation against biological load and probe parasitics prior to foundry fabrication, supporting future distal lead-end active system-in-package stimulation arrays.",
+    "structured_digest": {
+      "problem": "Neural stimulation probe, module, and integrated circuit (IC) designs have historically lacked a unified system-to-device modeling approach, contributing to suboptimal in-vivo results.\n- Method: Built an end-to-end time-domain system model in Cadence Virtuoso integrating a biphasic stimulation source/digital control model, a full transistor-level 1-to-32 CMOS multiplexer IC with layout parasitic extraction (IBM 7HV), behavioral electrode/tissue interface models, resistive tissue connection models, and Verilog-A Hodgkin–Huxley neuron models.\n- Main Result: Optimized and fabricated a 1-input, 32-output neural stimulation multiplexer IC in IBM 7HV high-voltage CMOS; bench measurements demonstrate 350 mV P-P output on the addressed channel (CH01) for a 375 mV P-P biphasic input at 200 Hz, with 4 mV P-P leakage on an unaddressed channel (CH02), yielding 87.5 (38 dB) IC channel-to-channel isolation—exceeding the ~10 (20 dB) pad-to-pad isolation of the probe itself.\n- Why it matters: Enables co-optimization of IC switch impedance, chip area, and channel isolation against biological load and probe parasitics prior to foundry fabrication, supporting future distal lead-end active system-in-package stimulation arrays.",
+      "method": "Built an end-to-end time-domain system model in Cadence Virtuoso integrating a biphasic stimulation source/digital control model, a full transistor-level 1-to-32 CMOS multiplexer IC with layout parasitic extraction (IBM 7HV), behavioral electrode/tissue interface models, resistive tissue connection models, and Verilog-A Hodgkin–Huxley neuron models.\n- Main Result: Optimized and fabricated a 1-input, 32-output neural stimulation multiplexer IC in IBM 7HV high-voltage CMOS; bench measurements demonstrate 350 mV P-P output on the addressed channel (CH01) for a 375 mV P-P biphasic input at 200 Hz, with 4 mV P-P leakage on an unaddressed channel (CH02), yielding 87.5 (38 dB) IC channel-to-channel isolation—exceeding the ~10 (20 dB) pad-to-pad isolation of the probe itself.\n- Why it matters: Enables co-optimization of IC switch impedance, chip area, and channel isolation against biological load and probe parasitics prior to foundry fabrication, supporting future distal lead-end active system-in-package stimulation arrays.",
+      "result": "Optimized and fabricated a 1-input, 32-output neural stimulation multiplexer IC in IBM 7HV high-voltage CMOS; bench measurements demonstrate 350 mV P-P output on the addressed channel (CH01) for a 375 mV P-P biphasic input at 200 Hz, with 4 mV P-P leakage on an unaddressed channel (CH02), yielding 87.5 (38 dB) IC channel-to-channel isolation—exceeding the ~10 (20 dB) pad-to-pad isolation of the probe itself.\n- Why it matters: Enables co-optimization of IC switch impedance, chip area, and channel isolation against biological load and probe parasitics prior to foundry fabrication, supporting future distal lead-end active system-in-package stimulation arrays."
+    },
+    "archetype": {
+      "id": "hv_bcd",
+      "name": "High-Voltage BCD & Output Drivers",
+      "badge": "High-Voltage",
+      "color": "#f59e0b",
+      "description": "High-voltage BCD, DMOS, or stacked CMOS drivers providing >12V to 100V compliance for high-impedance microelectrodes and deep neural tissue."
+    },
+    "technology": "FPGA / Digital Front-End",
+    "voltage_compliance": "Not reported",
+    "supply_voltage": "Not reported",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "In-Vivo Biological",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Neural Stimulation System Model",
+        "image": "papers/2013-a-neural-stimulation-system-model-to-enhance-neural-integrated-circuit-design/figures/figure_01.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Neural Stimulation Multiplexer Measurements",
+        "image": "papers/2013-a-neural-stimulation-system-model-to-enhance-neural-integrated-circuit-design/figures/figure_03.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Simulation Result of biphasic stimulation pulse addressed to",
+        "image": "papers/2013-a-neural-stimulation-system-model-to-enhance-neural-integrated-circuit-design/figures/figure_02.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2013-a-neural-stimulation-system-model-to-enhance-neural-integrated-circuit-design/analysis.md",
+    "paper_md_path": "papers/2013-a-neural-stimulation-system-model-to-enhance-neural-integrated-circuit-design/paper.md",
+    "pdf_path": "papers/2013-a-neural-stimulation-system-model-to-enhance-neural-integrated-circuit-design/paper.pdf"
+  },
+  {
+    "slug": "2013-a-system-verification-platform-for-high-density-epiretinal-prostheses",
+    "title": "A System Verification Platform for High-Density Epiretinal Prostheses",
+    "authors": "Kuanfu Chen, Yi-Kai Lo, Zhi Yang, James D. Weiland, Mark S. Humayun, and Wentai Liu",
+    "affiliations": "K. Chen, Y.-K. Lo, W. Liu: Bioengineering Department and California NanoSystems Institute, University of California at Los Angeles, Los Angeles, CA 90095 USA; Z. Yang: Department of Electrical and Computer Engineering, National University of Singapore, Singapore; J. D. Weiland, M. S. Humayun: Department of Ophthalmology, Doheny Eye Institute, Keck School of Medicine, University of Southern California, Los Angeles, CA 90089 USA",
+    "publication": "IEEE Transactions on Biomedical Circuits and Systems (TBCAS)",
+    "year": 2013,
+    "doi": "10.1109/TBCAS.2012.2200103",
+    "tldr": "- **Problem:** Scaling epiretinal prostheses to hundreds or thousands of channels increases power demand, data bandwidth, and electrode impedance, making end-to-end hardware/software verification difficult when prior papers focus only on standalone stimulator ICs.\n- **Method:** Presents a complete four-unit system verification platform: (1) laptop-based primary image processing and stimulation scheduling, (2) dual-band inductive power (2 MHz, class-E) and DPSK data (22 MHz, 2 Mbps) telemetry with co-axial coils, (3) a 256-channel address-based epiretinal stimulator IC, and (4) dual real-time output verification via an FPGA pseudo-channel and a 256-channel LED array.\n- **Key Results:** Sequential stimulation scheduling reduced instantaneous current surge from 25.6 mA to 2.1 mA (≤ 21 active channels at once) and cut high-voltage rectifier droop from 1.6 V to 0.5 V; wireless power link peaked at 40% efficiency at 1.6–1.8 cm coil separation (50–150 mW); 2 Mbps DPSK data link achieved BER of $2.5 \\times 10^{-4}$ to $8 \\times 10^{-4}$ at 1.7 cm separation under 1–3 Vpp power interference.\n- **Why it matters:** Enables real-time visual debugging, coil/telemetry characterization, and software emulation of new stimulator features (e.g., neighbor-interpolation hole filling) prior to ASIC fabrication.",
+    "structured_digest": {
+      "problem": "Scaling epiretinal prostheses to hundreds or thousands of channels increases power demand, data bandwidth, and electrode impedance, making end-to-end hardware/software verification difficult when prior papers focus only on standalone stimulator ICs.",
+      "method": "Presents a complete four-unit system verification platform: (1) laptop-based primary image processing and stimulation scheduling, (2) dual-band inductive power (2 MHz, class-E) and DPSK data (22 MHz, 2 Mbps) telemetry with co-axial coils, (3) a 256-channel address-based epiretinal stimulator IC, and (4) dual real-time output verification via an FPGA pseudo-channel and a 256-channel LED array.\n- **Key Results:** Sequential stimulation scheduling reduced instantaneous current surge from 25.6 mA to 2.1 mA (≤ 21 active channels at once) and cut high-voltage rectifier droop from 1.6 V to 0.5 V; wireless power link peaked at 40% efficiency at 1.6–1.8 cm coil separation (50–150 mW); 2 Mbps DPSK data link achieved BER of $2.5 \\times 10^{-4}$ to $8 \\times 10^{-4}$ at 1.7 cm separation under 1–3 Vpp power interference.\n- **Why it matters:** Enables real-time visual debugging, coil/telemetry characterization, and software emulation of new stimulator features (e.g., neighbor-interpolation hole filling) prior to ASIC fabrication.",
+      "result": "** Sequential stimulation scheduling reduced instantaneous current surge from 25.6 mA to 2.1 mA (≤ 21 active channels at once) and cut high-voltage rectifier droop from 1.6 V to 0.5 V; wireless power link peaked at 40% efficiency at 1.6–1.8 cm coil separation (50–150 mW); 2 Mbps DPSK data link achieved BER of $2.5 \\times 10^{-4}$ to $8 \\times 10^{-4}$ at 1.7 cm separation under 1–3 Vpp power interference.\n- **Why it matters:** Enables real-time visual debugging, coil/telemetry characterization, and software emulation of new stimulator features (e.g., neighbor-interpolation hole filling) prior to ASIC fabrication."
+    },
+    "archetype": {
+      "id": "hv_bcd",
+      "name": "High-Voltage BCD & Output Drivers",
+      "badge": "High-Voltage",
+      "color": "#f59e0b",
+      "description": "High-voltage BCD, DMOS, or stacked CMOS drivers providing >12V to 100V compliance for high-impedance microelectrodes and deep neural tissue."
+    },
+    "technology": "32 V, 0.18 µm",
+    "voltage_compliance": "Not reported",
+    "supply_voltage": "Not reported",
+    "max_current": "3 to 500 µA",
+    "efficiency": "40% efficiency",
+    "num_channels": "256",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "5.3 × 5.1 mm²",
+    "standby_power": "Not reported",
+    "validation_model": "Bench Electrical (Dummy Load)",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Illustration of an epiretinal prosthesis. Images captured by the externalcamera are processed and wirelessly transmitted to the receiver in the internaldevice. The information is then converted to electrical pulses, w...",
+        "image": "papers/2013-a-system-verification-platform-for-high-density-epiretinal-prostheses/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "The system diagram of the veriﬁcation platform for epiretinal prostheses.",
+        "image": "papers/2013-a-system-verification-platform-for-high-density-epiretinal-prostheses/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "The veriﬁcation platform for epiretinal prostheses. The data in this picture ﬂow from left to right. Two pairs of co-axial coils link the primary and secondarydevices.",
+        "image": "papers/2013-a-system-verification-platform-for-high-density-epiretinal-prostheses/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "The (a) stimulator current consumption and (b) on-chip voltage levelof two cases. When all channels are on simultaneously, the on-chip voltage ispulled-down due to the huge instantaneous current and ﬁnite current sour...",
+        "image": "papers/2013-a-system-verification-platform-for-high-density-epiretinal-prostheses/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "The packet format protocol used in this system for wireless data transmission. The length of the data part is variable, while the other four parts are ﬁxedto 19 bits each.",
+        "image": "papers/2013-a-system-verification-platform-for-high-density-epiretinal-prostheses/figures/figure_05.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Schematic of dual-band telemetry. Two pairs of co-axial coils are used for the telemetry. The transmitter coils for power and data are driven by class-Eampliﬁers running at 2 MHz and 22 MHz, respectively.",
+        "image": "papers/2013-a-system-verification-platform-for-high-density-epiretinal-prostheses/figures/figure_06.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Examples of ﬂexible stimulation patterns thanks to the address-baseddata distribution scheme. Each circle in the ﬁgure represents an output stimula-tion channel. (a) One out of every four channels is on. (b) A speciﬁc...",
+        "image": "papers/2013-a-system-verification-platform-for-high-density-epiretinal-prostheses/figures/figure_07.png"
+      },
+      {
+        "figure_number": "9",
+        "caption": "The power ﬂuctuation caused by output stimuli. When all output chan-nels are on simultaneously, the huge instantaneous current drops the power railby 2 V. This dip can be reduced if stimuli are properly scheduled. In...",
+        "image": "papers/2013-a-system-verification-platform-for-high-density-epiretinal-prostheses/figures/figure_09.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "(a) The current ampliﬁer on the LED array board. Implemented using aprogrammable current source, this circuit multiplies the current from the stim-ulation IC to drive the LED. The power of the LED and the current ampl...",
+        "image": "papers/2013-a-system-verification-platform-for-high-density-epiretinal-prostheses/figures/figure_08.png"
+      },
+      {
+        "figure_number": "10",
+        "caption": "Voltage waveforms of power telemetry: transmitter power coil, re-ceiver power coil, and high voltage rectiﬁers. Note that the scale of the trans-mitter power coil is 10 times larger than others.",
+        "image": "papers/2013-a-system-verification-platform-for-high-density-epiretinal-prostheses/figures/figure_10.png"
+      },
+      {
+        "figure_number": "11",
+        "caption": "Power efﬁciency versus coil separation under three different powerreceiving levels: 50 mW, 100 mW, 150 mW. The power efﬁciency peaks whenthe coil separation is between 1.6 and 1.8 cm.",
+        "image": "papers/2013-a-system-verification-platform-for-high-density-epiretinal-prostheses/figures/figure_11.png"
+      },
+      {
+        "figure_number": "13",
+        "caption": "BER curves of wireless telemetry subsystem. The transmitted datapower is ﬁxed at 6 mW. The power interference (PI) level is set at 1 V, 2 V, and3 V peak-to-peak.",
+        "image": "papers/2013-a-system-verification-platform-for-high-density-epiretinal-prostheses/figures/figure_13.png"
+      },
+      {
+        "figure_number": "12",
+        "caption": "Experimental waveforms from wireless data telemetry. The distanceof both power and data coil pairs are 2 cm, and the power interference is 3.5 Vpp.A 180phase change is shown in the zoomed-in view.",
+        "image": "papers/2013-a-system-verification-platform-for-high-density-epiretinal-prostheses/figures/figure_12.png"
+      },
+      {
+        "figure_number": "14",
+        "caption": "System operation can be easily monitored with real-time visual feedback on the computer screens and the 256-channel LED array. The ﬁrst two columnsare displayed on the primary side computer; the third column is captur...",
+        "image": "papers/2013-a-system-verification-platform-for-high-density-epiretinal-prostheses/figures/figure_14.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": "I",
+        "caption": "PARAMETERS OF POWER AND DATA COILS",
+        "image": "papers/2013-a-system-verification-platform-for-high-density-epiretinal-prostheses/tables/table_01.png",
+        "md_file": "papers/2013-a-system-verification-platform-for-high-density-epiretinal-prostheses/tables/table_01.md"
+      },
+      {
+        "table_number": "II",
+        "caption": "LIST OF RECENT PUBLICATIONS ON THE STIMULATION ICS FOR RETINAL PROSTHESES",
+        "image": "papers/2013-a-system-verification-platform-for-high-density-epiretinal-prostheses/tables/table_01.png",
+        "md_file": "papers/2013-a-system-verification-platform-for-high-density-epiretinal-prostheses/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2013-a-system-verification-platform-for-high-density-epiretinal-prostheses/analysis.md",
+    "paper_md_path": "papers/2013-a-system-verification-platform-for-high-density-epiretinal-prostheses/paper.md",
+    "pdf_path": "papers/2013-a-system-verification-platform-for-high-density-epiretinal-prostheses/paper.pdf"
   },
   {
     "slug": "2013-ultrasonic-power-data-telemetry-and-neural-stimulator-with-ook-pm-signaling",
