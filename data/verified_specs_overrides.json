@@ -26,7 +26,8 @@
     "max_current": "1.8 mA"
   },
   "2007-long-term-monitoring-of-electrochemical-parameters-from-stimulated-neural-tissues": {
-    "max_current": "1 mA"
+    "max_current": "1 mA",
+    "supply_voltage": "1.8 V"
   },
   "2007-towards-a-reconfigurable-sense-and-stimulate-neural-interface-generating-biphasic-interleaved-stimulus": {
     "standby_power": "0.7–25.2 mW",
@@ -69,7 +70,8 @@
   },
   "2010-design-of-a-versatile-voltage-based-output-stage-for-implantable-neural-stimulators": {
     "standby_power": "< 15 µW",
-    "efficiency": "92%"
+    "efficiency": "92%",
+    "residual_charge_after_charge_balancing": "1.5 nC (1%)"
   },
   "2010-engineering-hope-with-biomimetic-microelectronic-systems": {
     "area_per_channel": "2.6 × 1.7 mm² (total)",
@@ -404,5 +406,44 @@
   },
   "2026-a-10-2-v-8-channel-neural-stimulator-with-nearly-constant-efficiency-across-90-current-range-and-a-tdm-adc-based-one-shot-charge-balancing-with-lt-6-mv": {
     "supply_voltage": "2.5 V / 1.2 V"
+  },
+  "2005-high-efficiency-wireless-power-transmission-with-digitally-configurable-stimulation-voltage-for-retinal-prosthesis": {
+    "supply_voltage": "8–15 V (VC)",
+    "max_current": "10 mA",
+    "standby_power": "185–266 mW (primary)",
+    "efficiency": "30% (power saving)"
+  },
+  "2005-implantable-cmos-based-stimulator-reader-design-for-retinal-prosthesis": {
+    "area_per_channel": "750 × 750 µm² (array)",
+    "max_current": "600 µA"
+  },
+  "2007-a-customizable-multi-channel-stimulator-for-cortical-neuroprosthesis": {
+    "supply_voltage": "9 V (battery)",
+    "voltage_compliance": "~1 V (electrode)",
+    "max_current": "200 µA",
+    "standby_power": "39.6 mW (4.4 mA @ 9 V)"
+  },
+  "2007-si-lsi-based-stimulators-for-retinal-prosthesis": {
+    "max_current": "500 µA"
+  },
+  "2008-cmos-lsi-based-multi-chip-flexible-retinal-prosthesis-device-for-subretinal-implantation": {
+    "area_per_channel": "600 × 600 µm² (unit chip)",
+    "supply_voltage": "5 V"
+  },
+  "2009-a-fast-and-safe-discharge-circuit-for-implantable-stimulators-using-a-depletion-transistor": {
+    "voltage_compliance": "10 V",
+    "max_current": "1 mA"
+  },
+  "2009-a-wireless-integrated-circuit-for-100-channel-charge-balanced-neural-stimulation": {
+    "area_per_channel": "4.6 × 5.4 mm² (total)",
+    "supply_voltage": "5 V (±2.5 V)",
+    "residual_charge_after_charge_balancing": "1.7 nC"
+  },
+  "2009-the-boston-retinal-prosthesis-a-15-channel-hermetic-wireless-neural-stimulator": {
+    "supply_voltage": "±2.5 V",
+    "max_current": "930 µA"
+  },
+  "2010-a-cmos-based-multichip-flexible-retinal-stimulator-for-simultaneous-multi-site-stimulation": {
+    "max_current": "1.05 mA (50–400 µA)"
   }
 }
