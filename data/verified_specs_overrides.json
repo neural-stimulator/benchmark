@@ -272,13 +272,16 @@
     "supply_voltage": "3–5 V"
   },
   "2025-a-compact-programmable-17-mv-to-10-v-compliant-current-source-for-neural-stimulation": {
-    "supply_voltage": "1.8 V"
+    "supply_voltage": "1.8 V",
+    "efficiency": "98% (peak)"
   },
   "2025-a-dac-design-using-5-v-high-voltage-process-for-driving-large-electrode-loads-of-neural-stimulators": {
     "max_current": "63 µA"
   },
   "2025-a-fully-balanced-biphasic-neurostimulator-with-body-coupled-powering-and-full-duplex-communication-via-baseband-load-shift-keying": {
-    "area_per_channel": "3.68 mm² (total)"
+    "area_per_channel": "3.68 mm² (total)",
+    "max_current": "100 µA",
+    "residual_charge_after_charge_balancing": "0.22 nC"
   },
   "2025-a-high-voltage-compliant-86-peak-efficiency-current-mode-stimulator-with-dynamic-voltage-supply-for-implantable-medical-devices": {
     "standby_power": "1.78 µW"
@@ -489,5 +492,15 @@
   "2025-a-12-channel-multi-electrode-temporal-interference-stimulation-multi-tis-driver-ic-with-high-voltage-amplifier-and-mismatch-calibration-technique": {
     "voltage_compliance": "±20 V",
     "max_current": "±2 mA"
+  },
+  "2025-a-charge-balanced-stimulators-with-a-twin-compensation-loop-for-evoked-neural-potential-sensing": {
+    "residual_dc_current_error_after_charge_balancing": "< 1% mismatch"
+  },
+  "2025-a-fully-integrated-many-electrodes-pulsed-voltage-control-architecture-for-arbitrary-waveform-neural-stimulation-with-high-energy-efficiency": {
+    "supply_voltage": "1.8 V / 5 V"
+  },
+  "2025-an-ultra-high-frequency-neural-stimulator-design-compatible-for-both-3-3-v-and-30-v-output": {
+    "supply_voltage": "3.3 V / 30 V",
+    "voltage_compliance": "30 V"
   }
 }
