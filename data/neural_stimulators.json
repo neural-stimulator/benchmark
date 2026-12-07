@@ -11801,6 +11801,82 @@
     "pdf_path": "papers/2013-a-current-mode-stimulator-circuit-with-two-step-charge-balancing-background-calibration/paper.pdf"
   },
   {
+    "slug": "2013-a-flexible-biphasic-pulse-generating-and-accurate-charge-balancing-stimulator-with-a-1-w-neural-recording-amplifier",
+    "title": "A Flexible Biphasic Pulse Generating and Accurate Charge Balancing Stimulator with a 1μW Neural Recording Amplifier",
+    "authors": "Hosung Chun, Omid Kavehei, Nhan Tran, and Stan Skafidas",
+    "affiliations": "Department of Electrical and Electronic Engineering, University of Melbourne, Melbourne, Australia",
+    "publication": "IEEE Conference Proceedings (ISBN 978-1-4673-5762-3/13)",
+    "year": 2013,
+    "doi": "",
+    "tldr": "- Problem: Chronic implantable neuro-prosthetic devices require accurate charge-balanced biphasic stimulation without the heavy power/area penalties of dedicated charge-monitoring circuits, alongside ultra-low-power, low-noise neural recording amplifiers.\n- Method: A 65nm CMOS dual-supply architecture combining a 3V dynamic current-copying stimulator (with 4-bit/5-bit DACs and 4 identical current-source transistors `M6`–`M9` for ascending/descending anodic scaling) and a 1V fully differential folded-cascode PMOS-input LNA with MOS-bipolar pseudo-resistors (`MP1`–`MP4`) and common-mode feedback.\n- Main result: Simulations demonstrate biphasic current pulses with anodic scaling factors of `0.25`, `0.5`, `1`, `2`, and `4` (both cathodic-first and anodic-first) achieving `< 1.8%` charge balance error (`< 0.1%` at 1:1), while the 1V LNA achieves 40 dB gain, 1.5 Hz–5.02 kHz passband, and 4.5 μVrms input-referred noise at 1 μW power consumption.\n- Why it matters: Enables compact, low-power, multi-channel bidirectional neural interfaces capable of flexible asymmetric charge-balanced stimulation waveforms without external charge-monitoring overhead.",
+    "structured_digest": {
+      "problem": "Chronic implantable neuro-prosthetic devices require accurate charge-balanced biphasic stimulation without the heavy power/area penalties of dedicated charge-monitoring circuits, alongside ultra-low-power, low-noise neural recording amplifiers.\n- Method: A 65nm CMOS dual-supply architecture combining a 3V dynamic current-copying stimulator (with 4-bit/5-bit DACs and 4 identical current-source transistors `M6`–`M9` for ascending/descending anodic scaling) and a 1V fully differential folded-cascode PMOS-input LNA with MOS-bipolar pseudo-resistors (`MP1`–`MP4`) and common-mode feedback.\n- Main result: Simulations demonstrate biphasic current pulses with anodic scaling factors of `0.25`, `0.5`, `1`, `2`, and `4` (both cathodic-first and anodic-first) achieving `< 1.8%` charge balance error (`< 0.1%` at 1:1), while the 1V LNA achieves 40 dB gain, 1.5 Hz–5.02 kHz passband, and 4.5 μVrms input-referred noise at 1 μW power consumption.\n- Why it matters: Enables compact, low-power, multi-channel bidirectional neural interfaces capable of flexible asymmetric charge-balanced stimulation waveforms without external charge-monitoring overhead.",
+      "method": "A 65nm CMOS dual-supply architecture combining a 3V dynamic current-copying stimulator (with 4-bit/5-bit DACs and 4 identical current-source transistors `M6`–`M9` for ascending/descending anodic scaling) and a 1V fully differential folded-cascode PMOS-input LNA with MOS-bipolar pseudo-resistors (`MP1`–`MP4`) and common-mode feedback.\n- Main result: Simulations demonstrate biphasic current pulses with anodic scaling factors of `0.25`, `0.5`, `1`, `2`, and `4` (both cathodic-first and anodic-first) achieving `< 1.8%` charge balance error (`< 0.1%` at 1:1), while the 1V LNA achieves 40 dB gain, 1.5 Hz–5.02 kHz passband, and 4.5 μVrms input-referred noise at 1 μW power consumption.\n- Why it matters: Enables compact, low-power, multi-channel bidirectional neural interfaces capable of flexible asymmetric charge-balanced stimulation waveforms without external charge-monitoring overhead.",
+      "result": "Simulations demonstrate biphasic current pulses with anodic scaling factors of `0.25`, `0.5`, `1`, `2`, and `4` (both cathodic-first and anodic-first) achieving `< 1.8%` charge balance error (`< 0.1%` at 1:1), while the 1V LNA achieves 40 dB gain, 1.5 Hz–5.02 kHz passband, and 4.5 μVrms input-referred noise at 1 μW power consumption.\n- Why it matters: Enables compact, low-power, multi-channel bidirectional neural interfaces capable of flexible asymmetric charge-balanced stimulation waveforms without external charge-monitoring overhead."
+    },
+    "archetype": {
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
+    },
+    "technology": "65nm",
+    "voltage_compliance": "Bounded by supply (3 V)",
+    "supply_voltage": "3 V",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": "< 0.1% mismatch",
+    "area_per_channel": "Not reported",
+    "standby_power": "1 µW",
+    "validation_model": "Bench Electrical (Dummy Load)",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "A General Implantable Multi-Channel Neural System",
+        "image": "papers/2013-a-flexible-biphasic-pulse-generating-and-accurate-charge-balancing-stimulator-with-a-1-w-neural-recording-amplifier/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Schematic of the Stimulator",
+        "image": "papers/2013-a-flexible-biphasic-pulse-generating-and-accurate-charge-balancing-stimulator-with-a-1-w-neural-recording-amplifier/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "displays the implemented fully differential neuralrecording ampliﬁer. MP1-P4 are utilised to implement a largefeedback resistor, as MOS-bipolar pseudo-resistors. Eachtransistor is sized 2μm x 2μm. Simulation shows tha...",
+        "image": "papers/2013-a-flexible-biphasic-pulse-generating-and-accurate-charge-balancing-stimulator-with-a-1-w-neural-recording-amplifier/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Fully Differential LNA (low-noise ampliﬁer) including commonmode feedback",
+        "image": "papers/2013-a-flexible-biphasic-pulse-generating-and-accurate-charge-balancing-stimulator-with-a-1-w-neural-recording-amplifier/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Simulation Results of Anodic Scaling - Cathodic Phase First",
+        "image": "papers/2013-a-flexible-biphasic-pulse-generating-and-accurate-charge-balancing-stimulator-with-a-1-w-neural-recording-amplifier/figures/figure_05.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Simulation Results of Anodic Scaling - Anodic Phase First",
+        "image": "papers/2013-a-flexible-biphasic-pulse-generating-and-accurate-charge-balancing-stimulator-with-a-1-w-neural-recording-amplifier/figures/figure_06.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Simulated Frequency Response of LNA",
+        "image": "papers/2013-a-flexible-biphasic-pulse-generating-and-accurate-charge-balancing-stimulator-with-a-1-w-neural-recording-amplifier/figures/figure_07.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2013-a-flexible-biphasic-pulse-generating-and-accurate-charge-balancing-stimulator-with-a-1-w-neural-recording-amplifier/analysis.md",
+    "paper_md_path": "papers/2013-a-flexible-biphasic-pulse-generating-and-accurate-charge-balancing-stimulator-with-a-1-w-neural-recording-amplifier/paper.md",
+    "pdf_path": "papers/2013-a-flexible-biphasic-pulse-generating-and-accurate-charge-balancing-stimulator-with-a-1-w-neural-recording-amplifier/paper.pdf"
+  },
+  {
     "slug": "2013-a-fully-integrated-high-compliance-voltage-soc-for-epi-retinal-and-neural-prostheses",
     "title": "A Fully-Integrated High-Compliance Voltage SoC for Epi-Retinal and Neural Prostheses",
     "authors": "Yi-Kai Lo, Kuanfu Chen, Po-Min Wang, and Wentai Liu",
@@ -12441,6 +12517,437 @@
     "analysis_path": "papers/2013-a-system-verification-platform-for-high-density-epiretinal-prostheses/analysis.md",
     "paper_md_path": "papers/2013-a-system-verification-platform-for-high-density-epiretinal-prostheses/paper.md",
     "pdf_path": "papers/2013-a-system-verification-platform-for-high-density-epiretinal-prostheses/paper.pdf"
+  },
+  {
+    "slug": "2013-a-transistor-only-power-efficient-high-frequency-voltage-mode-stimulator-for-a-multichannel-system",
+    "title": "A transistor-only power-efficient high-frequency voltage-mode stimulator for a multichannel system",
+    "authors": "Marijn N. van Dongen, Wouter A. Serdijn",
+    "affiliations": "Biomedical Electronics Laboratory, Delft University of Technology, The Netherlands (`M.N.vanDongen@tudelft.nl`)",
+    "publication": "IEEE Conference Proceedings (ISBN 978-1-4799-1471-5/13)",
+    "year": 2013,
+    "doi": "",
+    "tldr": "- **Problem:** Linear output stages in implantable neural stimulators suffer from low power efficiency when the output voltage is much lower than the supply voltage, while prior switched-mode stimulators require bulky external passive components (e.g., inductors) per channel or degrade in multichannel efficiency.\n- **Method:** Proposes a transistor-only, high-frequency ($f_{\\text{sw}} = 200\\text{ kHz}$) PWM voltage-mode H-bridge stimulator requiring only $2N$ transistors for an $N$-electrode multichannel system, relying on the axon membrane time constant ($\\tau_m = 19.5\\ \\mu\\text{s}$) to low-pass filter the switching pulses.\n- **Main Result:** System-level simulations using AMS $0.18\\ \\mu\\text{m}$ high-voltage (20 V) transistor parameters predict power efficiencies above 80% over a wide output range ($\\delta = 0.1$ to $0.5$); a discrete-component prototype with dynamic ADC-based charge cancellation successfully elicited sensation in a human subject (electrodes placed in the mouth) with intensity controllable via duty cycle $\\delta$.\n- **Why It Matters:** Eliminates all external inductors and filter capacitors while preserving independent, concurrent multichannel stimulation and >80% efficiency, making high-channel-count fully implantable stimulators more compact.",
+    "structured_digest": {
+      "problem": "Linear output stages in implantable neural stimulators suffer from low power efficiency when the output voltage is much lower than the supply voltage, while prior switched-mode stimulators require bulky external passive components (e.g., inductors) per channel or degrade in multichannel efficiency.",
+      "method": "Proposes a transistor-only, high-frequency ($f_{\\text{sw}} = 200\\text{ kHz}$) PWM voltage-mode H-bridge stimulator requiring only $2N$ transistors for an $N$-electrode multichannel system, relying on the axon membrane time constant ($\\tau_m = 19.5\\ \\mu\\text{s}$) to low-pass filter the switching pulses.",
+      "result": "System-level simulations using AMS $0.18\\ \\mu\\text{m}$ high-voltage (20 V) transistor parameters predict power efficiencies above 80% over a wide output range ($\\delta = 0.1$ to $0.5$); a discrete-component prototype with dynamic ADC-based charge cancellation successfully elicited sensation in a human subject (electrodes placed in the mouth) with intensity controllable via duty cycle $\\delta$.\n- **Why It Matters:** Eliminates all external inductors and filter capacitors while preserving independent, concurrent multichannel stimulation and >80% efficiency, making high-channel-count fully implantable stimulators more compact."
+    },
+    "archetype": {
+      "id": "hv_bcd",
+      "name": "High-Voltage BCD & Output Drivers",
+      "badge": "High-Voltage",
+      "color": "#f59e0b",
+      "description": "High-voltage BCD, DMOS, or stacked CMOS drivers providing >12V to 100V compliance for high-impedance microelectrodes and deep neural tissue."
+    },
+    "technology": "0.18 µm HV (20 V) CMOS",
+    "voltage_compliance": "Not reported",
+    "supply_voltage": "Not reported",
+    "max_current": "Not reported",
+    "efficiency": "80% efficiency",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "In-Vitro Saline / MEA",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "System design a) of the proposed stimulator system (S1 −S4) withthe parasitic capacitors Cel as well as the tissue model consisting of Rs andCdl. In b) a system level simulation of Vstim during a biphasic stimulationc...",
+        "image": "papers/2013-a-transistor-only-power-efficient-high-frequency-voltage-mode-stimulator-for-a-multichannel-system/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "System simulations of the power efﬁciency incorporating Ron, Cgateand Cel for various switch dimensions M. The blue line corresponds witha high impedance load (Rs = 10 kΩ, Cdl = 10 nF), the black lines with alow imped...",
+        "image": "papers/2013-a-transistor-only-power-efficient-high-frequency-voltage-mode-stimulator-for-a-multichannel-system/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Voltage over Rs and Cdl during during the stimulation cycle ofFigure 1b",
+        "image": "papers/2013-a-transistor-only-power-efficient-high-frequency-voltage-mode-stimulator-for-a-multichannel-system/figures/figure_03.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Membrane voltage of an axon stimulated by an electric ﬁeld withthe shape depicted in Figure 3a.",
+        "image": "papers/2013-a-transistor-only-power-efficient-high-frequency-voltage-mode-stimulator-for-a-multichannel-system/figures/figure_05.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Axon cable model and its orientation with respect to an electrodemodeled as a point source",
+        "image": "papers/2013-a-transistor-only-power-efficient-high-frequency-voltage-mode-stimulator-for-a-multichannel-system/figures/figure_04.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Circuit design of the prototype. A variable duty cycle generator isused to create a PWM signal for the NMOS transistors.",
+        "image": "papers/2013-a-transistor-only-power-efficient-high-frequency-voltage-mode-stimulator-for-a-multichannel-system/figures/figure_06.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Measurement results of the load voltage during a full stimulationcycle. In a) the load is a Rs = 5.6 kΩ, Cdl = 39 nF model, in b) the loadis a pair of electrodes placed in the mouth of a subject",
+        "image": "papers/2013-a-transistor-only-power-efficient-high-frequency-voltage-mode-stimulator-for-a-multichannel-system/figures/figure_07.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": "I",
+        "caption": "AXON PROPERTIES USED FOR THE SUBTHRESHOLD MODEL [4]",
+        "image": "papers/2013-a-transistor-only-power-efficient-high-frequency-voltage-mode-stimulator-for-a-multichannel-system/tables/table_01.png",
+        "md_file": "papers/2013-a-transistor-only-power-efficient-high-frequency-voltage-mode-stimulator-for-a-multichannel-system/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2013-a-transistor-only-power-efficient-high-frequency-voltage-mode-stimulator-for-a-multichannel-system/analysis.md",
+    "paper_md_path": "papers/2013-a-transistor-only-power-efficient-high-frequency-voltage-mode-stimulator-for-a-multichannel-system/paper.md",
+    "pdf_path": "papers/2013-a-transistor-only-power-efficient-high-frequency-voltage-mode-stimulator-for-a-multichannel-system/paper.pdf"
+  },
+  {
+    "slug": "2013-cmut-ultrasonic-power-link-front-end-for-wireless-power-transfer-deep-in-body",
+    "title": "CMUT Ultrasonic Power Link Front-end for Wireless Power Transfer Deep in Body",
+    "authors": "Saoni Banerji, Wang Ling Goh, Jia Hao Cheong, Minkyu Je",
+    "affiliations": "1. Institute of Microelectronics, A\\STAR (Agency for Science, Technology and Research), Singapore; 2. Nanyang Technological University, Singapore",
+    "publication": "2013 IEEE MTT-S International Microwave Workshop Series on RF and Wireless Technologies for Biomedical and Healthcare Applications (IMWS-BIO)",
+    "year": 2013,
+    "doi": "",
+    "tldr": "- **Problem:** Deeply implanted medical devices (IMDs, e.g., at 70 mm tissue depth) suffer severe efficiency degradation with inductive/RF wireless power links, while standard capacitive micromachined ultrasonic transducers (CMUTs) require an external DC bias that is unavailable at cold start-up.\n- **Method:** Interfaces a precharged (zero-external-DC-bias) 380 kHz CMUT with a 0.18-µm CMOS ultrasonic power link front-end comprising a 3-stage self-$V_{\\text{th}}$-cancelled differential-drive rectifier, a clock extractor (amplifier + Schmitt trigger + buffer), a non-overlapping phase generator with clock booster, and an 8-stage voltage doubler charge pump.\n- **Main Result:** In simulation with a 300-kΩ load (emulating a 60-µA neural stimulator at 17 V), the rectifier achieves 88% PCE (1.6 V DC output after 50 µs), the charge pump achieves 45% PCE to generate 17 V DC, and the end-to-end link achieves 0.3% overall power efficiency at 70 mm fat-tissue depth (assuming 76% CMUT efficiency and 260 mW transmitter power).\n- **Significance:** Demonstrates a battery-less, CMOS-integrable ultrasonic power front-end capable of generating high-voltage (17 V) stimulation supplies deep inside the body without an external CMUT bias supply.",
+    "structured_digest": {
+      "problem": "Deeply implanted medical devices (IMDs, e.g., at 70 mm tissue depth) suffer severe efficiency degradation with inductive/RF wireless power links, while standard capacitive micromachined ultrasonic transducers (CMUTs) require an external DC bias that is unavailable at cold start-up.",
+      "method": "Interfaces a precharged (zero-external-DC-bias) 380 kHz CMUT with a 0.18-µm CMOS ultrasonic power link front-end comprising a 3-stage self-$V_{\\text{th}}$-cancelled differential-drive rectifier, a clock extractor (amplifier + Schmitt trigger + buffer), a non-overlapping phase generator with clock booster, and an 8-stage voltage doubler charge pump.",
+      "result": "In simulation with a 300-kΩ load (emulating a 60-µA neural stimulator at 17 V), the rectifier achieves 88% PCE (1.6 V DC output after 50 µs), the charge pump achieves 45% PCE to generate 17 V DC, and the end-to-end link achieves 0.3% overall power efficiency at 70 mm fat-tissue depth (assuming 76% CMUT efficiency and 260 mW transmitter power).",
+      "significance": "Demonstrates a battery-less, CMOS-integrable ultrasonic power front-end capable of generating high-voltage (17 V) stimulation supplies deep inside the body without an external CMUT bias supply."
+    },
+    "archetype": {
+      "id": "hv_bcd",
+      "name": "High-Voltage BCD & Output Drivers",
+      "badge": "High-Voltage",
+      "color": "#f59e0b",
+      "description": "High-voltage BCD, DMOS, or stacked CMOS drivers providing >12V to 100V compliance for high-impedance microelectrodes and deep neural tissue."
+    },
+    "technology": "0.18 µm CMOS",
+    "voltage_compliance": "Not reported",
+    "supply_voltage": "Not reported",
+    "max_current": "Not reported",
+    "efficiency": "76% efficiency",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "Bench Electrical (Dummy Load)",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Block diagram of proposed ultrasonic power link front-end.",
+        "image": "papers/2013-cmut-ultrasonic-power-link-front-end-for-wireless-power-transfer-deep-in-body/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "(a) Block diagram of a 3-stage rectifier, (b) schematic of asingle stage rectifier.",
+        "image": "papers/2013-cmut-ultrasonic-power-link-front-end-for-wireless-power-transfer-deep-in-body/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "(a) Schematic of a 2-stage voltage doubler charge pump, (b) timing diagram of the clock control for voltage doubler charge pump.",
+        "image": "papers/2013-cmut-ultrasonic-power-link-front-end-for-wireless-power-transfer-deep-in-body/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Schematic of clock extractor circuit.",
+        "image": "papers/2013-cmut-ultrasonic-power-link-front-end-for-wireless-power-transfer-deep-in-body/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Simulation model of CMUT.",
+        "image": "papers/2013-cmut-ultrasonic-power-link-front-end-for-wireless-power-transfer-deep-in-body/figures/figure_05.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Simulation results of the ultrasonic power link.",
+        "image": "papers/2013-cmut-ultrasonic-power-link-front-end-for-wireless-power-transfer-deep-in-body/figures/figure_06.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2013-cmut-ultrasonic-power-link-front-end-for-wireless-power-transfer-deep-in-body/analysis.md",
+    "paper_md_path": "papers/2013-cmut-ultrasonic-power-link-front-end-for-wireless-power-transfer-deep-in-body/paper.md",
+    "pdf_path": "papers/2013-cmut-ultrasonic-power-link-front-end-for-wireless-power-transfer-deep-in-body/paper.pdf"
+  },
+  {
+    "slug": "2013-design-of-an-implantable-stimulator-asic-with-self-adapting-supply",
+    "title": "Design of An Implantable Stimulator ASIC With Self-Adapting Supply",
+    "authors": "Xiao Liu, Andreas Demosthenous, Dai Jiang, Nick Donaldson",
+    "affiliations": "Xiao Liu: School of Engineering and Design, Brunel University, Kingston Lane, Uxbridge UB8 3PH, United Kingdom (`xiao.liu@brunel.ac.uk`); Andreas Demosthenous, Dai Jiang: Department of Electronic and Electrical Engineering, University College London, London WC1E 6BT, United Kingdom (`a.demosthenous@ucl.ac.uk`); Nick Donaldson: Department of Medical Physics and Bioengineering, University College London, London WC1E 6BT, United Kingdom",
+    "publication": "IEEE Conference Proceedings (ISBN 978-1-4673-5762-3/13)",
+    "year": 2013,
+    "doi": "",
+    "tldr": "- Problem: Implantable Active Book stimulators use an 18 V supply (`VDDA`) to support worst-case 8 mA stimulation into 2 kΩ electrode-tissue impedance, wasting power, generating heat near sensitive spinal canal tissue, and increasing electrolysis risk during cable failure when lower currents or impedances are used.\n- Method: The authors design a stimulator ASIC in a 0.6-µm HV CMOS process that measures peak anode voltage (sampled 2 µs before the end of stimulation) or `VDDA` using a 1/3.6 resistor attenuator, a 3-bit (8-threshold) flash ADC powered from a 5 V supply, and a 7-bit Five-1s modulator that transmits the quantized voltage back to the central implant hub over the bidirectional `INOUT` (`INPUT`) line using an on-chip 100 kHz RC oscillator.\n- Main result: Cadence Virtuoso simulations validate programming of 8 mA stimulus current, peak anode voltage measurement (4 mA per anode into 1.5 kΩ + 1 µF reaching ~10 V, reported as `1101011` corresponding to 9.75–11.25 V), hub `VDDA` step-down from 18 V to 13.5 V, and subsequent `VDDA` verification (`1100111` corresponding to 12.75–14.25 V).\n- Why it matters: Enables closed-loop supply adaptation over the existing five-wire Active Book cable without adding extra wires through the dura.",
+    "structured_digest": {
+      "problem": "Implantable Active Book stimulators use an 18 V supply (`VDDA`) to support worst-case 8 mA stimulation into 2 kΩ electrode-tissue impedance, wasting power, generating heat near sensitive spinal canal tissue, and increasing electrolysis risk during cable failure when lower currents or impedances are used.\n- Method: The authors design a stimulator ASIC in a 0.6-µm HV CMOS process that measures peak anode voltage (sampled 2 µs before the end of stimulation) or `VDDA` using a 1/3.6 resistor attenuator, a 3-bit (8-threshold) flash ADC powered from a 5 V supply, and a 7-bit Five-1s modulator that transmits the quantized voltage back to the central implant hub over the bidirectional `INOUT` (`INPUT`) line using an on-chip 100 kHz RC oscillator.\n- Main result: Cadence Virtuoso simulations validate programming of 8 mA stimulus current, peak anode voltage measurement (4 mA per anode into 1.5 kΩ + 1 µF reaching ~10 V, reported as `1101011` corresponding to 9.75–11.25 V), hub `VDDA` step-down from 18 V to 13.5 V, and subsequent `VDDA` verification (`1100111` corresponding to 12.75–14.25 V).\n- Why it matters: Enables closed-loop supply adaptation over the existing five-wire Active Book cable without adding extra wires through the dura.",
+      "method": "The authors design a stimulator ASIC in a 0.6-µm HV CMOS process that measures peak anode voltage (sampled 2 µs before the end of stimulation) or `VDDA` using a 1/3.6 resistor attenuator, a 3-bit (8-threshold) flash ADC powered from a 5 V supply, and a 7-bit Five-1s modulator that transmits the quantized voltage back to the central implant hub over the bidirectional `INOUT` (`INPUT`) line using an on-chip 100 kHz RC oscillator.\n- Main result: Cadence Virtuoso simulations validate programming of 8 mA stimulus current, peak anode voltage measurement (4 mA per anode into 1.5 kΩ + 1 µF reaching ~10 V, reported as `1101011` corresponding to 9.75–11.25 V), hub `VDDA` step-down from 18 V to 13.5 V, and subsequent `VDDA` verification (`1100111` corresponding to 12.75–14.25 V).\n- Why it matters: Enables closed-loop supply adaptation over the existing five-wire Active Book cable without adding extra wires through the dura.",
+      "result": "Cadence Virtuoso simulations validate programming of 8 mA stimulus current, peak anode voltage measurement (4 mA per anode into 1.5 kΩ + 1 µF reaching ~10 V, reported as `1101011` corresponding to 9.75–11.25 V), hub `VDDA` step-down from 18 V to 13.5 V, and subsequent `VDDA` verification (`1100111` corresponding to 12.75–14.25 V).\n- Why it matters: Enables closed-loop supply adaptation over the existing five-wire Active Book cable without adding extra wires through the dura."
+    },
+    "archetype": {
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
+    },
+    "technology": "0.6 µm high-voltage (HV) CMOS",
+    "voltage_compliance": "Bounded by supply (18 V)",
+    "supply_voltage": "18 V",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "Simulation Only",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "A stimulation system using Active Books. For simplicity, only one Active Book is drawn.",
+        "image": "papers/2013-design-of-an-implantable-stimulator-asic-with-self-adapting-supply/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Generation of the control signals for the Active Book ASIC from the demodulated pulse train (TX).",
+        "image": "papers/2013-design-of-an-implantable-stimulator-asic-with-self-adapting-supply/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Control signals for generating stimulation profiles and adjustingsettings.",
+        "image": "papers/2013-design-of-an-implantable-stimulator-asic-with-self-adapting-supply/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Block diagram of the new stimulator chip.",
+        "image": "papers/2013-design-of-an-implantable-stimulator-asic-with-self-adapting-supply/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Circuit diagram of the monitoring circuit.",
+        "image": "papers/2013-design-of-an-implantable-stimulator-asic-with-self-adapting-supply/figures/figure_05.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "The program to perform various measurement functions on the stimulator chip.",
+        "image": "papers/2013-design-of-an-implantable-stimulator-asic-with-self-adapting-supply/figures/figure_06.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Measurement of the anode voltage.",
+        "image": "papers/2013-design-of-an-implantable-stimulator-asic-with-self-adapting-supply/figures/figure_07.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "Measurement of the VDDA voltage.",
+        "image": "papers/2013-design-of-an-implantable-stimulator-asic-with-self-adapting-supply/figures/figure_08.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": "I",
+        "caption": "COMMAND PROTOCOL",
+        "image": "papers/2013-design-of-an-implantable-stimulator-asic-with-self-adapting-supply/tables/table_01.png",
+        "md_file": "papers/2013-design-of-an-implantable-stimulator-asic-with-self-adapting-supply/tables/table_01.md"
+      },
+      {
+        "table_number": "II",
+        "caption": "FIVE-1S MODULATOR",
+        "image": "papers/2013-design-of-an-implantable-stimulator-asic-with-self-adapting-supply/tables/table_01.png",
+        "md_file": "papers/2013-design-of-an-implantable-stimulator-asic-with-self-adapting-supply/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2013-design-of-an-implantable-stimulator-asic-with-self-adapting-supply/analysis.md",
+    "paper_md_path": "papers/2013-design-of-an-implantable-stimulator-asic-with-self-adapting-supply/paper.md",
+    "pdf_path": "papers/2013-design-of-an-implantable-stimulator-asic-with-self-adapting-supply/paper.pdf"
+  },
+  {
+    "slug": "2013-evaluation-of-a-noninvasive-command-scheme-for-upper-limb-prostheses-in-a-virtual-reality-reach-and-grasp-task",
+    "title": "Evaluation of a Noninvasive Command Scheme for Upper-Limb Prostheses in a Virtual Reality Reach and Grasp Task",
+    "authors": "Rahul R. Kaliki, Rahman Davoodi, and Gerald E. Loeb",
+    "affiliations": "R. R. Kaliki: Infinite Biomedical Technologies, Baltimore, MD 21218 USA; R. Davoodi, G. E. Loeb: Department of Biomedical Engineering, University of Southern California, Los Angeles, CA 90089 USA",
+    "publication": "IEEE Transactions on Biomedical Engineering",
+    "year": 2013,
+    "doi": "10.1109/TBME.2012.2185494",
+    "tldr": "- **Problem:** C5/C6 tetraplegic patients and transhumeral amputees lack intuitive, noninvasive command signals to simultaneously control at least 5 degrees of freedom (DOF) of an upper-limb prosthesis (3D hand position, forearm orientation, and hand opening/grasping).\n- **Method:** The authors evaluate a noninvasive inferential command scheme (ICS) that uses three artificial neural networks (ANN1–ANN3) and sternoclavicular kinematics ($S_{FE}$, $S_{IER}$, $S_{ABAD}$, $SC_{DE}$, $SC_{PR}$) to infer elbow flexion/extension ($E_{FE}$), forearm pronation/supination ($F_{PS}$), and deconvolved grasp commands in a 3D virtual reality (VR) reach-and-grasp task.\n- **Main result:** Across 10 sessions, 4 able-bodied ICS subjects improved trial completion rate from 70% (SD = 20%) in session 1 to 98% (SD = 3%) in session 10, and reduced mean trial time from 39.52 s (SD = 5.39 s) to 9.49 s (SD = 1.52 s), compared to 5.76 s (SD = 1.65 s) for 4 Natural Control subjects using full motion capture.\n- **Generalization:** Even when switching every other session to poorly correlated between-subject ANNs ($R^2$ as low as 0.01–0.45), ICS subjects learned to compensate after session 5–6 with no apparent degradation in completion rate or mean trial time.\n- **Why it matters:** Demonstrates that human subjects can adapt to intrinsic errors of pretrained postural-synergy ANNs in closed-loop VR control, supporting noninvasive shoulder-based prosthetic control either standalone or paired with invasive interfaces like targeted muscle reinnervation (TMR).",
+    "structured_digest": {
+      "problem": "C5/C6 tetraplegic patients and transhumeral amputees lack intuitive, noninvasive command signals to simultaneously control at least 5 degrees of freedom (DOF) of an upper-limb prosthesis (3D hand position, forearm orientation, and hand opening/grasping).",
+      "method": "The authors evaluate a noninvasive inferential command scheme (ICS) that uses three artificial neural networks (ANN1–ANN3) and sternoclavicular kinematics ($S_{FE}$, $S_{IER}$, $S_{ABAD}$, $SC_{DE}$, $SC_{PR}$) to infer elbow flexion/extension ($E_{FE}$), forearm pronation/supination ($F_{PS}$), and deconvolved grasp commands in a 3D virtual reality (VR) reach-and-grasp task.",
+      "result": "Across 10 sessions, 4 able-bodied ICS subjects improved trial completion rate from 70% (SD = 20%) in session 1 to 98% (SD = 3%) in session 10, and reduced mean trial time from 39.52 s (SD = 5.39 s) to 9.49 s (SD = 1.52 s), compared to 5.76 s (SD = 1.65 s) for 4 Natural Control subjects using full motion capture.\n- **Generalization:** Even when switching every other session to poorly correlated between-subject ANNs ($R^2$ as low as 0.01–0.45), ICS subjects learned to compensate after session 5–6 with no apparent degradation in completion rate or mean trial time.\n- **Why it matters:** Demonstrates that human subjects can adapt to intrinsic errors of pretrained postural-synergy ANNs in closed-loop VR control, supporting noninvasive shoulder-based prosthetic control either standalone or paired with invasive interfaces like targeted muscle reinnervation (TMR)."
+    },
+    "archetype": {
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
+    },
+    "technology": "CMOS (Integrated Circuit)",
+    "voltage_compliance": "Not reported",
+    "supply_voltage": "Not reported",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "Bench Electrical",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Schematic of an ICS. The recorded and controlled DOF. Shoulderrotational angles (in blue) are shoulder abduction/adduction SABAD , shoulderﬂexion/extension SFE , and shoulder internal/external rotation SIER . Shoul-de...",
+        "image": "papers/2013-evaluation-of-a-noninvasive-command-scheme-for-upper-limb-prostheses-in-a-virtual-reality-reach-and-grasp-task/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Output of ANN1. Elbow ﬂexion/extension EFE for a subject is shownin red, whereas the recorded EFE is shown in blue. The predicted output shownis on ofﬂine test data. Clearly, there are errors present between the predi...",
+        "image": "papers/2013-evaluation-of-a-noninvasive-command-scheme-for-upper-limb-prostheses-in-a-virtual-reality-reach-and-grasp-task/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "VR reach and grasp task as seen by an observer. A and B show the ﬁrstphase of the task. In A, the bottle is in a random position and orientation and thesubject is to reach to the bottle. As shown in B, the bottle is h...",
+        "image": "papers/2013-evaluation-of-a-noninvasive-command-scheme-for-upper-limb-prostheses-in-a-virtual-reality-reach-and-grasp-task/figures/figure_03.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Plot of trial mean times for both experimental groups over the numberof sessions. Mean trial completion times for the ICS group are highlighted inblue, whereas mean times for the Natural Control group are shown in red...",
+        "image": "papers/2013-evaluation-of-a-noninvasive-command-scheme-for-upper-limb-prostheses-in-a-virtual-reality-reach-and-grasp-task/figures/figure_05.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Plot of completion percentages of trials over sessions for the ICSgroup subjects. During the ﬁrst session, none of the subjects in the ICS groupcompleted more than 90% of the trials. In the ﬁrst session, subject 1 per...",
+        "image": "papers/2013-evaluation-of-a-noninvasive-command-scheme-for-upper-limb-prostheses-in-a-virtual-reality-reach-and-grasp-task/figures/figure_04.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Breakdown in mean time to complete task by phase for all subjects onthe tenth trial. Subjects in the ICS group are indicated by the brackets. Withingroups, the variations of time spent in each phase are very minimal....",
+        "image": "papers/2013-evaluation-of-a-noninvasive-command-scheme-for-upper-limb-prostheses-in-a-virtual-reality-reach-and-grasp-task/figures/figure_07.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Analysis of spatial variability in performance over sessions.(A) Workspace was parsed into rectangular blocks. Target position is givenwith respect to the shoulder center of rotation. The XZ plots provide a top-downvi...",
+        "image": "papers/2013-evaluation-of-a-noninvasive-command-scheme-for-upper-limb-prostheses-in-a-virtual-reality-reach-and-grasp-task/figures/figure_06.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "Sensitivity analyses of the ICS as a function of the input DOF andposition in extrapersonal space. The changes in endpoint position with respectto changes in SCD E (shown in red), SABAD (black), SFE (green), and SIER(...",
+        "image": "papers/2013-evaluation-of-a-noninvasive-command-scheme-for-upper-limb-prostheses-in-a-virtual-reality-reach-and-grasp-task/figures/figure_08.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": "I",
+        "caption": "COEFFICIENT OF DETERMINATION R2 FOR BOTH WITHIN- AND",
+        "image": "papers/2013-evaluation-of-a-noninvasive-command-scheme-for-upper-limb-prostheses-in-a-virtual-reality-reach-and-grasp-task/tables/table_01.png",
+        "md_file": "papers/2013-evaluation-of-a-noninvasive-command-scheme-for-upper-limb-prostheses-in-a-virtual-reality-reach-and-grasp-task/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2013-evaluation-of-a-noninvasive-command-scheme-for-upper-limb-prostheses-in-a-virtual-reality-reach-and-grasp-task/analysis.md",
+    "paper_md_path": "papers/2013-evaluation-of-a-noninvasive-command-scheme-for-upper-limb-prostheses-in-a-virtual-reality-reach-and-grasp-task/paper.md",
+    "pdf_path": "papers/2013-evaluation-of-a-noninvasive-command-scheme-for-upper-limb-prostheses-in-a-virtual-reality-reach-and-grasp-task/paper.pdf"
+  },
+  {
+    "slug": "2013-low-resistance-wide-voltage-range-analog-switch-for-implantable-neural-stimulators",
+    "title": "Low-resistance wide-voltage-range analog switch for implantable neural stimulators",
+    "authors": "Yunpu Hu, Songping Mai, Yixin Zhao, Chun Zhang",
+    "affiliations": "1. Institute of Microelectronics, Tsinghua University, Beijing 100084, China; 2. Shenzhen Key Laboratory of Information Science and Technology, Graduate School at Shenzhen, Tsinghua University, Shenzhen 518055, China",
+    "publication": "2013 IEEE International Conference on ASIC (ASICON) (copyright notice: `978-1-4673-6417-1/13/31.00 ©2013 IEEE`)",
+    "year": 2013,
+    "doi": "",
+    "tldr": "- **Problem:** Implantable neural stimulators using floating/adaptive output-stage supplies (down to 1.8 V) and high-voltage CMOS processes ($V_T \\approx 0.9\\text{ V}$) cannot achieve low, flat on-resistance with conventional transmission gates.\n- **Method:** Proposes a transmission-gate analog switch driven by a 3-module driving system (4-stage Dickson charge pump, level-shifters, and bootstrap circuit) plus PMOS substrate bias adjustment in Chartered 0.35 µm HV CMOS.\n- **Main Results:** Transistor-level simulation demonstrates a 1.8 V–12 V supply range, 4.5 Ω average on-resistance (6 Ω max at 1.8 V), $t_{\\text{on}} = 72\\text{ ns}$ / $t_{\\text{off}} = 272\\text{ ns}$ (270 ns in Table 1), 21 pC charge injection (1 nF load), 37 pA max leakage current, and 42 nW static power for an SPDT switch.\n- **Significance:** Outperforms the commercial TI TS12A12511 on supply range, on-resistance, charge injection, leakage, and static power, making it suitable for low-frequency, battery-powered implantable neural stimulators.",
+    "structured_digest": {
+      "problem": "Implantable neural stimulators using floating/adaptive output-stage supplies (down to 1.8 V) and high-voltage CMOS processes ($V_T \\approx 0.9\\text{ V}$) cannot achieve low, flat on-resistance with conventional transmission gates.",
+      "method": "Proposes a transmission-gate analog switch driven by a 3-module driving system (4-stage Dickson charge pump, level-shifters, and bootstrap circuit) plus PMOS substrate bias adjustment in Chartered 0.35 µm HV CMOS.\n- **Main Results:** Transistor-level simulation demonstrates a 1.8 V–12 V supply range, 4.5 Ω average on-resistance (6 Ω max at 1.8 V), $t_{\\text{on}} = 72\\text{ ns}$ / $t_{\\text{off}} = 272\\text{ ns}$ (270 ns in Table 1), 21 pC charge injection (1 nF load), 37 pA max leakage current, and 42 nW static power for an SPDT switch.",
+      "result": "** Transistor-level simulation demonstrates a 1.8 V–12 V supply range, 4.5 Ω average on-resistance (6 Ω max at 1.8 V), $t_{\\text{on}} = 72\\text{ ns}$ / $t_{\\text{off}} = 272\\text{ ns}$ (270 ns in Table 1), 21 pC charge injection (1 nF load), 37 pA max leakage current, and 42 nW static power for an SPDT switch.",
+      "significance": "Outperforms the commercial TI TS12A12511 on supply range, on-resistance, charge injection, leakage, and static power, making it suitable for low-frequency, battery-powered implantable neural stimulators."
+    },
+    "archetype": {
+      "id": "hv_bcd",
+      "name": "High-Voltage BCD & Output Drivers",
+      "badge": "High-Voltage",
+      "color": "#f59e0b",
+      "description": "High-voltage BCD, DMOS, or stacked CMOS drivers providing >12V to 100V compliance for high-impedance microelectrodes and deep neural tissue."
+    },
+    "technology": "0.35 µm High-Voltage (HV) CMOS",
+    "voltage_compliance": "Bounded by supply (1.8 V)",
+    "supply_voltage": "1.8 V–12 V",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": "36 pA",
+    "area_per_channel": "Not reported",
+    "standby_power": "42 nW for SPDT switch",
+    "validation_model": "Bench Electrical (Dummy Load)",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Analog switch in neural stimulator",
+        "image": "papers/2013-low-resistance-wide-voltage-range-analog-switch-for-implantable-neural-stimulators/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Overall design",
+        "image": "papers/2013-low-resistance-wide-voltage-range-analog-switch-for-implantable-neural-stimulators/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "PMOS with substrate bias adjustment",
+        "image": "papers/2013-low-resistance-wide-voltage-range-analog-switch-for-implantable-neural-stimulators/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Dickson charge pump",
+        "image": "papers/2013-low-resistance-wide-voltage-range-analog-switch-for-implantable-neural-stimulators/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Bootstrap circuit",
+        "image": "papers/2013-low-resistance-wide-voltage-range-analog-switch-for-implantable-neural-stimulators/figures/figure_05.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "On-resistance simulation result",
+        "image": "papers/2013-low-resistance-wide-voltage-range-analog-switch-for-implantable-neural-stimulators/figures/figure_06.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "On-off time simulation result",
+        "image": "papers/2013-low-resistance-wide-voltage-range-analog-switch-for-implantable-neural-stimulators/figures/figure_07.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "Charge injection simulation result",
+        "image": "papers/2013-low-resistance-wide-voltage-range-analog-switch-for-implantable-neural-stimulators/figures/figure_08.png"
+      },
+      {
+        "figure_number": "9",
+        "caption": "Leakage current simulation result",
+        "image": "papers/2013-low-resistance-wide-voltage-range-analog-switch-for-implantable-neural-stimulators/figures/figure_09.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": "1",
+        "caption": "Comparison with TS12A12511ParameterThis DesignTS12A12511Voltage supply1.8~12V2.7~12V",
+        "image": "papers/2013-low-resistance-wide-voltage-range-analog-switch-for-implantable-neural-stimulators/tables/table_01.png",
+        "md_file": "papers/2013-low-resistance-wide-voltage-range-analog-switch-for-implantable-neural-stimulators/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2013-low-resistance-wide-voltage-range-analog-switch-for-implantable-neural-stimulators/analysis.md",
+    "paper_md_path": "papers/2013-low-resistance-wide-voltage-range-analog-switch-for-implantable-neural-stimulators/paper.md",
+    "pdf_path": "papers/2013-low-resistance-wide-voltage-range-analog-switch-for-implantable-neural-stimulators/paper.pdf"
   },
   {
     "slug": "2013-ultrasonic-power-data-telemetry-and-neural-stimulator-with-ook-pm-signaling",
