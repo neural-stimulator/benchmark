@@ -10563,6 +10563,480 @@
     "pdf_path": "papers/2012-implantable-biomedical-microsystems-a-new-graduate-course-in-biomedical-circuits-and-systems/paper.pdf"
   },
   {
+    "slug": "2012-investigation-of-events-in-the-eeg-signal-correlated-with-changes-in-both-oxygen-and-glucose-in-the-brain",
+    "title": "Investigation of events in the EEG signal correlated with changes in both oxygen and glucose in the brain",
+    "authors": "Sabrina Valente\\, John Ringwood\\, Violeta Mangourova\\, John Lowry\\\\",
+    "affiliations": "\\Department of Electronic Engineering, National University of Ireland, Maynooth (`valentesabrina87@gmail.com`); \\\\Department of Chemistry, National University of Ireland, Maynooth (`john.lowry@nuim.ie`)",
+    "publication": "Irish Signals and Systems Conference (ISSC 2012), NUI Maynooth, June 28–29 (IEEE Xplore)",
+    "year": 2012,
+    "doi": "",
+    "tldr": "- Investigates the relationship between simultaneously recorded extracellular oxygen, extracellular glucose, and EEG signals in the rat whisker barrel cortex during electrical stimulation and spontaneous oscillation.\n- Proposes a nonlinear grey-box/black-box system identification model that predicts the EEG signal using only measured brain oxygen and glucose concentrations as inputs.\n- Combines two static inverse-exponential nonlinearities with first-order transfer functions ($\\frac{2.912}{s + 47.49}$ for oxygen and $\\frac{2.846}{s + 22.39}$ for glucose) plus a thresholded discrete glucose-differencing path to capture sharp negative EEG peaks.\n- Reduces validation mean squared error (MSE) from $2.1 \\times 10^{-3}\\text{ V}^2$ (linear ARMAX baseline) to $1.28 \\times 10^{-3}\\text{ V}^2$ on whisker-stimulated rat barrel cortex data.",
+    "structured_digest": {},
+    "archetype": {
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
+    },
+    "technology": "Discrete / Board-Level PCB",
+    "voltage_compliance": "Not reported",
+    "supply_voltage": "Not reported",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "Bench Electrical",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Comprehensive diagram demonstrating the multiple mechanisms of cerebrovascular control [7].",
+        "image": "papers/2012-investigation-of-events-in-the-eeg-signal-correlated-with-changes-in-both-oxygen-and-glucose-in-the-brain/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Anatomy-physiological model: stimulus is the neuronal activation; N1 and N2 are the family of neurons activate from parallel fibers; N3 includes neurons activated from climbing fibers; the ECS is the extracellular spa...",
+        "image": "papers/2012-investigation-of-events-in-the-eeg-signal-correlated-with-changes-in-both-oxygen-and-glucose-in-the-brain/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Reconstruction of recording sites in rat whisker barrel cortex.",
+        "image": "papers/2012-investigation-of-events-in-the-eeg-signal-correlated-with-changes-in-both-oxygen-and-glucose-in-the-brain/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Evoketed response in the whisker barrel cortex, after a stimulation of 5Hz (at Time = 1.1s), duration 2 sec, amplitude 1.2mA: Oxygen, Glucose and EEG signals are presented.",
+        "image": "papers/2012-investigation-of-events-in-the-eeg-signal-correlated-with-changes-in-both-oxygen-and-glucose-in-the-brain/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Nonlinear Model to predict EEG using glucose and oxygen as inputs",
+        "image": "papers/2012-investigation-of-events-in-the-eeg-signal-correlated-with-changes-in-both-oxygen-and-glucose-in-the-brain/figures/figure_05.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Model with static non-linear function for oxygen and glucose, considering the stimulation.",
+        "image": "papers/2012-investigation-of-events-in-the-eeg-signal-correlated-with-changes-in-both-oxygen-and-glucose-in-the-brain/figures/figure_06.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Static non-linearities for the glucose and oxygen signals",
+        "image": "papers/2012-investigation-of-events-in-the-eeg-signal-correlated-with-changes-in-both-oxygen-and-glucose-in-the-brain/figures/figure_07.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": "1",
+        "caption": "Mean squared errors for the linear ARMAX model and the non-linear model shown in Figure 5.",
+        "image": "papers/2012-investigation-of-events-in-the-eeg-signal-correlated-with-changes-in-both-oxygen-and-glucose-in-the-brain/tables/table_01.png",
+        "md_file": "papers/2012-investigation-of-events-in-the-eeg-signal-correlated-with-changes-in-both-oxygen-and-glucose-in-the-brain/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2012-investigation-of-events-in-the-eeg-signal-correlated-with-changes-in-both-oxygen-and-glucose-in-the-brain/analysis.md",
+    "paper_md_path": "papers/2012-investigation-of-events-in-the-eeg-signal-correlated-with-changes-in-both-oxygen-and-glucose-in-the-brain/paper.md",
+    "pdf_path": "papers/2012-investigation-of-events-in-the-eeg-signal-correlated-with-changes-in-both-oxygen-and-glucose-in-the-brain/paper.pdf"
+  },
+  {
+    "slug": "2012-motor-function-rebuilding-of-limbs-based-on-communication-principle-and-electronic-system",
+    "title": "Motor Function Rebuilding of Limbs based on Communication Principle and Electronic System",
+    "authors": "Zhi-Gong Wang, Xiaoying Lü, Yang Xia, Weyuan Li, Zonghao Huang, Yuxuan Zhou, Xiaoyan Shen, Xintai Zhao, Jingdong Yang, Suyang Wang, Ming Ma, Bilei Wang",
+    "affiliations": "Institute of RF- & OE-ICs, Southeast University, Nanjing, China (Z.-G. Wang, W. Li, Z. Huang, X. Shen, X. Zhao); State Key Laboratory of Bioelectronics, Southeast University, Nanjing, China (X. Lü, Y. Zhou, J. Yang, S. Wang); Rehabilitation Center of Zhongda Hospital of Southeast University, Nanjing, China (Y. Xia, M. Ma, B. Wang)",
+    "publication": "34th Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC / IEEE EMBS), San Diego, California, USA, 28 August – 1 September 2012",
+    "year": 2012,
+    "doi": "",
+    "tldr": "- Problem: Stroke-induced hemiplegia leaves millions of patients with paralyzed limbs; existing functional electrical stimulation (FES) systems use artificial, open-loop signals that achieve poor coordinated motor recovery (especially in the hand and wrist).\n- Method: Extends the micro-electronic neural bridge (MENB) from bridging a single interrupted spinal cord to bridging two independent nervous systems or limbs by inserting a wired or 3G wireless communication link between a detecting signal processor and an FES driver.\n- Experiments: Demonstrates real-time motor function rebuilding across four setups: two spinal toads ~1000 km apart (Beijing–Nanjing via 3G), a live toad controlling a spinal toad, human surface EMG controlling a spinal toad hind leg, and one healthy human wrist controlling the contralateral wrist via surface electrodes.\n- Significance: Shows that natural motor/EMG signals from a healthy limb (of the same person or another healthy individual) can drive coordinated FES of a paralyzed limb non-invasively, establishing a proof-of-concept architecture for hemiplegia rehabilitation.",
+    "structured_digest": {
+      "problem": "Stroke-induced hemiplegia leaves millions of patients with paralyzed limbs; existing functional electrical stimulation (FES) systems use artificial, open-loop signals that achieve poor coordinated motor recovery (especially in the hand and wrist).\n- Method: Extends the micro-electronic neural bridge (MENB) from bridging a single interrupted spinal cord to bridging two independent nervous systems or limbs by inserting a wired or 3G wireless communication link between a detecting signal processor and an FES driver.\n- Experiments: Demonstrates real-time motor function rebuilding across four setups: two spinal toads ~1000 km apart (Beijing–Nanjing via 3G), a live toad controlling a spinal toad, human surface EMG controlling a spinal toad hind leg, and one healthy human wrist controlling the contralateral wrist via surface electrodes.\n- Significance: Shows that natural motor/EMG signals from a healthy limb (of the same person or another healthy individual) can drive coordinated FES of a paralyzed limb non-invasively, establishing a proof-of-concept architecture for hemiplegia rehabilitation.",
+      "method": "Extends the micro-electronic neural bridge (MENB) from bridging a single interrupted spinal cord to bridging two independent nervous systems or limbs by inserting a wired or 3G wireless communication link between a detecting signal processor and an FES driver.\n- Experiments: Demonstrates real-time motor function rebuilding across four setups: two spinal toads ~1000 km apart (Beijing–Nanjing via 3G), a live toad controlling a spinal toad, human surface EMG controlling a spinal toad hind leg, and one healthy human wrist controlling the contralateral wrist via surface electrodes.\n- Significance: Shows that natural motor/EMG signals from a healthy limb (of the same person or another healthy individual) can drive coordinated FES of a paralyzed limb non-invasively, establishing a proof-of-concept architecture for hemiplegia rehabilitation.",
+      "significance": "Shows that natural motor/EMG signals from a healthy limb (of the same person or another healthy individual) can drive coordinated FES of a paralyzed limb non-invasively, establishing a proof-of-concept architecture for hemiplegia rehabilitation."
+    },
+    "archetype": {
+      "id": "ccs",
+      "name": "Current-Controlled Stimulator (CCS)",
+      "badge": "Current-Mode",
+      "color": "#3b82f6",
+      "description": "Current-DAC or current-source output stages delivering programmable biphasic/monophasic rectangular current pulses with active or passive charge balancing."
+    },
+    "technology": "Discrete / Board-Level PCB",
+    "voltage_compliance": "Not reported",
+    "supply_voltage": "Not reported",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "In-Vivo Biological",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Block diagram of the MENB system for bridging an injured spinal cord.",
+        "image": "papers/2012-motor-function-rebuilding-of-limbs-based-on-communication-principle-and-electronic-system/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Block diagram of the MENB for the motor function rebuilding of a hemiplegia",
+        "image": "papers/2012-motor-function-rebuilding-of-limbs-based-on-communication-principle-and-electronic-system/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "The photograph of a PCB module of the MENB for motor function",
+        "image": "papers/2012-motor-function-rebuilding-of-limbs-based-on-communication-principle-and-electronic-system/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Schema of a spinal toad controlled by a live toad",
+        "image": "papers/2012-motor-function-rebuilding-of-limbs-based-on-communication-principle-and-electronic-system/figures/figure_04.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Schema of the hind leg of a spinal toad controlled by the arm of a human",
+        "image": "papers/2012-motor-function-rebuilding-of-limbs-based-on-communication-principle-and-electronic-system/figures/figure_06.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "The photograph of a scene of the experiment according to the schema",
+        "image": "papers/2012-motor-function-rebuilding-of-limbs-based-on-communication-principle-and-electronic-system/figures/figure_07.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "Schema of the wrist of one healthy human controlled by the wrist of anther healthy human",
+        "image": "papers/2012-motor-function-rebuilding-of-limbs-based-on-communication-principle-and-electronic-system/figures/figure_08.png"
+      },
+      {
+        "figure_number": "9",
+        "caption": "A photograph of a scene of the experiment",
+        "image": "papers/2012-motor-function-rebuilding-of-limbs-based-on-communication-principle-and-electronic-system/figures/figure_09.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2012-motor-function-rebuilding-of-limbs-based-on-communication-principle-and-electronic-system/analysis.md",
+    "paper_md_path": "papers/2012-motor-function-rebuilding-of-limbs-based-on-communication-principle-and-electronic-system/paper.md",
+    "pdf_path": "papers/2012-motor-function-rebuilding-of-limbs-based-on-communication-principle-and-electronic-system/paper.pdf"
+  },
+  {
+    "slug": "2012-new-charge-balancing-method-based-on-imbalanced-biphasic-current-pulses-for-functional-electrical-stimulation",
+    "title": "New Charge Balancing Method Based on Imbalanced Biphasic Current Pulses for Functional Electrical Stimulation",
+    "authors": "Saed Moradi, Esmaeel Maghsoudloo, and Reza Lotfi",
+    "affiliations": "Integrated Sytems Lab. sic, Ferdowsi University of Mashhad, Mashhad, I. R. Iran",
+    "publication": "20th Iranian Conference on Electrical Engineering (ICEE2012), May 15–17, 2012, Tehran, Iran",
+    "year": 2012,
+    "doi": "",
+    "tldr": "- **Problem:** Device mismatches and irreversible electrochemical reactions cause charge imbalance during biphasic constant-current stimulation (CCS), driving electrode voltage beyond the safe water oxidation window ($\\pm 50\\text{ mV}$) and risking tissue damage and electrode corrosion.\n- **Method:** An active charge-balancing loop samples electrode voltage $V_E$ after each stimulation cycle with clocked dynamic window comparators ($\\pm V_{th,new}$) and adjusts the **subsequent** pulse's anodic current amplitude by a fixed step (anodic level variation, ALV) via a 6-bit digital adder/subtractor feeding a P-DAC.\n- **Key Result:** Simulated in high-voltage $0.18\\ \\mu\\text{m}$ CMOS on a $10\\text{ k}\\Omega + 100\\text{ nF}$ R-C electrode model with 4% initial pulse mismatch ($98\\ \\mu\\text{A}$ anodic vs. $102\\ \\mu\\text{A}$ cathodic), the loop keeps $V_E$ within $\\pm 46\\text{ mV}$ while the charge-balancing circuitry consumes $2.517\\ \\mu\\text{W}$ ($3.4\\%$ of total stimulator power).\n- **Why It Matters:** Eliminates bulky off-chip blocking capacitors, avoids secondary neural excitation from short pulse-insertion bursts, and avoids continuous DC offset current power overhead.",
+    "structured_digest": {
+      "problem": "Device mismatches and irreversible electrochemical reactions cause charge imbalance during biphasic constant-current stimulation (CCS), driving electrode voltage beyond the safe water oxidation window ($\\pm 50\\text{ mV}$) and risking tissue damage and electrode corrosion.",
+      "method": "An active charge-balancing loop samples electrode voltage $V_E$ after each stimulation cycle with clocked dynamic window comparators ($\\pm V_{th,new}$) and adjusts the **subsequent** pulse's anodic current amplitude by a fixed step (anodic level variation, ALV) via a 6-bit digital adder/subtractor feeding a P-DAC.\n- **Key Result:** Simulated in high-voltage $0.18\\ \\mu\\text{m}$ CMOS on a $10\\text{ k}\\Omega + 100\\text{ nF}$ R-C electrode model with 4% initial pulse mismatch ($98\\ \\mu\\text{A}$ anodic vs. $102\\ \\mu\\text{A}$ cathodic), the loop keeps $V_E$ within $\\pm 46\\text{ mV}$ while the charge-balancing circuitry consumes $2.517\\ \\mu\\text{W}$ ($3.4\\%$ of total stimulator power).\n- **Why It Matters:** Eliminates bulky off-chip blocking capacitors, avoids secondary neural excitation from short pulse-insertion bursts, and avoids continuous DC offset current power overhead.",
+      "result": "** Simulated in high-voltage $0.18\\ \\mu\\text{m}$ CMOS on a $10\\text{ k}\\Omega + 100\\text{ nF}$ R-C electrode model with 4% initial pulse mismatch ($98\\ \\mu\\text{A}$ anodic vs. $102\\ \\mu\\text{A}$ cathodic), the loop keeps $V_E$ within $\\pm 46\\text{ mV}$ while the charge-balancing circuitry consumes $2.517\\ \\mu\\text{W}$ ($3.4\\%$ of total stimulator power).\n- **Why It Matters:** Eliminates bulky off-chip blocking capacitors, avoids secondary neural excitation from short pulse-insertion bursts, and avoids continuous DC offset current power overhead."
+    },
+    "archetype": {
+      "id": "hv_bcd",
+      "name": "High-Voltage BCD & Output Drivers",
+      "badge": "High-Voltage",
+      "color": "#f59e0b",
+      "description": "High-voltage BCD, DMOS, or stacked CMOS drivers providing >12V to 100V compliance for high-impedance microelectrodes and deep neural tissue."
+    },
+    "technology": "0.18 µm CMOS",
+    "voltage_compliance": "Not reported",
+    "supply_voltage": "Not reported",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Active (Active)",
+    "residual_charge_after_charge_balancing": "46 mV offset",
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "Bench Electrical (Dummy Load)",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Biphasic current stimulation pulse",
+        "image": "papers/2012-new-charge-balancing-method-based-on-imbalanced-biphasic-current-pulses-for-functional-electrical-stimulation/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Electrode-electrolyte model",
+        "image": "papers/2012-new-charge-balancing-method-based-on-imbalanced-biphasic-current-pulses-for-functional-electrical-stimulation/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Proposed technique (a) concept and (b) block diagram",
+        "image": "papers/2012-new-charge-balancing-method-based-on-imbalanced-biphasic-current-pulses-for-functional-electrical-stimulation/figures/figure_03.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Current-mode DAC",
+        "image": "papers/2012-new-charge-balancing-method-based-on-imbalanced-biphasic-current-pulses-for-functional-electrical-stimulation/figures/figure_05.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Simulation results (a) Stimulation pulses (b) Electrode voltage",
+        "image": "papers/2012-new-charge-balancing-method-based-on-imbalanced-biphasic-current-pulses-for-functional-electrical-stimulation/figures/figure_07.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Dynamic comparator",
+        "image": "papers/2012-new-charge-balancing-method-based-on-imbalanced-biphasic-current-pulses-for-functional-electrical-stimulation/figures/figure_06.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2012-new-charge-balancing-method-based-on-imbalanced-biphasic-current-pulses-for-functional-electrical-stimulation/analysis.md",
+    "paper_md_path": "papers/2012-new-charge-balancing-method-based-on-imbalanced-biphasic-current-pulses-for-functional-electrical-stimulation/paper.md",
+    "pdf_path": "papers/2012-new-charge-balancing-method-based-on-imbalanced-biphasic-current-pulses-for-functional-electrical-stimulation/paper.pdf"
+  },
+  {
+    "slug": "2012-on-investigation-into-a-cmos-process-based-high-voltage-driver-applied-to-implantable-microsystem",
+    "title": "On Investigation into A CMOS-process-based High-voltage Driver Applied to Implantable Microsystem",
+    "authors": "Cihun-Siyong Alex Gong, Kai-Wen Yao, Jyun-Yue Hong, and Muh-Tian Shiue (All the authors contributed equally)",
+    "affiliations": "/ Industrial Technology Research Institute (Chutung, Hsinchu, Taiwan, R.O.C.); / Department of Electrical Engineering, National Central University (Jhongli, Taoyuan, Taiwan, R.O.C.)",
+    "publication": "2012 International Symposium on VLSI Design, Automation and Test (VLSI-DAT), IEEE (ISBN 978-1-4577-2081-9)",
+    "year": 2012,
+    "doi": "",
+    "tldr": "- **Problem:** Current-mode stimulators (CCS) suffer from poor power efficiency due to transistor headroom, whereas conventional voltage-mode stimulators (VCS) require bulky capacitor arrays for charge resolution and standard CMOS processes cannot tolerate high electrode-tissue voltages without special high-voltage (HV) masks.\n- **Method:** The authors propose a 3×VDD high-voltage-tolerable voltage-mode output driver in a standard 0.18-μm 1P6M CMOS process using 3-stacked PMOS (`MP1`–`MP3`) and 3-stacked NMOS (`MN1`–`MN3`) transistors, bootstrapped capacitive level shifters (`1-to-2` and `2-to-1`), and dynamic voltage bias feedback loops (`RN1`–`CN1`, `RN2`–`CN2`, `MP4`–`MP5`, `MN4`–`MN5`) that keep all terminal voltages ($V_{GS}$, $V_{GD}$, $V_{DS}$) within $V_{DD}$.\n- **Main result:** Fabricated in 0.18-μm 1P6M standard CMOS occupying $0.61 \\times 0.52\\text{ mm}^2$ ($0.3172\\text{ mm}^2$), the stimulator achieves a $9.9\\text{ V}$ high-voltage interface ($3V_{DD}$), $8.69\\text{ V}$ output swing, $741\\text{ }\\mu\\text{A}$ stimulation current (with $I_{Rs,\\max} = 752\\text{ }\\mu\\text{A}$ at $R_S = 10\\text{ k}\\Omega$ and $37\\text{ }\\mu\\text{A}$ at $R_S = 100\\text{ k}\\Omega$), $>91.5\\%$–$95.5\\%$ measured voltage conversion efficiency (VCE) across $R_S = 10\\text{–}100\\text{ k}\\Omega$, and $5.26\\text{ mW}$ power consumption, with no efficiency degradation over a 24-hour lab trial.\n- **Why it matters:** Enables high-voltage, high-efficiency retinal prosthesis stimulation in low-cost standard CMOS without HV process options or masks, while maintaining low-voltage ($0\\text{–}V_{DD}$) digital control compatibility.",
+    "structured_digest": {
+      "problem": "Current-mode stimulators (CCS) suffer from poor power efficiency due to transistor headroom, whereas conventional voltage-mode stimulators (VCS) require bulky capacitor arrays for charge resolution and standard CMOS processes cannot tolerate high electrode-tissue voltages without special high-voltage (HV) masks.",
+      "method": "The authors propose a 3×VDD high-voltage-tolerable voltage-mode output driver in a standard 0.18-μm 1P6M CMOS process using 3-stacked PMOS (`MP1`–`MP3`) and 3-stacked NMOS (`MN1`–`MN3`) transistors, bootstrapped capacitive level shifters (`1-to-2` and `2-to-1`), and dynamic voltage bias feedback loops (`RN1`–`CN1`, `RN2`–`CN2`, `MP4`–`MP5`, `MN4`–`MN5`) that keep all terminal voltages ($V_{GS}$, $V_{GD}$, $V_{DS}$) within $V_{DD}$.",
+      "result": "Fabricated in 0.18-μm 1P6M standard CMOS occupying $0.61 \\times 0.52\\text{ mm}^2$ ($0.3172\\text{ mm}^2$), the stimulator achieves a $9.9\\text{ V}$ high-voltage interface ($3V_{DD}$), $8.69\\text{ V}$ output swing, $741\\text{ }\\mu\\text{A}$ stimulation current (with $I_{Rs,\\max} = 752\\text{ }\\mu\\text{A}$ at $R_S = 10\\text{ k}\\Omega$ and $37\\text{ }\\mu\\text{A}$ at $R_S = 100\\text{ k}\\Omega$), $>91.5\\%$–$95.5\\%$ measured voltage conversion efficiency (VCE) across $R_S = 10\\text{–}100\\text{ k}\\Omega$, and $5.26\\text{ mW}$ power consumption, with no efficiency degradation over a 24-hour lab trial.\n- **Why it matters:** Enables high-voltage, high-efficiency retinal prosthesis stimulation in low-cost standard CMOS without HV process options or masks, while maintaining low-voltage ($0\\text{–}V_{DD}$) digital control compatibility."
+    },
+    "archetype": {
+      "id": "dvs",
+      "name": "Dynamic Voltage Supply & Adiabatic (DVS)",
+      "badge": "Adiabatic / DVS",
+      "color": "#10b981",
+      "description": "Dynamic voltage scaling, inductive boost/buck tracking, or resonant switched-capacitor supplies tracking electrode polarization to minimize transistor dropout."
+    },
+    "technology": "0.18 µm CMOS",
+    "voltage_compliance": "9.9 V",
+    "supply_voltage": "Not reported",
+    "max_current": "741 µA",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "Bench Electrical (Dummy Load)",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Generic architecture of a wirelessly powered electronic bioimplant.",
+        "image": "papers/2012-on-investigation-into-a-cmos-process-based-high-voltage-driver-applied-to-implantable-microsystem/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Two types of stimulator.",
+        "image": "papers/2012-on-investigation-into-a-cmos-process-based-high-voltage-driver-applied-to-implantable-microsystem/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Interfacing model.",
+        "image": "papers/2012-on-investigation-into-a-cmos-process-based-high-voltage-driver-applied-to-implantable-microsystem/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "HV-tolerable output driver loaded with interfacing model.",
+        "image": "papers/2012-on-investigation-into-a-cmos-process-based-high-voltage-driver-applied-to-implantable-microsystem/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Illustration of safe operation in MOS transistor.",
+        "image": "papers/2012-on-investigation-into-a-cmos-process-based-high-voltage-driver-applied-to-implantable-microsystem/figures/figure_05.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Operation of level shifting.",
+        "image": "papers/2012-on-investigation-into-a-cmos-process-based-high-voltage-driver-applied-to-implantable-microsystem/figures/figure_07.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Level shifters involved.",
+        "image": "papers/2012-on-investigation-into-a-cmos-process-based-high-voltage-driver-applied-to-implantable-microsystem/figures/figure_06.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "Converting conﬁguration for supply and bias.",
+        "image": "papers/2012-on-investigation-into-a-cmos-process-based-high-voltage-driver-applied-to-implantable-microsystem/figures/figure_08.png"
+      },
+      {
+        "figure_number": "9",
+        "caption": "Schematic of dynamic-biasing stimulator.",
+        "image": "papers/2012-on-investigation-into-a-cmos-process-based-high-voltage-driver-applied-to-implantable-microsystem/figures/figure_09.png"
+      },
+      {
+        "figure_number": "10",
+        "caption": "Operation regions of transistors stacking at output.",
+        "image": "papers/2012-on-investigation-into-a-cmos-process-based-high-voltage-driver-applied-to-implantable-microsystem/figures/figure_10.png"
+      },
+      {
+        "figure_number": "11",
+        "caption": "Simulation results of g3 under three couples RN1-CN1 and RN2-CN2.",
+        "image": "papers/2012-on-investigation-into-a-cmos-process-based-high-voltage-driver-applied-to-implantable-microsystem/figures/figure_11.png"
+      },
+      {
+        "figure_number": "16",
+        "caption": "VCE versus Rs.",
+        "image": "papers/2012-on-investigation-into-a-cmos-process-based-high-voltage-driver-applied-to-implantable-microsystem/figures/figure_16.png"
+      },
+      {
+        "figure_number": "12",
+        "caption": "PCB test platform.",
+        "image": "papers/2012-on-investigation-into-a-cmos-process-based-high-voltage-driver-applied-to-implantable-microsystem/figures/figure_12.png"
+      },
+      {
+        "figure_number": "13",
+        "caption": "Chip photomicrograph.",
+        "image": "papers/2012-on-investigation-into-a-cmos-process-based-high-voltage-driver-applied-to-implantable-microsystem/figures/figure_13.png"
+      },
+      {
+        "figure_number": "17",
+        "caption": "Maximum load current versus Rs.",
+        "image": "papers/2012-on-investigation-into-a-cmos-process-based-high-voltage-driver-applied-to-implantable-microsystem/figures/figure_17.png"
+      },
+      {
+        "figure_number": "14",
+        "caption": "Oscilloscope traces of VOut with respect to two series resistancevalues of load.",
+        "image": "papers/2012-on-investigation-into-a-cmos-process-based-high-voltage-driver-applied-to-implantable-microsystem/figures/figure_14.png"
+      },
+      {
+        "figure_number": "15",
+        "caption": "Oscilloscope traces of VRs with respect to two series resistancevalues of load.",
+        "image": "papers/2012-on-investigation-into-a-cmos-process-based-high-voltage-driver-applied-to-implantable-microsystem/figures/figure_15.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": "I",
+        "caption": "SUMMARY OF ADVANTAGES AND DISADVANTAGES OF STIMULATORS",
+        "image": "papers/2012-on-investigation-into-a-cmos-process-based-high-voltage-driver-applied-to-implantable-microsystem/tables/table_01.png",
+        "md_file": "papers/2012-on-investigation-into-a-cmos-process-based-high-voltage-driver-applied-to-implantable-microsystem/tables/table_01.md"
+      },
+      {
+        "table_number": "II",
+        "caption": "GATE VOLTAGE VERSUS OUTPUT",
+        "image": "papers/2012-on-investigation-into-a-cmos-process-based-high-voltage-driver-applied-to-implantable-microsystem/tables/table_01.png",
+        "md_file": "papers/2012-on-investigation-into-a-cmos-process-based-high-voltage-driver-applied-to-implantable-microsystem/tables/table_01.md"
+      },
+      {
+        "table_number": "III",
+        "caption": "PERFORMANCE COMPARISON TO PRIOR WORKS",
+        "image": "papers/2012-on-investigation-into-a-cmos-process-based-high-voltage-driver-applied-to-implantable-microsystem/tables/table_01.png",
+        "md_file": "papers/2012-on-investigation-into-a-cmos-process-based-high-voltage-driver-applied-to-implantable-microsystem/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2012-on-investigation-into-a-cmos-process-based-high-voltage-driver-applied-to-implantable-microsystem/analysis.md",
+    "paper_md_path": "papers/2012-on-investigation-into-a-cmos-process-based-high-voltage-driver-applied-to-implantable-microsystem/paper.md",
+    "pdf_path": "papers/2012-on-investigation-into-a-cmos-process-based-high-voltage-driver-applied-to-implantable-microsystem/paper.pdf"
+  },
+  {
+    "slug": "2012-on-the-cause-and-control-of-residual-voltage-generated-by-electrical-stimulation-of-neural-tissue",
+    "title": "On the Cause and Control of Residual Voltage Generated by Electrical Stimulation of Neural Tissue",
+    "authors": "Ashwati Krishnan, Shawn K. Kelly",
+    "affiliations": "1: Department of Electrical and Computer Engineering and Institute of Complex Engineered Systems (ICES), Carnegie Mellon University, Pittsburgh, PA 15213, USA; 2: Department of Veterans Affairs Center for Innovative Visual Rehabilitation (VA CIVR), Boston, MA 02130, USA, and ICES, Carnegie Mellon University, Pittsburgh, PA 15213, USA",
+    "publication": "34th Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC / IEEE EMBS), San Diego, CA, USA",
+    "year": 2012,
+    "doi": "",
+    "tldr": "- **Problem:** Even an ideally charge-balanced symmetric cathodic-first biphasic current stimulus produces a non-zero net residual voltage across a neural stimulation electrode, risking electrode polarization and tissue damage—a phenomenon unexplained by a simple series R-C electrode model.\n- **Theoretical cause:** Modeling the electrode/electrolyte interface with a second-order Randles R-C-R circuit (adding a parallel Faradaic resistance $R_w$ representing charge-transfer resistance $R_{ct}$ and Warburg impedance) yields an analytical non-zero residual voltage $v_{oRCR}(t_a^+) \\neq 0$ because the double-layer capacitor $C$ leaks charge through $R_w$ during stimulation.\n- **Control method:** A dynamic proportional feedback controller implemented on a microcontroller samples the electrode residual voltage after the anodic pulse and adjusts the next anodic pulse width $t_{\\text{pulse-up}}[n+1] = t_{\\text{pulse-up}}[n] - k(V_{\\text{OUT}}[n] - V_{\\text{SP}})$ toward $V_{\\text{SP}} = 0\\text{ V}$.\n- **Key result:** On a 400-$\\mu$m-diameter SIROF electrode in saline driven at $100\\ \\mu\\text{A}$ (1 ms/phase, 100 Hz), enabling proportional feedback ($k = 1000\\text{ s/V}$) at $t = 10\\text{ s}$ reduced the positive residual voltage from ~12–18 mV down to $0\\text{ V}$ mean by shortening the average anodic pulse width to ~916 $\\mu$s.",
+    "structured_digest": {
+      "problem": "Even an ideally charge-balanced symmetric cathodic-first biphasic current stimulus produces a non-zero net residual voltage across a neural stimulation electrode, risking electrode polarization and tissue damage—a phenomenon unexplained by a simple series R-C electrode model.\n- **Theoretical cause:** Modeling the electrode/electrolyte interface with a second-order Randles R-C-R circuit (adding a parallel Faradaic resistance $R_w$ representing charge-transfer resistance $R_{ct}$ and Warburg impedance) yields an analytical non-zero residual voltage $v_{oRCR}(t_a^+) \\neq 0$ because the double-layer capacitor $C$ leaks charge through $R_w$ during stimulation.\n- **Control method:** A dynamic proportional feedback controller implemented on a microcontroller samples the electrode residual voltage after the anodic pulse and adjusts the next anodic pulse width $t_{\\text{pulse-up}}[n+1] = t_{\\text{pulse-up}}[n] - k(V_{\\text{OUT}}[n] - V_{\\text{SP}})$ toward $V_{\\text{SP}} = 0\\text{ V}$.\n- **Key result:** On a 400-$\\mu$m-diameter SIROF electrode in saline driven at $100\\ \\mu\\text{A}$ (1 ms/phase, 100 Hz), enabling proportional feedback ($k = 1000\\text{ s/V}$) at $t = 10\\text{ s}$ reduced the positive residual voltage from ~12–18 mV down to $0\\text{ V}$ mean by shortening the average anodic pulse width to ~916 $\\mu$s.",
+      "method": "** A dynamic proportional feedback controller implemented on a microcontroller samples the electrode residual voltage after the anodic pulse and adjusts the next anodic pulse width $t_{\\text{pulse-up}}[n+1] = t_{\\text{pulse-up}}[n] - k(V_{\\text{OUT}}[n] - V_{\\text{SP}})$ toward $V_{\\text{SP}} = 0\\text{ V}$.\n- **Key result:** On a 400-$\\mu$m-diameter SIROF electrode in saline driven at $100\\ \\mu\\text{A}$ (1 ms/phase, 100 Hz), enabling proportional feedback ($k = 1000\\text{ s/V}$) at $t = 10\\text{ s}$ reduced the positive residual voltage from ~12–18 mV down to $0\\text{ V}$ mean by shortening the average anodic pulse width to ~916 $\\mu$s.",
+      "result": "** On a 400-$\\mu$m-diameter SIROF electrode in saline driven at $100\\ \\mu\\text{A}$ (1 ms/phase, 100 Hz), enabling proportional feedback ($k = 1000\\text{ s/V}$) at $t = 10\\text{ s}$ reduced the positive residual voltage from ~12–18 mV down to $0\\text{ V}$ mean by shortening the average anodic pulse width to ~916 $\\mu$s."
+    },
+    "archetype": {
+      "id": "ccs",
+      "name": "Current-Controlled Stimulator (CCS)",
+      "badge": "Current-Mode",
+      "color": "#3b82f6",
+      "description": "Current-DAC or current-source output stages delivering programmable biphasic/monophasic rectangular current pulses with active or passive charge balancing."
+    },
+    "technology": "Discrete / Board-Level PCB",
+    "voltage_compliance": "Not reported",
+    "supply_voltage": "Not reported",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": "± 5 mV offset",
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "In-Vitro Saline / MEA",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Typical biphasic stimulation current signal",
+        "image": "papers/2012-on-the-cause-and-control-of-residual-voltage-generated-by-electrical-stimulation-of-neural-tissue/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "An ideal piecewise linear current source driving the biphasic stimuluspulse through a (a) R-C model (b) R-C-R model of an electrode/electrolyteinterface. Rs is the (spreading) resistance of the electrolyte, C represen...",
+        "image": "papers/2012-on-the-cause-and-control-of-residual-voltage-generated-by-electrical-stimulation-of-neural-tissue/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Bench-top biphasic stimulator",
+        "image": "papers/2012-on-the-cause-and-control-of-residual-voltage-generated-by-electrical-stimulation-of-neural-tissue/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Sample-and-hold ampliﬁer",
+        "image": "papers/2012-on-the-cause-and-control-of-residual-voltage-generated-by-electrical-stimulation-of-neural-tissue/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Bench setup system schematic",
+        "image": "papers/2012-on-the-cause-and-control-of-residual-voltage-generated-by-electrical-stimulation-of-neural-tissue/figures/figure_05.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Step response of an electrode to an anodic pulse. Data used to extractRs and Rw are highlighted.The value of step current used was 100 µA. The spreadingresistance Rs in saline was extracted by calculating the slopeof...",
+        "image": "papers/2012-on-the-cause-and-control-of-residual-voltage-generated-by-electrical-stimulation-of-neural-tissue/figures/figure_07.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Timing diagram for biphasic stimulator with feedback. SN and SPare signals that run on the cathodic and anodic pulses. SAMP samples theoutput residual voltage. SHORT shorts out the stimulation electrode whennot in use...",
+        "image": "papers/2012-on-the-cause-and-control-of-residual-voltage-generated-by-electrical-stimulation-of-neural-tissue/figures/figure_06.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "Comparison of curve ﬁtting result with experimental data",
+        "image": "papers/2012-on-the-cause-and-control-of-residual-voltage-generated-by-electrical-stimulation-of-neural-tissue/figures/figure_08.png"
+      },
+      {
+        "figure_number": "9",
+        "caption": "Output voltage in response to a symmetric biphasic current signal fora SIROF electrode in saline. The sampling signal from the controller shownmeasures the residual voltage 2ms after the anodic pulse.",
+        "image": "papers/2012-on-the-cause-and-control-of-residual-voltage-generated-by-electrical-stimulation-of-neural-tissue/figures/figure_09.png"
+      },
+      {
+        "figure_number": "10",
+        "caption": "Effect of feedback on the residual voltage at the end of a biphasicstimulus pulse.",
+        "image": "papers/2012-on-the-cause-and-control-of-residual-voltage-generated-by-electrical-stimulation-of-neural-tissue/figures/figure_10.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": "I",
+        "caption": "ELECTRODE/SALINE INTERFACE MODEL PARAMETERSParameterRwRsAτCValue17.12 kΩ2.1k Ω-1.488 V15.46 ms909nF",
+        "image": "papers/2012-on-the-cause-and-control-of-residual-voltage-generated-by-electrical-stimulation-of-neural-tissue/tables/table_01.png",
+        "md_file": "papers/2012-on-the-cause-and-control-of-residual-voltage-generated-by-electrical-stimulation-of-neural-tissue/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2012-on-the-cause-and-control-of-residual-voltage-generated-by-electrical-stimulation-of-neural-tissue/analysis.md",
+    "paper_md_path": "papers/2012-on-the-cause-and-control-of-residual-voltage-generated-by-electrical-stimulation-of-neural-tissue/paper.md",
+    "pdf_path": "papers/2012-on-the-cause-and-control-of-residual-voltage-generated-by-electrical-stimulation-of-neural-tissue/paper.pdf"
+  },
+  {
     "slug": "2013-64-channel-uwb-wireless-neural-vector-analyzer-soc-with-a-closed-loop-phase-synchrony-triggered-neurostimulator",
     "title": "64-Channel UWB Wireless Neural Vector Analyzer SOC With a Closed-Loop Phase Synchrony-Triggered Neurostimulator",
     "authors": "Karim Abdelhalim, Hamed Mazhab Jafari, Larysa Kokarovtseva, Jose Luis Perez Velazquez, Roman Genov",
