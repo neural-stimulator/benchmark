@@ -265,6 +265,10 @@ function getFabricationStatus(c) {
   };
 }
 
+const SYMBOL_BORDER_WIDTH = 2;
+const SYMBOL_RADIUS = 6.5;
+const SYMBOL_HOVER_RADIUS = 9.5;
+
 // Group data points into distinct fabrication status datasets with visual styling
 function groupPointsByFabrication(circuits, mapper) {
   const groups = {
@@ -273,40 +277,40 @@ function groupPointsByFabrication(circuits, mapper) {
       data: [],
       backgroundColor: '#b7df69',
       borderColor: '#151b20',
-      borderWidth: 1.5,
+      borderWidth: SYMBOL_BORDER_WIDTH,
       pointStyle: 'circle',
-      pointRadius: 6.5,
-      pointHoverRadius: 9.5
+      pointRadius: SYMBOL_RADIUS,
+      pointHoverRadius: SYMBOL_HOVER_RADIUS
     },
     in_vitro: {
       label: '✓ Fabricated (In-Vitro / Saline)',
       data: [],
       backgroundColor: '#3b82f6',
       borderColor: '#151b20',
-      borderWidth: 1.5,
+      borderWidth: SYMBOL_BORDER_WIDTH,
       pointStyle: 'rectRot',
-      pointRadius: 7,
-      pointHoverRadius: 10
+      pointRadius: SYMBOL_RADIUS,
+      pointHoverRadius: SYMBOL_HOVER_RADIUS
     },
     bench: {
       label: '✓ Fabricated (Bench Measured)',
       data: [],
       backgroundColor: '#ffc83e',
       borderColor: '#151b20',
-      borderWidth: 1.5,
+      borderWidth: SYMBOL_BORDER_WIDTH,
       pointStyle: 'triangle',
-      pointRadius: 7,
-      pointHoverRadius: 10
+      pointRadius: SYMBOL_RADIUS,
+      pointHoverRadius: SYMBOL_HOVER_RADIUS
     },
     simulation: {
       label: '⚠ Simulation Only (No Tapeout)',
       data: [],
       backgroundColor: '#f38469',
       borderColor: '#151b20',
-      borderWidth: 2,
+      borderWidth: SYMBOL_BORDER_WIDTH,
       pointStyle: 'crossRot',
-      pointRadius: 8,
-      pointHoverRadius: 11
+      pointRadius: SYMBOL_RADIUS,
+      pointHoverRadius: SYMBOL_HOVER_RADIUS
     }
   };
 
@@ -631,10 +635,10 @@ function initArchetypeCharts(circuits) {
         data: points,
         backgroundColor: archMeta[archId].color,
         borderColor: inkColor,
-        borderWidth: 2,
+        borderWidth: SYMBOL_BORDER_WIDTH,
         pointStyle: archMeta[archId].pointStyle,
-        pointRadius: 6,
-        pointHoverRadius: 9
+        pointRadius: SYMBOL_RADIUS,
+        pointHoverRadius: SYMBOL_HOVER_RADIUS
       };
     });
 
