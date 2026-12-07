@@ -14319,6 +14319,504 @@
     "pdf_path": "papers/2014-a-multichannel-corticospinal-interface-ic-for-intracortical-spike-recording-and-distinct-muscle-pattern-activation-via-intraspinal-microstimulation/paper.pdf"
   },
   {
+    "slug": "2014-a-multichannel-current-stimulator-chip-for-spatiotemporal-pattern-stimulation-of-neural-tissues",
+    "title": "A Multichannel Current Stimulator Chip for Spatiotemporal Pattern Stimulation of Neural Tissues",
+    "authors": "Seiji Kameda¹, Yuki Hayashida², Yuta Tanaka², Dai Akita², and Tetsuya Yagi²",
+    "affiliations": "¹ The Center for Advanced Medical Engineering and Informatics, Osaka University, Suita, Osaka 565-0871, Japan; ² Graduate School of Engineering, Osaka University, Suita, Osaka 565-0871, Japan",
+    "publication": "2014 36th Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC)",
+    "year": 2014,
+    "doi": "10.1109/EMBC.2014.6944750",
+    "tldr": "- Problem: Commercial stationary current stimulators (e.g., STG1008) are too bulky for microscope stages or incubators, while prior implantable VLSI stimulators lack the flexible per-channel spatiotemporal programmability and high-voltage compliance needed for versatile in vitro physiological experiments with high-impedance (>100 kΩ) electrodes.\n- Method: Fabricated a 20-channel monopolar current-mode stimulator chip in 0.25 µm high-voltage CMOS (±20 V / 40 V total supply, 3.5 mm × 3.5 mm die) using five parallel 4-channel time-sharing current buffers, each paired with per-channel 6-bit positive/negative amplitude registers, 4-bit stimulation sequence registers, and grounded source-side switches driven by level shifters.\n- Main Result: Achieved ±100 µA per channel at 7-bit resolution (1.6 µA step; measured average maxima +94.4 µA, SD 1.49 µA and −89.9 µA, SD 8.49 µA), up to ±2 mA when shunting all 20 channels (9.3-bit / 6.3 µA step), <1 µs rise/fall time, 21.8 mW static power, and 200 Hz pulse-train operation across all 20 channels; validated in vitro on a mouse (C57BL/6) visual cortex slice with a multielectrode array (MEA, 280–350 kΩ at 1 kHz) and voltage-sensitive dye (VSD) imaging.\n- Why It Matters: Demonstrates a compact (cash-card-sized test system) high-voltage VLSI stimulator capable of arbitrary online spatiotemporal stimulation patterns and fine charge-balanced pulse control in high-impedance biological tissue preparations.",
+    "structured_digest": {
+      "problem": "Commercial stationary current stimulators (e.g., STG1008) are too bulky for microscope stages or incubators, while prior implantable VLSI stimulators lack the flexible per-channel spatiotemporal programmability and high-voltage compliance needed for versatile in vitro physiological experiments with high-impedance (>100 kΩ) electrodes.\n- Method: Fabricated a 20-channel monopolar current-mode stimulator chip in 0.25 µm high-voltage CMOS (±20 V / 40 V total supply, 3.5 mm × 3.5 mm die) using five parallel 4-channel time-sharing current buffers, each paired with per-channel 6-bit positive/negative amplitude registers, 4-bit stimulation sequence registers, and grounded source-side switches driven by level shifters.\n- Main Result: Achieved ±100 µA per channel at 7-bit resolution (1.6 µA step; measured average maxima +94.4 µA, SD 1.49 µA and −89.9 µA, SD 8.49 µA), up to ±2 mA when shunting all 20 channels (9.3-bit / 6.3 µA step), <1 µs rise/fall time, 21.8 mW static power, and 200 Hz pulse-train operation across all 20 channels; validated in vitro on a mouse (C57BL/6) visual cortex slice with a multielectrode array (MEA, 280–350 kΩ at 1 kHz) and voltage-sensitive dye (VSD) imaging.\n- Why It Matters: Demonstrates a compact (cash-card-sized test system) high-voltage VLSI stimulator capable of arbitrary online spatiotemporal stimulation patterns and fine charge-balanced pulse control in high-impedance biological tissue preparations.",
+      "method": "Fabricated a 20-channel monopolar current-mode stimulator chip in 0.25 µm high-voltage CMOS (±20 V / 40 V total supply, 3.5 mm × 3.5 mm die) using five parallel 4-channel time-sharing current buffers, each paired with per-channel 6-bit positive/negative amplitude registers, 4-bit stimulation sequence registers, and grounded source-side switches driven by level shifters.\n- Main Result: Achieved ±100 µA per channel at 7-bit resolution (1.6 µA step; measured average maxima +94.4 µA, SD 1.49 µA and −89.9 µA, SD 8.49 µA), up to ±2 mA when shunting all 20 channels (9.3-bit / 6.3 µA step), <1 µs rise/fall time, 21.8 mW static power, and 200 Hz pulse-train operation across all 20 channels; validated in vitro on a mouse (C57BL/6) visual cortex slice with a multielectrode array (MEA, 280–350 kΩ at 1 kHz) and voltage-sensitive dye (VSD) imaging.\n- Why It Matters: Demonstrates a compact (cash-card-sized test system) high-voltage VLSI stimulator capable of arbitrary online spatiotemporal stimulation patterns and fine charge-balanced pulse control in high-impedance biological tissue preparations.",
+      "result": "Achieved ±100 µA per channel at 7-bit resolution (1.6 µA step; measured average maxima +94.4 µA, SD 1.49 µA and −89.9 µA, SD 8.49 µA), up to ±2 mA when shunting all 20 channels (9.3-bit / 6.3 µA step), <1 µs rise/fall time, 21.8 mW static power, and 200 Hz pulse-train operation across all 20 channels; validated in vitro on a mouse (C57BL/6) visual cortex slice with a multielectrode array (MEA, 280–350 kΩ at 1 kHz) and voltage-sensitive dye (VSD) imaging.\n- Why It Matters: Demonstrates a compact (cash-card-sized test system) high-voltage VLSI stimulator capable of arbitrary online spatiotemporal stimulation patterns and fine charge-balanced pulse control in high-impedance biological tissue preparations."
+    },
+    "archetype": {
+      "id": "hv_bcd",
+      "name": "High-Voltage BCD & Output Drivers",
+      "badge": "High-Voltage",
+      "color": "#f59e0b",
+      "description": "High-voltage BCD, DMOS, or stacked CMOS drivers providing >12V to 100V compliance for high-impedance microelectrodes and deep neural tissue."
+    },
+    "technology": "0.25 µm",
+    "voltage_compliance": "Not reported",
+    "supply_voltage": "40 V",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "20",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "3.5 × 3.5 mm²",
+    "standby_power": "21.8 mW",
+    "validation_model": "In-Vitro Saline / MEA",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Design block diagram of our multichannel current stimulator chip.",
+        "image": "papers/2014-a-multichannel-current-stimulator-chip-for-spatiotemporal-pattern-stimulation-of-neural-tissues/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "CMOS circuit diagram of the 4-ch current buffer.",
+        "image": "papers/2014-a-multichannel-current-stimulator-chip-for-spatiotemporal-pattern-stimulation-of-neural-tissues/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Digital block diagram of the amplitude and stimulation registersper one current buffer.",
+        "image": "papers/2014-a-multichannel-current-stimulator-chip-for-spatiotemporal-pattern-stimulation-of-neural-tissues/figures/figure_03.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "The developed stimulator chip. A. Layout design. B. Overview ofthe experimental system for VSD imaging.",
+        "image": "papers/2014-a-multichannel-current-stimulator-chip-for-spatiotemporal-pattern-stimulation-of-neural-tissues/figures/figure_05.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "An example of the timing diagram of control signals and thecorresponding current outputs.",
+        "image": "papers/2014-a-multichannel-current-stimulator-chip-for-spatiotemporal-pattern-stimulation-of-neural-tissues/figures/figure_04.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Measurements of the current pulse outputs from the current bufferand the resulting voltage drops across the RC-electrode model circuits. A.Connection diagram. B. Current pulse outputs. C. Resulting voltage drops.",
+        "image": "papers/2014-a-multichannel-current-stimulator-chip-for-spatiotemporal-pattern-stimulation-of-neural-tissues/figures/figure_06.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Measured amplitude of the current pulses plotted against the 7-bitamplitude code. A. Results of every 64 channels. B. Result by shunting alloutput channels.",
+        "image": "papers/2014-a-multichannel-current-stimulator-chip-for-spatiotemporal-pattern-stimulation-of-neural-tissues/figures/figure_07.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "Spatiotemporal pattern of in-vitro visual cortical tissue sliceactivities evoked by spatiotemporal stimulus current pulses delivered fromthe four electrodes connected to our chip. A. A microscope photograph ofthe cort...",
+        "image": "papers/2014-a-multichannel-current-stimulator-chip-for-spatiotemporal-pattern-stimulation-of-neural-tissues/figures/figure_08.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": "I",
+        "caption": "Summary",
+        "image": "papers/2014-a-multichannel-current-stimulator-chip-for-spatiotemporal-pattern-stimulation-of-neural-tissues/tables/table_01.png",
+        "md_file": "papers/2014-a-multichannel-current-stimulator-chip-for-spatiotemporal-pattern-stimulation-of-neural-tissues/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2014-a-multichannel-current-stimulator-chip-for-spatiotemporal-pattern-stimulation-of-neural-tissues/analysis.md",
+    "paper_md_path": "papers/2014-a-multichannel-current-stimulator-chip-for-spatiotemporal-pattern-stimulation-of-neural-tissues/paper.md",
+    "pdf_path": "papers/2014-a-multichannel-current-stimulator-chip-for-spatiotemporal-pattern-stimulation-of-neural-tissues/paper.pdf"
+  },
+  {
+    "slug": "2014-a-neural-recorder-ic-with-hv-input-multiplexer-for-voltage-and-current-stimulation-with-18v-compliance",
+    "title": "A Neural Recorder IC with HV Input Multiplexer for Voltage and Current Stimulation with 18 V Compliance",
+    "authors": "U. Bihr, J. Anders, J. Rickert, M. Schuettler, A. Moeller, K. H. Boven, J. Becker, and M. Ortmanns",
+    "affiliations": "1: Institute of Microelectronics, University of Ulm, Ulm, Germany; 2: Cortec GmbH, Freiburg, Germany; 3: Bernstein-Zentrum, Freiburg, Germany; 4: Multi Channel Systems MCS GmbH, Reutlingen, Germany",
+    "publication": "2014 IEEE European Solid-State Circuits Conference (ESSCIRC)",
+    "year": 2014,
+    "doi": "10.1109/ESSCIRC.2014.6942032",
+    "tldr": "- Presents a 32-channel neural recorder ASIC in 180 nm HV CMOS for an implantable neuromodulation System-in-Package (SiP), integrating a ±9 V (18 V compliance) HV input switching network with a 3 V low-voltage (LV) recording chain.\n- Supports synchronous neural recording across 32 electrodes and independent voltage- or current-mode stimulation on two selectable electrodes up to ±15 mA and 18 V compliance, with only 9 pA DC leakage per channel.\n- Combines LNA input blanking, HV PMOS pass-transistor isolation, and passive electrode discharge to recover recording within a few milliseconds after ±1 mA, ±7 V biphasic stimulation (vs. >1 s saturation without discharging).\n- Separates Local Field Potentials (LFPs, 60 mHz–100/200/400 Hz, 38–56 dB gain) and Action Potentials (APs, 100/200/400 Hz–7.5 kHz, 44–68 dB gain) via switched-capacitor biquad filters to equalize dynamic range and reduce quantization error.\n- Achieves 3.3 µVrms input-referred noise in both AP and LFP bands, 83 dB CMRR, 76 dB PSRR, 4.5 mW total power (1.5 mA @ 3 V), and 3.8 mm × 4.3 mm die area.",
+    "structured_digest": {},
+    "archetype": {
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
+    },
+    "technology": "HV 0.18 µm",
+    "voltage_compliance": "3 V",
+    "supply_voltage": "3 V/±9 V",
+    "max_current": "±15 mA",
+    "efficiency": "Not reported",
+    "num_channels": "32",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": "9 pA",
+    "area_per_channel": "3.8 mm × 4.3 mm (25% for 32 channels, >40% for HV multiplexers and level shifters)",
+    "standby_power": "48 µw⁴ + 48⁵",
+    "validation_model": "In-Vitro Saline / MEA",
+    "artifact_tolerance": "Reset, Blanking, passive discharge",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Architecture of the HV compliant intracortical stimulation &recording SiP and functionality of the 32 channel ASIC.",
+        "image": "papers/2014-a-neural-recorder-ic-with-hv-input-multiplexer-for-voltage-and-current-stimulation-with-18v-compliance/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Schematic of the HV compliant recorder channel including HV level shifters (VDDL=-6V generated on-chip)",
+        "image": "papers/2014-a-neural-recorder-ic-with-hv-input-multiplexer-for-voltage-and-current-stimulation-with-18v-compliance/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Timing diagram for the readout of all recording channels at themaximum sample frequency of 20 kHz.",
+        "image": "papers/2014-a-neural-recorder-ic-with-hv-input-multiplexer-for-voltage-and-current-stimulation-with-18v-compliance/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Measured transfer functions for a) LFP, b) AP and c) combined bandd) Measured input referred noise density at maximum gain",
+        "image": "papers/2014-a-neural-recorder-ic-with-hv-input-multiplexer-for-voltage-and-current-stimulation-with-18v-compliance/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "In-vitro recorded with equal (left) vs. different (right) gain settings. a)Combined AP+LFP recorded data at ADC output, b) digitally lowpass (LFP)and c) digitally highpass (AP) ﬁltered data.",
+        "image": "papers/2014-a-neural-recorder-ic-with-hv-input-multiplexer-for-voltage-and-current-stimulation-with-18v-compliance/figures/figure_05.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "HV compliant stimulation and recording with (red) and without(black) artifact reduction. In-vitro ±1 mA, 100 µs biphasic stimulation on∅=65 µm electrode, 1 kHz sinusoidal signal applied over ∅=55 µm neighbor-ing elect...",
+        "image": "papers/2014-a-neural-recorder-ic-with-hv-input-multiplexer-for-voltage-and-current-stimulation-with-18v-compliance/figures/figure_06.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Chip photo and layout, zoomed layout of one recording channel",
+        "image": "papers/2014-a-neural-recorder-ic-with-hv-input-multiplexer-for-voltage-and-current-stimulation-with-18v-compliance/figures/figure_07.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2014-a-neural-recorder-ic-with-hv-input-multiplexer-for-voltage-and-current-stimulation-with-18v-compliance/analysis.md",
+    "paper_md_path": "papers/2014-a-neural-recorder-ic-with-hv-input-multiplexer-for-voltage-and-current-stimulation-with-18v-compliance/paper.md",
+    "pdf_path": "papers/2014-a-neural-recorder-ic-with-hv-input-multiplexer-for-voltage-and-current-stimulation-with-18v-compliance/paper.pdf"
+  },
+  {
+    "slug": "2014-a-neural-rehabilitation-chip-with-neural-recording-peak-detection-spike-rate-counter-and-biphasic-neural-stimulator",
+    "title": "A Neural Rehabilitation Chip with Neural Recording, Peak Detection, Spike Rate Counter, and Biphasic Neural Stimulator",
+    "authors": "Hongjiang Song, Chen Chen, Meng-Wei Lin, Kaijun Li, and Jennifer Blain Christen",
+    "affiliations": "School of Electrical, Computer, and Energy Engineering, Arizona State University, Tempe, Arizona, USA",
+    "publication": "IEEE (conference name not printed in PDF; IEEE catalog `978-1-4799-3378-5/14`)",
+    "year": 2014,
+    "doi": "",
+    "tldr": "- Presents a 0.5 µm CMOS neural rehabilitation chip (1.5 mm × 1.5 mm, 3.3 V supply, 8 channels) designed to record action potentials near damaged brain tissue and trigger charge-balanced biphasic stimulation in healthy tissue to promote neural plasticity.\n- Combines a Charles–Harrison neural amplifier (tuned to ~39.31 dB gain) with two parallel branches: a 1-bit sigma-delta ADC (25.6 MHz clock) + VCO (360–450 MHz) monitoring/telemetry branch, and a stimulation branch.\n- Implements noise-robust digital peak detection using an 8-bit up/down counter, an 8-cycle SR flip-flop validity filter (≥6 of 8 high), an 8-bit DAC, and a 70 mV threshold comparator.\n- Extends nanosecond peak-detector pulses to microsecond stimulation triggers via an off-chip-capacitor monostable multivibrator and drives a constant-current charge-balanced biphasic stimulator (0–1 mA output, ~100 mV idle safety clamping).\n- Validates the neural amplifier with recorded discoid cockroach (Blaberus discoidalis) hind-leg action potentials in simulation and presents full-chip layout; full-chip silicon measurements are not yet reported.",
+    "structured_digest": {},
+    "archetype": {
+      "id": "ccs",
+      "name": "Current-Controlled Stimulator (CCS)",
+      "badge": "Current-Mode",
+      "color": "#3b82f6",
+      "description": "Current-DAC or current-source output stages delivering programmable biphasic/monophasic rectangular current pulses with active or passive charge balancing."
+    },
+    "technology": "0.5 µm CMOS",
+    "voltage_compliance": "Bounded by supply (3.3 V)",
+    "supply_voltage": "3.3 V",
+    "max_current": "1 mA",
+    "efficiency": "Not reported",
+    "num_channels": "8",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "Bench Electrical",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "A complete block diagram of the chip presented in this work.",
+        "image": "papers/2014-a-neural-rehabilitation-chip-with-neural-recording-peak-detection-spike-rate-counter-and-biphasic-neural-stimulator/figures/figure_01.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "The ampliﬁer was simulated to tune the performance to match thedescribed application based on the frequency composition of neural signals.",
+        "image": "papers/2014-a-neural-rehabilitation-chip-with-neural-recording-peak-detection-spike-rate-counter-and-biphasic-neural-stimulator/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Action potentials recorded from a discoid cockroach hind leg areshown (top). The action potentials from the cockroach were ampliﬁed usingthe described neural ampliﬁer, and the resulting output is shown in the plot(bot...",
+        "image": "papers/2014-a-neural-rehabilitation-chip-with-neural-recording-peak-detection-spike-rate-counter-and-biphasic-neural-stimulator/figures/figure_04.png"
+      },
+      {
+        "figure_number": "9",
+        "caption": "The charge balanced neural stimulation circuit simulation (top) andthe layout (bottom) of the circuit are shown.",
+        "image": "papers/2014-a-neural-rehabilitation-chip-with-neural-recording-peak-detection-spike-rate-counter-and-biphasic-neural-stimulator/figures/figure_09.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "A block diagram (top) and schematic (bottom) of the monostablemultivibrator is shown.",
+        "image": "papers/2014-a-neural-rehabilitation-chip-with-neural-recording-peak-detection-spike-rate-counter-and-biphasic-neural-stimulator/figures/figure_07.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": "I",
+        "caption": "SIMULATED CHIP PARAMETERS",
+        "image": "papers/2014-a-neural-rehabilitation-chip-with-neural-recording-peak-detection-spike-rate-counter-and-biphasic-neural-stimulator/tables/table_01.png",
+        "md_file": "papers/2014-a-neural-rehabilitation-chip-with-neural-recording-peak-detection-spike-rate-counter-and-biphasic-neural-stimulator/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2014-a-neural-rehabilitation-chip-with-neural-recording-peak-detection-spike-rate-counter-and-biphasic-neural-stimulator/analysis.md",
+    "paper_md_path": "papers/2014-a-neural-rehabilitation-chip-with-neural-recording-peak-detection-spike-rate-counter-and-biphasic-neural-stimulator/paper.md",
+    "pdf_path": "papers/2014-a-neural-rehabilitation-chip-with-neural-recording-peak-detection-spike-rate-counter-and-biphasic-neural-stimulator/paper.pdf"
+  },
+  {
+    "slug": "2014-a-scalable-64-channel-neurostimulator-based-on-a-hybrid-architecture-of-current-steering-dac",
+    "title": "A Scalable 64 Channel Neurostimulator Based on a Hybrid Architecture of Current Steering DAC",
+    "authors": "Mario A. Meza-Cuevas, Dietmar Schroeder, Wolfgang H. Krautschneider",
+    "affiliations": "Institute of Nanoelectronics, Hamburg University of Technology, Hamburg, Germany",
+    "publication": "2014 Middle East Conference on Biomedical Engineering (MECBME)",
+    "year": 2014,
+    "doi": "",
+    "tldr": "- Problem: High-density implantable neurostimulators (such as retinal prostheses requiring 600–1000 electrodes) need compact, low-power, scalable stimulation front-ends that support arbitrary energy-saving waveforms, maintain charge balance below safe DC limits (<100 nA), and allow in-situ PEDOT electrode coating without external electrical access.\n- Method: Fabricates a 130 nm CMOS 64-channel ASIC (32 P-type and 32 N-type Local Stimulation Units, LSUs) using an 8-bit hybrid current-steering DAC (3 unary MSBs + 5 binary LSBs, effectively 9-bit bipolar), a 6-line daisy-chain control interface, shared-current-source anodic/cathodic pair switching with time-slot multiplexing, and an on-chip galvanostatic PEDOT electropolymerization module.\n- Main result: Occupies 4.25 mm² total ASIC area (0.039 mm² per LSU), consumes 56.586 μW in standby and 3.451 mW in stimulation mode without load (3.468 mW driving three channel pairs), delivers up to ±55.0 μA and ±3.14 V, achieves +4.70 nC/s (4.7 nA) residual DC current (well below 100 nA), and successfully deposits PEDOT on 8 gold microelectrodes at 5 nA for 360 s (180 mC/cm²).\n- Why it matters: Demonstrates a compact, daisy-chain-scalable stimulation architecture capable of scaling to 1024 electrodes (16 chips, 68 mm², ~55.2 mW) while supporting non-rectangular waveforms, low residual charge, and integrated electrode surface modification.",
+    "structured_digest": {
+      "problem": "High-density implantable neurostimulators (such as retinal prostheses requiring 600–1000 electrodes) need compact, low-power, scalable stimulation front-ends that support arbitrary energy-saving waveforms, maintain charge balance below safe DC limits (<100 nA), and allow in-situ PEDOT electrode coating without external electrical access.\n- Method: Fabricates a 130 nm CMOS 64-channel ASIC (32 P-type and 32 N-type Local Stimulation Units, LSUs) using an 8-bit hybrid current-steering DAC (3 unary MSBs + 5 binary LSBs, effectively 9-bit bipolar), a 6-line daisy-chain control interface, shared-current-source anodic/cathodic pair switching with time-slot multiplexing, and an on-chip galvanostatic PEDOT electropolymerization module.\n- Main result: Occupies 4.25 mm² total ASIC area (0.039 mm² per LSU), consumes 56.586 μW in standby and 3.451 mW in stimulation mode without load (3.468 mW driving three channel pairs), delivers up to ±55.0 μA and ±3.14 V, achieves +4.70 nC/s (4.7 nA) residual DC current (well below 100 nA), and successfully deposits PEDOT on 8 gold microelectrodes at 5 nA for 360 s (180 mC/cm²).\n- Why it matters: Demonstrates a compact, daisy-chain-scalable stimulation architecture capable of scaling to 1024 electrodes (16 chips, 68 mm², ~55.2 mW) while supporting non-rectangular waveforms, low residual charge, and integrated electrode surface modification.",
+      "method": "Fabricates a 130 nm CMOS 64-channel ASIC (32 P-type and 32 N-type Local Stimulation Units, LSUs) using an 8-bit hybrid current-steering DAC (3 unary MSBs + 5 binary LSBs, effectively 9-bit bipolar), a 6-line daisy-chain control interface, shared-current-source anodic/cathodic pair switching with time-slot multiplexing, and an on-chip galvanostatic PEDOT electropolymerization module.\n- Main result: Occupies 4.25 mm² total ASIC area (0.039 mm² per LSU), consumes 56.586 μW in standby and 3.451 mW in stimulation mode without load (3.468 mW driving three channel pairs), delivers up to ±55.0 μA and ±3.14 V, achieves +4.70 nC/s (4.7 nA) residual DC current (well below 100 nA), and successfully deposits PEDOT on 8 gold microelectrodes at 5 nA for 360 s (180 mC/cm²).\n- Why it matters: Demonstrates a compact, daisy-chain-scalable stimulation architecture capable of scaling to 1024 electrodes (16 chips, 68 mm², ~55.2 mW) while supporting non-rectangular waveforms, low residual charge, and integrated electrode surface modification.",
+      "result": "Occupies 4.25 mm² total ASIC area (0.039 mm² per LSU), consumes 56.586 μW in standby and 3.451 mW in stimulation mode without load (3.468 mW driving three channel pairs), delivers up to ±55.0 μA and ±3.14 V, achieves +4.70 nC/s (4.7 nA) residual DC current (well below 100 nA), and successfully deposits PEDOT on 8 gold microelectrodes at 5 nA for 360 s (180 mC/cm²).\n- Why it matters: Demonstrates a compact, daisy-chain-scalable stimulation architecture capable of scaling to 1024 electrodes (16 chips, 68 mm², ~55.2 mW) while supporting non-rectangular waveforms, low residual charge, and integrated electrode surface modification."
+    },
+    "archetype": {
+      "id": "ccs",
+      "name": "Current-Controlled Stimulator (CCS)",
+      "badge": "Current-Mode",
+      "color": "#3b82f6",
+      "description": "Current-DAC or current-source output stages delivering programmable biphasic/monophasic rectangular current pulses with active or passive charge balancing."
+    },
+    "technology": "130 nm CMOS",
+    "voltage_compliance": "Bounded by supply (1.2 V)",
+    "supply_voltage": "1.2 V / 3.3 V",
+    "max_current": "±55.0 µA",
+    "efficiency": "Not reported",
+    "num_channels": "64",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": "4.7 nA",
+    "area_per_channel": "4.25 mm²",
+    "standby_power": "3.45 mWᵃ",
+    "validation_model": "In-Vitro Saline / MEA",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Block diagram a) ASIC, b) LSU.",
+        "image": "papers/2014-a-scalable-64-channel-neurostimulator-based-on-a-hybrid-architecture-of-current-steering-dac/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Example of positive and negative stimulation phases.",
+        "image": "papers/2014-a-scalable-64-channel-neurostimulator-based-on-a-hybrid-architecture-of-current-steering-dac/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Current cell of the P DAC.",
+        "image": "papers/2014-a-scalable-64-channel-neurostimulator-based-on-a-hybrid-architecture-of-current-steering-dac/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Micrograph of the ASIC and its floorplan.",
+        "image": "papers/2014-a-scalable-64-channel-neurostimulator-based-on-a-hybrid-architecture-of-current-steering-dac/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Current and voltage on PEDOT microelectrodes.",
+        "image": "papers/2014-a-scalable-64-channel-neurostimulator-based-on-a-hybrid-architecture-of-current-steering-dac/figures/figure_05.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Residual charge after one stimulation pulse.",
+        "image": "papers/2014-a-scalable-64-channel-neurostimulator-based-on-a-hybrid-architecture-of-current-steering-dac/figures/figure_06.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": "I",
+        "caption": "COMPARISON OF ASIC SPECIFICATIONS.",
+        "image": "papers/2014-a-scalable-64-channel-neurostimulator-based-on-a-hybrid-architecture-of-current-steering-dac/tables/table_01.png",
+        "md_file": "papers/2014-a-scalable-64-channel-neurostimulator-based-on-a-hybrid-architecture-of-current-steering-dac/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2014-a-scalable-64-channel-neurostimulator-based-on-a-hybrid-architecture-of-current-steering-dac/analysis.md",
+    "paper_md_path": "papers/2014-a-scalable-64-channel-neurostimulator-based-on-a-hybrid-architecture-of-current-steering-dac/paper.md",
+    "pdf_path": "papers/2014-a-scalable-64-channel-neurostimulator-based-on-a-hybrid-architecture-of-current-steering-dac/paper.pdf"
+  },
+  {
+    "slug": "2014-an-ultrasound-based-noninvasive-neural-interface-to-the-retina",
+    "title": "An Ultrasound-Based Noninvasive Neural Interface to the Retina: Projection Algorithm and Frontend Integrated Circuit Architecture",
+    "authors": "Xun Wu, Mohit Kumar, and Ömer Oralkan",
+    "affiliations": "Department of Electrical and Computer Engineering, North Carolina State University, Raleigh, NC 27606, USA",
+    "publication": "2014 IEEE International Ultrasonics Symposium (IUS)",
+    "year": 2014,
+    "doi": "10.1109/ULTSYM.2014.0655",
+    "tldr": "- **Problem:** Existing focused ultrasound (FUS) multifocal pattern generation uses iterative algorithms (such as weighted Gerchberg-Saxton, GSW) with $O(N^4)$ per-iteration complexity, making real-time retinal stimulation difficult, while arbitrary continuous amplitudes and phases complicate frontend IC hardware.\n- **Method:** Formulates a non-iterative 2D FFT-based ultrasound projection algorithm ($O(N^2 \\log_2 N)$ complexity) with 8-level uniform amplitude and phase quantization, paired with a compact frontend IC comprising a digital programmable phase generator ($\\pi/4$ step) and a resistive-divider/analog-mux programmable voltage level shifter driving a 2D 40 MHz CMUT array ($128 \\times 128$, $130\\ \\mu\\text{m}$ pitch, 22 mm projection distance).\n- **Main result:** Across 26 Calibri letters (\"A\"–\"Z\") simulated in Field II using transistor-level Cadence-simulated unipolar square-wave excitations, the 8-level quantized FFT algorithm achieves higher coverage (0.9829 ideal average; >0.95 across all letters with IC waveforms) and higher contrast-to-noise ratio (3.8521 ideal average; ~3.0–4.2 with IC waveforms) than ideal-excitation GSW (~0.53–0.79 coverage, ~1.7–2.4 CNR), at 11% of GSW's average focused-area pressure.\n- **Why it matters:** Demonstrates a real-time, low-complexity algorithmic and transistor-level IC co-design for noninvasive 2D FUS retinal prostheses, extending naturally to grayscale images without increasing computational complexity.",
+    "structured_digest": {
+      "problem": "Existing focused ultrasound (FUS) multifocal pattern generation uses iterative algorithms (such as weighted Gerchberg-Saxton, GSW) with $O(N^4)$ per-iteration complexity, making real-time retinal stimulation difficult, while arbitrary continuous amplitudes and phases complicate frontend IC hardware.",
+      "method": "Formulates a non-iterative 2D FFT-based ultrasound projection algorithm ($O(N^2 \\log_2 N)$ complexity) with 8-level uniform amplitude and phase quantization, paired with a compact frontend IC comprising a digital programmable phase generator ($\\pi/4$ step) and a resistive-divider/analog-mux programmable voltage level shifter driving a 2D 40 MHz CMUT array ($128 \\times 128$, $130\\ \\mu\\text{m}$ pitch, 22 mm projection distance).",
+      "result": "Across 26 Calibri letters (\"A\"–\"Z\") simulated in Field II using transistor-level Cadence-simulated unipolar square-wave excitations, the 8-level quantized FFT algorithm achieves higher coverage (0.9829 ideal average; >0.95 across all letters with IC waveforms) and higher contrast-to-noise ratio (3.8521 ideal average; ~3.0–4.2 with IC waveforms) than ideal-excitation GSW (~0.53–0.79 coverage, ~1.7–2.4 CNR), at 11% of GSW's average focused-area pressure.\n- **Why it matters:** Demonstrates a real-time, low-complexity algorithmic and transistor-level IC co-design for noninvasive 2D FUS retinal prostheses, extending naturally to grayscale images without increasing computational complexity."
+    },
+    "archetype": {
+      "id": "ccs",
+      "name": "Current-Controlled Stimulator (CCS)",
+      "badge": "Current-Mode",
+      "color": "#3b82f6",
+      "description": "Current-DAC or current-source output stages delivering programmable biphasic/monophasic rectangular current pulses with active or passive charge balancing."
+    },
+    "technology": "Discrete / Board-Level PCB",
+    "voltage_compliance": "Not reported",
+    "supply_voltage": "Not reported",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "Bench Electrical",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Overall architecture of the system",
+        "image": "papers/2014-an-ultrasound-based-noninvasive-neural-interface-to-the-retina/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "(a) An example of the digital image as the input to the system. (b) Geometry of the coordinate system.",
+        "image": "papers/2014-an-ultrasound-based-noninvasive-neural-interface-to-the-retina/figures/figure_02.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "(a) Schematics of the programmable phase generator. (b) Schematics of the programmable voltage level shifter. (c) Square waves generated by the programmable voltage level shifter.",
+        "image": "papers/2014-an-ultrasound-based-noninvasive-neural-interface-to-the-retina/figures/figure_04.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "The RMS pressure distribution for the letter “A” with different numbers of quantization levels.",
+        "image": "papers/2014-an-ultrasound-based-noninvasive-neural-interface-to-the-retina/figures/figure_03.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "(a) The grayscale image to be projected. (b) The normalized RMS pressure distribution for ideal excitation. (c) The normalized RMS pressure distribution for quantized excitation of eight levels of amplitudes and phase...",
+        "image": "papers/2014-an-ultrasound-based-noninvasive-neural-interface-to-the-retina/figures/figure_08.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "(a) The original image to be projected. The white area is the focused area and the black is the unfocused. (b) Normalized RMS pressure distribution generated using the FFT algorithm with actual excitation signals. (c)...",
+        "image": "papers/2014-an-ultrasound-based-noninvasive-neural-interface-to-the-retina/figures/figure_05.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Coverage for FFT and GSW from “A” to “Z”",
+        "image": "papers/2014-an-ultrasound-based-noninvasive-neural-interface-to-the-retina/figures/figure_06.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "CNR for FFT and GSW from “A” to “Z” with phase-only focusing is that each transducer element is used at full power capacity (maximal amplitude). However,",
+        "image": "papers/2014-an-ultrasound-based-noninvasive-neural-interface-to-the-retina/figures/figure_07.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": "I",
+        "caption": "SYSTEM PARAMETERS",
+        "image": "papers/2014-an-ultrasound-based-noninvasive-neural-interface-to-the-retina/tables/table_01.png",
+        "md_file": "papers/2014-an-ultrasound-based-noninvasive-neural-interface-to-the-retina/tables/table_01.md"
+      },
+      {
+        "table_number": "II",
+        "caption": "AVERAGE COVERAGE",
+        "image": "papers/2014-an-ultrasound-based-noninvasive-neural-interface-to-the-retina/tables/table_01.png",
+        "md_file": "papers/2014-an-ultrasound-based-noninvasive-neural-interface-to-the-retina/tables/table_01.md"
+      },
+      {
+        "table_number": "III",
+        "caption": "AVERAGE CNR",
+        "image": "papers/2014-an-ultrasound-based-noninvasive-neural-interface-to-the-retina/tables/table_01.png",
+        "md_file": "papers/2014-an-ultrasound-based-noninvasive-neural-interface-to-the-retina/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2014-an-ultrasound-based-noninvasive-neural-interface-to-the-retina/analysis.md",
+    "paper_md_path": "papers/2014-an-ultrasound-based-noninvasive-neural-interface-to-the-retina/paper.md",
+    "pdf_path": "papers/2014-an-ultrasound-based-noninvasive-neural-interface-to-the-retina/paper.pdf"
+  },
+  {
+    "slug": "2014-automated-electrical-stimulation-and-recording-for-retina-implant-research-by-labview-configured-standalone-data-acquisition-device",
+    "title": "Automated electrical stimulation and recording for retina implant research by LabVIEW configured standalone data acquisition device",
+    "authors": "R. Heil, M. Schloesser, A. Offenhäusser, S. v. Waasen, M. Schiek",
+    "affiliations": "1 Central Institute for Engineering, Electronics and Analytics (ZEA-2), Juelich Forschungszentrum GmbH, D-52425 Juelich, Germany (`r.heil@fz-juelich.de`); 2 Institute of Complex Systems (ICS-8), Juelich Forschungszentrum GmbH, D-52425 Juelich, Germany",
+    "publication": "SICE Annual Conference 2014 (September 9–12, 2014, Hokkaido University, Sapporo, Japan)",
+    "year": 2014,
+    "doi": "",
+    "tldr": "- Problem: PC-based data acquisition (DAQ) systems (e.g., NI LabVIEW + USB-6009OEM) are easy to configure but emit electromagnetic (EM) noise that corrupts low-voltage electrophysiological recordings, whereas standalone microcontroller DAQs are low-noise and battery-powered but difficult for non-engineers to program.\n- Method: Combines a LabVIEW-configured NI USB-6009OEM prototyping workflow with a standalone, battery-powered embedded DAQ (`iNODE-5`, TI MSP430F5659 + FreeRTOS + triple-buffered SD-card storage) and a 16-channel recording / 4-channel stimulation hybrid front-end (Intan RHA2216 + 4 inverting OpAmp V-to-I converters).\n- Bridge: A dedicated `iNODE Configuration Tool` translates LabVIEW parameter files into six standalone protocol/configuration files (`MEASURE.TXT`, `SYSTEM.TXT`, `ADC.TXT`, `DAC.TXT`, `DAC_SET0.bin`, `DAC_SET1.bin`) executed autonomously on the iNODE-5.\n- Key result: Demonstrates simultaneous electrical stimulation (1 µA / 1 µs pulses, 2 MΩ probe impedance) and recording on an adult rat retina slice with <1 µs OpAmp settling time, 18 dB SNR, and no recording dead time after stimulation.",
+    "structured_digest": {
+      "problem": "PC-based data acquisition (DAQ) systems (e.g., NI LabVIEW + USB-6009OEM) are easy to configure but emit electromagnetic (EM) noise that corrupts low-voltage electrophysiological recordings, whereas standalone microcontroller DAQs are low-noise and battery-powered but difficult for non-engineers to program.\n- Method: Combines a LabVIEW-configured NI USB-6009OEM prototyping workflow with a standalone, battery-powered embedded DAQ (`iNODE-5`, TI MSP430F5659 + FreeRTOS + triple-buffered SD-card storage) and a 16-channel recording / 4-channel stimulation hybrid front-end (Intan RHA2216 + 4 inverting OpAmp V-to-I converters).\n- Bridge: A dedicated `iNODE Configuration Tool` translates LabVIEW parameter files into six standalone protocol/configuration files (`MEASURE.TXT`, `SYSTEM.TXT`, `ADC.TXT`, `DAC.TXT`, `DAC_SET0.bin`, `DAC_SET1.bin`) executed autonomously on the iNODE-5.\n- Key result: Demonstrates simultaneous electrical stimulation (1 µA / 1 µs pulses, 2 MΩ probe impedance) and recording on an adult rat retina slice with <1 µs OpAmp settling time, 18 dB SNR, and no recording dead time after stimulation.",
+      "method": "Combines a LabVIEW-configured NI USB-6009OEM prototyping workflow with a standalone, battery-powered embedded DAQ (`iNODE-5`, TI MSP430F5659 + FreeRTOS + triple-buffered SD-card storage) and a 16-channel recording / 4-channel stimulation hybrid front-end (Intan RHA2216 + 4 inverting OpAmp V-to-I converters).\n- Bridge: A dedicated `iNODE Configuration Tool` translates LabVIEW parameter files into six standalone protocol/configuration files (`MEASURE.TXT`, `SYSTEM.TXT`, `ADC.TXT`, `DAC.TXT`, `DAC_SET0.bin`, `DAC_SET1.bin`) executed autonomously on the iNODE-5.\n- Key result: Demonstrates simultaneous electrical stimulation (1 µA / 1 µs pulses, 2 MΩ probe impedance) and recording on an adult rat retina slice with <1 µs OpAmp settling time, 18 dB SNR, and no recording dead time after stimulation.",
+      "result": "Demonstrates simultaneous electrical stimulation (1 µA / 1 µs pulses, 2 MΩ probe impedance) and recording on an adult rat retina slice with <1 µs OpAmp settling time, 18 dB SNR, and no recording dead time after stimulation."
+    },
+    "archetype": {
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
+    },
+    "technology": "Discrete / Board-Level PCB",
+    "voltage_compliance": "Not reported",
+    "supply_voltage": "Not reported",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "16",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "In-Vitro Saline / MEA",
+    "artifact_tolerance": "< 1 µs recovery",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Draft of BiMEA concept: Upper figure showing oneshank penetrating the four retinal layers, red marked contactsused to stimulate bi-polar cells (light sensitive) and greenmarked contacts to record ganglion cells activi...",
+        "image": "papers/2014-automated-electrical-stimulation-and-recording-for-retina-implant-research-by-labview-configured-standalone-data-acquisition-device/figures/figure_01.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "RTOS task system",
+        "image": "papers/2014-automated-electrical-stimulation-and-recording-for-retina-implant-research-by-labview-configured-standalone-data-acquisition-device/figures/figure_03.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "iNODE-5",
+        "image": "papers/2014-automated-electrical-stimulation-and-recording-for-retina-implant-research-by-labview-configured-standalone-data-acquisition-device/figures/figure_02.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Data recorded from adult rat retina slice. Trace showsneural activity during stimulation applied by the new hybriddevice. Stimulation pulses (1µA/1µs), standard probeimpedance: 2MΩ. No dead time after stimulation, act...",
+        "image": "papers/2014-automated-electrical-stimulation-and-recording-for-retina-implant-research-by-labview-configured-standalone-data-acquisition-device/figures/figure_05.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Hybrid recording and stimulation front-end with 16 differential input channel Intan chip",
+        "image": "papers/2014-automated-electrical-stimulation-and-recording-for-retina-implant-research-by-labview-configured-standalone-data-acquisition-device/figures/figure_06.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "iNode-5 with hybrid record and stimulation front-end mounted on the experiment board",
+        "image": "papers/2014-automated-electrical-stimulation-and-recording-for-retina-implant-research-by-labview-configured-standalone-data-acquisition-device/figures/figure_07.png"
+      },
+      {
+        "figure_number": "9",
+        "caption": "LabVIEW Configuration",
+        "image": "papers/2014-automated-electrical-stimulation-and-recording-for-retina-implant-research-by-labview-configured-standalone-data-acquisition-device/figures/figure_09.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "LabVIEW GUI",
+        "image": "papers/2014-automated-electrical-stimulation-and-recording-for-retina-implant-research-by-labview-configured-standalone-data-acquisition-device/figures/figure_08.png"
+      },
+      {
+        "figure_number": "10",
+        "caption": "iNODE Configuration Tool – DAC signal generator",
+        "image": "papers/2014-automated-electrical-stimulation-and-recording-for-retina-implant-research-by-labview-configured-standalone-data-acquisition-device/figures/figure_10.png"
+      },
+      {
+        "figure_number": "11",
+        "caption": "Measurement Protocol Files",
+        "image": "papers/2014-automated-electrical-stimulation-and-recording-for-retina-implant-research-by-labview-configured-standalone-data-acquisition-device/figures/figure_11.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2014-automated-electrical-stimulation-and-recording-for-retina-implant-research-by-labview-configured-standalone-data-acquisition-device/analysis.md",
+    "paper_md_path": "papers/2014-automated-electrical-stimulation-and-recording-for-retina-implant-research-by-labview-configured-standalone-data-acquisition-device/paper.md",
+    "pdf_path": "papers/2014-automated-electrical-stimulation-and-recording-for-retina-implant-research-by-labview-configured-standalone-data-acquisition-device/paper.pdf"
+  },
+  {
     "slug": "2014-safety-ensuring-retinal-prosthesis-with-precise-charge-balance-and-low-power-consumption",
     "title": "Safety Ensuring Retinal Prosthesis With Precise Charge Balance and Low Power Consumption",
     "authors": "Hyung-Min Chun, Yisheng Yang, and Torsten Lehmann",
