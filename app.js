@@ -237,7 +237,7 @@ function checkUrlParams() {
     } else if (window.location.hash === '#comparator') {
       openCompareModal();
     }
-  } catch (e) {}
+  } catch (e) { }
 }
 
 function applyFilters(query) {
@@ -690,7 +690,7 @@ function updateCompareDrawer() {
   }
 }
 
-window.removeCompareSlug = function(slug) {
+window.removeCompareSlug = function (slug) {
   compareList = compareList.filter(c => c.slug !== slug);
   updateCompareDrawer();
   renderLeaderboard();
@@ -757,9 +757,9 @@ function renderCompareMatrix() {
     { label: 'Artifact Recovery & Blanking', key: 'artifact_recovery', fn: c => c.artifact_tolerance || '—' },
     { label: 'Fabrication & Validation', key: 'validation_model', fn: c => `${getFabricationBadge(c)} <span style="font-size:0.8rem; margin-left:6px;">(${escapeHtml(c.validation_model || 'Bench')})</span>` },
     { label: 'Publication Venue', key: 'publication', fn: c => c.publication || '—' },
-    { 
-      label: 'Key Innovation & Highlights', 
-      key: 'tldr', 
+    {
+      label: 'Key Innovation & Highlights',
+      key: 'tldr',
       fn: c => {
         const sd = c.structured_digest || {};
         if (sd.method || sd.result) {
@@ -928,7 +928,7 @@ function openCircuitDetail(c) {
   modal.classList.add('active');
 }
 
-window.toggleCompareItemFromDetail = function(slug) {
+window.toggleCompareItemFromDetail = function (slug) {
   const item = circuitsData.find(x => x.slug === slug);
   if (!item) return;
   const isCurrentlyIn = compareList.some(x => x.slug === slug);
