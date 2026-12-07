@@ -12950,6 +12950,172 @@
     "pdf_path": "papers/2013-low-resistance-wide-voltage-range-analog-switch-for-implantable-neural-stimulators/paper.pdf"
   },
   {
+    "slug": "2013-neural-signal-regeneration-and-motor-function-rebuilding-of-paralyzed-limbs-based-on-principles-of-communication-incorporated-with-microwave-transmissio",
+    "title": "Neural Signal Regeneration and Motor Function Rebuilding of Paralyzed Limbs Based on Principles of Communication Incorporated with Microwave Transmission System",
+    "authors": "Zhi-Gong Wang\\, Xiao-Ying Lü†, Yang Xia‡, Zong-Hao Huang\\, Yu-Xuan Zhou†, Si-Hao Zong\\, Wen-Yuan Li\\, Xin-Tai Zhao\\, Jian Xu\\, Jing-Dong Yang†, Su-Yang Wang†, Hai-Peng Wang\\, Xue-Liang Bao†, Bi-Lei Wang‡, Ming Ma‡",
+    "affiliations": "\\Institute of RF- & OE-ICs, Southeast University, 210096 Nanjing, China; †State Key Lab of Bioelectronics, Southeast University, 210096 Nanjing, China; ‡Rehabilitation Center of Zhongda Hospital, Southeast University, 210009 Nanjing, China",
+    "publication": "2013 IEEE MTT-S International Microwave Workshop Series on RF and Wireless Technologies for Biomedical and Healthcare Applications (IMWS-BIO)",
+    "year": 2013,
+    "doi": "",
+    "tldr": "- Addresses limb paralysis caused by stroke (diseased brain signal source) and spinal cord injury (SCI; injured transmission channels) where biological cell transplantation and conventional physical/FES/BCI therapies leave high rates of unrecovered motor function.\n- Proposes the Micro-Electronic Neural Bridge (MENB), developed since 2004, which treats paralysis as a communication failure and bridges an intact nervous/muscular source to a paralyzed limb via sensing, signal processing, wired or wireless (Zigbee, 3G microwave) communication, and functional electrical stimulation (FES).\n- Demonstrates long-distance neural function rebuilding between the sciatic nerves of two spinal toads in Beijing and Nanjing over a 3G mobile communication link (2011), as well as toad-to-toad, human-to-toad, human-to-human arm/finger, and preliminary hemiplegic stroke patient wrist-extension experiments.\n- Establishes a proof-of-concept bio-electronic bridge for both intra-body and inter-body motor control using microwave wireless transmission.",
+    "structured_digest": {},
+    "archetype": {
+      "id": "ccs",
+      "name": "Current-Controlled Stimulator (CCS)",
+      "badge": "Current-Mode",
+      "color": "#3b82f6",
+      "description": "Current-DAC or current-source output stages delivering programmable biphasic/monophasic rectangular current pulses with active or passive charge balancing."
+    },
+    "technology": "CMOS (Integrated Circuit)",
+    "voltage_compliance": "Not reported",
+    "supply_voltage": "Not reported",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "In-Vivo Biological",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Block diagram of the MENB for the motor function rebuilding of a hemiplegia",
+        "image": "papers/2013-neural-signal-regeneration-and-motor-function-rebuilding-of-paralyzed-limbs-based-on-principles-of-communication-incorporated-with-microwave-transmissio/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Schema of the experiment set-up for neural function rebuilding between the sciatic nerves of 2 spinal toads lying in Beijing and Nanjing, respectively",
+        "image": "papers/2013-neural-signal-regeneration-and-motor-function-rebuilding-of-paralyzed-limbs-based-on-principles-of-communication-incorporated-with-microwave-transmissio/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Video screen of one experiment in which the paralyzed wrist was controlled by a healthy hand",
+        "image": "papers/2013-neural-signal-regeneration-and-motor-function-rebuilding-of-paralyzed-limbs-based-on-principles-of-communication-incorporated-with-microwave-transmissio/figures/figure_03.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2013-neural-signal-regeneration-and-motor-function-rebuilding-of-paralyzed-limbs-based-on-principles-of-communication-incorporated-with-microwave-transmissio/analysis.md",
+    "paper_md_path": "papers/2013-neural-signal-regeneration-and-motor-function-rebuilding-of-paralyzed-limbs-based-on-principles-of-communication-incorporated-with-microwave-transmissio/paper.md",
+    "pdf_path": "papers/2013-neural-signal-regeneration-and-motor-function-rebuilding-of-paralyzed-limbs-based-on-principles-of-communication-incorporated-with-microwave-transmissio/paper.pdf"
+  },
+  {
+    "slug": "2013-optoelectronics-devices-for-biomedical-applications",
+    "title": "Optoelectronics Devices for Biomedical Applications",
+    "authors": "Takashi Tokuda, Toshihiko Noda, Kiyotaka Sasagawa, and Jun Ohta",
+    "affiliations": "Graduate School of Materials Science, Nara Institute of Science and Technology, 8916-5 Takayama-cho, Ikoma, Nara, 630-0192, Japan",
+    "publication": "2013 Conference on Lasers and Electro-Optics Pacific Rim (CLEO-PR)",
+    "year": 2013,
+    "doi": "",
+    "tldr": "- Presents and reviews three CMOS-based bio-implantable optoelectronic device platforms fabricated in 0.35 µm standard CMOS technology: an in vivo optical brain imaging sensor, an addressable optogenetic light stimulator, and a flexible retinal prosthesis stimulator.\n- The brain imaging device integrates a 3-transistor active pixel sensor (APS) array (7.5 µm × 7.5 µm pixels; 120 × 268 in text, 120 × 266 in Fig. 1(a)), operates over a minimal 4-line interface (VDD, GND, Clock, Signal out), and includes on-substrate excitation LEDs, an optical filter layer, and waterproof epoxy/parylene packaging.\n- For optogenetics targeting Channelrhodopsin-2 (ChR2, 470 nm), an 8 × 10 GaInN-on-sapphire LED array (200 µm × 200 µm per LED) is flip-chip bonded face-to-face onto a multifunctional CMOS sensor with exposed metal-4 current-injection electrodes, achieving > 2 mW (~50 mW/mm²) optical output and eliciting light-induced channel currents in ChR2-expressing cultured cells.\n- For retinal prosthesis electrical stimulation, a \"multi-chip architecture\" flip-chip bonds 0.35 µm CMOS stimulator \"Unit Chips\" onto a flexible substrate to conform to the curvature of the retina.",
+    "structured_digest": {},
+    "archetype": {
+      "id": "ccs",
+      "name": "Current-Controlled Stimulator (CCS)",
+      "badge": "Current-Mode",
+      "color": "#3b82f6",
+      "description": "Current-DAC or current-source output stages delivering programmable biphasic/monophasic rectangular current pulses with active or passive charge balancing."
+    },
+    "technology": "0.35 µm standard CMOS",
+    "voltage_compliance": "Not reported",
+    "supply_voltage": "Not reported",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "In-Vivo Biological",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [],
+    "tables": [],
+    "analysis_path": "papers/2013-optoelectronics-devices-for-biomedical-applications/analysis.md",
+    "paper_md_path": "papers/2013-optoelectronics-devices-for-biomedical-applications/paper.md",
+    "pdf_path": "papers/2013-optoelectronics-devices-for-biomedical-applications/paper.pdf"
+  },
+  {
+    "slug": "2013-output-stage-of-a-current-steering-multipolar-and-multisite-deep-brain-stimulator",
+    "title": "Output Stage of a Current-Steering Multipolar and Multisite Deep Brain Stimulator",
+    "authors": "Virgilio Valente, Andreas Demosthenous, Richard Bayford",
+    "affiliations": "Department of Electrical and Electronic Engineering, University College London, London, UK WC1E 7JE (Valente, Demosthenous); Department of Natural Sciences, Middlesex University, London, UK NW4 4BT (Bayford)",
+    "publication": "2013 IEEE Biomedical Circuits and Systems Conference (BioCAS)",
+    "year": 2013,
+    "doi": "10.1109/BioCAS.2013.6679645",
+    "tldr": "- **Problem:** Conventional clinical deep brain stimulation (DBS) uses 4-contact cylindrical electrodes in monopolar/bipolar configurations, causing symmetric electric field spread that can stimulate adjacent non-targeted structures and induce motor, sensory, or cognitive side effects.\n- **Method:** The authors design a multi-channel current-steering output stage in `0.18 μm` 6-metal HV CMOS for 32-contact segmented DBS leads, featuring $N$ independent high-compliance current drivers (HCCDs) built from complementary multibias triode-MOSFET voltage-to-current converters (VICs) with resistive-feedback linearization, a shared 5-bit R2R DAC, and a 2-to-32 demultiplexer with a modified 5-to-32 decoder.\n- **Key results:** In Cadence Spectre simulations, each VIC delivers complementary biphasic currents up to `1.5 mA` ideal (`1.36 mA` cathodic `IOUTn`, `1.407 mA` anodic `IOUTp` simulated) across 10 ranges (`5 μA–75 μA` to `100 μA–1.5 mA`), with `< 5%` linearity error and `< 2.5%` nominal anodic/cathodic mismatch for `VREF < 100 mV` (`4.3%` max mismatch at `VREF = 200 mV`), while reducing estimated VIC DAC area to `1825 μm²` (~50% of a binary-weighted MOS-resistor DAC at `3656 μm²`).\n- **Why it matters:** Combining resistive-feedback linearization with multibias equally-sized triode MOS resistors enables compact, high-compliance current steering and field shaping across high-density segmented DBS electrodes without duplicating full-size binary-weighted DACs per channel.",
+    "structured_digest": {
+      "problem": "Conventional clinical deep brain stimulation (DBS) uses 4-contact cylindrical electrodes in monopolar/bipolar configurations, causing symmetric electric field spread that can stimulate adjacent non-targeted structures and induce motor, sensory, or cognitive side effects.",
+      "method": "The authors design a multi-channel current-steering output stage in `0.18 μm` 6-metal HV CMOS for 32-contact segmented DBS leads, featuring $N$ independent high-compliance current drivers (HCCDs) built from complementary multibias triode-MOSFET voltage-to-current converters (VICs) with resistive-feedback linearization, a shared 5-bit R2R DAC, and a 2-to-32 demultiplexer with a modified 5-to-32 decoder.\n- **Key results:** In Cadence Spectre simulations, each VIC delivers complementary biphasic currents up to `1.5 mA` ideal (`1.36 mA` cathodic `IOUTn`, `1.407 mA` anodic `IOUTp` simulated) across 10 ranges (`5 μA–75 μA` to `100 μA–1.5 mA`), with `< 5%` linearity error and `< 2.5%` nominal anodic/cathodic mismatch for `VREF < 100 mV` (`4.3%` max mismatch at `VREF = 200 mV`), while reducing estimated VIC DAC area to `1825 μm²` (~50% of a binary-weighted MOS-resistor DAC at `3656 μm²`).\n- **Why it matters:** Combining resistive-feedback linearization with multibias equally-sized triode MOS resistors enables compact, high-compliance current steering and field shaping across high-density segmented DBS electrodes without duplicating full-size binary-weighted DACs per channel.",
+      "result": "** In Cadence Spectre simulations, each VIC delivers complementary biphasic currents up to `1.5 mA` ideal (`1.36 mA` cathodic `IOUTn`, `1.407 mA` anodic `IOUTp` simulated) across 10 ranges (`5 μA–75 μA` to `100 μA–1.5 mA`), with `< 5%` linearity error and `< 2.5%` nominal anodic/cathodic mismatch for `VREF < 100 mV` (`4.3%` max mismatch at `VREF = 200 mV`), while reducing estimated VIC DAC area to `1825 μm²` (~50% of a binary-weighted MOS-resistor DAC at `3656 μm²`).\n- **Why it matters:** Combining resistive-feedback linearization with multibias equally-sized triode MOS resistors enables compact, high-compliance current steering and field shaping across high-density segmented DBS electrodes without duplicating full-size binary-weighted DACs per channel."
+    },
+    "archetype": {
+      "id": "hv_bcd",
+      "name": "High-Voltage BCD & Output Drivers",
+      "badge": "High-Voltage",
+      "color": "#f59e0b",
+      "description": "High-voltage BCD, DMOS, or stacked CMOS drivers providing >12V to 100V compliance for high-impedance microelectrodes and deep neural tissue."
+    },
+    "technology": "`0.18 µm` 6-metal high-voltage (HV) CMOS",
+    "voltage_compliance": "Bounded by supply (3.3 V)",
+    "supply_voltage": "3.3 V",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "Simulation Only",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Architecture of a current-steering multipolar stimulator output stage",
+        "image": "papers/2013-output-stage-of-a-current-steering-multipolar-and-multisite-deep-brain-stimulator/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Principle of a multibias DAC in triode region with linearizationresistors. Drain current vs. bias voltage of a MOSFET with ratio W/L andwith and without resistive feedback, 𝑅𝐹, biased in the triode region (VDSranges b...",
+        "image": "papers/2013-output-stage-of-a-current-steering-multipolar-and-multisite-deep-brain-stimulator/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Architecture of the VIC",
+        "image": "papers/2013-output-stage-of-a-current-steering-multipolar-and-multisite-deep-brain-stimulator/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "VIC output currents of both polarity in 20 different ranges for VREFbetween 0 and 200mV",
+        "image": "papers/2013-output-stage-of-a-current-steering-multipolar-and-multisite-deep-brain-stimulator/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "VIC simulated performance. The linearity of the VIC was testedby sweeping VREF and calculating the full-scale output cathodic and anodiccurrents, IOUTn and IOUTp.",
+        "image": "papers/2013-output-stage-of-a-current-steering-multipolar-and-multisite-deep-brain-stimulator/figures/figure_05.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Simulated Monte Carlo analysis of effects of process variationsand mismatches on anodic and cathodic output currents, IOUTn and IOUTp.Monte Carlo analysis was performed on 100 runs using 3-𝜎models",
+        "image": "papers/2013-output-stage-of-a-current-steering-multipolar-and-multisite-deep-brain-stimulator/figures/figure_06.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": "I",
+        "caption": "DESIGN SPECIFICATIONS OF THE VIC",
+        "image": "papers/2013-output-stage-of-a-current-steering-multipolar-and-multisite-deep-brain-stimulator/tables/table_01.png",
+        "md_file": "papers/2013-output-stage-of-a-current-steering-multipolar-and-multisite-deep-brain-stimulator/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2013-output-stage-of-a-current-steering-multipolar-and-multisite-deep-brain-stimulator/analysis.md",
+    "paper_md_path": "papers/2013-output-stage-of-a-current-steering-multipolar-and-multisite-deep-brain-stimulator/paper.md",
+    "pdf_path": "papers/2013-output-stage-of-a-current-steering-multipolar-and-multisite-deep-brain-stimulator/paper.pdf"
+  },
+  {
     "slug": "2013-ultrasonic-power-data-telemetry-and-neural-stimulator-with-ook-pm-signaling",
     "title": "Ultrasonic Power/Data Telemetry and Neural Stimulator With OOK-PM Signaling",
     "authors": "Ye-Sing Luo, Jiun-Ru Wang, Wei-Jen Huang, Je-Yu Tsai, Yi-Fang Liao, Wan-Ting Tseng, Chen-Tung Yen, Pai-Chi Li (Fellow, IEEE), and Shen-Iuan Liu (Fellow, IEEE)",
@@ -13059,6 +13225,97 @@
     "pdf_path": "papers/2013-ultrasonic-power-data-telemetry-and-neural-stimulator-with-ook-pm-signaling/paper.pdf"
   },
   {
+    "slug": "2013-ultrasonic-telemetry-and-neural-stimulator-with-fsk-pwm-signaling",
+    "title": "Ultrasonic Telemetry and Neural Stimulator with FSK-PWM Signaling",
+    "authors": "Ye-Sing Luo, Jiun-Ru Wang, Wei-Jen Huang, Je-Yu Tsai, I-Chin Wu, Yi-Fang Liao, Wan-Ting Tseng, Chen-Tung Yen, Pai-Chi Li, Fellow, IEEE, and Shen-Iuan Liu, Fellow, IEEE",
+    "affiliations": "Graduate Institute of Electronics Engineering and Department of Electrical Engineering (no asterisk); Graduate Institute of Biomedical Electronic and Bioinformatics; Graduate Institute of Zoology and Department of Life Science — National Taiwan University, Taipei, Taiwan 10617, R.O.C. (e-mail: `lsi@cc.ee.ntu.edu.tw`)",
+    "publication": "IEEE Conference Proceedings (ISBN: 978-1-4673-4436-4)",
+    "year": 2013,
+    "doi": "",
+    "tldr": "- Problem: Inductive wireless power/data links degrade rapidly with coil separation, limiting deep subcutaneous implants, while ultrasonic links suffer from multipath fading and voltage damping that break conventional FSK demodulation.\n- Method: Replaces inductive coupling with a 1 MHz ultrasonic link (~5 cm tissue depth) using Frequency-Shift Keying with Pulse-Width Modulation (FSK-PWM) signaling, paired with an off-chip 3-stage Schottky voltage multiplier, a dual-mode (Current Mode / Voltage Mode) battery-charging power management circuit (4 V and 3 V regulators), an FSK-PWM clock/data recovery (CDR) circuit, and a 5-bit/2-bit programmable biphasic neural stimulator.\n- Results: Fabricated in 0.35 μm CMOS (4.84 mm², 2.2 mm × 2.2 mm), the chip dissipates 2.1 mW total power, receives 3.4 mW from the AC-DC converter through a 5-cm phantom, recovers 50 kbps data at BER < 10⁻⁸ (PRBS 2⁷−1), and delivers 0–900 μA biphasic current pulses (150 μs pulse width, 60–320 Hz) into a 1 kΩ load.\n- Why it matters: Demonstrates simultaneous ultrasonic wireless battery charging, robust FSK-PWM data telemetry, and programmable biphasic neural stimulation at ~5 cm depth—exceeding the 0.5–1.5 cm range of cited inductive links.",
+    "structured_digest": {
+      "problem": "Inductive wireless power/data links degrade rapidly with coil separation, limiting deep subcutaneous implants, while ultrasonic links suffer from multipath fading and voltage damping that break conventional FSK demodulation.\n- Method: Replaces inductive coupling with a 1 MHz ultrasonic link (~5 cm tissue depth) using Frequency-Shift Keying with Pulse-Width Modulation (FSK-PWM) signaling, paired with an off-chip 3-stage Schottky voltage multiplier, a dual-mode (Current Mode / Voltage Mode) battery-charging power management circuit (4 V and 3 V regulators), an FSK-PWM clock/data recovery (CDR) circuit, and a 5-bit/2-bit programmable biphasic neural stimulator.\n- Results: Fabricated in 0.35 μm CMOS (4.84 mm², 2.2 mm × 2.2 mm), the chip dissipates 2.1 mW total power, receives 3.4 mW from the AC-DC converter through a 5-cm phantom, recovers 50 kbps data at BER < 10⁻⁸ (PRBS 2⁷−1), and delivers 0–900 μA biphasic current pulses (150 μs pulse width, 60–320 Hz) into a 1 kΩ load.\n- Why it matters: Demonstrates simultaneous ultrasonic wireless battery charging, robust FSK-PWM data telemetry, and programmable biphasic neural stimulation at ~5 cm depth—exceeding the 0.5–1.5 cm range of cited inductive links.",
+      "method": "Replaces inductive coupling with a 1 MHz ultrasonic link (~5 cm tissue depth) using Frequency-Shift Keying with Pulse-Width Modulation (FSK-PWM) signaling, paired with an off-chip 3-stage Schottky voltage multiplier, a dual-mode (Current Mode / Voltage Mode) battery-charging power management circuit (4 V and 3 V regulators), an FSK-PWM clock/data recovery (CDR) circuit, and a 5-bit/2-bit programmable biphasic neural stimulator.\n- Results: Fabricated in 0.35 μm CMOS (4.84 mm², 2.2 mm × 2.2 mm), the chip dissipates 2.1 mW total power, receives 3.4 mW from the AC-DC converter through a 5-cm phantom, recovers 50 kbps data at BER < 10⁻⁸ (PRBS 2⁷−1), and delivers 0–900 μA biphasic current pulses (150 μs pulse width, 60–320 Hz) into a 1 kΩ load.\n- Why it matters: Demonstrates simultaneous ultrasonic wireless battery charging, robust FSK-PWM data telemetry, and programmable biphasic neural stimulation at ~5 cm depth—exceeding the 0.5–1.5 cm range of cited inductive links.",
+      "result": "Fabricated in 0.35 μm CMOS (4.84 mm², 2.2 mm × 2.2 mm), the chip dissipates 2.1 mW total power, receives 3.4 mW from the AC-DC converter through a 5-cm phantom, recovers 50 kbps data at BER < 10⁻⁸ (PRBS 2⁷−1), and delivers 0–900 μA biphasic current pulses (150 μs pulse width, 60–320 Hz) into a 1 kΩ load.\n- Why it matters: Demonstrates simultaneous ultrasonic wireless battery charging, robust FSK-PWM data telemetry, and programmable biphasic neural stimulation at ~5 cm depth—exceeding the 0.5–1.5 cm range of cited inductive links."
+    },
+    "archetype": {
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
+    },
+    "technology": "0.35 µm CMOS",
+    "voltage_compliance": "Bounded by supply (4 V)",
+    "supply_voltage": "4 V / 3 V",
+    "max_current": "0~900 µA",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "2.2 mm × 2.2 mm",
+    "standby_power": "2.1 mW",
+    "validation_model": "Bench Electrical (Dummy Load)",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "The proposed ultrasonic telemetry and a neural stimulator.",
+        "image": "papers/2013-ultrasonic-telemetry-and-neural-stimulator-with-fsk-pwm-signaling/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "The power management circuit.",
+        "image": "papers/2013-ultrasonic-telemetry-and-neural-stimulator-with-fsk-pwm-signaling/figures/figure_02.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "The clock recovery [12] and data recovery [13] circuits. When the frequency of clock CK is (fcen\u0002\u0004f), the charging time is given as",
+        "image": "papers/2013-ultrasonic-telemetry-and-neural-stimulator-with-fsk-pwm-signaling/figures/figure_05.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "The stimulator [13].",
+        "image": "papers/2013-ultrasonic-telemetry-and-neural-stimulator-with-fsk-pwm-signaling/figures/figure_06.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "The measured ultrasound signal VRF.",
+        "image": "papers/2013-ultrasonic-telemetry-and-neural-stimulator-with-fsk-pwm-signaling/figures/figure_08.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Die photo. control code, the current amplitude IST ranges from 0\u0006A to 900\u0006A. The stimulus frequency fST ranges from 60Hz to 320Hz which is controlled by a 2-bits control code. The stimulator is composed of a data proc...",
+        "image": "papers/2013-ultrasonic-telemetry-and-neural-stimulator-with-fsk-pwm-signaling/figures/figure_07.png"
+      },
+      {
+        "figure_number": "9",
+        "caption": "The measured outputs of the power management circuit.",
+        "image": "papers/2013-ultrasonic-telemetry-and-neural-stimulator-with-fsk-pwm-signaling/figures/figure_09.png"
+      },
+      {
+        "figure_number": "11",
+        "caption": "Measured stimulation currents @ four different amplitudes. output voltages are 3V and 4V, respectively. The ripples are caused by an ultrasonic signal coupling on the PCB traces and its peak amplitudes are 0.4V and 0....",
+        "image": "papers/2013-ultrasonic-telemetry-and-neural-stimulator-with-fsk-pwm-signaling/figures/figure_11.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "(a) A limiting circuit and (b) a controller.",
+        "image": "papers/2013-ultrasonic-telemetry-and-neural-stimulator-with-fsk-pwm-signaling/figures/figure_03.png"
+      },
+      {
+        "figure_number": "10",
+        "caption": "(a) Measured retimed clock and data, and (b) eye diagram of the retimed data.",
+        "image": "papers/2013-ultrasonic-telemetry-and-neural-stimulator-with-fsk-pwm-signaling/figures/figure_10.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2013-ultrasonic-telemetry-and-neural-stimulator-with-fsk-pwm-signaling/analysis.md",
+    "paper_md_path": "papers/2013-ultrasonic-telemetry-and-neural-stimulator-with-fsk-pwm-signaling/paper.md",
+    "pdf_path": "papers/2013-ultrasonic-telemetry-and-neural-stimulator-with-fsk-pwm-signaling/paper.pdf"
+  },
+  {
     "slug": "2014-18-2-a-fully-implantable-cochlear-implant-soc-with-piezoelectric-middle-ear-sensor-and-energy-efficient-stimulation-in-0-18-m-hvcmos",
     "title": "A Fully-Implantable Cochlear Implant SoC with Piezoelectric Middle-Ear Sensor and Energy-Efficient Stimulation in 0.18µm HVCMOS",
     "authors": "Marcus Yip, Rui Jin, Hideko Heidi Nakajima, Konstantina M. Stankovic, and Anantha P. Chandrakasan",
@@ -13136,6 +13393,78 @@
     "analysis_path": "papers/2014-18-2-a-fully-implantable-cochlear-implant-soc-with-piezoelectric-middle-ear-sensor-and-energy-efficient-stimulation-in-0-18-m-hvcmos/analysis.md",
     "paper_md_path": "papers/2014-18-2-a-fully-implantable-cochlear-implant-soc-with-piezoelectric-middle-ear-sensor-and-energy-efficient-stimulation-in-0-18-m-hvcmos/paper.md",
     "pdf_path": "papers/2014-18-2-a-fully-implantable-cochlear-implant-soc-with-piezoelectric-middle-ear-sensor-and-energy-efficient-stimulation-in-0-18-m-hvcmos/paper.pdf"
+  },
+  {
+    "slug": "2014-a-1-6-ns-16-w-30v-gm-c-integrator-for-offset-voltage-monitoring-in-neural-stimulators",
+    "title": "A 1.6 nS, 16 μW, 30 V Gm-C Integrator for Offset Voltage Monitoring in Neural Stimulators",
+    "authors": "Natalie Muller, Yiannos Manoli, Matthias Kuhl",
+    "affiliations": "1. Fritz Huettinger Chair of Microelectronics, Department of Microsystems Engineering - IMTEK, University of Freiburg, Germany; 2. HSG-IMIT - Institute of Micromachining and Information Technology, Villingen-Schwenningen, Germany",
+    "publication": "IEEE International Symposium on Circuits and Systems (ISCAS)",
+    "year": 2014,
+    "doi": "10.1109/ISCAS.2014.6865117",
+    "tldr": "- **Problem:** Implantable neural stimulators using biphasic current pulses suffer from fabrication-induced current mismatch, leaving a residual DC electrode voltage $U_{\\text{DC}}$ that can cause irreversible Faradaic reactions, electrode dissolution, and tissue damage if it exceeds safety limits ($\\pm 100\\text{ mV}$ around $U_{\\text{CM}}$).\n- **Method:** A fully differential open-loop $G_{\\text{m}}$-$C$ integrator in $0.35\\ \\mu\\text{m}$ HV CMOS (30 V supply) using cross-coupled differential input pairs (`M1`, `M2`) for current cancellation and 3rd-order distortion cancellation, combined with HV-PMOS/LV-NMOS cascode level shifting (`M3`, `M4`) and a DDA CMFB with a 7-bit offset-trimming DAC.\n- **Main result:** Achieves $G_{\\text{m}} = 1.6\\text{ nS}$, $C_{\\text{int}} = 12\\text{ pF}$, and $\\tau = 7.5\\text{ ms}$ over a $\\pm 3\\text{ V}$ linear input range (15 $\\pm$ 3 V input CM) shifted to a $1.65\\text{ V}$ LV output CM, consuming $16\\ \\mu\\text{W}$ (including DDA and DAC) and $0.39\\text{ mm}^2$ in analog-extracted layout simulations.\n- **Significance:** Enables active long-term charge balancing that directly interfaces a 30 V stimulation electrode node to 3.3 V post-processing circuitry with small on-chip capacitance and low power.",
+    "structured_digest": {
+      "problem": "Implantable neural stimulators using biphasic current pulses suffer from fabrication-induced current mismatch, leaving a residual DC electrode voltage $U_{\\text{DC}}$ that can cause irreversible Faradaic reactions, electrode dissolution, and tissue damage if it exceeds safety limits ($\\pm 100\\text{ mV}$ around $U_{\\text{CM}}$).",
+      "method": "A fully differential open-loop $G_{\\text{m}}$-$C$ integrator in $0.35\\ \\mu\\text{m}$ HV CMOS (30 V supply) using cross-coupled differential input pairs (`M1`, `M2`) for current cancellation and 3rd-order distortion cancellation, combined with HV-PMOS/LV-NMOS cascode level shifting (`M3`, `M4`) and a DDA CMFB with a 7-bit offset-trimming DAC.",
+      "result": "Achieves $G_{\\text{m}} = 1.6\\text{ nS}$, $C_{\\text{int}} = 12\\text{ pF}$, and $\\tau = 7.5\\text{ ms}$ over a $\\pm 3\\text{ V}$ linear input range (15 $\\pm$ 3 V input CM) shifted to a $1.65\\text{ V}$ LV output CM, consuming $16\\ \\mu\\text{W}$ (including DDA and DAC) and $0.39\\text{ mm}^2$ in analog-extracted layout simulations.",
+      "significance": "Enables active long-term charge balancing that directly interfaces a 30 V stimulation electrode node to 3.3 V post-processing circuitry with small on-chip capacitance and low power."
+    },
+    "archetype": {
+      "id": "hv_bcd",
+      "name": "High-Voltage BCD & Output Drivers",
+      "badge": "High-Voltage",
+      "color": "#f59e0b",
+      "description": "High-voltage BCD, DMOS, or stacked CMOS drivers providing >12V to 100V compliance for high-impedance microelectrodes and deep neural tissue."
+    },
+    "technology": "0.35 µm CMOS",
+    "voltage_compliance": "Bounded by supply (30 V)",
+    "supply_voltage": "30 V",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Active charge balancing",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "0.39 mm²",
+    "standby_power": "16 µW",
+    "validation_model": "Bench Electrical",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Sketch of the rise of a remaining DC voltage across the electrode.",
+        "image": "papers/2014-a-1-6-ns-16-w-30v-gm-c-integrator-for-offset-voltage-monitoring-in-neural-stimulators/figures/figure_01.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "a) Gm-C integrator building block; b) Small signal equivalent circuit.",
+        "image": "papers/2014-a-1-6-ns-16-w-30v-gm-c-integrator-for-offset-voltage-monitoring-in-neural-stimulators/figures/figure_03.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Proposed offset compensation circuit.",
+        "image": "papers/2014-a-1-6-ns-16-w-30v-gm-c-integrator-for-offset-voltage-monitoring-in-neural-stimulators/figures/figure_02.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Gm-C integrator with an illustration of the voltage level shift.",
+        "image": "papers/2014-a-1-6-ns-16-w-30v-gm-c-integrator-for-offset-voltage-monitoring-in-neural-stimulators/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "MC simulation results of the output current of the OTA.",
+        "image": "papers/2014-a-1-6-ns-16-w-30v-gm-c-integrator-for-offset-voltage-monitoring-in-neural-stimulators/figures/figure_05.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "MC simulation result of Gm for linearity considerations.",
+        "image": "papers/2014-a-1-6-ns-16-w-30v-gm-c-integrator-for-offset-voltage-monitoring-in-neural-stimulators/figures/figure_06.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2014-a-1-6-ns-16-w-30v-gm-c-integrator-for-offset-voltage-monitoring-in-neural-stimulators/analysis.md",
+    "paper_md_path": "papers/2014-a-1-6-ns-16-w-30v-gm-c-integrator-for-offset-voltage-monitoring-in-neural-stimulators/paper.md",
+    "pdf_path": "papers/2014-a-1-6-ns-16-w-30v-gm-c-integrator-for-offset-voltage-monitoring-in-neural-stimulators/paper.pdf"
   },
   {
     "slug": "2014-a-complete-256-electrode-retinal-prosthesis-chip",
