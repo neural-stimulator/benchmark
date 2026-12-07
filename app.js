@@ -853,8 +853,14 @@ function openCircuitDetail(c) {
     `;
   } else {
     digestHtml = `
-      <div style="background:var(--white); padding:16px; border:var(--border-ink); border-radius:var(--radius-sm); box-shadow:var(--hard-shadow-sm); margin-top:14px;">
-        <div class="digest-text">${renderMarkdown(c.tldr || 'No analytical summary available.')}</div>
+      <div class="structured-digest-grid">
+        <div class="digest-block block-method">
+          <div class="digest-block-header">
+            <span class="tag-neo tag-blue" style="font-size:0.75rem;">Summary</span>
+            <span style="font-size:0.72rem; font-weight:700; color:var(--ink-muted);">Analytical Digest</span>
+          </div>
+          <div class="digest-text">${renderMarkdown(c.tldr || 'No analytical summary available.')}</div>
+        </div>
       </div>
     `;
   }
