@@ -1,0 +1,334 @@
+{
+  "2005-study-of-microelectronics-for-detecting-and-stimulating-of-central-neural-signals": {
+    "supply_voltage": "12 V",
+    "max_current": "> 1 mA"
+  },
+  "2006-a-flexible-high-voltage-biphasic-current-controlled-stimulator": {
+    "standby_power": "20 µW"
+  },
+  "2006-neurodynamic-interface-circuits-for-a-multichannel-wireless-sensor-ic-operating-in-saltwater": {
+    "max_current": "400 µA"
+  },
+  "2007-a-232-channel-epiretinal-stimulator-asic": {
+    "standby_power": "3.8 mW (stim) / 8 mW (total)"
+  },
+  "2007-a-fail-safe-asic-for-implantable-neural-stimulation": {
+    "area_per_channel": "3 mm² (total)"
+  },
+  "2007-a-retinal-prosthesis-technology-based-on-cmos-microelectronics-and-microwire-glass-electrodes": {
+    "standby_power": "30–45 mW"
+  },
+  "2007-an-experimental-study-of-voltage-current-and-charge-controlled-stimulation-front-end-circuitry": {
+    "efficiency": "80% (DCDC)"
+  },
+  "2007-design-for-a-simplified-cochlear-implant-system": {
+    "max_current": "1.8 mA"
+  },
+  "2007-long-term-monitoring-of-electrochemical-parameters-from-stimulated-neural-tissues": {
+    "max_current": "1 mA"
+  },
+  "2007-towards-a-reconfigurable-sense-and-stimulate-neural-interface-generating-biphasic-interleaved-stimulus": {
+    "standby_power": "0.7–25.2 mW"
+  },
+  "2008-adjusting-the-neurons-models-in-neuromimetic-ics-using-the-voltage-clamp-technique": {
+    "area_per_channel": "3480 µm²"
+  },
+  "2008-an-integrated-implantable-stimulator-that-is-fail-safe-without-off-chip-blocking-capacitors": {
+    "max_current": "16 mA"
+  },
+  "2008-stimulus-artifact-elimination-in-a-multi-electrode-system": {
+    "supply_voltage": "1.65 V"
+  },
+  "2008-wireless-integrated-circuit-for-100-channel-neural-stimulation": {
+    "area_per_channel": "4.6 × 5.4 mm² (total)"
+  },
+  "2009-a-configurable-ic-for-wireless-real-time-in-vivo-monitoring-of-chemical-and-electrical-neural-activity": {
+    "max_current": "±300 µA"
+  },
+  "2009-cmos-based-multichip-networked-flexible-retinal-stimulator-designed-for-image-based-retinal-prosthesis": {
+    "supply_voltage": "5 V"
+  },
+  "2010-a-dc-isolated-fine-controlled-neural-stimulator": {
+    "max_current": "400 µA"
+  },
+  "2010-a-least-voltage-drop-high-output-resistance-current-source-for-neural-stimulation": {
+    "supply_voltage": "18 V"
+  },
+  "2010-design-and-experiment-of-a-neural-signal-detection-using-a-fes-driving-system": {
+    "max_current": "7.8 mA",
+    "standby_power": "46.8 mW"
+  },
+  "2010-design-of-a-stimulator-asic-for-an-implantable-vestibular-neural-prosthesis": {
+    "area_per_channel": "8.19 mm² (total)"
+  },
+  "2010-design-of-a-versatile-voltage-based-output-stage-for-implantable-neural-stimulators": {
+    "standby_power": "< 15 µW",
+    "efficiency": "92%"
+  },
+  "2010-engineering-hope-with-biomimetic-microelectronic-systems": {
+    "area_per_channel": "2.6 × 1.7 mm² (total)",
+    "standby_power": "6.2 mW"
+  },
+  "2010-functional-regeneration-of-severed-peripheral-nerve-using-an-implantable-electrical-stimulator": {
+    "max_current": "20 µA"
+  },
+  "2010-implantable-stimulator-for-bipolar-stimulation-without-charge-balancing-circuits": {
+    "area_per_channel": "0.04 mm²"
+  },
+  "2011-a-0-8v-64-64-cmos-imager-with-integrated-sense-and-stimulus-pixel-for-artificial-retina-applications": {
+    "area_per_channel": "30 × 30 µm²/pixel (3 × 3 mm² die)",
+    "max_current": "±50 µA",
+    "standby_power": "2.2–4.2 µW (pixel)"
+  },
+  "2011-a-neural-stimulator-front-end-with-arbitrary-pulse-shape-hv-compliance-and-adaptive-supply-requiring-0-05mm2-in-0-35-m-hvcmos": {
+    "max_current": "1 mA",
+    "standby_power": "4.5 µW (loop amps)"
+  },
+  "2011-a-programmable-implantable-microstimulator-soc-with-wireless-telemetry-application-in-closed-loop-endocardial-stimulation-for-cardiac-pacemaker": {
+    "supply_voltage": "1.4 V / 3.2 V",
+    "voltage_compliance": "1.2 V",
+    "max_current": "2 mA"
+  },
+  "2011-an-electrically-stimulate-optically-record-microsystem-based-on-active-cmos-multi-electrode-array-for-dissociated-cell-cultures": {
+    "area_per_channel": "4 × 4 mm² (total)",
+    "voltage_compliance": "0.6–5 V"
+  },
+  "2011-an-inside-body-power-and-bidirectional-data-transfer-ic-module-pair": {
+    "supply_voltage": "1–2 V",
+    "efficiency": "90.2%"
+  },
+  "2012-a-neural-stimulator-frontend-with-high-voltage-compliance-and-programmable-pulse-shape-for-epiretinal-implants": {
+    "supply_voltage": "20 V"
+  },
+  "2013-a-fully-integrated-high-compliance-voltage-soc-for-epi-retinal-and-neural-prostheses": {
+    "efficiency": "83% (VCE)"
+  },
+  "2013-a-fully-intraocular-high-density-self-calibrating-epiretinal-prosthesis": {
+    "standby_power": "15 mW",
+    "efficiency": "36%"
+  },
+  "2015-a-power-efficient-switched-capacitor-stimulating-system-for-electrical-optical-deep-brain-stimulation": {
+    "max_current": "4 mA"
+  },
+  "2016-22-6-a-22v-compliant-56-w-active-charge-balancer-enabling-100-charge-compensation-even-in-monophasic-and-36-amplitude-correction-in-biphasic-neural-stimu": {
+    "area_per_channel": "0.55 mm² (Chip 1) / 0.26 mm² (Chip 2)"
+  },
+  "2016-design-and-analysis-of-a-high-bandwidth-rectifying-regulator-with-pwm-and-pfm-modes": {
+    "standby_power": "19 µW (PWM)"
+  },
+  "2017-a-2-048-mb-s-full-duplex-free-space-optical-transceiver-ic-for-a-real-time-in-vivo-brain-computer-interface-mouse-experiment-under-social-interaction": {
+    "area_per_channel": "1.7 × 1.9 mm² (total)",
+    "max_current": "60 µA"
+  },
+  "2017-a-fully-integrated-wireless-soc-for-motor-function-recovery-after-spinal-cord-injury": {
+    "supply_voltage": "±6/8/10/12 V",
+    "max_current": "0.7 mA"
+  },
+  "2017-high-density-high-radiance-mu-led-matrix-for-optogenetic-retinal-prostheses-and-planar-neural-stimulation": {
+    "standby_power": "6.9 mW",
+    "efficiency": "2.73%"
+  },
+  "2018-a-22-v-compliant-56-mu-w-twin-track-active-charge-balancing-enabling-100-charge-compensation-even-in-monophasic-and-36-amplitude-correction-in-bipha": {
+    "area_per_channel": "1.23 mm² / 0.45 mm² / 0.26 mm²"
+  },
+  "2018-a-cmos-based-bidirectional-brain-machine-interface-system-with-integrated-fdnirs-and-tdcs-for-closed-loop-brain-stimulation": {
+    "area_per_channel": "2.25 mm² (total)",
+    "max_current": "2.2 mA"
+  },
+  "2018-a-mm-sized-wireless-implantable-device-for-electrical-stimulation-of-peripheral-nerves": {
+    "efficiency": "82%"
+  },
+  "2018-the-microbead-a-highly-miniaturized-wirelessly-powered-implantable-neural-stimulating-system": {
+    "area_per_channel": "1.5 × 1.5 mm² (total)",
+    "max_current": "25 µA",
+    "efficiency": "38% (PCE)"
+  },
+  "2019-a-regulated-multiple-output-high-voltage-charge-pump-ic-for-implantable-neural-stimulators": {
+    "supply_voltage": "12.8 V"
+  },
+  "2019-an-inductively-powered-wireless-neural-recording-and-stimulation-system-for-freely-behaving-animals": {
+    "area_per_channel": "2.4 × 5 mm² (total)",
+    "max_current": "1.86 mA"
+  },
+  "2019-an-ultra-high-frequency-8-channel-neurostimulator-circuit-with-text-68-peak-power-efficiency": {
+    "standby_power": "100 µW"
+  },
+  "2019-the-microbead-a-0-009-mm3-implantable-wireless-neural-stimulator": {
+    "supply_voltage": "1 V",
+    "max_current": "38 µA"
+  },
+  "2020-magni-a-magnetoelectrically-powered-and-controlled-wireless-neurostimulating-implant": {
+    "area_per_channel": "1.5 mm² (total)",
+    "supply_voltage": "3.3 V"
+  },
+  "2021-a-1-15-w-5-54mm3-implant-with-a-bidirectional-neural-sensor-and-stimulator-soc-utilizing-bi-phasic-quasi-static-brain-communication-achieving-6kbps-10mbps": {
+    "supply_voltage": "0.4 V / 1 V",
+    "max_current": "1 mA"
+  },
+  "2021-a-24-channel-neurostimulator-ic-with-one-shot-impedance-adaptive-channel-specific-charge-balancing": {
+    "max_current": "1 mA"
+  },
+  "2021-a-40v-voltage-compliance-12-75ma-maximum-current-multipolar-neural-stimulator-using-time-based-charge-balancing-technique-achieving-2mv-precision": {
+    "area_per_channel": "5.5 × 5.5 mm² (total)",
+    "supply_voltage": "5 V / HV"
+  },
+  "2021-a-dual-mode-multifunctional-pulsed-radio-frequency-stimulator-for-trigeminal-neuralgia-relief-and-its-animal-model": {
+    "max_current": "10 mA"
+  },
+  "2021-design-of-an-exponential-current-generator-for-neural-stimulation": {
+    "max_current": "1.8 mA"
+  },
+  "2021-multisite-bio-stimulating-implants-magnetoelectrically-powered-and-individually-programmed-by-a-single-transmitter": {
+    "supply_voltage": "1 V / VDDH",
+    "efficiency": "1.03% (PTE)"
+  },
+  "2022-a-cmos-dual-mode-brain-computer-interface-chipset-with-2-mv-precision-time-based-charge-balancing-and-stimulation-side-artifact-suppression": {
+    "area_per_channel": "5.5 × 5.5 mm² / 6 × 6 mm²"
+  },
+  "2022-a-fully-implantable-opto-electro-closed-loop-neural-interface-for-motor-neuron-disease-studies": {
+    "area_per_channel": "3.79 × 2.9 mm² (total)",
+    "supply_voltage": "12 V",
+    "efficiency": "85.4%"
+  },
+  "2022-a-reconfigurable-neural-stimulation-ic-with-a-high-resolution-strength-control-and-in-situ-neural-recording-function-for-cochlear-implant-systems": {
+    "area_per_channel": "9.968 mm² (total)"
+  },
+  "2022-a-wireless-somatosensory-feedback-system-using-human-body-communication": {
+    "max_current": "±256 µA"
+  },
+  "2022-an-implantable-optogenetic-neuro-stimulator-soc-with-extended-optical-pulse-width-enabled-by-supply-variation-immune-cycled-light-toggling-stimulation": {
+    "efficiency": "15%"
+  },
+  "2023-a-15-7-v-compliant-86-peak-efficiency-current-mode-stimulator-with-dynamic-voltage-supply-for-implantable-medical-devices": {
+    "standby_power": "1.78 µW"
+  },
+  "2023-a-9v-tolerant-71-4-efficiency-stacked-switched-capacitor-stimulation-system-with-level-adaptive-switching-control-and-rapid-stimulus-synchronized-charge-b": {
+    "max_current": "4 mA"
+  },
+  "2023-a-wireless-implantable-opto-electro-neural-interface-asic-for-simultaneous-neural-recording-and-stimulation": {
+    "max_current": "8 mA"
+  },
+  "2024-a-12-v-compliant-multichannel-dual-mode-neural-stimulator-with-0-004-charge-mismatch-and-a-4-vdd-tolerant-on-chip-discharge-switch-in-low-voltage-cmos": {
+    "supply_voltage": "1.8 V (VDD)"
+  },
+  "2024-a-9-v-tolerant-stacked-switched-capacitor-stimulation-system-with-level-adaptive-switch-control-and-rapid-stimulus-synchronized-charge-balancing-for-implan": {
+    "supply_voltage": "4.5 V",
+    "max_current": "4 mA"
+  },
+  "2024-a-compact-multi-channel-neural-stimulator-with-a-high-efficiency-wireless-power-and-data-transfer-system-for-batteryless-invasive-bcis": {
+    "max_current": "12 mA"
+  },
+  "2024-a-wide-dynamic-range-dc-coupled-time-based-neural-recording-ic-with-optimized-cco-frequency": {
+    "standby_power": "5.04 µW"
+  },
+  "2024-an-8-channel-9-v-compliant-crosstalk-free-bipolar-biphasic-current-controlled-neural-stimulator-in-a-standard-cmos-technology": {
+    "max_current": "70 µA"
+  },
+  "2024-an-energy-efficient-wireless-power-receiver-with-one-step-adiabatic-bipolar-supply-generating-for-implantable-electrical-stimulation-applications": {
+    "area_per_channel": "0.73 mm² (total)"
+  },
+  "2024-an-impedance-characterisation-circuit-for-implantable-research-platforms": {
+    "area_per_channel": "< 0.5 mm² (core)",
+    "max_current": "10 µA",
+    "standby_power": "80 mW"
+  },
+  "2024-assessing-the-effect-of-cervical-transcutaneous-spinal-stimulation-with-an-upper-limb-robotic-exoskeleton-and-surface-electromyography": {
+    "area_per_channel": "27 × 37 × 13 mm³ (system)"
+  },
+  "2024-exploration-of-synaptic-plasticity-in-memristor-based-wurtzite-ferroelectric-material": {
+    "max_current": "3 mA"
+  },
+  "2025-11-2-v-supply-0-21-biphasic-stimuli-charge-balanced-neurostimulator-with-switching-spike-suppression": {
+    "standby_power": "90 µW"
+  },
+  "2025-a-10-v-tolerant-dual-mode-neural-stimulation-system-with-self-sustaining-dynamic-supply-and-error-resilient-digital-stimulus-odometer": {
+    "max_current": "2.5 mA",
+    "efficiency": "74.8%"
+  },
+  "2025-a-16-output-10-v-compliant-stimulator-asic-with-sub-10-na-mismatch-and-simultaneous-eti-sensing-for-selective-neural-stimulation": {
+    "standby_power": "175 mW"
+  },
+  "2025-a-3-4-uw-active-charge-balancing-with-optimal-pulse-width-searching-technique-for-implantable-biphasic-neural-stimulators": {
+    "area_per_channel": "0.21 mm² (total)",
+    "supply_voltage": "2.5 V"
+  },
+  "2025-a-88-4-peak-efficiency-dual-mode-controlled-four-switch-buck-boost-converter-for-biomedical-stimulation": {
+    "area_per_channel": "1.07 mm² (total)",
+    "voltage_compliance": "1.25–15 V"
+  },
+  "2025-a-compact-programmable-17-mv-to-10-v-compliant-current-source-for-neural-stimulation": {
+    "supply_voltage": "1.8 V"
+  },
+  "2025-a-dac-design-using-5-v-high-voltage-process-for-driving-large-electrode-loads-of-neural-stimulators": {
+    "max_current": "63 µA"
+  },
+  "2025-a-fully-balanced-biphasic-neurostimulator-with-body-coupled-powering-and-full-duplex-communication-via-baseband-load-shift-keying": {
+    "area_per_channel": "3.68 mm² (total)"
+  },
+  "2025-a-high-voltage-compliant-86-peak-efficiency-current-mode-stimulator-with-dynamic-voltage-supply-for-implantable-medical-devices": {
+    "standby_power": "1.78 µW"
+  },
+  "2025-an-implantable-fully-packaged-current-controlled-wireless-near-adiabatic-neural-stimulator-achieving-71-7-peak-efficiency-and-13-5-efficiency-variation-a": {
+    "max_current": "1.2 mA"
+  },
+  "2025-brainforest-neuromorphic-multiplier-less-bit-serial-weight-memory-optimized-1024-tree-brain-state-classification-processor": {
+    "area_per_channel": "1.95 mm² (total)"
+  },
+  "2025-computational-vector-stimulation-for-spatially-targeted-low-latency-adaptive-neuromodulation-with-common-mode-artifact-suppression": {
+    "supply_voltage": "28 V"
+  },
+  "2025-feasibility-assessment-of-an-optically-powered-digital-retinal-prosthesis-architecture-for-retinal-ganglion-cell-stimulation": {
+    "area_per_channel": "0.7 × 1.5 mm² (total)",
+    "max_current": "100 µA",
+    "efficiency": "59.4%"
+  },
+  "2025-fully-integrated-digitally-programmable-rising-decaying-exponential-current-waveform-generator": {
+    "max_current": "280 µA"
+  },
+  "2025-implantable-closed-loop-neuromodulation-platform-dedicated-to-diabetes-diagnosis-and-treatment": {
+    "area_per_channel": "1.943 × 2.458 mm²"
+  },
+  "2025-on-the-esd-protection-for-10v-compliant-neural-stimulator-in-65nm-cmos-technology": {
+    "area_per_channel": "0.035 mm² (ESD)"
+  },
+  "2025-simultaneous-sensing-and-stimulation-in-neuromodulation-systems-quantifying-and-mitigating-charge-accumulation-effects": {
+    "supply_voltage": "12.5 V",
+    "voltage_compliance": "12.5 V",
+    "max_current": "0.5 mA"
+  },
+  "2026-a-fully-programmable-dual-channel-cmos-neurostimulator-with-ultra-low-charge-mismatch": {
+    "supply_voltage": "1.8 V / 3.1 V"
+  },
+  "2026-a-neural-stimulator-asic-with-an-improved-blocking-capacitor-charge-balancing-method-and-speed-boosting-feedback": {
+    "area_per_channel": "1.44 × 1.6 mm² (total)",
+    "max_current": "4 mA"
+  },
+  "2026-a-neuromodulation-system-with-real-time-neural-signals-recovery-overlapped-temporally-and-spectrally-with-stimulation-artifacts": {
+    "supply_voltage": "±0.5 V",
+    "max_current": "150 µA"
+  },
+  "2026-an-artifact-free-290-mu-m2-ch-610nw-ch-neural-readout-frontend-with-hybrid-edo-compensation-for-high-channel-count-closed-loop-neuromodulation": {
+    "max_current": "150 µA"
+  },
+  "2026-an-energy-efficient-hybrid-optogenetic-stimulation-system-with-sub-threshold-electrical-stimuli-and-decaying-exponential-irradiance": {
+    "max_current": "14.5 mA (LED) / 30 µA (elec)"
+  },
+  "2026-autonomous-output-supply-scaling-for-efficient-multichannel-electrical-stimulation": {
+    "supply_voltage": "1.8 V (VL)"
+  },
+  "2026-bidirectional-neural-interface-for-real-time-in-vivo-ecog-co-acquisition-in-acute-animal-models": {
+    "max_current": "1 mA"
+  },
+  "2026-fully-wireless-asic-with-magsonic-operation-using-magnetoelectric-transducer-for-neural-stimulation-and-recording": {
+    "efficiency": "80.2% (PCE)"
+  },
+  "2026-stereotypic-repetitive-behavior-monitoring-using-human-body-communication": {
+    "standby_power": "< 9 µW"
+  },
+  "2026-unified-rf-rectifier-demodulator-for-energy-harvesting-in-sub-ghz-wireless-implants": {
+    "efficiency": "32.2%"
+  },
+  "2026-upper-limb-movement-assistance-through-model-based-path-planning-and-control-of-hybrid-fes-exoskeleton-systems": {
+    "max_current": "35 mA"
+  }
+}
