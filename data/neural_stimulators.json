@@ -8380,6 +8380,826 @@
     "pdf_path": "papers/2011-cmos-dac-sharing-stimulator-for-neural-recording-and-stimulation-arrays/paper.pdf"
   },
   {
+    "slug": "2011-design-of-motor-function-restoration-system-based-on-myoelectric-signals-recognition",
+    "title": "Design of Motor Function Restoration System Based on Myoelectric Signals Recognition",
+    "authors": "Zonghao Huang, Zhigong Wang, XiaoYing Lv, Yu-Xuan Zhou, Xintai Zhao, Jingdong Yang",
+    "affiliations": "Institute of RF- & OE-ICs, Southeast University, Nanjing, P. R. China (Z. Huang, Z. Wang, X. Zhao); State Key Laboratory of Bioelectronics, Southeast University, Nanjing, 210096, P. R. China (Z. Wang, X. Lv, Y.-X. Zhou, J. Yang)",
+    "publication": "International Symposium on Bioelectronics and Bioinformations (ISBB)",
+    "year": 2011,
+    "doi": "10.1109/ISBB.2011.6107665",
+    "tldr": "- Problem: Prior microelectronic neural bridges [4–8] record weak neural signals via surgically implanted electrodes, risking neural tissue damage.\n- Method: Replaces invasive neural recording with non-invasive dry surface EMG electrodes, a 60 dB (60 Hz–1 kHz) analog front-end, an MSP430 microcontroller running a 0.1 ms threshold-and-counter negative-pulse algorithm, and a regulated-current V-I functional electrical stimulator (FES) driving a neural cuff electrode.\n- Main result: Benchtop oscilloscope testing (Figs. 7–8) confirms that the generated negative stimulating pulse sequence tracks the peaks and power distribution of the detected surface EMG signal whenever it exceeds the set threshold.\n- Why it matters: Combines non-invasive sensing (stronger µV–mV EMG signals, no recording surgery) with cuff-based nerve stimulation (>100× lower stimulus requirement than direct muscle stimulation [11, 12]) as a hardware platform for animal motor-restoration experiments.",
+    "structured_digest": {
+      "problem": "Prior microelectronic neural bridges [4–8] record weak neural signals via surgically implanted electrodes, risking neural tissue damage.\n- Method: Replaces invasive neural recording with non-invasive dry surface EMG electrodes, a 60 dB (60 Hz–1 kHz) analog front-end, an MSP430 microcontroller running a 0.1 ms threshold-and-counter negative-pulse algorithm, and a regulated-current V-I functional electrical stimulator (FES) driving a neural cuff electrode.\n- Main result: Benchtop oscilloscope testing (Figs. 7–8) confirms that the generated negative stimulating pulse sequence tracks the peaks and power distribution of the detected surface EMG signal whenever it exceeds the set threshold.\n- Why it matters: Combines non-invasive sensing (stronger µV–mV EMG signals, no recording surgery) with cuff-based nerve stimulation (>100× lower stimulus requirement than direct muscle stimulation [11, 12]) as a hardware platform for animal motor-restoration experiments.",
+      "method": "Replaces invasive neural recording with non-invasive dry surface EMG electrodes, a 60 dB (60 Hz–1 kHz) analog front-end, an MSP430 microcontroller running a 0.1 ms threshold-and-counter negative-pulse algorithm, and a regulated-current V-I functional electrical stimulator (FES) driving a neural cuff electrode.\n- Main result: Benchtop oscilloscope testing (Figs. 7–8) confirms that the generated negative stimulating pulse sequence tracks the peaks and power distribution of the detected surface EMG signal whenever it exceeds the set threshold.\n- Why it matters: Combines non-invasive sensing (stronger µV–mV EMG signals, no recording surgery) with cuff-based nerve stimulation (>100× lower stimulus requirement than direct muscle stimulation [11, 12]) as a hardware platform for animal motor-restoration experiments.",
+      "result": "Benchtop oscilloscope testing (Figs. 7–8) confirms that the generated negative stimulating pulse sequence tracks the peaks and power distribution of the detected surface EMG signal whenever it exceeds the set threshold.\n- Why it matters: Combines non-invasive sensing (stronger µV–mV EMG signals, no recording surgery) with cuff-based nerve stimulation (>100× lower stimulus requirement than direct muscle stimulation [11, 12]) as a hardware platform for animal motor-restoration experiments."
+    },
+    "archetype": {
+      "id": "ccs",
+      "name": "Current-Controlled Stimulator (CCS)",
+      "badge": "Current-Mode",
+      "color": "#3b82f6",
+      "description": "Current-DAC or current-source output stages delivering programmable biphasic/monophasic rectangular current pulses with active or passive charge balancing."
+    },
+    "technology": "Discrete / Board-Level PCB",
+    "voltage_compliance": "Bounded by supply (3 V)",
+    "supply_voltage": "3 V",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "Bench Electrical (Dummy Load)",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Schematic drawing of motor function restoration system main components.",
+        "image": "papers/2011-design-of-motor-function-restoration-system-based-on-myoelectric-signals-recognition/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Photograph of a dry EMG electrode.",
+        "image": "papers/2011-design-of-motor-function-restoration-system-based-on-myoelectric-signals-recognition/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Photograph of a neural cuff electrode.",
+        "image": "papers/2011-design-of-motor-function-restoration-system-based-on-myoelectric-signals-recognition/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Schematic drawing of the analog front circuit. The schematic of the analog front is shown in Fig. 4. From this figure, the analog front mainly includes five parts: a head-stage, a filter, a preamplifier, a two-stages...",
+        "image": "papers/2011-design-of-motor-function-restoration-system-based-on-myoelectric-signals-recognition/figures/figure_04.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Schematic of the functional electrical stimulator.",
+        "image": "papers/2011-design-of-motor-function-restoration-system-based-on-myoelectric-signals-recognition/figures/figure_06.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Flow chart of the program in digital signal process. According to the principles above, the main idea of the designed algorithm is to generate a negative pulse sequence which is more effective for the nerve stimulatio...",
+        "image": "papers/2011-design-of-motor-function-restoration-system-based-on-myoelectric-signals-recognition/figures/figure_05.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Waveform of one testing result.",
+        "image": "papers/2011-design-of-motor-function-restoration-system-based-on-myoelectric-signals-recognition/figures/figure_07.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "Local zoom of part A in Fig. 7.",
+        "image": "papers/2011-design-of-motor-function-restoration-system-based-on-myoelectric-signals-recognition/figures/figure_08.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2011-design-of-motor-function-restoration-system-based-on-myoelectric-signals-recognition/analysis.md",
+    "paper_md_path": "papers/2011-design-of-motor-function-restoration-system-based-on-myoelectric-signals-recognition/paper.md",
+    "pdf_path": "papers/2011-design-of-motor-function-restoration-system-based-on-myoelectric-signals-recognition/paper.pdf"
+  },
+  {
+    "slug": "2011-growing-cells-atop-microelectronic-chips-interfacing-electrogenic-cells-in-vitro-with-cmos-based-microelectrode-arrays",
+    "title": "Growing Cells Atop Microelectronic Chips: Interfacing Electrogenic Cells In Vitro With CMOS-Based Microelectrode Arrays",
+    "authors": "Andreas Hierlemann, Urs Frey, Sadik Hafizovic, and Flavio Heer",
+    "affiliations": "Bio Engineering Laboratory, Department of Biosystems Science and Engineering (D-BSSE), ETH Zurich, CH-4058 Basel, Switzerland (A. Hierlemann, F. Heer); IBM Research Zurich, 8803 Rüschlikon, Switzerland (U. Frey, formerly ETH Zurich); Zurich Instruments, 8005 Zurich, Switzerland (S. Hafizovic, formerly ETH Zurich)",
+    "publication": "Proceedings of the IEEE",
+    "year": 2011,
+    "doi": "10.1109/JPROC.2010.2066532",
+    "tldr": "- Reviews the bioelectronic fundamentals, circuit/system architectures, post-CMOS fabrication, packaging, and biological applications of monolithic CMOS-based microelectrode arrays (MEAs) for interfacing with electrogenic cells (neurons and cardiomyocytes) in vitro.\n- Contrasts passive glass/silicon MEAs (typically 64 electrodes) against active monolithic CMOS MEAs offering up to 16,384 sensors (7.8-μm pitch) or 11,011 bidirectional electrodes (18-μm pitch, 3,150 electrodes/mm²) with on-chip amplification, filtering, multiplexing, and ADC/DAC conversion.\n- Explains the fundamental trade-off between spatial resolution (small pixels) and noise performance, and highlights the switch-matrix workaround that places low-noise (3 μV_RMS) readout and stimulation channels outside the dense electrode array.\n- Demonstrates long-term biocompatibility and corrosion resistance (months in saline, >20,000 stimulations) via shifted platinum/Pt-black electrodes and alternating Si₃N₄/SiO₂ passivation stacks (1.6 μm thick), enabling applications from axonal action-potential tracking and cerebellar Purkinje cell current-source-density analysis to cardiac drug screening.",
+    "structured_digest": {},
+    "archetype": {
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
+    },
+    "technology": "0.5 µm 2M n-well epi CMOS",
+    "voltage_compliance": "Bounded by supply (5 V)",
+    "supply_voltage": "5 V",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "64",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "In-Vivo Biological",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "(a) Schematic of a cell attached to a sensor surface. A cell featuring ion channels sits on a planar microsensor (open-gate transistor orelectrode). Moving ions in the electrode vicinity generate an electric field or...",
+        "image": "papers/2011-growing-cells-atop-microelectronic-chips-interfacing-electrogenic-cells-in-vitro-with-cmos-based-microelectrode-arrays/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Schematic view of a neuron. Modified from [58].",
+        "image": "papers/2011-growing-cells-atop-microelectronic-chips-interfacing-electrogenic-cells-in-vitro-with-cmos-based-microelectrode-arrays/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Intra- and extracellular ion concentrations for the speciesprimarily involved in the electrogenic properties of the neuronalmembrane, Naþ, Kþ, and Cl\u0002. Redrawn according to [58]. Note that theoutside cell membrane is...",
+        "image": "papers/2011-growing-cells-atop-microelectronic-chips-interfacing-electrogenic-cells-in-vitro-with-cmos-based-microelectrode-arrays/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Schematic, time course, and current contributions of action potentials of different electrogenic cells as measured intracellularly.Arrows pointing to the right represent ion currents flowing into the cell, arrows poin...",
+        "image": "papers/2011-growing-cells-atop-microelectronic-chips-interfacing-electrogenic-cells-in-vitro-with-cmos-based-microelectrode-arrays/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Electrical equivalent circuit of a cell membrane adjacent to a sensor, in this case, a metal electrode. The equivalent model of themembrane relies on the Hodgkin–Huxley model of the squid axon [62]. The electrode is r...",
+        "image": "papers/2011-growing-cells-atop-microelectronic-chips-interfacing-electrogenic-cells-in-vitro-with-cmos-based-microelectrode-arrays/figures/figure_05.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "(a) Commonly used equivalent circuit model of the electrode/electrolyte interface. (b) Simplified model, which is a suitableapproximation for extracellular recordings.",
+        "image": "papers/2011-growing-cells-atop-microelectronic-chips-interfacing-electrogenic-cells-in-vitro-with-cmos-based-microelectrode-arrays/figures/figure_07.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "(a) Open-gate field-effect transistor (OGFET). (b) Extended-gatefield-effect transistor (EGFET) in CMOS implementation. Reprintedfrom [70] and adapted from [51] with permission.",
+        "image": "papers/2011-growing-cells-atop-microelectronic-chips-interfacing-electrogenic-cells-in-vitro-with-cmos-based-microelectrode-arrays/figures/figure_06.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "(a) Schematic representation of a neuron engulfing amicronail-structured electrode. The tight junction between the cellmembrane and the sensor surface increases the sealing resistancebetween cells and electrodes as co...",
+        "image": "papers/2011-growing-cells-atop-microelectronic-chips-interfacing-electrogenic-cells-in-vitro-with-cmos-based-microelectrode-arrays/figures/figure_08.png"
+      },
+      {
+        "figure_number": "9",
+        "caption": "High-density sensor array with 16 384 sensor pixels on 1 \u0005 1 mm2. (a) Pixel circuit. (b) Blowup of the sensor array showing pixeldiameter and pitch. (c) Chip architecture. Reprinted from [51] with permission.",
+        "image": "papers/2011-growing-cells-atop-microelectronic-chips-interfacing-electrogenic-cells-in-vitro-with-cmos-based-microelectrode-arrays/figures/figure_09.png"
+      },
+      {
+        "figure_number": "10",
+        "caption": "(a) Snail neuron on the sensor chip in culture. (b) Measured data from a snail neuron. The neuron is stimulated and monitoredfor reference purposes with a micropipette. Stimulation current ISTIM, intracellular potenti...",
+        "image": "papers/2011-growing-cells-atop-microelectronic-chips-interfacing-electrogenic-cells-in-vitro-with-cmos-based-microelectrode-arrays/figures/figure_10.png"
+      },
+      {
+        "figure_number": "11",
+        "caption": "(a) Overview of the high-density electrophysiological platform. The system includes the CMOS-MEA chip, the interface board,and a work station equipped with a frame grabber for capturing and storing the data. Reprinted...",
+        "image": "papers/2011-growing-cells-atop-microelectronic-chips-interfacing-electrogenic-cells-in-vitro-with-cmos-based-microelectrode-arrays/figures/figure_11.png"
+      },
+      {
+        "figure_number": "12",
+        "caption": "Acquired activity during a propagating burst event. Data from a rat hippocampal neuronal culture (31 DIV, 7.7-kHz sampling,4096 electrodes). View of the overall active area as an image sequence. Each frame is computed...",
+        "image": "papers/2011-growing-cells-atop-microelectronic-chips-interfacing-electrogenic-cells-in-vitro-with-cmos-based-microelectrode-arrays/figures/figure_12.png"
+      },
+      {
+        "figure_number": "13",
+        "caption": "Cell monitoring system concept: thermoregulated cell culture chamber with fluid handling system and different microsensors(ISFET: ion-selective FET; ENFET: enzyme FET; ISE: ion-selective electrode; CPFET: cell potenti...",
+        "image": "papers/2011-growing-cells-atop-microelectronic-chips-interfacing-electrogenic-cells-in-vitro-with-cmos-based-microelectrode-arrays/figures/figure_13.png"
+      },
+      {
+        "figure_number": "14",
+        "caption": "(a) Extracellular recordings from one of the chip electrodes (approximately 40 superimposed neuronal action potentials).Reprinted from [123] with permission. (b) Extracellular acidification measurements in a neuronal...",
+        "image": "papers/2011-growing-cells-atop-microelectronic-chips-interfacing-electrogenic-cells-in-vitro-with-cmos-based-microelectrode-arrays/figures/figure_14.png"
+      },
+      {
+        "figure_number": "15",
+        "caption": "(a) Handheld cell-based biosensor system. Front view showing the cartridge, pump, display, and control buttons; back internal viewshowing the electronic subsystems on the right. (b) Microphotograph of the 6 \u0005 9 mm2 di...",
+        "image": "papers/2011-growing-cells-atop-microelectronic-chips-interfacing-electrogenic-cells-in-vitro-with-cmos-based-microelectrode-arrays/figures/figure_15.png"
+      },
+      {
+        "figure_number": "16",
+        "caption": "(a) Circuit block diagrams of the CMOS cell cartridge. Temperature control system showing components and off-chip connections (top)and block diagram of one microelectrode sensor channel showing the unbuffered and sour...",
+        "image": "papers/2011-growing-cells-atop-microelectronic-chips-interfacing-electrogenic-cells-in-vitro-with-cmos-based-microelectrode-arrays/figures/figure_16.png"
+      },
+      {
+        "figure_number": "17",
+        "caption": "Micrograph of the 128-electrode CMOS system chip (6.5 \u0005 6.5 mm2) and closeup of one pixel. The different components include the128-electrode array (8 \u0005 16) featuring amplification and filtering circuitry units associa...",
+        "image": "papers/2011-growing-cells-atop-microelectronic-chips-interfacing-electrogenic-cells-in-vitro-with-cmos-based-microelectrode-arrays/figures/figure_17.png"
+      },
+      {
+        "figure_number": "18",
+        "caption": "Circuitry unit, which is repeated at each electrode. It comprises a stimulation buffer, a high-pass filter, an LPF, and a final amplificationstage. The low-frequency corners of the filters are realized by using MOS re...",
+        "image": "papers/2011-growing-cells-atop-microelectronic-chips-interfacing-electrogenic-cells-in-vitro-with-cmos-based-microelectrode-arrays/figures/figure_18.png"
+      },
+      {
+        "figure_number": "19",
+        "caption": "(a)Micrograph ofthe MEA chip (7.5 \u0005 6.1 mm2). The electrode arrayissurroundedbythe firstand second amplification and filtering stagesand the stimulation buffers. Below the array is the shift register used to program t...",
+        "image": "papers/2011-growing-cells-atop-microelectronic-chips-interfacing-electrogenic-cells-in-vitro-with-cmos-based-microelectrode-arrays/figures/figure_19.png"
+      },
+      {
+        "figure_number": "20",
+        "caption": "Block diagram showing the electrode array and addressing and the on-chip circuitry. The figures at the top indicate the number ofrealizations: 126 readout/stimulation channels, 16 ADCs for readout, 2 DACs for stimulat...",
+        "image": "papers/2011-growing-cells-atop-microelectronic-chips-interfacing-electrogenic-cells-in-vitro-with-cmos-based-microelectrode-arrays/figures/figure_20.png"
+      },
+      {
+        "figure_number": "21",
+        "caption": "(a) Scanning electron microscope cross-sectional image of the chip showing the post-CMOS processing needed for biocompatibilityand corrosion protection: platinum processing and shifting of the electrodes to the side o...",
+        "image": "papers/2011-growing-cells-atop-microelectronic-chips-interfacing-electrogenic-cells-in-vitro-with-cmos-based-microelectrode-arrays/figures/figure_21.png"
+      },
+      {
+        "figure_number": "22",
+        "caption": "Schematic of the overall recording setup, which includes a chip-support board, an FPGA for data acquisition and feedback, anda laptop computer for data analysis, visualization, and storage. A photographof the support...",
+        "image": "papers/2011-growing-cells-atop-microelectronic-chips-interfacing-electrogenic-cells-in-vitro-with-cmos-based-microelectrode-arrays/figures/figure_22.png"
+      },
+      {
+        "figure_number": "23",
+        "caption": "(a) Field potential recording of a confluent layer of regularly beating cardiomyocytes from neonatal rat (embryonic day 5) afterphenylephrine dosage (100 \u0002M/L) after five days in vitro. (b) Characteristic changes upon...",
+        "image": "papers/2011-growing-cells-atop-microelectronic-chips-interfacing-electrogenic-cells-in-vitro-with-cmos-based-microelectrode-arrays/figures/figure_23.png"
+      },
+      {
+        "figure_number": "24",
+        "caption": "(a) Recordings of spontaneous activity obtained from an acute parasagittal cerebellar slice. Electrical signals from six neighboringelectrodes: Differently shaped spikes identified through spike sorting are marked in...",
+        "image": "papers/2011-growing-cells-atop-microelectronic-chips-interfacing-electrogenic-cells-in-vitro-with-cmos-based-microelectrode-arrays/figures/figure_24.png"
+      },
+      {
+        "figure_number": "25",
+        "caption": "Current-source-density analysis for the same cell at several points in time (green: current sink; orange: current source). The sinkmoves from the soma at 0.4 ms to the proximal dendrites at 0.6 ms and covers the dendr...",
+        "image": "papers/2011-growing-cells-atop-microelectronic-chips-interfacing-electrogenic-cells-in-vitro-with-cmos-based-microelectrode-arrays/figures/figure_25.png"
+      },
+      {
+        "figure_number": "26",
+        "caption": "(a) Efficiency of the on-chip reset function for stimulation. Bipolar pulses (220-\u0002s overall duration) of different amplitudes(\b0.15 V and \b1 V) in saline solution have been applied, and the reset has been operational...",
+        "image": "papers/2011-growing-cells-atop-microelectronic-chips-interfacing-electrogenic-cells-in-vitro-with-cmos-based-microelectrode-arrays/figures/figure_26.png"
+      },
+      {
+        "figure_number": "27",
+        "caption": "[166]. Stimuli (biphasic voltage pulses between100- and 400-\u0002s duration and þ=\u00020.7–1.3-V magnitudeper phase) were applied to a single electrode located in thebottom left corner and evoked activity of a subset of neu-r...",
+        "image": "papers/2011-growing-cells-atop-microelectronic-chips-interfacing-electrogenic-cells-in-vitro-with-cmos-based-microelectrode-arrays/figures/figure_27.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2011-growing-cells-atop-microelectronic-chips-interfacing-electrogenic-cells-in-vitro-with-cmos-based-microelectrode-arrays/analysis.md",
+    "paper_md_path": "papers/2011-growing-cells-atop-microelectronic-chips-interfacing-electrogenic-cells-in-vitro-with-cmos-based-microelectrode-arrays/paper.md",
+    "pdf_path": "papers/2011-growing-cells-atop-microelectronic-chips-interfacing-electrogenic-cells-in-vitro-with-cmos-based-microelectrode-arrays/paper.pdf"
+  },
+  {
+    "slug": "2011-individually-addressable-optoelectronic-arrays-for-optogenetic-neural-stimulation",
+    "title": "Individually addressable optoelectronic arrays for optogenetic neural stimulation",
+    "authors": "Brian McGovern¹,², Emmanuel Drakakis², Mark Neil¹, Peter O’ Brian, Brian Corbett³, Rolando Berlinguer-Palmini⁴, Patrick Degenaar⁴",
+    "affiliations": "¹Photonics Group, Physics Dept., Imperial College, London, UK; ²Dept. Biomedical Engineering, Imperial College, London, UK; ³Tyndall Institute, University of Cork, Cork, Ireland; ⁴School of Electrical, Electronic and Computer Engineering, Newcastle University, Newcastle upon Tyne, UK",
+    "publication": "2011 IEEE Biomedical Circuits and Systems Conference (BioCAS)",
+    "year": 2011,
+    "doi": "",
+    "tldr": "- Problem: Optogenetic stimulation with Channelrhodopsin-2 (ChR2) requires high blue-light irradiance (~1 mW/mm² for ~10 ms pulses), which exceeds standard spatial light modulators (e.g., LCDs), while prior individually addressable GaN micro-LED arrays relied on bulky 15 × 15 cm discrete control PCBs.\n- Method: The authors present a 16 × 16 flip-chip optoelectronic stimulator combining a 0.35 µm high-voltage CMOS active-matrix driver chip (with per-pixel memory, level shifter, ESD protection, and HV pMOS drive transistor) solder-bump-bonded to a matching 16 × 16 GaN-on-sapphire µLED array (150 × 150 µm pixel pitch, 25 µm LED diameter).\n- Key results: The array achieves ~10 W/cm² (100 mW/mm²) µLED radiance at ~8 V (0.1% EQE, dropping to 0.03% at 20 V / 300 mW/mm² from a ~1% turn-on peak) and successfully evokes action potentials within 50 ms in CatCh-transfected rd1 mouse retinal ganglion cells using 1 s optical pulses.\n- Significance: Control electronics are miniaturized from a 15 × 15 cm PCB to a 4.5 × 4.5 mm chip (2.4 × 2.4 mm core), and scaling analysis shows a 64 × 64 array on 1 cm² could operate at ~135 µW average power (10 ms pulses at 10 Hz), supporting ~13 h mobile battery life for bilateral retinal prostheses.",
+    "structured_digest": {
+      "problem": "Optogenetic stimulation with Channelrhodopsin-2 (ChR2) requires high blue-light irradiance (~1 mW/mm² for ~10 ms pulses), which exceeds standard spatial light modulators (e.g., LCDs), while prior individually addressable GaN micro-LED arrays relied on bulky 15 × 15 cm discrete control PCBs.\n- Method: The authors present a 16 × 16 flip-chip optoelectronic stimulator combining a 0.35 µm high-voltage CMOS active-matrix driver chip (with per-pixel memory, level shifter, ESD protection, and HV pMOS drive transistor) solder-bump-bonded to a matching 16 × 16 GaN-on-sapphire µLED array (150 × 150 µm pixel pitch, 25 µm LED diameter).\n- Key results: The array achieves ~10 W/cm² (100 mW/mm²) µLED radiance at ~8 V (0.1% EQE, dropping to 0.03% at 20 V / 300 mW/mm² from a ~1% turn-on peak) and successfully evokes action potentials within 50 ms in CatCh-transfected rd1 mouse retinal ganglion cells using 1 s optical pulses.\n- Significance: Control electronics are miniaturized from a 15 × 15 cm PCB to a 4.5 × 4.5 mm chip (2.4 × 2.4 mm core), and scaling analysis shows a 64 × 64 array on 1 cm² could operate at ~135 µW average power (10 ms pulses at 10 Hz), supporting ~13 h mobile battery life for bilateral retinal prostheses.",
+      "method": "The authors present a 16 × 16 flip-chip optoelectronic stimulator combining a 0.35 µm high-voltage CMOS active-matrix driver chip (with per-pixel memory, level shifter, ESD protection, and HV pMOS drive transistor) solder-bump-bonded to a matching 16 × 16 GaN-on-sapphire µLED array (150 × 150 µm pixel pitch, 25 µm LED diameter).\n- Key results: The array achieves ~10 W/cm² (100 mW/mm²) µLED radiance at ~8 V (0.1% EQE, dropping to 0.03% at 20 V / 300 mW/mm² from a ~1% turn-on peak) and successfully evokes action potentials within 50 ms in CatCh-transfected rd1 mouse retinal ganglion cells using 1 s optical pulses.\n- Significance: Control electronics are miniaturized from a 15 × 15 cm PCB to a 4.5 × 4.5 mm chip (2.4 × 2.4 mm core), and scaling analysis shows a 64 × 64 array on 1 cm² could operate at ~135 µW average power (10 ms pulses at 10 Hz), supporting ~13 h mobile battery life for bilateral retinal prostheses.",
+      "result": "The array achieves ~10 W/cm² (100 mW/mm²) µLED radiance at ~8 V (0.1% EQE, dropping to 0.03% at 20 V / 300 mW/mm² from a ~1% turn-on peak) and successfully evokes action potentials within 50 ms in CatCh-transfected rd1 mouse retinal ganglion cells using 1 s optical pulses.\n- Significance: Control electronics are miniaturized from a 15 × 15 cm PCB to a 4.5 × 4.5 mm chip (2.4 × 2.4 mm core), and scaling analysis shows a 64 × 64 array on 1 cm² could operate at ~135 µW average power (10 ms pulses at 10 Hz), supporting ~13 h mobile battery life for bilateral retinal prostheses.",
+      "significance": "Control electronics are miniaturized from a 15 × 15 cm PCB to a 4.5 × 4.5 mm chip (2.4 × 2.4 mm core), and scaling analysis shows a 64 × 64 array on 1 cm² could operate at ~135 µW average power (10 ms pulses at 10 Hz), supporting ~13 h mobile battery life for bilateral retinal prostheses."
+    },
+    "archetype": {
+      "id": "hv_bcd",
+      "name": "High-Voltage BCD & Output Drivers",
+      "badge": "High-Voltage",
+      "color": "#f59e0b",
+      "description": "High-voltage BCD, DMOS, or stacked CMOS drivers providing >12V to 100V compliance for high-impedance microelectrodes and deep neural tissue."
+    },
+    "technology": "0.35 µm high-voltage CMOS",
+    "voltage_compliance": "Not reported",
+    "supply_voltage": "Not reported",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "135 µW",
+    "validation_model": "In-Vivo Biological",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Flip chip concept. (left) a cartoon of how a CMOS drive transistor (pMOS) connects to a surface bondpad which is solder bump bonded to a microLED. (right) the LED array is arranged in a matrix to give the required lig...",
+        "image": "papers/2011-individually-addressable-optoelectronic-arrays-for-optogenetic-neural-stimulation/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Driver chip. The driver circuits were arranged in a matrix with row column addressing and memory elements to ensure active matrix control. A high voltage pMOS was used to drive the LED’s.",
+        "image": "papers/2011-individually-addressable-optoelectronic-arrays-for-optogenetic-neural-stimulation/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Driver pixel. The dimensions of the pixel are 150x150µm. (A) the bond pad for flip bonding with the GaN LED. (B) ESD circuits. (C) driver circuits. (D) Level shifter (E) pMOS drive transistor.",
+        "image": "papers/2011-individually-addressable-optoelectronic-arrays-for-optogenetic-neural-stimulation/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Experimental setup for optogenetic neural stimulation. The LED array was inserted into the side port of a Nikon inverted microscope and imaged onto the retinal a 4x objective. Recordings were performed using a multich...",
+        "image": "papers/2011-individually-addressable-optoelectronic-arrays-for-optogenetic-neural-stimulation/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "the flip-chip LEDs (left) the chip on a test circuit board (right) a close up of the chips. The black base chip is the CMOS, the transparent chip with the rough edges is the GaN. The dot array is due to reflections fr...",
+        "image": "papers/2011-individually-addressable-optoelectronic-arrays-for-optogenetic-neural-stimulation/figures/figure_05.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "the µLED array illuminating a retina on microelectrodes The LED's illuminate a matrix on top of the retina. The black circles and lines are the recording electrodes of the microelectrode array. The retina is translucc...",
+        "image": "papers/2011-individually-addressable-optoelectronic-arrays-for-optogenetic-neural-stimulation/figures/figure_07.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "below shows the voltage luminance curve of the flip-chip µLEDs. For wild-type channelrhodopsin with normal expression levels, an irradiance of 1mW/mm2 is required. Assuming optical coupling efficiency of 1%, this equa...",
+        "image": "papers/2011-individually-addressable-optoelectronic-arrays-for-optogenetic-neural-stimulation/figures/figure_06.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "Stimulation of retinal ganglion cells in an intact retina. Light traversed through ~100µm of retina before stimulating the cells, resulting in a sub-threshold intensity hitting the neurons.",
+        "image": "papers/2011-individually-addressable-optoelectronic-arrays-for-optogenetic-neural-stimulation/figures/figure_08.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2011-individually-addressable-optoelectronic-arrays-for-optogenetic-neural-stimulation/analysis.md",
+    "paper_md_path": "papers/2011-individually-addressable-optoelectronic-arrays-for-optogenetic-neural-stimulation/paper.md",
+    "pdf_path": "papers/2011-individually-addressable-optoelectronic-arrays-for-optogenetic-neural-stimulation/paper.pdf"
+  },
+  {
+    "slug": "2011-microelectronics-neural-bridge-ic-with-voltage-stimulation",
+    "title": "Microelectronics Neural Bridge IC with Voltage Stimulation",
+    "authors": "Li Wenyuan, Pei Fei",
+    "affiliations": "Institute of RF- & OE-ICs, Southeast University, Nanjing, P. R. China (`lwy555@seu.edu.cn`)",
+    "publication": "2011 4th International Conference on Biomedical Engineering and Informatics (BMEI)",
+    "year": 2011,
+    "doi": "",
+    "tldr": "- **Problem:** Damaged central and peripheral nerves cannot easily regenerate biologically, requiring an implantable microelectronic neural bridge IC capable of detecting weak neural signals (400 Hz–4 kHz) amidst large electrode-tissue DC offsets (1–2 V), strong myoelectric interference, and high CMOS $1/f$ noise.\n- **Method:** A neural bridge IC designed in CSMC 0.5 μm CMOS (±2.5 V supply) combining a 3-op-amp instrumentation amplifier (A1–A3), an op-amp scaling amplifier (A5 with off-chip $R_{10}$), an active high-pass DC offset integrator (A4 with off-chip $C$, $f_{3\\text{dB}} = 100\\text{ Hz}$), and a unity-gain voltage-stimulation buffer (A6), built from two custom op-amps (a PMOS-input 2-stage telescopic low-noise op-amp and a constant-$g_m$ rail-to-rail input/output op-amp with an electronic Zener diode and class-AB output stage).\n- **Results:** Post-layout Spectre simulations achieve 145 dB system CMRR, 4.57 mW total DC power consumption (914 μA at ±2.5 V), 1050 μm × 850 μm layout area, and verified 1000× distortionless amplification of 1 mV, 1 kHz sinusoidal inputs with <100 Hz components filtered out for square-wave inputs.\n- **Significance:** Demonstrates a complete, low-noise, high-CMRR analog neural signal detection, amplification, offset-rejection, and voltage-stimulation front-end tailored for animal spinal or peripheral nerve bridging experiments.",
+    "structured_digest": {
+      "problem": "Damaged central and peripheral nerves cannot easily regenerate biologically, requiring an implantable microelectronic neural bridge IC capable of detecting weak neural signals (400 Hz–4 kHz) amidst large electrode-tissue DC offsets (1–2 V), strong myoelectric interference, and high CMOS $1/f$ noise.",
+      "method": "A neural bridge IC designed in CSMC 0.5 μm CMOS (±2.5 V supply) combining a 3-op-amp instrumentation amplifier (A1–A3), an op-amp scaling amplifier (A5 with off-chip $R_{10}$), an active high-pass DC offset integrator (A4 with off-chip $C$, $f_{3\\text{dB}} = 100\\text{ Hz}$), and a unity-gain voltage-stimulation buffer (A6), built from two custom op-amps (a PMOS-input 2-stage telescopic low-noise op-amp and a constant-$g_m$ rail-to-rail input/output op-amp with an electronic Zener diode and class-AB output stage).",
+      "result": "Post-layout Spectre simulations achieve 145 dB system CMRR, 4.57 mW total DC power consumption (914 μA at ±2.5 V), 1050 μm × 850 μm layout area, and verified 1000× distortionless amplification of 1 mV, 1 kHz sinusoidal inputs with <100 Hz components filtered out for square-wave inputs.",
+      "significance": "Demonstrates a complete, low-noise, high-CMRR analog neural signal detection, amplification, offset-rejection, and voltage-stimulation front-end tailored for animal spinal or peripheral nerve bridging experiments."
+    },
+    "archetype": {
+      "id": "ccs",
+      "name": "Current-Controlled Stimulator (CCS)",
+      "badge": "Current-Mode",
+      "color": "#3b82f6",
+      "description": "Current-DAC or current-source output stages delivering programmable biphasic/monophasic rectangular current pulses with active or passive charge balancing."
+    },
+    "technology": "0.5 µm CMOS",
+    "voltage_compliance": "Bounded by supply (±2.5 V)",
+    "supply_voltage": "±2.5 V",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "1050µm×850µm",
+    "standby_power": "0.613 mW",
+    "validation_model": "Simulation Only",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "SYSTEM DIAGRAM OF MICROELECTRONICS NEURAL BRIDGE IC",
+        "image": "papers/2011-microelectronics-neural-bridge-ic-with-voltage-stimulation/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "SCHEMATIC OF LOW NOISE OP-AMP",
+        "image": "papers/2011-microelectronics-neural-bridge-ic-with-voltage-stimulation/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "EQUIVALENT NOISE MODEL OF LOW NOISE OP-AMP'S SIDE CIRCUIT",
+        "image": "papers/2011-microelectronics-neural-bridge-ic-with-voltage-stimulation/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "SCHEMATIC OF CONSTANT-gm RAIL-TO-RAIL INPUT/OUTPUT OP-AMP",
+        "image": "papers/2011-microelectronics-neural-bridge-ic-with-voltage-stimulation/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "gm VERSUS CMIR FOR RAIL-TO-RAIL INPUT OP-AMP WITH THE ELECTRONIC ZENER DIODE",
+        "image": "papers/2011-microelectronics-neural-bridge-ic-with-voltage-stimulation/figures/figure_05.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "CIRCUIT LAYOUT",
+        "image": "papers/2011-microelectronics-neural-bridge-ic-with-voltage-stimulation/figures/figure_06.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "WAVEFORMS OF SYSTEM CIRCUIT OUTPUT SIGNAL",
+        "image": "papers/2011-microelectronics-neural-bridge-ic-with-voltage-stimulation/figures/figure_07.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": "1",
+        "caption": "POST-SIMULATION RESULTS OF LOW NOISE OP-AMP",
+        "image": "papers/2011-microelectronics-neural-bridge-ic-with-voltage-stimulation/tables/table_01.png",
+        "md_file": "papers/2011-microelectronics-neural-bridge-ic-with-voltage-stimulation/tables/table_01.md"
+      },
+      {
+        "table_number": "2",
+        "caption": "POST-SIMULATION RESULTS OF CONSTANT-gm RAIL-TO-RAIL INPUT/OUTPUT OP-AMP",
+        "image": "papers/2011-microelectronics-neural-bridge-ic-with-voltage-stimulation/tables/table_01.png",
+        "md_file": "papers/2011-microelectronics-neural-bridge-ic-with-voltage-stimulation/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2011-microelectronics-neural-bridge-ic-with-voltage-stimulation/analysis.md",
+    "paper_md_path": "papers/2011-microelectronics-neural-bridge-ic-with-voltage-stimulation/paper.md",
+    "pdf_path": "papers/2011-microelectronics-neural-bridge-ic-with-voltage-stimulation/paper.pdf"
+  },
+  {
+    "slug": "2011-muscle-plasticity-in-rat-following-spinal-transection-and-chronic-intraspinal-microstimulation",
+    "title": "Muscle Plasticity in Rat Following Spinal Transection and Chronic Intraspinal Microstimulation",
+    "authors": "Jeremy A. Bamford, Charles T. Putman, and Vivian K. Mushahwar",
+    "affiliations": "Centre for Neuroscience, University of Alberta, Edmonton, AB, T6G 2S2 Canada (Bamford now at Duke University, Durham, NC 27708 USA; Putman in Faculty of Physical Education and Recreation; Mushahwar in Faculty of Cell Biology)",
+    "publication": "IEEE Transactions on Neural Systems and Rehabilitation Engineering",
+    "year": 2011,
+    "doi": "10.1109/TNSRE.2010.2052832",
+    "tldr": "- Evaluates chronic (30 days, 4 h/day) intraspinal microstimulation (ISMS) versus peripheral nerve cuff stimulation (NCS) on quadriceps muscle plasticity in adult female Sprague Dawley rats after complete T8 spinal cord transection (ST).\n- Both ISMS and NCS induced unexpected, nearly identical fast-to-slow muscle transformations: significant lengthening of time-to-peak tension (ISMS +35%, NCS +25%) and half-rise time (ISMS +39%, NCS +25%) compared to intact controls (IC), alongside increased type-IIA and decreased type-IID myosin heavy chain (MHC) fiber content in the rectus femoris.\n- Chronic ST and 30 days of stimulation did not alter motor unit recruitment order: ISMS maintained a gradual force-recruitment slope ($0.0048 \\pm 0.0027$ normalized force/$\\mu$A, matching intact animals at $0.0041 \\pm 0.0021$), which was 3.4-fold shallower than NCS ($0.016 \\pm 0.010$ normalized force/$\\mu$A, $p = 0.036$).\n- The authors conclude that the similar fast-to-slow transformation under both paradigms stems from near-maximal motor unit recruitment (to match strong knee extension contractions across groups) combined with the long daily stimulation duration (4 h/day continuous tonic stimulation), motivating submaximal (<50% MVC) ISMS protocols in future work.",
+    "structured_digest": {},
+    "archetype": {
+      "id": "ccs",
+      "name": "Current-Controlled Stimulator (CCS)",
+      "badge": "Current-Mode",
+      "color": "#3b82f6",
+      "description": "Current-DAC or current-source output stages delivering programmable biphasic/monophasic rectangular current pulses with active or passive charge balancing."
+    },
+    "technology": "CMOS (Integrated Circuit)",
+    "voltage_compliance": "Not reported",
+    "supply_voltage": "Not reported",
+    "max_current": "400 µA",
+    "efficiency": "90% peak",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "Bench Electrical",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Summary of twitch width measurements. (a) TTP lengthened in bothNCS and ISMS legs compared to NCC and ISC control legs as well as IC legs.(b) 1/2RT lengthened in both NCS and ISMS legs compared to NCC, ISC andIC legs....",
+        "image": "papers/2011-muscle-plasticity-in-rat-following-spinal-transection-and-chronic-intraspinal-microstimulation/figures/figure_01.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Summary of MHC immunohistochemistry results from the deep por-tion of the muscle. Stimulation with either NCS or ISMS caused a fast-to-slowconversion as demonstrated by increases in type-IIA ﬁbre content and corre-spo...",
+        "image": "papers/2011-muscle-plasticity-in-rat-following-spinal-transection-and-chronic-intraspinal-microstimulation/figures/figure_03.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Myosin heavy chain (MHC) labelling with immunohistochemistry.Representative examples of MHC staining from rectus femoris muscles at5X magniﬁcation. (a) Intact control legs show a mixed phenotype with apreponderance of...",
+        "image": "papers/2011-muscle-plasticity-in-rat-following-spinal-transection-and-chronic-intraspinal-microstimulation/figures/figure_02.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Whole muscle analysis of the MHC IIA content. Whole muscle imagesimmunolabeled for MHC IIA (a) were binarized so that stained pixels were ren-dered completely black and all other pixels completely white (b). Image ana...",
+        "image": "papers/2011-muscle-plasticity-in-rat-following-spinal-transection-and-chronic-intraspinal-microstimulation/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Pattern of force recruitment after chronic ISMS and NCS. Normalizedforce recruitment curves obtained through (a) six nerve cuff electrodes and (b)5 ISMS microwires, after 30 days of stimulation. Graphs show force recr...",
+        "image": "papers/2011-muscle-plasticity-in-rat-following-spinal-transection-and-chronic-intraspinal-microstimulation/figures/figure_05.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2011-muscle-plasticity-in-rat-following-spinal-transection-and-chronic-intraspinal-microstimulation/analysis.md",
+    "paper_md_path": "papers/2011-muscle-plasticity-in-rat-following-spinal-transection-and-chronic-intraspinal-microstimulation/paper.md",
+    "pdf_path": "papers/2011-muscle-plasticity-in-rat-following-spinal-transection-and-chronic-intraspinal-microstimulation/paper.pdf"
+  },
+  {
+    "slug": "2011-neural-inhibition-in-forward-masking-of-the-mouse-inferior-collicular-neurons-in-vivo-intracellular-recording",
+    "title": "Neural inhibition in forward masking of the mouse inferior collicular neurons: In vivo intracellular recording",
+    "authors": "Ziying Fu, Jia Tang, Cun Zhang, Jing Bai, and Qicai Chen",
+    "affiliations": "School of Life Sciences and Hubei Key Lab of Genetic Regulation and Integrative Biology, Central China Normal University (CCNU), Wuhan, China",
+    "publication": "2011 First International Workshop on Complexity and Data Mining (IWCDM)",
+    "year": 2011,
+    "doi": "10.1109/IWCDM.2011.47",
+    "tldr": "- Problem: The physiological mechanisms underlying auditory forward masking (adaptation, neural inhibition, and synaptic depression) remain unresolved, particularly regarding whether masker-evoked post-action-potential inhibitory postsynaptic potentials (IPSPs) fully account for recovery of both spike count and response latency.\n- Method: In vivo intracellular recordings (1 M potassium citrate glass pipettes) were performed in the inferior colliculus (IC) of 12 anesthetized mice (Mus musculus, Km) under free-field paired-tone stimulation (40 ms duration, 80 dB SPL, best frequency, inter-stimulus gaps of 0–400 ms).\n- Main result: Out of 32 isolated IC neurons, 24 were fully tested for forward masking and separated into Type I (AP firing recovers only when gap > masker-evoked post-AP IPSP duration) and Type II (AP firing recovers at gap ≤ IPSP duration). Across all 24 neurons, AP recovery gap (60.4 ± 59.5 ms) did not differ significantly from IPSP duration (54.8 ± 33.4 ms, P > 0.05), whereas response latency recovery gap (82.9 ± 52.9 ms) was significantly longer than IPSP duration (P < 0.01), with 23/24 (95.8%, P < 0.05) requiring gaps longer than the IPSP duration for latency recovery.\n- Significance: The findings indicate that membrane potential state, post-AP IPSPs, and synaptic depression jointly contribute to forward masking in the auditory midbrain, and that spike timing (response latency) recovers more slowly than spike count.",
+    "structured_digest": {
+      "problem": "The physiological mechanisms underlying auditory forward masking (adaptation, neural inhibition, and synaptic depression) remain unresolved, particularly regarding whether masker-evoked post-action-potential inhibitory postsynaptic potentials (IPSPs) fully account for recovery of both spike count and response latency.\n- Method: In vivo intracellular recordings (1 M potassium citrate glass pipettes) were performed in the inferior colliculus (IC) of 12 anesthetized mice (Mus musculus, Km) under free-field paired-tone stimulation (40 ms duration, 80 dB SPL, best frequency, inter-stimulus gaps of 0–400 ms).\n- Main result: Out of 32 isolated IC neurons, 24 were fully tested for forward masking and separated into Type I (AP firing recovers only when gap > masker-evoked post-AP IPSP duration) and Type II (AP firing recovers at gap ≤ IPSP duration). Across all 24 neurons, AP recovery gap (60.4 ± 59.5 ms) did not differ significantly from IPSP duration (54.8 ± 33.4 ms, P > 0.05), whereas response latency recovery gap (82.9 ± 52.9 ms) was significantly longer than IPSP duration (P < 0.01), with 23/24 (95.8%, P < 0.05) requiring gaps longer than the IPSP duration for latency recovery.\n- Significance: The findings indicate that membrane potential state, post-AP IPSPs, and synaptic depression jointly contribute to forward masking in the auditory midbrain, and that spike timing (response latency) recovers more slowly than spike count.",
+      "method": "In vivo intracellular recordings (1 M potassium citrate glass pipettes) were performed in the inferior colliculus (IC) of 12 anesthetized mice (Mus musculus, Km) under free-field paired-tone stimulation (40 ms duration, 80 dB SPL, best frequency, inter-stimulus gaps of 0–400 ms).\n- Main result: Out of 32 isolated IC neurons, 24 were fully tested for forward masking and separated into Type I (AP firing recovers only when gap > masker-evoked post-AP IPSP duration) and Type II (AP firing recovers at gap ≤ IPSP duration). Across all 24 neurons, AP recovery gap (60.4 ± 59.5 ms) did not differ significantly from IPSP duration (54.8 ± 33.4 ms, P > 0.05), whereas response latency recovery gap (82.9 ± 52.9 ms) was significantly longer than IPSP duration (P < 0.01), with 23/24 (95.8%, P < 0.05) requiring gaps longer than the IPSP duration for latency recovery.\n- Significance: The findings indicate that membrane potential state, post-AP IPSPs, and synaptic depression jointly contribute to forward masking in the auditory midbrain, and that spike timing (response latency) recovers more slowly than spike count.",
+      "result": "Out of 32 isolated IC neurons, 24 were fully tested for forward masking and separated into Type I (AP firing recovers only when gap > masker-evoked post-AP IPSP duration) and Type II (AP firing recovers at gap ≤ IPSP duration). Across all 24 neurons, AP recovery gap (60.4 ± 59.5 ms) did not differ significantly from IPSP duration (54.8 ± 33.4 ms, P > 0.05), whereas response latency recovery gap (82.9 ± 52.9 ms) was significantly longer than IPSP duration (P < 0.01), with 23/24 (95.8%, P < 0.05) requiring gaps longer than the IPSP duration for latency recovery.\n- Significance: The findings indicate that membrane potential state, post-AP IPSPs, and synaptic depression jointly contribute to forward masking in the auditory midbrain, and that spike timing (response latency) recovers more slowly than spike count.",
+      "significance": "The findings indicate that membrane potential state, post-AP IPSPs, and synaptic depression jointly contribute to forward masking in the auditory midbrain, and that spike timing (response latency) recovers more slowly than spike count."
+    },
+    "archetype": {
+      "id": "ccs",
+      "name": "Current-Controlled Stimulator (CCS)",
+      "badge": "Current-Mode",
+      "color": "#3b82f6",
+      "description": "Current-DAC or current-source output stages delivering programmable biphasic/monophasic rectangular current pulses with active or passive charge balancing."
+    },
+    "technology": "CMOS (Integrated Circuit)",
+    "voltage_compliance": "Not reported",
+    "supply_voltage": "Not reported",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "In-Vivo Biological",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "A representative Type I neuron. A, the response to a single tone; B-E, the responses to paired tones with different gaps. The recording depth (\u0002m) and best frequency (kHz) of this neuron were 1656 and 24, respectively...",
+        "image": "papers/2011-neural-inhibition-in-forward-masking-of-the-mouse-inferior-collicular-neurons-in-vivo-intracellular-recording/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "A representative Type II neuron. A, the response to a single tone; B-E, the responses to paired tones with different gaps. The recording depth (\u0002m) and best frequency (kHz) of this neuron were 854 and 8, respectively....",
+        "image": "papers/2011-neural-inhibition-in-forward-masking-of-the-mouse-inferior-collicular-neurons-in-vivo-intracellular-recording/figures/figure_02.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2011-neural-inhibition-in-forward-masking-of-the-mouse-inferior-collicular-neurons-in-vivo-intracellular-recording/analysis.md",
+    "paper_md_path": "papers/2011-neural-inhibition-in-forward-masking-of-the-mouse-inferior-collicular-neurons-in-vivo-intracellular-recording/paper.md",
+    "pdf_path": "papers/2011-neural-inhibition-in-forward-masking-of-the-mouse-inferior-collicular-neurons-in-vivo-intracellular-recording/paper.pdf"
+  },
+  {
+    "slug": "2011-selective-characteristic-for-needle-electrode-arrays-for-functional-electrical-stimulation",
+    "title": "Selective Characteristic for Needle Electrode Arrays for Functional Electrical Stimulation",
+    "authors": "Xin-Tai Zhao, Zhi-Gong Wang, Xiao-Ying Lü, Zheng-Lin Jiang, Guang-Ming Lü, Xiao-Yan Shen, Wen-Yuan Li, Zhong-Hao Huang",
+    "affiliations": "Institute of RF- & OE-ICs, Southeast University, 210096 Nanjing, China (X.-T. Zhao, Z.-G. Wang corresponding author: phone 086 83793303 8808, email zgwang@seu.edu.cn, X.-Y. Shen, W.-Y. Li, Z.-H. Huang); State Key Lab of Bioelectronics, Southeast University, 210096 Nanjing, China (X.-Y. Lü); Key Lab of Neural Regeneration of Jiangsu Province, Nantong University, 226001 Nantong, China (Z.-L. Jiang, G.-M. Lü)",
+    "publication": "International Conference on Information Science and Technology (ICIST), March 26–28, 2011, Nanjing, Jiangsu, China (IEEE)",
+    "year": 2011,
+    "doi": "",
+    "tldr": "- **Problem:** Functional electrical stimulation (FES) of the spinal cord requires selective activation of target neural tissue while avoiding unintended excitation of surrounding nerves.\n- **Method:** The authors modeled 1-, 2-, 3-, and 5-needle electrode arrays in a 3D finite-element volume conductor model of the rat lumbar spinal cord (Maxwell 3D V10), validated the potential distribution in two anesthetized Sprague-Dawley rats, and computed the activating function along a test line ($x=0, y=0$).\n- **Main result:** Adding more grounded electrodes does not monotonically improve selectivity; the 2-needle array (1 stimulating electrode + 1 grounded electrode) achieved the smallest positive activating-function span (1.9486 mm) and the largest peak activating function (~3200), outperforming the 1-, 3-, and 5-needle arrays.\n- **Why it matters:** Demonstrates a counterintuitive trade-off in multipolar needle electrode array design—a single nearby return/grounded electrode confines depolarization more effectively than symmetric 2- or 4-ground-electrode configurations.",
+    "structured_digest": {
+      "problem": "Functional electrical stimulation (FES) of the spinal cord requires selective activation of target neural tissue while avoiding unintended excitation of surrounding nerves.",
+      "method": "The authors modeled 1-, 2-, 3-, and 5-needle electrode arrays in a 3D finite-element volume conductor model of the rat lumbar spinal cord (Maxwell 3D V10), validated the potential distribution in two anesthetized Sprague-Dawley rats, and computed the activating function along a test line ($x=0, y=0$).",
+      "result": "Adding more grounded electrodes does not monotonically improve selectivity; the 2-needle array (1 stimulating electrode + 1 grounded electrode) achieved the smallest positive activating-function span (1.9486 mm) and the largest peak activating function (~3200), outperforming the 1-, 3-, and 5-needle arrays.\n- **Why it matters:** Demonstrates a counterintuitive trade-off in multipolar needle electrode array design—a single nearby return/grounded electrode confines depolarization more effectively than symmetric 2- or 4-ground-electrode configurations."
+    },
+    "archetype": {
+      "id": "ccs",
+      "name": "Current-Controlled Stimulator (CCS)",
+      "badge": "Current-Mode",
+      "color": "#3b82f6",
+      "description": "Current-DAC or current-source output stages delivering programmable biphasic/monophasic rectangular current pulses with active or passive charge balancing."
+    },
+    "technology": "CMOS (Integrated Circuit)",
+    "voltage_compliance": "Not reported",
+    "supply_voltage": "Not reported",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "Bench Electrical",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "The transverse section of the volume conductor model for the lumbar spinal cord segment [5] The self-made needle electrode is used to stimulate the action potential.. For insulation, except for the tip, Parylene N is...",
+        "image": "papers/2011-selective-characteristic-for-needle-electrode-arrays-for-functional-electrical-stimulation/figures/figure_01.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Animal experiment of selective stimulation with needle electrode. (a) one-needle electrode array (b) two-needle electrode array muscle 18 mm away from the stimulating one. Then, for confining the expansion of electric...",
+        "image": "papers/2011-selective-characteristic-for-needle-electrode-arrays-for-functional-electrical-stimulation/figures/figure_03.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Needle electrode arrays for selective stimulation for function restoration of injured spinal cord. The sizes of the part of the rat are x1=20 mm, y1=15 mm, and z1=60 mm, and the Incision x2=10 mm, y2=8.8094 mm, and z2...",
+        "image": "papers/2011-selective-characteristic-for-needle-electrode-arrays-for-functional-electrical-stimulation/figures/figure_02.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2011-selective-characteristic-for-needle-electrode-arrays-for-functional-electrical-stimulation/analysis.md",
+    "paper_md_path": "papers/2011-selective-characteristic-for-needle-electrode-arrays-for-functional-electrical-stimulation/paper.md",
+    "pdf_path": "papers/2011-selective-characteristic-for-needle-electrode-arrays-for-functional-electrical-stimulation/paper.pdf"
+  },
+  {
+    "slug": "2011-session-17-overview-immd-biomedical-displays",
+    "title": "Session 17 Overview / IMMD: Biomedical & Displays",
+    "authors": "Sam Kavusi (Session Chair), Young-Sun Na (Session Co-Chair)",
+    "affiliations": "Sam Kavusi: Bosch Research and Technology Center, Palo Alto, CA; Young-Sun Na: LG Electronics, Seoul, Korea",
+    "publication": "2011 IEEE International Solid-State Circuits Conference (ISSCC 2011), Session 17 (Biomedical & Displays / Overview)",
+    "year": 2011,
+    "doi": "",
+    "tldr": "- Summarizes ISSCC 2011 Session 17 (IMMD: Biomedical & Displays), comprising 7 biomedical circuit/system papers (17.1–17.7) and 3 display circuit/system papers (17.8–17.10) presented on February 22, 2011.\n- Biomedical highlights span gel-free active-electrode EEG (82 dB CMRR, 2 GΩ input impedance, 0.8 μVrms noise), ultra-compact 0.5 V DC-coupled neural recording (0.013 mm², 5.04 μW, 49 nVrms/√Hz), 2 Mb/s AC-powered transcutaneous optical receiver (270 μW, sub-nJ/b), 1024-electrode-capable arbitrary-waveform neural stimulator (0.05 mm², 50 dB DR), monolithic GaAs/VCSEL/CMOS epi-fluorescence imaging (1 cm³, 0.7 g, 77 dB DR), 1 mm³ solar-harvesting intraocular pressure monitor (0.5 mmHg resolution, 4.7 nJ/b), and a 160×128 SPAD array with 55 ps on-pixel TDCs (20 μs/frame).\n- Display highlights cover a monolithic bidirectional AMOLED microdisplay with eye-tracking image sensor, a 0.014 mm² 9b switched-current AMOLED DAC (1 μs/b), and a 10b resistor-resistor-string LCD source-driver DAC achieving 30% area savings relative to an 8b RDAC.",
+    "structured_digest": {},
+    "archetype": {
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
+    },
+    "technology": "65 nm CMOS",
+    "voltage_compliance": "Bounded by supply (0.5 V)",
+    "supply_voltage": "0.5 V",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "1024",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "5.04 µW",
+    "validation_model": "Bench Electrical (Dummy Load)",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [],
+    "tables": [],
+    "analysis_path": "papers/2011-session-17-overview-immd-biomedical-displays/analysis.md",
+    "paper_md_path": "papers/2011-session-17-overview-immd-biomedical-displays/paper.md",
+    "pdf_path": "papers/2011-session-17-overview-immd-biomedical-displays/paper.pdf"
+  },
+  {
+    "slug": "2011-signal-regeneration-and-function-rebuilding-using-microelectronic-neural-bridge-between-two-far-separated-nervous-systems",
+    "title": "Signal Regeneration and Function Rebuilding using Microelectronic Neural Bridge between two Far-Separated Nervous Systems",
+    "authors": "Zhi-Gong Wang, Xiao-Ying Lü, Wen-Yuan Li, Xiaoyan Shen, Zonghao Huang, Xintai Zhao, Liangjie Du, Zheng-Lin Jiang, Xingya Gao, Guohua Wang, Pan Haixian, Cunliang Zhu, Xin Gong, and Lei Qiu",
+    "affiliations": "Institute of RF- & OE-ICs, Southeast University (Nanjing, China); State Key-Lab of Bio-Electronics, Southeast University (Nanjing, China); Nantong University (Nantong, China); China Rehabilitation Research Center (Beijing, China); Nanjing Medical University (Nanjing, China)",
+    "publication": "2011 International Conference on Body Sensor Networks (BSN)",
+    "year": 2011,
+    "doi": "10.1109/BSN.2011.25",
+    "tldr": "- Problem: Existing information technologies (telephone, TV, computers, body sensor networks) operate off-body or on-body via sensory organs and cannot restore lost motor function when neural pathways are interrupted (spinal cord injury) or cortical motor neurons are damaged (hemiplegia/stroke).\n- Method: A microelectronic neural bridge (MENB) comprising two microelectrode arrays (MEAs) and a multi-channel microelectronic system (amplifier, signal processor, ADC/DAC, MCU, PC with 3G wireless/Internet link, and functional electrical stimulation [FES] driver) that detects neural spikes at one nervous system and regenerates them at another.\n- Main result: Demonstrated bidirectional-capable remote neural signal regeneration and synchronous leg withdrawal between the sciatic nerves of two spinal toads separated by ~1000 km (Beijing and Nanjing), with matching waveform morphology on oscilloscopes aside from Internet transmission delay.\n- Why it matters: Establishes a proof-of-concept neuro-electro-hybrid system capable of bridging interrupted neural pathways or interconnecting separate nervous systems over long distances via wireless mobile networks.",
+    "structured_digest": {
+      "problem": "Existing information technologies (telephone, TV, computers, body sensor networks) operate off-body or on-body via sensory organs and cannot restore lost motor function when neural pathways are interrupted (spinal cord injury) or cortical motor neurons are damaged (hemiplegia/stroke).\n- Method: A microelectronic neural bridge (MENB) comprising two microelectrode arrays (MEAs) and a multi-channel microelectronic system (amplifier, signal processor, ADC/DAC, MCU, PC with 3G wireless/Internet link, and functional electrical stimulation [FES] driver) that detects neural spikes at one nervous system and regenerates them at another.\n- Main result: Demonstrated bidirectional-capable remote neural signal regeneration and synchronous leg withdrawal between the sciatic nerves of two spinal toads separated by ~1000 km (Beijing and Nanjing), with matching waveform morphology on oscilloscopes aside from Internet transmission delay.\n- Why it matters: Establishes a proof-of-concept neuro-electro-hybrid system capable of bridging interrupted neural pathways or interconnecting separate nervous systems over long distances via wireless mobile networks.",
+      "method": "A microelectronic neural bridge (MENB) comprising two microelectrode arrays (MEAs) and a multi-channel microelectronic system (amplifier, signal processor, ADC/DAC, MCU, PC with 3G wireless/Internet link, and functional electrical stimulation [FES] driver) that detects neural spikes at one nervous system and regenerates them at another.\n- Main result: Demonstrated bidirectional-capable remote neural signal regeneration and synchronous leg withdrawal between the sciatic nerves of two spinal toads separated by ~1000 km (Beijing and Nanjing), with matching waveform morphology on oscilloscopes aside from Internet transmission delay.\n- Why it matters: Establishes a proof-of-concept neuro-electro-hybrid system capable of bridging interrupted neural pathways or interconnecting separate nervous systems over long distances via wireless mobile networks.",
+      "result": "Demonstrated bidirectional-capable remote neural signal regeneration and synchronous leg withdrawal between the sciatic nerves of two spinal toads separated by ~1000 km (Beijing and Nanjing), with matching waveform morphology on oscilloscopes aside from Internet transmission delay.\n- Why it matters: Establishes a proof-of-concept neuro-electro-hybrid system capable of bridging interrupted neural pathways or interconnecting separate nervous systems over long distances via wireless mobile networks."
+    },
+    "archetype": {
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
+    },
+    "technology": "CMOS (Integrated Circuit)",
+    "voltage_compliance": "Not reported",
+    "supply_voltage": "Not reported",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "2",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "In-Vivo Biological",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Concept of the microelectronic neural bridge by using two MEAs and",
+        "image": "papers/2011-signal-regeneration-and-function-rebuilding-using-microelectronic-neural-bridge-between-two-far-separated-nervous-systems/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "The top block diagram of the system",
+        "image": "papers/2011-signal-regeneration-and-function-rebuilding-using-microelectronic-neural-bridge-between-two-far-separated-nervous-systems/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Schema of the experiment set-up for neural function rebuilding between the sciatic nerves of two spinal toads lying in Beijing and Nanjing In the experiment, the left leg of spinal toad in Beijing was stimulated by on...",
+        "image": "papers/2011-signal-regeneration-and-function-rebuilding-using-microelectronic-neural-bridge-between-two-far-separated-nervous-systems/figures/figure_03.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "(a) is one section of the detected neural signal from the sciatic nerve of Beijing’s toad and Fig. 5 (b) is the related section of the response signal monitored on the sciatic nerve of Nanjing’s toad. It is clear that...",
+        "image": "papers/2011-signal-regeneration-and-function-rebuilding-using-microelectronic-neural-bridge-between-two-far-separated-nervous-systems/figures/figure_05.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2011-signal-regeneration-and-function-rebuilding-using-microelectronic-neural-bridge-between-two-far-separated-nervous-systems/analysis.md",
+    "paper_md_path": "papers/2011-signal-regeneration-and-function-rebuilding-using-microelectronic-neural-bridge-between-two-far-separated-nervous-systems/paper.md",
+    "pdf_path": "papers/2011-signal-regeneration-and-function-rebuilding-using-microelectronic-neural-bridge-between-two-far-separated-nervous-systems/paper.pdf"
+  },
+  {
+    "slug": "2011-system-design-for-remote-motor-function-restoration-based-on-3g-wireless-mobile-technology",
+    "title": "System Design for Remote Motor Function Restoration Based on 3G Wireless Mobile Technology",
+    "authors": "Zonghao Huang, Zhigong Wang, Xiaoying Lü, Xiaoyan Shen",
+    "affiliations": "Institute of RF- & OE-ICs, Southeast University, Nanjing, P. R. China (Huang, Wang, Shen); State Key Laboratory of Bioelectronics, Southeast University, Nanjing, P. R. China (Lü)",
+    "publication": "International Conference on Information Science and Technology (ICIST)",
+    "year": 2011,
+    "doi": "",
+    "tldr": "- Problem: Bridging injured spinal cords or peripheral nerves over long distances requires detecting weak microvolt-scale neural signals in a high-noise environment (~-60 dB SNR) and transmitting them synchronously with sufficient bandwidth.\n- Method: A four-part microelectronic neural bridge system combining MicroProbes neural cuff electrodes, an AC-coupled high-CMRR/low-noise neural signal detecting frontend (voltage gain 8000), a 3G Internet communication link (TI MSP430F169 MCU, FTDI FT245 USB FIFO, ZTE MU350 3G module, and NI DataSocket `dstp` protocol), and a bandpass-filtered V-I functional electrical stimulation (FES) driver.\n- Main result: In benchtop electrical testing using an Agilent 33220A-generated ECG signal passed through a 40 dB attenuator, the detecting system recovered the weak signal from heavy noise and the 3G communication link transmitted it with only a brief delay (~26 ms observed between Fig. 6(b) and 6(c)) and no noticeable waveform distortion.\n- Why it matters: Extends prior short-range microelectronic neural bridge demonstrations between nearby toads to long-distance wireless operation over commercial 3G mobile networks, establishing hardware readiness for remote animal experiments.",
+    "structured_digest": {
+      "problem": "Bridging injured spinal cords or peripheral nerves over long distances requires detecting weak microvolt-scale neural signals in a high-noise environment (~-60 dB SNR) and transmitting them synchronously with sufficient bandwidth.\n- Method: A four-part microelectronic neural bridge system combining MicroProbes neural cuff electrodes, an AC-coupled high-CMRR/low-noise neural signal detecting frontend (voltage gain 8000), a 3G Internet communication link (TI MSP430F169 MCU, FTDI FT245 USB FIFO, ZTE MU350 3G module, and NI DataSocket `dstp` protocol), and a bandpass-filtered V-I functional electrical stimulation (FES) driver.\n- Main result: In benchtop electrical testing using an Agilent 33220A-generated ECG signal passed through a 40 dB attenuator, the detecting system recovered the weak signal from heavy noise and the 3G communication link transmitted it with only a brief delay (~26 ms observed between Fig. 6(b) and 6(c)) and no noticeable waveform distortion.\n- Why it matters: Extends prior short-range microelectronic neural bridge demonstrations between nearby toads to long-distance wireless operation over commercial 3G mobile networks, establishing hardware readiness for remote animal experiments.",
+      "method": "A four-part microelectronic neural bridge system combining MicroProbes neural cuff electrodes, an AC-coupled high-CMRR/low-noise neural signal detecting frontend (voltage gain 8000), a 3G Internet communication link (TI MSP430F169 MCU, FTDI FT245 USB FIFO, ZTE MU350 3G module, and NI DataSocket `dstp` protocol), and a bandpass-filtered V-I functional electrical stimulation (FES) driver.\n- Main result: In benchtop electrical testing using an Agilent 33220A-generated ECG signal passed through a 40 dB attenuator, the detecting system recovered the weak signal from heavy noise and the 3G communication link transmitted it with only a brief delay (~26 ms observed between Fig. 6(b) and 6(c)) and no noticeable waveform distortion.\n- Why it matters: Extends prior short-range microelectronic neural bridge demonstrations between nearby toads to long-distance wireless operation over commercial 3G mobile networks, establishing hardware readiness for remote animal experiments.",
+      "result": "In benchtop electrical testing using an Agilent 33220A-generated ECG signal passed through a 40 dB attenuator, the detecting system recovered the weak signal from heavy noise and the 3G communication link transmitted it with only a brief delay (~26 ms observed between Fig. 6(b) and 6(c)) and no noticeable waveform distortion.\n- Why it matters: Extends prior short-range microelectronic neural bridge demonstrations between nearby toads to long-distance wireless operation over commercial 3G mobile networks, establishing hardware readiness for remote animal experiments."
+    },
+    "archetype": {
+      "id": "ccs",
+      "name": "Current-Controlled Stimulator (CCS)",
+      "badge": "Current-Mode",
+      "color": "#3b82f6",
+      "description": "Current-DAC or current-source output stages delivering programmable biphasic/monophasic rectangular current pulses with active or passive charge balancing."
+    },
+    "technology": "Discrete / Board-Level PCB",
+    "voltage_compliance": "Not reported",
+    "supply_voltage": "Not reported",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "2",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "In-Vivo Biological",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "The top block diagram of the system",
+        "image": "papers/2011-system-design-for-remote-motor-function-restoration-based-on-3g-wireless-mobile-technology/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "The block diagram of neural signal detecting system",
+        "image": "papers/2011-system-design-for-remote-motor-function-restoration-based-on-3g-wireless-mobile-technology/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "The block diagram of communication system",
+        "image": "papers/2011-system-design-for-remote-motor-function-restoration-based-on-3g-wireless-mobile-technology/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "The block diagram of functional electrical stimulate system The remote motor function restoration system is implemented in one circuit. The photograph of the system is shown in Fig. 5, notebook PC and 3G module are om...",
+        "image": "papers/2011-system-design-for-remote-motor-function-restoration-based-on-3g-wireless-mobile-technology/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Photograph of remote motor function restoration system (notebook PC and 3G module is omitted)",
+        "image": "papers/2011-system-design-for-remote-motor-function-restoration-based-on-3g-wireless-mobile-technology/figures/figure_05.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "(a) input waveform (b) output waveform of neural signal detecting system (c) output waveform of communication system Fig. 6(a) shows the waveform of the ECG signals after the 40-dB attenuation. Fig. 6(b) shows the out...",
+        "image": "papers/2011-system-design-for-remote-motor-function-restoration-based-on-3g-wireless-mobile-technology/figures/figure_06.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2011-system-design-for-remote-motor-function-restoration-based-on-3g-wireless-mobile-technology/analysis.md",
+    "paper_md_path": "papers/2011-system-design-for-remote-motor-function-restoration-based-on-3g-wireless-mobile-technology/paper.md",
+    "pdf_path": "papers/2011-system-design-for-remote-motor-function-restoration-based-on-3g-wireless-mobile-technology/paper.pdf"
+  },
+  {
+    "slug": "2011-ultrasonic-wireless-power-and-data-communication-for-neural-stimulation",
+    "title": "Ultrasonic Wireless Power and Data Communication for Neural Stimulation",
+    "authors": "J.-Y. Tsai¹, K.-H. Huang¹, J.-R. Wang², S.-I. Liu², P.-C. Li¹,²",
+    "affiliations": "¹Graduate Institute of Biomedical Electronics and Bioinformatics, National Taiwan University, Taipei, Taiwan; ²Department of Electrical Engineering, National Taiwan University, Taipei, Taiwan",
+    "publication": "2011 IEEE International Ultrasonics Symposium Proceedings",
+    "year": 2011,
+    "doi": "10.1109/ULTSYM.2011.0258",
+    "tldr": "- **Problem:** Radio-frequency (RF) and magnetic-induction wireless power links for implantable neural stimulators cannot focus energy into a small region at deep tissue depths without sacrificing penetration.\n- **Method:** Proposes using focused 1 MHz ultrasound for simultaneous implant localization (diagnostic ultrasound imaging), wireless power transfer, and binary command telemetry to a prototype implantable device (6 mm PVDF transducer + custom AC-DC/decoder/stimulator IC).\n- **Key Results:** Across a 5 cm tissue-mimicking phantom (0.5 dB/cm/MHz), 1.9 W Tx driving power (112 mW acoustic power) delivers 4.15 mW DC (exceeding the 1.8 mW stimulator consumption) at $I_{\\text{SPTA}} = 187.79\\text{ mW/cm}^2$; ASK-based telemetry achieves $10^{-6}$ BER at 25 kbps for $\\text{SNR} > 10\\text{ dB}$; in vivo rat medulla stimulation matches a commercial Grass Technologies stimulator.\n- **Significance:** Demonstrates that MHz ultrasound can safely power and control deep-seated neural implants well below the FDA $I_{\\text{SPTA}} = 720\\text{ mW/cm}^2$ limit (up to 15.91 mW / 19.76 mW theoretical receive power).",
+    "structured_digest": {
+      "problem": "Radio-frequency (RF) and magnetic-induction wireless power links for implantable neural stimulators cannot focus energy into a small region at deep tissue depths without sacrificing penetration.",
+      "method": "Proposes using focused 1 MHz ultrasound for simultaneous implant localization (diagnostic ultrasound imaging), wireless power transfer, and binary command telemetry to a prototype implantable device (6 mm PVDF transducer + custom AC-DC/decoder/stimulator IC).\n- **Key Results:** Across a 5 cm tissue-mimicking phantom (0.5 dB/cm/MHz), 1.9 W Tx driving power (112 mW acoustic power) delivers 4.15 mW DC (exceeding the 1.8 mW stimulator consumption) at $I_{\\text{SPTA}} = 187.79\\text{ mW/cm}^2$; ASK-based telemetry achieves $10^{-6}$ BER at 25 kbps for $\\text{SNR} > 10\\text{ dB}$; in vivo rat medulla stimulation matches a commercial Grass Technologies stimulator.",
+      "result": "** Across a 5 cm tissue-mimicking phantom (0.5 dB/cm/MHz), 1.9 W Tx driving power (112 mW acoustic power) delivers 4.15 mW DC (exceeding the 1.8 mW stimulator consumption) at $I_{\\text{SPTA}} = 187.79\\text{ mW/cm}^2$; ASK-based telemetry achieves $10^{-6}$ BER at 25 kbps for $\\text{SNR} > 10\\text{ dB}$; in vivo rat medulla stimulation matches a commercial Grass Technologies stimulator.",
+      "significance": "Demonstrates that MHz ultrasound can safely power and control deep-seated neural implants well below the FDA $I_{\\text{SPTA}} = 720\\text{ mW/cm}^2$ limit (up to 15.91 mW / 19.76 mW theoretical receive power)."
+    },
+    "archetype": {
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
+    },
+    "technology": "Discrete / Board-Level PCB",
+    "voltage_compliance": "Bounded by supply (2.5 V)",
+    "supply_voltage": "2.5 V",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "In-Vivo Biological",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "3",
+        "caption": "Block",
+        "image": "papers/2011-ultrasonic-wireless-power-and-data-communication-for-neural-stimulation/figures/figure_03.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "S",
+        "image": "papers/2011-ultrasonic-wireless-power-and-data-communication-for-neural-stimulation/figures/figure_07.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "Blototype device",
+        "image": "papers/2011-ultrasonic-wireless-power-and-data-communication-for-neural-stimulation/figures/figure_08.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2011-ultrasonic-wireless-power-and-data-communication-for-neural-stimulation/analysis.md",
+    "paper_md_path": "papers/2011-ultrasonic-wireless-power-and-data-communication-for-neural-stimulation/paper.md",
+    "pdf_path": "papers/2011-ultrasonic-wireless-power-and-data-communication-for-neural-stimulation/paper.pdf"
+  },
+  {
     "slug": "2012-a-neural-stimulator-frontend-with-high-voltage-compliance-and-programmable-pulse-shape-for-epiretinal-implants",
     "title": "A Neural Stimulator Frontend With High-Voltage Compliance and Programmable Pulse Shape for Epiretinal Implants",
     "authors": "Emilia Noorsal, Kriangkrai Sooksood, Hongcheng Xu, Ralf Hornig, Joachim Becker, Maurits Ortmanns",
