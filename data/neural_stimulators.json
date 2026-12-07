@@ -15639,6 +15639,260 @@
     "pdf_path": "papers/2015-320-channel-active-probe-for-high-resolution-neuromonitoring-and-responsive-neurostimulation/paper.pdf"
   },
   {
+    "slug": "2015-a-12-channel-bidirectional-neural-interface-chip-with-integrated-channel-level-feature-extraction-and-pid-controller-for-closed-loop-operation",
+    "title": "A 12-Channel Bidirectional Neural Interface Chip with Integrated Channel-level Feature Extraction and PID Controller for Closed-loop Operation",
+    "authors": "Xilin Liu, Milin Zhang, Andrew G. Richardson, Timothy H. Lucas, and Jan Van der Spiegel",
+    "affiliations": "Dept. of Electrical and Systems Engineering (Liu, Zhang, Van der Spiegel) and Dept. of Neurosurgery (Richardson, Lucas), University of Pennsylvania, Philadelphia, PA, USA",
+    "publication": "IEEE Biomedical Circuits and Systems Conference (BioCAS)",
+    "year": 2015,
+    "doi": "10.1109/BioCAS.2015.7348339",
+    "tldr": "- Presents a 12-channel bidirectional neural interface SoC fabricated in 0.18 µm HV-CMOS that integrates low-noise recording, channel-level parallel analog feature extraction, channel-level PID closed-loop control, dual-mode ADCs, and multi-mode high-voltage stimulation.\n- Replaces power-hungry high-bandwidth serial digital signal processing with digitally assisted, parallel analog feature extraction: a 4th-order stagger-tuned $g_mC$ bandpass filter + Gilbert multiplier + lossy integrator for LFP band energy, and a current-mode two-window time-amplitude discriminator for action potential (AP) detection.\n- Integrates a channel-level $g_mC$-based programmable PID controller ($K_p, K_i, K_d$ independently tunable) and a 12-channel multi-mode stimulator delivering up to 4 mA (or 250 µA in low-current mode) with ±5 V compliance via a compact high-voltage switch matrix.\n- Achieves 3.02 µVrms input-referred noise (0.5 Hz–10 kHz, NEF 3.72), 276 µW average total chip power across 12 channels (20 µW/ch LNA+PGA, 1 µW/ch energy detection + PID), and is validated in bench, in-vitro saline, and 17-hour in-vivo rhesus macaque hippocampus recordings.",
+    "structured_digest": {},
+    "archetype": {
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
+    },
+    "technology": "0.18 µm HV",
+    "voltage_compliance": "±5 V",
+    "supply_voltage": "Not reported",
+    "max_current": "4 mA",
+    "efficiency": "Not reported",
+    "num_channels": "12",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "4.5 mm × 1.5 mm (6",
+    "standby_power": "20 µW/ch",
+    "validation_model": "In-Vivo Biological",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "A miniature brain machine interface system using the proposedbidirectional neural interface with on-chip neural feature extraction and PIDcontroller for closed-loop operation.This paper is organized as follows. The Se...",
+        "image": "papers/2015-a-12-channel-bidirectional-neural-interface-chip-with-integrated-channel-level-feature-extraction-and-pid-controller-for-closed-loop-operation/figures/figure_01.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "The proposed digital programmable 𝑔𝑚block with compact 6 bitW-2W current steering DAC.",
+        "image": "papers/2015-a-12-channel-bidirectional-neural-interface-chip-with-integrated-channel-level-feature-extraction-and-pid-controller-for-closed-loop-operation/figures/figure_04.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "System architecture of the proposed bidirectional neural chip.",
+        "image": "papers/2015-a-12-channel-bidirectional-neural-interface-chip-with-integrated-channel-level-feature-extraction-and-pid-controller-for-closed-loop-operation/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Circuits schematic of the neural ampliﬁer. (a) Capacitor coupledneural ampliﬁer with pole shifting for stimulation artifact suppression. (b)OTA design with source degeneration current mirror.",
+        "image": "papers/2015-a-12-channel-bidirectional-neural-interface-chip-with-integrated-channel-level-feature-extraction-and-pid-controller-for-closed-loop-operation/figures/figure_03.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "(a) The processing circuits of the local ﬁeld potential signal. The center frequency and the quality factor of the two-stage staggerred biquad bandpassﬁlter can be independently programmed. (b) The circuits implementa...",
+        "image": "papers/2015-a-12-channel-bidirectional-neural-interface-chip-with-integrated-channel-level-feature-extraction-and-pid-controller-for-closed-loop-operation/figures/figure_05.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "(a) Illustration of the action potential detection principle. (b)circuit schematic of the programmable current mode spike detection uint withintegrated programmable window-discriminator.",
+        "image": "papers/2015-a-12-channel-bidirectional-neural-interface-chip-with-integrated-channel-level-feature-extraction-and-pid-controller-for-closed-loop-operation/figures/figure_06.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "(a) A wireless portable Brain machine brain interface (BMBI) systemintegrated the proposed chip. (b) Die photo of the fabricated chip with majorblocks highlighted.",
+        "image": "papers/2015-a-12-channel-bidirectional-neural-interface-chip-with-integrated-channel-level-feature-extraction-and-pid-controller-for-closed-loop-operation/figures/figure_08.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "The proposed multi-mode stimulator can be programmed asmonopolar or bipolar, symmetrical or asymmetrical mode in arbitrary channelconﬁguration. (a) High density switch matrix. (b) Stimulation topology. (c)Timing of mo...",
+        "image": "papers/2015-a-12-channel-bidirectional-neural-interface-chip-with-integrated-channel-level-feature-extraction-and-pid-controller-for-closed-loop-operation/figures/figure_07.png"
+      },
+      {
+        "figure_number": "9",
+        "caption": "Measured frequency response of the bandpass ﬁlter. (a) tuning ofthe center frequency of one biquad. (b) Tuning of the quality factor of onebiquad. (c) Stagger ﬁlter tuned to 𝛼, 𝛽and 𝛾band.",
+        "image": "papers/2015-a-12-channel-bidirectional-neural-interface-chip-with-integrated-channel-level-feature-extraction-and-pid-controller-for-closed-loop-operation/figures/figure_09.png"
+      },
+      {
+        "figure_number": "12",
+        "caption": "In-Vivo LFP recording (top) and the extracted energy in beta band(15-30Hz) compared with the theoretical computation (middle). The bottomis power spectrum of the 17-h period.",
+        "image": "papers/2015-a-12-channel-bidirectional-neural-interface-chip-with-integrated-channel-level-feature-extraction-and-pid-controller-for-closed-loop-operation/figures/figure_12.png"
+      },
+      {
+        "figure_number": "10",
+        "caption": "(a) Measured response of one biquad ﬁlter with a input sine wavefrequency sweeping from 0.1Hz to 1kHz. (b) Measured output of the GilbertMultiplier with a amplitude modulated 40Hz signal. (c) Measured output ofthe LFP...",
+        "image": "papers/2015-a-12-channel-bidirectional-neural-interface-chip-with-integrated-channel-level-feature-extraction-and-pid-controller-for-closed-loop-operation/figures/figure_10.png"
+      },
+      {
+        "figure_number": "11",
+        "caption": "(a) Measured transient response of the PID controller circuits tuningthe parameters. (b) Measured the action potential triggered stimulation inSodium Chloride.",
+        "image": "papers/2015-a-12-channel-bidirectional-neural-interface-chip-with-integrated-channel-level-feature-extraction-and-pid-controller-for-closed-loop-operation/figures/figure_11.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": "I",
+        "caption": "SPECIFICATIONS SUMMARY",
+        "image": "papers/2015-a-12-channel-bidirectional-neural-interface-chip-with-integrated-channel-level-feature-extraction-and-pid-controller-for-closed-loop-operation/tables/table_01.png",
+        "md_file": "papers/2015-a-12-channel-bidirectional-neural-interface-chip-with-integrated-channel-level-feature-extraction-and-pid-controller-for-closed-loop-operation/tables/table_01.md"
+      },
+      {
+        "table_number": "II",
+        "caption": "COMPARISON WITH BIDIRECTIONAL NEURAL INTERFACE CHIP",
+        "image": "papers/2015-a-12-channel-bidirectional-neural-interface-chip-with-integrated-channel-level-feature-extraction-and-pid-controller-for-closed-loop-operation/tables/table_01.png",
+        "md_file": "papers/2015-a-12-channel-bidirectional-neural-interface-chip-with-integrated-channel-level-feature-extraction-and-pid-controller-for-closed-loop-operation/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2015-a-12-channel-bidirectional-neural-interface-chip-with-integrated-channel-level-feature-extraction-and-pid-controller-for-closed-loop-operation/analysis.md",
+    "paper_md_path": "papers/2015-a-12-channel-bidirectional-neural-interface-chip-with-integrated-channel-level-feature-extraction-and-pid-controller-for-closed-loop-operation/paper.md",
+    "pdf_path": "papers/2015-a-12-channel-bidirectional-neural-interface-chip-with-integrated-channel-level-feature-extraction-and-pid-controller-for-closed-loop-operation/paper.pdf"
+  },
+  {
+    "slug": "2015-a-16-channel-24-v-1-8-ma-power-efficiency-enhanced-neural-muscular-stimulator-with-exponentially-decaying-stimulation-current",
+    "title": "A 16-Channel 24-V 1.8-mA Power Efficiency Enhanced Neural/Muscular Stimulator with Exponentially Decaying Stimulation Current",
+    "authors": "Xu Liu\\, Lei Yao\\†, Peng Li\\†, Mei Yan\\‡, Shih-Cheng Yen\\, Hao Yu\\‡, Minkyu Je\\§, and Yong Ping Xu\\",
+    "affiliations": "\\Dept. of Electrical and Computer Engineering, National University of Singapore, Singapore; †Institute of Microelectronics, Singapore; ‡School of EEE, Nanyang Technological University, Singapore; §Dept. of Information and Communication Engineering, Daegu Gyeongbuk Institute of Science and Technology, Daegu, Korea",
+    "publication": "IEEE International Symposium on Circuits and Systems (ISCAS)",
+    "year": 2015,
+    "doi": "",
+    "tldr": "- **Problem:** Conventional constant-current neural/muscular stimulators suffer from low power efficiency (PE) because the electrode voltage $V_e(t)$ ramps up over the pulse, wasting substantial power in the output stage voltage headroom ($V_{DD} - V_e(t)$).\n- **Method:** Proposes an exponentially decaying stimulation current waveform $I(t) = I_0 \\exp(-t / R_L C_L)$ that keeps the electrode voltage $V_e(t)$ constant during stimulation, approximated by a 2nd-order Taylor series and implemented with a compact MOS square-law current generator and a shared 6-bit DAC across 16 channels.\n- **Main result:** Fabricated in a 0.18-μm CMOS process with 24-V high-voltage LDMOS (1.65 mm × 1.65 mm core, 2.72 mm²), achieving up to 95.9% output-stage PE (87.8% overall per-channel PE) on benchtop electrode models (~10% improvement over constant-current stimulation at 910 μA) and 80.5% output-stage PE (vs. 72.5% constant current, +8%) in an *in vivo* rat leg muscle experiment.\n- **Why it matters:** Eliminates capacitive-charging headroom losses in continuous time without requiring multi-step dynamic voltage/current scaling controllers or per-channel DACs.",
+    "structured_digest": {
+      "problem": "Conventional constant-current neural/muscular stimulators suffer from low power efficiency (PE) because the electrode voltage $V_e(t)$ ramps up over the pulse, wasting substantial power in the output stage voltage headroom ($V_{DD} - V_e(t)$).",
+      "method": "Proposes an exponentially decaying stimulation current waveform $I(t) = I_0 \\exp(-t / R_L C_L)$ that keeps the electrode voltage $V_e(t)$ constant during stimulation, approximated by a 2nd-order Taylor series and implemented with a compact MOS square-law current generator and a shared 6-bit DAC across 16 channels.",
+      "result": "Fabricated in a 0.18-μm CMOS process with 24-V high-voltage LDMOS (1.65 mm × 1.65 mm core, 2.72 mm²), achieving up to 95.9% output-stage PE (87.8% overall per-channel PE) on benchtop electrode models (~10% improvement over constant-current stimulation at 910 μA) and 80.5% output-stage PE (vs. 72.5% constant current, +8%) in an *in vivo* rat leg muscle experiment.\n- **Why it matters:** Eliminates capacitive-charging headroom losses in continuous time without requiring multi-step dynamic voltage/current scaling controllers or per-channel DACs."
+    },
+    "archetype": {
+      "id": "dvs",
+      "name": "Dynamic Voltage Supply & Adiabatic (DVS)",
+      "badge": "Adiabatic / DVS",
+      "color": "#10b981",
+      "description": "Dynamic voltage scaling, inductive boost/buck tracking, or resonant switched-capacitor supplies tracking electrode polarization to minimize transistor dropout."
+    },
+    "technology": "0.18 µm CMOS",
+    "voltage_compliance": "11.5 V",
+    "supply_voltage": "Not reported",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "16",
+    "charge_balancing": "Active charge balancing",
+    "residual_charge_after_charge_balancing": "±50 mV offset",
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "2.72 mm²",
+    "standby_power": "45 µW",
+    "validation_model": "In-Vivo Biological",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "(a) Simplified model of the current-m(shaded area) in conventional stimulators (c) in dynamic voltage scaling (e) in dynamtime-continuous exponentially decaying cur",
+        "image": "papers/2015-a-16-channel-24-v-1-8-ma-power-efficiency-enhanced-neural-muscular-stimulator-with-exponentially-decaying-stimulation-current/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "(c) is the proposed exponentially generation circuit according to (4). Transistorsthe identical size. Using the long-channel model and ignoring the channel length moduoutput current Iout can be expressed as",
+        "image": "papers/2015-a-16-channel-24-v-1-8-ma-power-efficiency-enhanced-neural-muscular-stimulator-with-exponentially-decaying-stimulation-current/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "System archetecture of the prototype powerstimulator with exponentially decaying stimulation curre",
+        "image": "papers/2015-a-16-channel-24-v-1-8-ma-power-efficiency-enhanced-neural-muscular-stimulator-with-exponentially-decaying-stimulation-current/figures/figure_03.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Measured waveforms of the stimulatio(a) RL = 10 kΩ and CL = 100 nF load impedannF load impedance.",
+        "image": "papers/2015-a-16-channel-24-v-1-8-ma-power-efficiency-enhanced-neural-muscular-stimulator-with-exponentially-decaying-stimulation-current/figures/figure_06.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Schematic of the shared 6-bit DAC, current copiedecaying current generator.",
+        "image": "papers/2015-a-16-channel-24-v-1-8-ma-power-efficiency-enhanced-neural-muscular-stimulator-with-exponentially-decaying-stimulation-current/figures/figure_04.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "(a) In vivo experiment setup, (bmeasured when the constant current is usedwhen the exponentially decaying current is",
+        "image": "papers/2015-a-16-channel-24-v-1-8-ma-power-efficiency-enhanced-neural-muscular-stimulator-with-exponentially-decaying-stimulation-current/figures/figure_07.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": "I",
+        "caption": "KEY PERFORMANCES OF THE STIMULA",
+        "image": "papers/2015-a-16-channel-24-v-1-8-ma-power-efficiency-enhanced-neural-muscular-stimulator-with-exponentially-decaying-stimulation-current/tables/table_01.png",
+        "md_file": "papers/2015-a-16-channel-24-v-1-8-ma-power-efficiency-enhanced-neural-muscular-stimulator-with-exponentially-decaying-stimulation-current/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2015-a-16-channel-24-v-1-8-ma-power-efficiency-enhanced-neural-muscular-stimulator-with-exponentially-decaying-stimulation-current/analysis.md",
+    "paper_md_path": "papers/2015-a-16-channel-24-v-1-8-ma-power-efficiency-enhanced-neural-muscular-stimulator-with-exponentially-decaying-stimulation-current/paper.md",
+    "pdf_path": "papers/2015-a-16-channel-24-v-1-8-ma-power-efficiency-enhanced-neural-muscular-stimulator-with-exponentially-decaying-stimulation-current/paper.pdf"
+  },
+  {
+    "slug": "2015-a-16-channel-electrode-driver-with-precise-calibration-for-electrical-neural-stimulation",
+    "title": "A 16-Channel Electrode Driver With Precise Calibration For Electrical Neural Stimulation",
+    "authors": "Chao Peng<sup>1,2</sup>, Jinyong Zhang<sup>2</sup>, xu zhang<sup>1</sup>, and Lei Wang<sup>2</sup>",
+    "affiliations": "<sup>1</sup> Department of Information Science and Technology, University of Science and Technology of China, HeFei 230026, China; <sup>2</sup> Institute of Biomedical and Health Engineering, Shenzhen Institutes of Advanced Technology, Chinese Academy of Sciences, Shenzhen 518055, China",
+    "publication": "2015 IEEE 11th International Conference on ASIC (ASICON)",
+    "year": 2015,
+    "doi": "",
+    "tldr": "- **Problem:** Biphasic current stimulators suffer from anodic/cathodic current mismatch (~1–2% from process variation and finite DAC output impedance) that causes unsafe residual DC current (>25 nA) at the electrode-tissue interface, while purely analog sample-and-hold calibration suffers from sampling-capacitor leakage.\n- **Method:** A 16-channel electrode driver in 0.18-μm HV CMOS using a mixed digital + analog calibration scheme: a 5-bit binary-weighted nDAC/pDAC pair is first coarsely matched by digital calibration (with an extra 3-μA error-correcting NMOS transistor $M_9$ to guarantee $I_b < I_a$), followed by negative-feedback analog calibration storing the remaining offset (<6 μA) on a 1 pF capacitor $C_s$.\n- **Main Result:** In Cadence Spectre simulation with an 8 kΩ load, the driver achieves an average current mismatch of 9 nA and a maximum mismatch of ~25 nA across all input codes (e.g., 88.869 μA anodic vs. 88.891 μA cathodic, 22 nA error), within the 25 nA long-term safety limit.\n- **Why It Matters:** Reducing the analog offset current to <6 μA via digital pre-calibration reduces the dynamic sampled voltage and leakage sensitivity on $C_s$ without requiring bulky off-chip DC blocking capacitors for 16 channels.",
+    "structured_digest": {
+      "problem": "Biphasic current stimulators suffer from anodic/cathodic current mismatch (~1–2% from process variation and finite DAC output impedance) that causes unsafe residual DC current (>25 nA) at the electrode-tissue interface, while purely analog sample-and-hold calibration suffers from sampling-capacitor leakage.",
+      "method": "A 16-channel electrode driver in 0.18-μm HV CMOS using a mixed digital + analog calibration scheme: a 5-bit binary-weighted nDAC/pDAC pair is first coarsely matched by digital calibration (with an extra 3-μA error-correcting NMOS transistor $M_9$ to guarantee $I_b < I_a$), followed by negative-feedback analog calibration storing the remaining offset (<6 μA) on a 1 pF capacitor $C_s$.",
+      "result": "In Cadence Spectre simulation with an 8 kΩ load, the driver achieves an average current mismatch of 9 nA and a maximum mismatch of ~25 nA across all input codes (e.g., 88.869 μA anodic vs. 88.891 μA cathodic, 22 nA error), within the 25 nA long-term safety limit.\n- **Why It Matters:** Reducing the analog offset current to <6 μA via digital pre-calibration reduces the dynamic sampled voltage and leakage sensitivity on $C_s$ without requiring bulky off-chip DC blocking capacitors for 16 channels."
+    },
+    "archetype": {
+      "id": "ccs",
+      "name": "Current-Controlled Stimulator (CCS)",
+      "badge": "Current-Mode",
+      "color": "#3b82f6",
+      "description": "Current-DAC or current-source output stages delivering programmable biphasic/monophasic rectangular current pulses with active or passive charge balancing."
+    },
+    "technology": "0.18 µm CMOS",
+    "voltage_compliance": "Not reported",
+    "supply_voltage": "Not reported",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "16",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": ">25 nA",
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "Bench Electrical (Dummy Load)",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Simplified biphasic current stimulator module. To ensure safety in the biphasic current stimulation, significant research endeavors have been devoted to reduce the mismatch in biphasic-current-pulse stimulation. The c...",
+        "image": "papers/2015-a-16-channel-electrode-driver-with-precise-calibration-for-electrical-neural-stimulation/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "ˊModel of the 16-channal electrode driver. 2. Proposed Electrode Driver 2.1 Structure and operational principle Fig. 2 shows the structure of the proposed electrode driver. The anodic stimulation current Ia is generat...",
+        "image": "papers/2015-a-16-channel-electrode-driver-with-precise-calibration-for-electrical-neural-stimulation/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Structure of the digital calibration.",
+        "image": "papers/2015-a-16-channel-electrode-driver-with-precise-calibration-for-electrical-neural-stimulation/figures/figure_03.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Structure of analog calibration.",
+        "image": "papers/2015-a-16-channel-electrode-driver-with-precise-calibration-for-electrical-neural-stimulation/figures/figure_05.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Digital calibration with extra transistor. The negative feedback scheme provides offset current to minimize the mismatch between anodic and cathodic current pulses caused by semiconductor process variations .The effec...",
+        "image": "papers/2015-a-16-channel-electrode-driver-with-precise-calibration-for-electrical-neural-stimulation/figures/figure_04.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2015-a-16-channel-electrode-driver-with-precise-calibration-for-electrical-neural-stimulation/analysis.md",
+    "paper_md_path": "papers/2015-a-16-channel-electrode-driver-with-precise-calibration-for-electrical-neural-stimulation/paper.md",
+    "pdf_path": "papers/2015-a-16-channel-electrode-driver-with-precise-calibration-for-electrical-neural-stimulation/paper.pdf"
+  },
+  {
     "slug": "2015-a-4-78-mm-2-fully-integrated-neuromodulation-soc-combining-64-acquisition-channels-with-digital-compression-and-simultaneous-dual-stimulation",
     "title": "A 4.78 mm² Fully-Integrated Neuromodulation SoC Combining 64 Acquisition Channels With Digital Compression and Simultaneous Dual Stimulation",
     "authors": "William Biederman, Daniel J. Yeager, Nathan Narevsky, Jaclyn Leverett, Ryan Neely, Jose M. Carmena, Elad Alon, Jan M. Rabaey",
@@ -15800,6 +16054,69 @@
     "pdf_path": "papers/2015-a-4-78-mm-2-fully-integrated-neuromodulation-soc-combining-64-acquisition-channels-with-digital-compression-and-simultaneous-dual-stimulation/paper.pdf"
   },
   {
+    "slug": "2015-a-figure-of-merit-for-neural-electrical-stimulation-circuits",
+    "title": "A Figure Of Merit for Neural Electrical Stimulation Circuits",
+    "authors": "Florian Kölbl¹, Andreas Demosthenous²",
+    "affiliations": "¹ University of Bordeaux, IMS, CNRS UMR5218, F-33405 Talence, France; ² Department of Electronic and Electrical Engineering, University College London (UCL), Torrington Place, London WC1E 7JE, UK",
+    "publication": "37th Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC)",
+    "year": 2015,
+    "doi": "10.1109/EMBC.2015.7318796",
+    "tldr": "- **Problem:** Unlike neural recording amplifiers (Noise Efficiency Factor, NEF) and wireless power links, neural electrical stimulators lacked a unified, measurable Figure of Merit (FOM) to quantitatively rank competing circuits and systems across both tissue safety and energy efficiency.\n- **Method:** By drawing a functional analogy to Digital-to-Analog Converters (DACs) and Walden's DAC FOM, the authors define a unit-less stimulation FOM combining normalized energy efficiency ($E_{ECS}$, relative to an ideal fixed-supply constant current source) and charge-balance dynamic range ($SENOB$, derived from cathodic charge $Q_{cath}$ versus residual dc leakage $Q_{residual} = I_{dc}/f_{stim}$) across $N$ channels.\n- **Main result:** Five published stimulator front-ends and systems ([9]–[13]) are benchmarked in a 2D $\\log_{10}(\\mathrm{FOM})$ vs. $SENOB$ plane with iso-$E_{ECS}$ contours, revealing a clear trade-off between charge-balance-optimized front-ends/systems ($\\mathrm{FOM} \\approx 1.06\\text{–}1.21 \\times 10^{-3}$) and power-focused systems ($\\mathrm{FOM} \\approx 49.9\\text{–}71.2 \\times 10^{-3}$).\n- **Why it matters:** The proposed FOM provides a measurable, standardized criterion to guide global co-optimization of charge balancing and power efficiency toward $\\mathrm{FOM} < 10^{-3}$.",
+    "structured_digest": {
+      "problem": "Unlike neural recording amplifiers (Noise Efficiency Factor, NEF) and wireless power links, neural electrical stimulators lacked a unified, measurable Figure of Merit (FOM) to quantitatively rank competing circuits and systems across both tissue safety and energy efficiency.",
+      "method": "By drawing a functional analogy to Digital-to-Analog Converters (DACs) and Walden's DAC FOM, the authors define a unit-less stimulation FOM combining normalized energy efficiency ($E_{ECS}$, relative to an ideal fixed-supply constant current source) and charge-balance dynamic range ($SENOB$, derived from cathodic charge $Q_{cath}$ versus residual dc leakage $Q_{residual} = I_{dc}/f_{stim}$) across $N$ channels.",
+      "result": "Five published stimulator front-ends and systems ([9]–[13]) are benchmarked in a 2D $\\log_{10}(\\mathrm{FOM})$ vs. $SENOB$ plane with iso-$E_{ECS}$ contours, revealing a clear trade-off between charge-balance-optimized front-ends/systems ($\\mathrm{FOM} \\approx 1.06\\text{–}1.21 \\times 10^{-3}$) and power-focused systems ($\\mathrm{FOM} \\approx 49.9\\text{–}71.2 \\times 10^{-3}$).\n- **Why it matters:** The proposed FOM provides a measurable, standardized criterion to guide global co-optimization of charge balancing and power efficiency toward $\\mathrm{FOM} < 10^{-3}$."
+    },
+    "archetype": {
+      "id": "ccs",
+      "name": "Current-Controlled Stimulator (CCS)",
+      "badge": "Current-Mode",
+      "color": "#3b82f6",
+      "description": "Current-DAC or current-source output stages delivering programmable biphasic/monophasic rectangular current pulses with active or passive charge balancing."
+    },
+    "technology": "System / Clinical Review",
+    "voltage_compliance": "Not reported",
+    "supply_voltage": "Not reported",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "8",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "Review / Analytical",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Evolution of process gate length of stimulator circuits observedfrom the literature; red dots correspond to the process minimal gate length;in green - parallel to the Moore’s law starting from the highest stimulatorga...",
+        "image": "papers/2015-a-figure-of-merit-for-neural-electrical-stimulation-circuits/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "(a) Symbolic representation of a N channels stimulation circuit or system triggering neural cell; this electrical function is converts a set ofparameters into N current waveforms applied on N individual electrodes. (b...",
+        "image": "papers/2015-a-figure-of-merit-for-neural-electrical-stimulation-circuits/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "2-dimensional representation of FOM. The FOM is representedon the y-axis, the x-axis is the the SENOB, highlighting the balancingdynamic. Iso-energy efﬁciency lines enable rapid ranking of the degree ofpower optimization",
+        "image": "papers/2015-a-figure-of-merit-for-neural-electrical-stimulation-circuits/figures/figure_03.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": "I",
+        "caption": "FOM COMPUTATION FOR AVAILABLE FIGURES IN THE LITERATURE",
+        "image": "papers/2015-a-figure-of-merit-for-neural-electrical-stimulation-circuits/tables/table_01.png",
+        "md_file": "papers/2015-a-figure-of-merit-for-neural-electrical-stimulation-circuits/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2015-a-figure-of-merit-for-neural-electrical-stimulation-circuits/analysis.md",
+    "paper_md_path": "papers/2015-a-figure-of-merit-for-neural-electrical-stimulation-circuits/paper.md",
+    "pdf_path": "papers/2015-a-figure-of-merit-for-neural-electrical-stimulation-circuits/paper.pdf"
+  },
+  {
     "slug": "2015-a-fully-implantable-cochlear-implant-soc-with-piezoelectric-middle-ear-sensor-and-arbitrary-waveform-neural-stimulation",
     "title": "A Fully-Implantable Cochlear Implant SoC With Piezoelectric Middle-Ear Sensor and Arbitrary Waveform Neural Stimulation",
     "authors": "Marcus Yip, Rui Jin, Hideko Heidi Nakajima, Konstantina M. Stankovic, and Anantha P. Chandrakasan",
@@ -15938,6 +16255,98 @@
     "analysis_path": "papers/2015-a-fully-implantable-cochlear-implant-soc-with-piezoelectric-middle-ear-sensor-and-arbitrary-waveform-neural-stimulation/analysis.md",
     "paper_md_path": "papers/2015-a-fully-implantable-cochlear-implant-soc-with-piezoelectric-middle-ear-sensor-and-arbitrary-waveform-neural-stimulation/paper.md",
     "pdf_path": "papers/2015-a-fully-implantable-cochlear-implant-soc-with-piezoelectric-middle-ear-sensor-and-arbitrary-waveform-neural-stimulation/paper.pdf"
+  },
+  {
+    "slug": "2015-a-high-voltage-energy-efficient-4-electrode-output-stage-for-implantable-neural-stimulator",
+    "title": "A High-Voltage, Energy-Efficient, 4-Electrode Output Stage for Implantable Neural Stimulator",
+    "authors": "Jinghui Liu, Songping Mai, Chun Zhang, and Zhihua Wang",
+    "affiliations": "1. Shenzhen Key Laboratory of Information Science and Technology, Graduate School at Shenzhen, Tsinghua University, Shenzhen 518055, China; 2. Institute of Microelectronics, Tsinghua University, Beijing 100084, China",
+    "publication": "2015 IEEE International Symposium on Circuits and Systems (ISCAS)",
+    "year": 2015,
+    "doi": "",
+    "tldr": "- **Problem:** Conventional current-mode implantable neural stimulators suffer from large voltage dropout across the current source transistor when stimulus current is small, wasting substantial battery energy.\n- **Method:** Replaces a fixed high-voltage supply with a self-adaptive supply generated by a 7-bit split-capacitive DAC (8-bit input including 1-bit reset) driving the reference input of a dual-mode (PWM/CCM + PSM/DCM) SEPIC DC–DC converter, paired with a 4-electrode H-bridge-style switch array and series-resistor current detection module.\n- **Main result:** In CSMC 1 µm HV CMOS simulation with a 1.5 kΩ tissue load and 3.3 V–4.1 V supply, the adjustable $V_{DD}$ scales from 1.1 V to 18.7 V (< 25 mV ripple), delivering 0.7 mA–12.1 mA biphasic square-wave current (0.1 mA resolution) with > 60% output efficiency above 1.4 mA and > 70% above 2.9 mA (up to 52% power saving vs. fixed-supply current-mode stimulation).\n- **Significance:** Demonstrates dynamic supply scaling down to 1.1 V and up to 18.7 V (buck-boost capability via SEPIC) from a single Li-ion-compatible 3.3 V–4.1 V battery, eliminating dedicated current-source dropout loss.",
+    "structured_digest": {
+      "problem": "Conventional current-mode implantable neural stimulators suffer from large voltage dropout across the current source transistor when stimulus current is small, wasting substantial battery energy.",
+      "method": "Replaces a fixed high-voltage supply with a self-adaptive supply generated by a 7-bit split-capacitive DAC (8-bit input including 1-bit reset) driving the reference input of a dual-mode (PWM/CCM + PSM/DCM) SEPIC DC–DC converter, paired with a 4-electrode H-bridge-style switch array and series-resistor current detection module.",
+      "result": "In CSMC 1 µm HV CMOS simulation with a 1.5 kΩ tissue load and 3.3 V–4.1 V supply, the adjustable $V_{DD}$ scales from 1.1 V to 18.7 V (< 25 mV ripple), delivering 0.7 mA–12.1 mA biphasic square-wave current (0.1 mA resolution) with > 60% output efficiency above 1.4 mA and > 70% above 2.9 mA (up to 52% power saving vs. fixed-supply current-mode stimulation).",
+      "significance": "Demonstrates dynamic supply scaling down to 1.1 V and up to 18.7 V (buck-boost capability via SEPIC) from a single Li-ion-compatible 3.3 V–4.1 V battery, eliminating dedicated current-source dropout loss."
+    },
+    "archetype": {
+      "id": "hv_bcd",
+      "name": "High-Voltage BCD & Output Drivers",
+      "badge": "High-Voltage",
+      "color": "#f59e0b",
+      "description": "High-voltage BCD, DMOS, or stacked CMOS drivers providing >12V to 100V compliance for high-impedance microelectrodes and deep neural tissue."
+    },
+    "technology": "1µm HV CMOS",
+    "voltage_compliance": "17.1 V",
+    "supply_voltage": "3.3 V~4.1 V",
+    "max_current": "Not reported",
+    "efficiency": "52% power saving",
+    "num_channels": "4",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "3.46mm×1.94mm",
+    "standby_power": "Not reported",
+    "validation_model": "Bench Electrical (Dummy Load)",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Output stage with current mode stimulation",
+        "image": "papers/2015-a-high-voltage-energy-efficient-4-electrode-output-stage-for-implantable-neural-stimulator/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "System architecture of the proposed output stage",
+        "image": "papers/2015-a-high-voltage-energy-efficient-4-electrode-output-stage-for-implantable-neural-stimulator/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Block diagram of DAC and SEPIC",
+        "image": "papers/2015-a-high-voltage-energy-efficient-4-electrode-output-stage-for-implantable-neural-stimulator/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Schematic of DAC",
+        "image": "papers/2015-a-high-voltage-energy-efficient-4-electrode-output-stage-for-implantable-neural-stimulator/figures/figure_04.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Layout of",
+        "image": "papers/2015-a-high-voltage-energy-efficient-4-electrode-output-stage-for-implantable-neural-stimulator/figures/figure_06.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Stimulus curren",
+        "image": "papers/2015-a-high-voltage-energy-efficient-4-electrode-output-stage-for-implantable-neural-stimulator/figures/figure_07.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "Stimulus curren",
+        "image": "papers/2015-a-high-voltage-energy-efficient-4-electrode-output-stage-for-implantable-neural-stimulator/figures/figure_08.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Schematic of Switch Array and Current",
+        "image": "papers/2015-a-high-voltage-energy-efficient-4-electrode-output-stage-for-implantable-neural-stimulator/figures/figure_05.png"
+      },
+      {
+        "figure_number": "9",
+        "caption": "Stimulus current and output efficiency versus power supply voltage",
+        "image": "papers/2015-a-high-voltage-energy-efficient-4-electrode-output-stage-for-implantable-neural-stimulator/figures/figure_09.png"
+      },
+      {
+        "figure_number": "10",
+        "caption": "Comparison of output efficiency between the proposed output stage and current-mode output stage",
+        "image": "papers/2015-a-high-voltage-energy-efficient-4-electrode-output-stage-for-implantable-neural-stimulator/figures/figure_10.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2015-a-high-voltage-energy-efficient-4-electrode-output-stage-for-implantable-neural-stimulator/analysis.md",
+    "paper_md_path": "papers/2015-a-high-voltage-energy-efficient-4-electrode-output-stage-for-implantable-neural-stimulator/paper.md",
+    "pdf_path": "papers/2015-a-high-voltage-energy-efficient-4-electrode-output-stage-for-implantable-neural-stimulator/paper.pdf"
   },
   {
     "slug": "2015-a-power-efficient-switched-capacitor-stimulating-system-for-electrical-optical-deep-brain-stimulation",
