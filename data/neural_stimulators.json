@@ -15104,6 +15104,87 @@
     "pdf_path": "papers/2014-integrated-circuit-for-neural-recording-and-stimulation/paper.pdf"
   },
   {
+    "slug": "2014-pulse-count-modulation-based-biphasic-current-stimulator-for-retinal-prosthesis-and-in-vitro-experiment-using-rd1-mouse",
+    "title": "Pulse Count Modulation Based Biphasic Current Stimulator for Retinal Prosthesis and in vitro Experiment Using rd1 Mouse",
+    "authors": "Sungjin Oh, Jae-Hyun Ahn, Jongyoon Shin, Hyoungho Ko, Yong-Sook Goo, and Dong-Il “Dan” Cho",
+    "affiliations": "S. Oh, J. Ahn, J. Shin, D. Cho: Department of Electrical and Computer Engineering, Seoul National University, Seoul 151-742, Korea, and ISRC & ASRI, Seoul National University, Seoul 151-744, Korea; H. Ko: Department of Electronics Engineering, Chungnam National University, Daejeon 305-764, Korea; Y. Goo: Department of Physiology, College of Medicine, Chungbuk National University, Cheongju 361-763, Korea",
+    "publication": "2014 IEEE Conference Proceedings (ISBN: 978-1-4244-7929-0/14)",
+    "year": 2014,
+    "doi": "",
+    "tldr": "- **Problem:** Conventional current-amplitude modulation (AM) in retinal prostheses spreads neural responses more widely as pulse amplitude increases, causing crosstalk between adjacent electrodes and limiting spatial resolution.\n- **Method:** Proposes **pulse count modulation (PCM)**, which fixes pulse amplitude ($20\\,\\mu\\text{A}$) and pulse width ($250\\,\\mu\\text{s}$) and modulates injected charge by varying the number of biphasic pulses (2, 4, or 8) within a base period.\n- **Implementation:** Fabricates a $4 \\times 4$ stimulator pixel array IC in $0.35\\,\\mu\\text{m}$ 2-poly/4-metal BCDMOS technology ($2.4\\,\\text{mm} \\times 1.2\\,\\text{mm}$ die; $175\\,\\mu\\text{m} \\times 185\\,\\mu\\text{m}$ per pixel) combining $5\\,\\text{V}$ digital control with $12\\,\\text{V}$ high-voltage biphasic drivers.\n- **Key Result:** In *in vitro* experiments on $n = 3$ degenerated *rd1* mouse retinas using a 59-electrode Au MEA, PCM increases the spatial resolution factor from ~3.3 ($10\\,\\text{nC}$, 2 pulses) to ~6.7 ($40\\,\\text{nC}$, 8 pulses), whereas AM decreases it from ~6.2 ($10\\,\\text{nC}$, $10\\,\\mu\\text{A}$) to ~2.9 ($40\\,\\text{nC}$, $40\\,\\mu\\text{A}$).",
+    "structured_digest": {
+      "problem": "Conventional current-amplitude modulation (AM) in retinal prostheses spreads neural responses more widely as pulse amplitude increases, causing crosstalk between adjacent electrodes and limiting spatial resolution.",
+      "method": "Proposes **pulse count modulation (PCM)**, which fixes pulse amplitude ($20\\,\\mu\\text{A}$) and pulse width ($250\\,\\mu\\text{s}$) and modulates injected charge by varying the number of biphasic pulses (2, 4, or 8) within a base period.\n- **Implementation:** Fabricates a $4 \\times 4$ stimulator pixel array IC in $0.35\\,\\mu\\text{m}$ 2-poly/4-metal BCDMOS technology ($2.4\\,\\text{mm} \\times 1.2\\,\\text{mm}$ die; $175\\,\\mu\\text{m} \\times 185\\,\\mu\\text{m}$ per pixel) combining $5\\,\\text{V}$ digital control with $12\\,\\text{V}$ high-voltage biphasic drivers.\n- **Key Result:** In *in vitro* experiments on $n = 3$ degenerated *rd1* mouse retinas using a 59-electrode Au MEA, PCM increases the spatial resolution factor from ~3.3 ($10\\,\\text{nC}$, 2 pulses) to ~6.7 ($40\\,\\text{nC}$, 8 pulses), whereas AM decreases it from ~6.2 ($10\\,\\text{nC}$, $10\\,\\mu\\text{A}$) to ~2.9 ($40\\,\\text{nC}$, $40\\,\\mu\\text{A}$).",
+      "result": "** In *in vitro* experiments on $n = 3$ degenerated *rd1* mouse retinas using a 59-electrode Au MEA, PCM increases the spatial resolution factor from ~3.3 ($10\\,\\text{nC}$, 2 pulses) to ~6.7 ($40\\,\\text{nC}$, 8 pulses), whereas AM decreases it from ~6.2 ($10\\,\\text{nC}$, $10\\,\\mu\\text{A}$) to ~2.9 ($40\\,\\text{nC}$, $40\\,\\mu\\text{A}$)."
+    },
+    "archetype": {
+      "id": "hv_bcd",
+      "name": "High-Voltage BCD & Output Drivers",
+      "badge": "High-Voltage",
+      "color": "#f59e0b",
+      "description": "High-voltage BCD, DMOS, or stacked CMOS drivers providing >12V to 100V compliance for high-impedance microelectrodes and deep neural tissue."
+    },
+    "technology": "Discrete / Board-Level PCB",
+    "voltage_compliance": "Bounded by supply (12 V)",
+    "supply_voltage": "12 V",
+    "max_current": "20 µA",
+    "efficiency": "Not reported",
+    "num_channels": "59",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "175 µm × 185 µm",
+    "standby_power": "Not reported",
+    "validation_model": "In-Vivo Biological",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "A conceptual comparison between the amplitude modulation and the pulse count modulation. (Q is an arbitrary nominal quantity)",
+        "image": "papers/2014-pulse-count-modulation-based-biphasic-current-stimulator-for-retinal-prosthesis-and-in-vitro-experiment-using-rd1-mouse/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "The system architecture of the proposed stimulator IC.",
+        "image": "papers/2014-pulse-count-modulation-based-biphasic-current-stimulator-for-retinal-prosthesis-and-in-vitro-experiment-using-rd1-mouse/figures/figure_02.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "The timing diagram of the control signals and generated biphasic current pulses.",
+        "image": "papers/2014-pulse-count-modulation-based-biphasic-current-stimulator-for-retinal-prosthesis-and-in-vitro-experiment-using-rd1-mouse/figures/figure_04.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "The schematic of the pixel circuit. The pixel circuit consists of the 3-bit D flip-flop memory, the 8-to-1 multiplexer (MUX), the SRC/SNK signal generator, the biphasic current generator, and the voltage controlled cu...",
+        "image": "papers/2014-pulse-count-modulation-based-biphasic-current-stimulator-for-retinal-prosthesis-and-in-vitro-experiment-using-rd1-mouse/figures/figure_03.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "The fabricated stimulator IC with the 4 ⅹ 4 pixel array. The size of the chip is 2.4 mm ⅹ 1.2 mm. Each pixel occupies 175 μm × 185 μm.",
+        "image": "papers/2014-pulse-count-modulation-based-biphasic-current-stimulator-for-retinal-prosthesis-and-in-vitro-experiment-using-rd1-mouse/figures/figure_05.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "(a) Fabricated 2D Au microelectrode array (MEA) on PCB. (b) Degenerated retinal tissue from the rd 1 mouse is attached on the MEA. (c) MEA consists of 2 stimulating electrodes (150 μm diameter) and 57 recording electr...",
+        "image": "papers/2014-pulse-count-modulation-based-biphasic-current-stimulator-for-retinal-prosthesis-and-in-vitro-experiment-using-rd1-mouse/figures/figure_06.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Average number of evoked spikes as a function of injected charges in 50 repetitions (n = 3).",
+        "image": "papers/2014-pulse-count-modulation-based-biphasic-current-stimulator-for-retinal-prosthesis-and-in-vitro-experiment-using-rd1-mouse/figures/figure_07.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "Resolution factors as a function of the amount of injected charges in 50 repetitions (n = 3).",
+        "image": "papers/2014-pulse-count-modulation-based-biphasic-current-stimulator-for-retinal-prosthesis-and-in-vitro-experiment-using-rd1-mouse/figures/figure_08.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2014-pulse-count-modulation-based-biphasic-current-stimulator-for-retinal-prosthesis-and-in-vitro-experiment-using-rd1-mouse/analysis.md",
+    "paper_md_path": "papers/2014-pulse-count-modulation-based-biphasic-current-stimulator-for-retinal-prosthesis-and-in-vitro-experiment-using-rd1-mouse/paper.md",
+    "pdf_path": "papers/2014-pulse-count-modulation-based-biphasic-current-stimulator-for-retinal-prosthesis-and-in-vitro-experiment-using-rd1-mouse/paper.pdf"
+  },
+  {
     "slug": "2014-safety-ensuring-retinal-prosthesis-with-precise-charge-balance-and-low-power-consumption",
     "title": "Safety Ensuring Retinal Prosthesis With Precise Charge Balance and Low Power Consumption",
     "authors": "Hyung-Min Chun, Yisheng Yang, and Torsten Lehmann",
@@ -15234,6 +15315,148 @@
     "analysis_path": "papers/2014-safety-ensuring-retinal-prosthesis-with-precise-charge-balance-and-low-power-consumption/analysis.md",
     "paper_md_path": "papers/2014-safety-ensuring-retinal-prosthesis-with-precise-charge-balance-and-low-power-consumption/paper.md",
     "pdf_path": "papers/2014-safety-ensuring-retinal-prosthesis-with-precise-charge-balance-and-low-power-consumption/paper.pdf"
+  },
+  {
+    "slug": "2014-towards-a-miniaturized-brain-machine-spinal-cord-interface-bmsi-for-restoration-of-function-after-spinal-cord-injury",
+    "title": "Towards a Miniaturized Brain-Machine-Spinal Cord Interface (BMSI) for Restoration of Function after Spinal Cord Injury",
+    "authors": "Shahab Shahdoost, Shawn Frost, Gustaf Van Acker, Stacey DeJong, Caleb Dunham, Scott Barbay, Randolph Nudo, and Pedram Mohseni",
+    "affiliations": "Case Western Reserve University (Cleveland, OH, USA); University of Kansas Medical Center (Kansas City, KS, USA); Advanced Platform Technology (APT) Center, VA Research Center of Excellence (Cleveland, OH, USA)",
+    "publication": "IEEE Conference Proceedings (ISBN 978-1-4244-7929-0)",
+    "year": 2014,
+    "doi": "",
+    "tldr": "- Problem: Spinal cord injury (SCI) disrupts sensory-motor axons between the brain and body even though neural circuits above and below the lesion generally remain intact, creating a need for a miniaturized closed-loop brain-machine-spinal cord interface (BMSI) to bridge the damaged pathway.\n- Method: Presents a corticospinal interface IC in AMS 0.35 µm 2P/4M CMOS (~2.9 mm × 2.9 mm) combining a 2-channel neural recording front-end (LNA, HPF, VGA, 10-bit SAR ADC, 1.5 V supply) with a 4-channel intraspinal microstimulation (ISMS) back-end (up to 100 µA anodic / 33.3 µA cathodic, 5 V supply, passive discharge), alongside a neurobiological study of ISMS movement thresholds in normal and T8–T9 contusion SCI rats.\n- Main result: Benchtop measurements show 3 µVrms input-referred noise (NEF = 2.47) at 31.9 µW/1.5 V for recording and 96.1% / 94.7% current efficiency with >100 MΩ output impedance for stimulation; in vivo tests demonstrate cortical spike recording in a rat sensory cortex and hindlimb muscle EMG activation (Gluteus Superficialis, Vastus Lateralis) in a chronic SCI rat via 25 µA, 200 µs anodic ISMS, while commercial-rig ISMS thresholds (~15–25 µA) remain well within the IC's output range.\n- Why it matters: Establishes both the hardware building block and the in vivo ISMS parameter bounds (polarity, frequency, pulse count, normal vs. SCI) required to design future closed-loop implantable BMSIs for functional recovery after SCI.",
+    "structured_digest": {
+      "problem": "Spinal cord injury (SCI) disrupts sensory-motor axons between the brain and body even though neural circuits above and below the lesion generally remain intact, creating a need for a miniaturized closed-loop brain-machine-spinal cord interface (BMSI) to bridge the damaged pathway.\n- Method: Presents a corticospinal interface IC in AMS 0.35 µm 2P/4M CMOS (~2.9 mm × 2.9 mm) combining a 2-channel neural recording front-end (LNA, HPF, VGA, 10-bit SAR ADC, 1.5 V supply) with a 4-channel intraspinal microstimulation (ISMS) back-end (up to 100 µA anodic / 33.3 µA cathodic, 5 V supply, passive discharge), alongside a neurobiological study of ISMS movement thresholds in normal and T8–T9 contusion SCI rats.\n- Main result: Benchtop measurements show 3 µVrms input-referred noise (NEF = 2.47) at 31.9 µW/1.5 V for recording and 96.1% / 94.7% current efficiency with >100 MΩ output impedance for stimulation; in vivo tests demonstrate cortical spike recording in a rat sensory cortex and hindlimb muscle EMG activation (Gluteus Superficialis, Vastus Lateralis) in a chronic SCI rat via 25 µA, 200 µs anodic ISMS, while commercial-rig ISMS thresholds (~15–25 µA) remain well within the IC's output range.\n- Why it matters: Establishes both the hardware building block and the in vivo ISMS parameter bounds (polarity, frequency, pulse count, normal vs. SCI) required to design future closed-loop implantable BMSIs for functional recovery after SCI.",
+      "method": "Presents a corticospinal interface IC in AMS 0.35 µm 2P/4M CMOS (~2.9 mm × 2.9 mm) combining a 2-channel neural recording front-end (LNA, HPF, VGA, 10-bit SAR ADC, 1.5 V supply) with a 4-channel intraspinal microstimulation (ISMS) back-end (up to 100 µA anodic / 33.3 µA cathodic, 5 V supply, passive discharge), alongside a neurobiological study of ISMS movement thresholds in normal and T8–T9 contusion SCI rats.\n- Main result: Benchtop measurements show 3 µVrms input-referred noise (NEF = 2.47) at 31.9 µW/1.5 V for recording and 96.1% / 94.7% current efficiency with >100 MΩ output impedance for stimulation; in vivo tests demonstrate cortical spike recording in a rat sensory cortex and hindlimb muscle EMG activation (Gluteus Superficialis, Vastus Lateralis) in a chronic SCI rat via 25 µA, 200 µs anodic ISMS, while commercial-rig ISMS thresholds (~15–25 µA) remain well within the IC's output range.\n- Why it matters: Establishes both the hardware building block and the in vivo ISMS parameter bounds (polarity, frequency, pulse count, normal vs. SCI) required to design future closed-loop implantable BMSIs for functional recovery after SCI.",
+      "result": "Benchtop measurements show 3 µVrms input-referred noise (NEF = 2.47) at 31.9 µW/1.5 V for recording and 96.1% / 94.7% current efficiency with >100 MΩ output impedance for stimulation; in vivo tests demonstrate cortical spike recording in a rat sensory cortex and hindlimb muscle EMG activation (Gluteus Superficialis, Vastus Lateralis) in a chronic SCI rat via 25 µA, 200 µs anodic ISMS, while commercial-rig ISMS thresholds (~15–25 µA) remain well within the IC's output range.\n- Why it matters: Establishes both the hardware building block and the in vivo ISMS parameter bounds (polarity, frequency, pulse count, normal vs. SCI) required to design future closed-loop implantable BMSIs for functional recovery after SCI."
+    },
+    "archetype": {
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
+    },
+    "technology": "CMOS (Integrated Circuit)",
+    "voltage_compliance": "5 V",
+    "supply_voltage": "1.5 V",
+    "max_current": "100 µA",
+    "efficiency": "Not reported",
+    "num_channels": "2",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "31.9 µW @ 1.5 V (0.2 Hz – 11.9 kHz; fCLK = 1 MHz)",
+    "validation_model": "In-Vivo Biological",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "System architecture and die micrograph of the corticospinal interface IC fabricated in AMS 0.35µm 2P/4M CMOS.",
+        "image": "papers/2014-towards-a-miniaturized-brain-machine-spinal-cord-interface-bmsi-for-restoration-of-function-after-spinal-cord-injury/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Movement thresholds using monophasic (anodic and cathodic) or biphasic (anodic- and cathodic-leading) stimulation in an SCI rat. ANOVA: F(3,165) = 1.141; p = 0.3343. Number of pulses in ISMS train = 5. Stimulation rat...",
+        "image": "papers/2014-towards-a-miniaturized-brain-machine-spinal-cord-interface-bmsi-for-restoration-of-function-after-spinal-cord-injury/figures/figure_02.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Movement thresholds as a function of number of pulses in ISMS train using biphasic (cathodic-leading) stimulation in a normal rat. ANOVA: F(3,85) = 6.359; p = 0.006. Stimulation rate = 300Hz. Error bars are SEM.",
+        "image": "papers/2014-towards-a-miniaturized-brain-machine-spinal-cord-interface-bmsi-for-restoration-of-function-after-spinal-cord-injury/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Movement thresholds in a normal and SCI rat using biphasic (cathodic-leading) stimulation. ANOVA: F(1,173) = 4.327; p = 0.0390. Stimulation rate = 300Hz. Number of pulses in ISMS train = 5. Error bars are SEM. TABLE I",
+        "image": "papers/2014-towards-a-miniaturized-brain-machine-spinal-cord-interface-bmsi-for-restoration-of-function-after-spinal-cord-injury/figures/figure_05.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Movement thresholds using monophasic (anodic and cathodic) stimulation at different stimulation frequencies in an SCI rat. ANOVA: F(9,50) = 0.256; p = 0.9832. Number of pulses in ISMS train = 5. Error bars are SEM.",
+        "image": "papers/2014-towards-a-miniaturized-brain-machine-spinal-cord-interface-bmsi-for-restoration-of-function-after-spinal-cord-injury/figures/figure_03.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "1-second window of recorded data from the rat’s cerebral cortex using the IC and an expanded view of several neural spikes discriminated offline. For in vivo tests, a recording microelectrode array was acutely implant...",
+        "image": "papers/2014-towards-a-miniaturized-brain-machine-spinal-cord-interface-bmsi-for-restoration-of-function-after-spinal-cord-injury/figures/figure_06.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Recorded EMG signals from two hindlimb muscles of an SCI rat activated via ISMS in the rat’s spinal cord using the IC. The horizontal black bar depicts the onset and duration of the single stimulus current pulse (mono...",
+        "image": "papers/2014-towards-a-miniaturized-brain-machine-spinal-cord-interface-bmsi-for-restoration-of-function-after-spinal-cord-injury/figures/figure_07.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2014-towards-a-miniaturized-brain-machine-spinal-cord-interface-bmsi-for-restoration-of-function-after-spinal-cord-injury/analysis.md",
+    "paper_md_path": "papers/2014-towards-a-miniaturized-brain-machine-spinal-cord-interface-bmsi-for-restoration-of-function-after-spinal-cord-injury/paper.md",
+    "pdf_path": "papers/2014-towards-a-miniaturized-brain-machine-spinal-cord-interface-bmsi-for-restoration-of-function-after-spinal-cord-injury/paper.pdf"
+  },
+  {
+    "slug": "2014-ultra-low-power-neural-stimulator-for-electrode-interfaces",
+    "title": "Ultra-Low Power Neural Stimulator for Electrode Interfaces",
+    "authors": "Sudip Nag, Dinesh Sharma, and Nitish V. Thakor",
+    "affiliations": "1. Singapore Institute for Neurotechnology (SINAPSE), National University of Singapore (NUS), Singapore (S. Nag, N. V. Thakor); 2. Department of Electrical Engineering, Indian Institute of Technology, Bombay, India (D. Sharma); 3. Department of Biomedical Engineering, Johns Hopkins University, USA (N. V. Thakor)",
+    "publication": "2014 IEEE Biomedical Circuits and Systems Conference (BioCAS)",
+    "year": 2014,
+    "doi": "",
+    "tldr": "- **Problem:** Conventional linear-mode constant-current neural stimulators dissipate most of their power across output driver transistors ($P_{\\text{driver}} = [V_S - V_{\\text{elec}}(t)]I_L$), severely limiting battery life and parallel channel count in implantable systems.\n- **Method:** A discrete switched-capacitor voltage-follower output stage (`TS5A2053`, `TS3A24159`, $C_b$, $C_o$) driven by a low-power RC-buffered reference (`OPA369`), an ultra-low-power MCU (`MSP430F2013`), and a self-clocked comparator (`TLV3491`) using local feedback to adaptively transfer charge packets and recycle residual electrode charge.\n- **Results:** Achieves 3.75 µW quiescent power at 1.4 V supply (20 kHz switching), up to 98% quasi-static (raw) efficiency, up to 60% dynamic pulse efficiency (80% on an emulated Randell's cell), 70% power savings over linear-mode stimulators (2× better than prior state-of-the-art [3]), and output ripple down to 20 mV peak-to-peak.\n- **Validation:** Demonstrated on an emulated Randell's cell RC load, a 400 µm platinum-iridium electrode in 10x phosphate-buffered saline (PBS), and *in-vivo* acute microstimulation of rat somatosensory cortex (S1, layer IV/V).",
+    "structured_digest": {
+      "problem": "Conventional linear-mode constant-current neural stimulators dissipate most of their power across output driver transistors ($P_{\\text{driver}} = [V_S - V_{\\text{elec}}(t)]I_L$), severely limiting battery life and parallel channel count in implantable systems.",
+      "method": "A discrete switched-capacitor voltage-follower output stage (`TS5A2053`, `TS3A24159`, $C_b$, $C_o$) driven by a low-power RC-buffered reference (`OPA369`), an ultra-low-power MCU (`MSP430F2013`), and a self-clocked comparator (`TLV3491`) using local feedback to adaptively transfer charge packets and recycle residual electrode charge.",
+      "result": "Achieves 3.75 µW quiescent power at 1.4 V supply (20 kHz switching), up to 98% quasi-static (raw) efficiency, up to 60% dynamic pulse efficiency (80% on an emulated Randell's cell), 70% power savings over linear-mode stimulators (2× better than prior state-of-the-art [3]), and output ripple down to 20 mV peak-to-peak.\n- **Validation:** Demonstrated on an emulated Randell's cell RC load, a 400 µm platinum-iridium electrode in 10x phosphate-buffered saline (PBS), and *in-vivo* acute microstimulation of rat somatosensory cortex (S1, layer IV/V)."
+    },
+    "archetype": {
+      "id": "qcs",
+      "name": "Charge-Controlled & Switched-Capacitor",
+      "badge": "Charge-Metering",
+      "color": "#06b6d4",
+      "description": "Flying-capacitor charge redistribution, charge-metering packets, and multi-phase capacitive pumps ensuring inherent charge neutrality."
+    },
+    "technology": "Discrete / Board-Level PCB",
+    "voltage_compliance": "Bounded by supply (1.4 V)",
+    "supply_voltage": "1.4 V",
+    "max_current": "800 µA",
+    "efficiency": "≤ 98%",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": "20 mV offset",
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "3.75 µW",
+    "validation_model": "In-Vivo Biological",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "(a) Schematic of a stimulator output connected to an equivalentelectrode model; (b) Waveforms showing voltage, current and power losses.",
+        "image": "papers/2014-ultra-low-power-neural-stimulator-for-electrode-interfaces/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "(a) Schematic of the low power stimulator; (b) Timing Diagramand corresponding modes of operation.",
+        "image": "papers/2014-ultra-low-power-neural-stimulator-for-electrode-interfaces/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "(a) Energy efﬁciency, and (b) Peak-to-peak noise as functions ofload currents, impedances and driver capacitance ratios.",
+        "image": "papers/2014-ultra-low-power-neural-stimulator-for-electrode-interfaces/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Stimulated voltage and current proﬁles with platinum-iridiummicroelectrode in phosphate buffered saline. The arrows show reverse ﬂowof charges from an electrode.",
+        "image": "papers/2014-ultra-low-power-neural-stimulator-for-electrode-interfaces/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "(a) Schematic of electrode locations in the brain; and (b) Electricallyevoked action potential spikes recorded from the somatosensory cortex aftera cathodic-ﬁrst stimulation pulse.",
+        "image": "papers/2014-ultra-low-power-neural-stimulator-for-electrode-interfaces/figures/figure_05.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2014-ultra-low-power-neural-stimulator-for-electrode-interfaces/analysis.md",
+    "paper_md_path": "papers/2014-ultra-low-power-neural-stimulator-for-electrode-interfaces/paper.md",
+    "pdf_path": "papers/2014-ultra-low-power-neural-stimulator-for-electrode-interfaces/paper.pdf"
   },
   {
     "slug": "2015-320-channel-active-probe-for-high-resolution-neuromonitoring-and-responsive-neurostimulation",
