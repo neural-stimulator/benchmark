@@ -588,11 +588,25 @@ a {
   background: var(--paper);
 }
 
-.neo-table th.group-meta { background: #f2ebd2; }
-.neo-table th.group-tech { background: #eceff8; }
-.neo-table th.group-electrical { background: #eaf4f2; }
-.neo-table th.group-integration { background: #f4efdf; }
-.neo-table th.group-validation { background: #f3ebf8; }
+.neo-table th.group-meta {
+  background: #f2ebd2;
+}
+
+.neo-table th.group-tech {
+  background: #eceff8;
+}
+
+.neo-table th.group-electrical {
+  background: #eaf4f2;
+}
+
+.neo-table th.group-integration {
+  background: #f4efdf;
+}
+
+.neo-table th.group-validation {
+  background: #f3ebf8;
+}
 
 .neo-table th.sorted-asc::after {
   content: " ▲";
@@ -629,11 +643,25 @@ a {
 }
 
 /* Subtle body tint per metric group for fast scanability */
-.neo-table tbody td.col-meta { background: #fffef9; }
-.neo-table tbody td.col-tech { background: #f9fbff; }
-.neo-table tbody td.col-electrical { background: #f7fcfb; }
-.neo-table tbody td.col-integration { background: #fffdf5; }
-.neo-table tbody td.col-validation { background: #fcf8ff; }
+.neo-table tbody td.col-meta {
+  background: #fffef9;
+}
+
+.neo-table tbody td.col-tech {
+  background: #f9fbff;
+}
+
+.neo-table tbody td.col-electrical {
+  background: #f7fcfb;
+}
+
+.neo-table tbody td.col-integration {
+  background: #fffdf5;
+}
+
+.neo-table tbody td.col-validation {
+  background: #fcf8ff;
+}
 
 /* Badges & Tags */
 .tag-neo {
@@ -1018,14 +1046,12 @@ a {
 .archetype-card-body {
   padding: 24px;
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: 1fr;
   gap: 24px;
 }
 
-@media (max-width: 900px) {
-  .archetype-card-body {
-    grid-template-columns: 1fr;
-  }
+.archetype-text-block {
+  min-width: 0;
 }
 
 .archetype-text-block h4 {
@@ -1114,28 +1140,34 @@ a {
   margin: 0;
 }
 
-.block-problem { border-left: 6px solid var(--coral); }
-.block-method { border-left: 6px solid var(--cyan); }
-.block-result { border-left: 6px solid var(--lime); }
-.block-significance { border-left: 6px solid var(--yellow); }
+.block-problem {
+  border-left: 6px solid var(--coral);
+}
+
+.block-method {
+  border-left: 6px solid var(--cyan);
+}
+
+.block-result {
+  border-left: 6px solid var(--lime);
+}
+
+.block-significance {
+  border-left: 6px solid var(--yellow);
+}
 
 /* Archetype Benchmarking & Figure of Merit (FoM) System */
 .archetype-bench-section {
   padding: 20px 24px 24px;
   display: grid;
-  grid-template-columns: 1fr 1.2fr;
+  grid-template-columns: 1fr;
   gap: 20px;
   border-top: var(--border-ink);
   background: var(--paper-warm);
 }
 
-@media (max-width: 950px) {
-  .archetype-bench-section {
-    grid-template-columns: 1fr;
-  }
-}
-
-.fom-card, .plot-card {
+.fom-card,
+.plot-card {
   background: var(--white);
   border: var(--border-ink);
   border-radius: var(--radius-md);
@@ -1143,9 +1175,17 @@ a {
   padding: 18px 20px;
   display: flex;
   flex-direction: column;
+  min-width: 0;
 }
 
-.fom-header, .plot-header {
+.fom-card .katex-display {
+  overflow-x: auto;
+  overflow-y: hidden;
+  max-width: 100%;
+}
+
+.fom-header,
+.plot-header {
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -1154,7 +1194,8 @@ a {
   gap: 8px;
 }
 
-.fom-header h4, .plot-header h4 {
+.fom-header h4,
+.plot-header h4 {
   font-size: 0.95rem;
   font-weight: 800;
   text-transform: uppercase;
@@ -1220,6 +1261,7 @@ a {
 .btn-mini-lime {
   background: var(--lime-soft);
 }
+
 .btn-mini-lime:hover {
   background: var(--lime);
 }
@@ -1242,27 +1284,31 @@ a {
     flex-wrap: wrap;
     padding: 10px 14px;
   }
+
   .tabs-bar {
     position: static;
   }
+
   .hero-card {
     padding: 20px 16px;
   }
+
   .hero-title {
     font-size: 1.35rem;
   }
+
   .section-card {
     padding: 16px 14px;
   }
+
   .compare-drawer {
     max-width: calc(100vw - 24px);
     flex-wrap: wrap;
     gap: 10px;
     padding: 10px 14px;
   }
+
   .compare-drawer-chips {
     flex-wrap: wrap;
   }
 }
-
-
