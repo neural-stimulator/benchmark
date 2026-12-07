@@ -502,5 +502,11 @@
   "2025-an-ultra-high-frequency-neural-stimulator-design-compatible-for-both-3-3-v-and-30-v-output": {
     "supply_voltage": "3.3 V / 30 V",
     "voltage_compliance": "30 V"
+  },
+  "2024-33-9-a-miniature-neural-interface-implant-with-a-95-charging-efficiency-optical-stimulator-and-an-81-9db-sndr-m-based-recording-frontend": {
+    "area_per_channel": "4 × 4 × 2.5 mm³ (implant)"
+  },
+  "2025-design-of-a-retinal-prosthesis-circuit-with-in-pixel-edge-detection-capability": {
+    "standby_power": "1.18 nW/pixel (sensor)"
   }
 }

@@ -23746,7 +23746,7 @@
     "charge_balancing": "Passive Shorting",
     "residual_charge_after_charge_balancing": null,
     "residual_dc_current_error_after_charge_balancing": null,
-    "area_per_channel": "Not reported",
+    "area_per_channel": "4 × 4 × 2.5 mm³ (implant)",
     "standby_power": "0.026 mW",
     "validation_model": "In-Vivo Biological",
     "artifact_tolerance": "400 mVpp artifact tolerance",
