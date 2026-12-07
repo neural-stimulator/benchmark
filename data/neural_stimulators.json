@@ -9200,6 +9200,259 @@
     "pdf_path": "papers/2011-ultrasonic-wireless-power-and-data-communication-for-neural-stimulation/paper.pdf"
   },
   {
+    "slug": "2012-64-channel-uwb-wireless-neural-vector-analyzer-and-phase-synchrony-triggered-stimulator-soc",
+    "title": "64-Channel UWB Wireless Neural Vector Analyzer and Phase Synchrony-Triggered Stimulator SoC",
+    "authors": "Karim Abdelhalim, Hamed Mazhab Jafari, Larysa Kokarovtseva, Jose Luis Perez Velazquez, Roman Genov",
+    "affiliations": "Department of Electrical and Computer Engineering, University of Toronto, Canada (`roman@eecg.utoronto.ca`); Brain and Behavior Programme and Division of Neurology, Hospital for Sick Children, University of Toronto, Canada",
+    "publication": "IEEE Conference Proceedings (ISBN `978-1-4673-2213-3`)",
+    "year": 2012,
+    "doi": "",
+    "tldr": "- Presents a 4 mm × 3 mm 0.13 µm 1P8M CMOS SoC integrating 64 neural recording channels with tunable switched-capacitor (SC) bandpass filters, 64 multiplying 8-bit SAR ADCs (MADCs), 64 programmable 16-tap FIR filters, a tri-core 10-bit CORDIC processor, 64 biphasic current-mode stimulation channels, and an all-digital UWB wireless transmitter.\n- Performs real-time on-chip bivariate neural vector analysis—computing instantaneous magnitude, phase ($\\phi$), phase difference ($\\Delta\\phi$), and phase locking value (PLV) across 32 channel pairs—to detect abnormal phase synchrony precursors and trigger closed-loop stimulation.\n- Reuses the in-channel MDACs and SAR logic across three modes: raw 8-bit ADC digitization (7.6-bit ENOB at 28 kS/s), mixed-signal allpass (I) and Hilbert (Q) FIR filtering, and programmable stimulation waveform generation (8-bit amplitude, 4-bit duty cycle).\n- Dissipates 1.4 mW from a 1.2 V supply in recording mode and 1.5 mW (3.3 V stimulator supply) in stimulation mode, with a 0.1 mW UWB TX operating at 10 Mb/s (0–1 GHz or 3.1–10.4 GHz).\n- Validated on-line in 4 freely moving rats (GBL non-convulsive and kainic-acid convulsive epilepsy models), detecting seizures up to 172 s before onset and aborting 80% of seizures, as well as off-line on human epilepsy ECoG data.",
+    "structured_digest": {},
+    "archetype": {
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
+    },
+    "technology": "0.13 µm CMOS",
+    "voltage_compliance": "2 V",
+    "supply_voltage": "1.2 V/3.3 V",
+    "max_current": "100 µA",
+    "efficiency": "Not reported",
+    "num_channels": "64",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "12 mm²",
+    "standby_power": "1.4 mW",
+    "validation_model": "In-Vivo Biological",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Frequency bands of neurological disorders abnormal phase synchronyand a simpliﬁed functional diagram of the SoC.",
+        "image": "papers/2012-64-channel-uwb-wireless-neural-vector-analyzer-and-phase-synchrony-triggered-stimulator-soc/figures/figure_01.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Integrated circuit implementation of (a) eight neural recordingchannels for I/Q separation, (b) the UWB transmitter and (c) the neuralstimulator.",
+        "image": "papers/2012-64-channel-uwb-wireless-neural-vector-analyzer-and-phase-synchrony-triggered-stimulator-soc/figures/figure_04.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Detailed block diagram of the SoC.",
+        "image": "papers/2012-64-channel-uwb-wireless-neural-vector-analyzer-and-phase-synchrony-triggered-stimulator-soc/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Neural recording channel.",
+        "image": "papers/2012-64-channel-uwb-wireless-neural-vector-analyzer-and-phase-synchrony-triggered-stimulator-soc/figures/figure_03.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "(a) Micrograph of the 4mm × 3mm 0.13µm CMOS SoC. (b) Layoutof the 300µm × 300µm recording and stimulation channel.",
+        "image": "papers/2012-64-channel-uwb-wireless-neural-vector-analyzer-and-phase-synchrony-triggered-stimulator-soc/figures/figure_05.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "(a) Experimentally measured results including the entire signalpath: (a) phase difference computation (b) magnitude computation (envelopeextraction) (c) PLV computed between two channels and (d) neural stimulatingcurr...",
+        "image": "papers/2012-64-channel-uwb-wireless-neural-vector-analyzer-and-phase-synchrony-triggered-stimulator-soc/figures/figure_07.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "Experimentally measured results for the wireless transmitter: (a)UWB pulse in the 0-1GHz band and (b) output spectrum of the 0-1GHz UWBpulse. (c) Transmitted Manchester-encoded data at 10Mb/s and (d) wirelesslyreceive...",
+        "image": "papers/2012-64-channel-uwb-wireless-neural-vector-analyzer-and-phase-synchrony-triggered-stimulator-soc/figures/figure_08.png"
+      },
+      {
+        "figure_number": "9",
+        "caption": "Results of in-vivo testing in freely moving rats demonstrating (a) early detection of a seizure triggered by a GBL injection, (b) early detection ofa seizure triggered by kainic acid injection, and (c) abortion of a s...",
+        "image": "papers/2012-64-channel-uwb-wireless-neural-vector-analyzer-and-phase-synchrony-triggered-stimulator-soc/figures/figure_09.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Experimentally measured (a) input-referred noise, (b) frequency response and (c) total-harmonic distortion (THD) of the neural recording amplifier. (d) Experimentally measured frequency response of the neural recording amplifier and the SC BPF. (e) Experimentally measured FFT of an in-channel ADC. (f) Experimentally measured I/Q separation including the full signal path of input.",
+        "image": "papers/2012-64-channel-uwb-wireless-neural-vector-analyzer-and-phase-synchrony-triggered-stimulator-soc/figures/figure_06.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": "I",
+        "caption": "Summary",
+        "image": "papers/2012-64-channel-uwb-wireless-neural-vector-analyzer-and-phase-synchrony-triggered-stimulator-soc/tables/table_01.png",
+        "md_file": "papers/2012-64-channel-uwb-wireless-neural-vector-analyzer-and-phase-synchrony-triggered-stimulator-soc/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2012-64-channel-uwb-wireless-neural-vector-analyzer-and-phase-synchrony-triggered-stimulator-soc/analysis.md",
+    "paper_md_path": "papers/2012-64-channel-uwb-wireless-neural-vector-analyzer-and-phase-synchrony-triggered-stimulator-soc/paper.md",
+    "pdf_path": "papers/2012-64-channel-uwb-wireless-neural-vector-analyzer-and-phase-synchrony-triggered-stimulator-soc/paper.pdf"
+  },
+  {
+    "slug": "2012-a-36v-biphasic-stimulator-with-electrode-monitoring-circuit",
+    "title": "A 36V Biphasic Stimulator with Electrode Monitoring Circuit",
+    "authors": "Edward K.F. Lee¹, Rongching Dai², Natasha Reeves², Xiao Yun²",
+    "affiliations": "¹Alfred Mann Foundation, 25134 Rye Canyon Loop, Suite 200, Santa Clarita, CA, USA (`edl@aemf.org`); ²Second Sight Medical Products, Inc., 12744 San Fernando Road, Bldg. 3, Sylmar, CA, USA",
+    "publication": "2012 IEEE International Symposium on Circuits and Systems (ISCAS)",
+    "year": 2012,
+    "doi": "10.1109/ISCAS.2012.6271418",
+    "tldr": "- **Problem:** High-voltage (36 V) biphasic neural stimulators implemented in HV CMOS processes suffer from slow turn-on delays in large-ratio DMOS current mirrors (causing charge imbalance at low currents) and gate-oxide overstress (~18 V $V_{GS}$ limit) when multiplexing rail-to-rail (0–36 V) electrode voltages into a low-voltage (3 V) monitoring circuit.\n- **Method:** The authors propose a fast-settling current mirror using a native-transistor source-follower feedback loop to boost gate-charging current, a 0–36 V rail-to-rail HV switch using complementary back-to-back DMOS pairs with a source-follower gate driver, and a 3 V switched-capacitor electrode monitoring circuit (EMC) with $1/16$ attenuation and anti-leakage/charge-injection-cancellation capacitors.\n- **Main result:** Fabricated in a 0.35 μm HV CMOS process ($230 \\times 390\\text{ }\\mu\\text{m}^2$ stimulator, $260 \\times 390\\text{ }\\mu\\text{m}^2$ EMC), the 7-bit stimulator achieves ~1 mA max output, <1.65% anodic/cathodic mismatch, ~96% peak current efficiency (>90% for DAC code $\\ge 7$), 3.6 μs worst-case settling at 8 μA into 15 kΩ, 12.3 kΩ max HV switch on-resistance, and 1.6 μs EMC settling with ~77 mV offset.\n- **Why it matters:** Enables safe, fast-settling 36 V biphasic stimulation with integrated low-voltage electrode impedance/fault/compliance monitoring in standard ~18 V-$V_{GS}$-limited HV CMOS processes.",
+    "structured_digest": {
+      "problem": "High-voltage (36 V) biphasic neural stimulators implemented in HV CMOS processes suffer from slow turn-on delays in large-ratio DMOS current mirrors (causing charge imbalance at low currents) and gate-oxide overstress (~18 V $V_{GS}$ limit) when multiplexing rail-to-rail (0–36 V) electrode voltages into a low-voltage (3 V) monitoring circuit.",
+      "method": "The authors propose a fast-settling current mirror using a native-transistor source-follower feedback loop to boost gate-charging current, a 0–36 V rail-to-rail HV switch using complementary back-to-back DMOS pairs with a source-follower gate driver, and a 3 V switched-capacitor electrode monitoring circuit (EMC) with $1/16$ attenuation and anti-leakage/charge-injection-cancellation capacitors.",
+      "result": "Fabricated in a 0.35 μm HV CMOS process ($230 \\times 390\\text{ }\\mu\\text{m}^2$ stimulator, $260 \\times 390\\text{ }\\mu\\text{m}^2$ EMC), the 7-bit stimulator achieves ~1 mA max output, <1.65% anodic/cathodic mismatch, ~96% peak current efficiency (>90% for DAC code $\\ge 7$), 3.6 μs worst-case settling at 8 μA into 15 kΩ, 12.3 kΩ max HV switch on-resistance, and 1.6 μs EMC settling with ~77 mV offset.\n- **Why it matters:** Enables safe, fast-settling 36 V biphasic stimulation with integrated low-voltage electrode impedance/fault/compliance monitoring in standard ~18 V-$V_{GS}$-limited HV CMOS processes."
+    },
+    "archetype": {
+      "id": "hv_bcd",
+      "name": "High-Voltage BCD & Output Drivers",
+      "badge": "High-Voltage",
+      "color": "#f59e0b",
+      "description": "High-voltage BCD, DMOS, or stacked CMOS drivers providing >12V to 100V compliance for high-impedance microelectrodes and deep neural tissue."
+    },
+    "technology": "0.35 µm CMOS",
+    "voltage_compliance": "18 V",
+    "supply_voltage": "Not reported",
+    "max_current": "Not reported",
+    "efficiency": "96% peak",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "Bench Electrical (Dummy Load)",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "2",
+        "caption": "(a) Cascode mirror and (b) proposed mirror",
+        "image": "papers/2012-a-36v-biphasic-stimulator-with-electrode-monitoring-circuit/figures/figure_02.png"
+      },
+      {
+        "figure_number": "1",
+        "caption": "Overall architecture",
+        "image": "papers/2012-a-36v-biphasic-stimulator-with-electrode-monitoring-circuit/figures/figure_01.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Simulation results for the cascode mirror and the proposed mirror with current gain = 64 and iin = 0.25μA",
+        "image": "papers/2012-a-36v-biphasic-stimulator-with-electrode-monitoring-circuit/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "P-driver design",
+        "image": "papers/2012-a-36v-biphasic-stimulator-with-electrode-monitoring-circuit/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Logic level converter design",
+        "image": "papers/2012-a-36v-biphasic-stimulator-with-electrode-monitoring-circuit/figures/figure_05.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Proposed high voltage switch design 7. Implementation and Experimental Results The stimulator and the EMC were implemented in a HV 0.35μm CMOS process. The die photo and layout are shown in Fig. 8. The active areas of...",
+        "image": "papers/2012-a-36v-biphasic-stimulator-with-electrode-monitoring-circuit/figures/figure_06.png"
+      },
+      {
+        "figure_number": "9",
+        "caption": "Measured cathodic and anodic pulse amplitudes",
+        "image": "papers/2012-a-36v-biphasic-stimulator-with-electrode-monitoring-circuit/figures/figure_09.png"
+      },
+      {
+        "figure_number": "10",
+        "caption": "Measured stimulator output",
+        "image": "papers/2012-a-36v-biphasic-stimulator-with-electrode-monitoring-circuit/figures/figure_10.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Switched-capacitor electrode monitoring circuit",
+        "image": "papers/2012-a-36v-biphasic-stimulator-with-electrode-monitoring-circuit/figures/figure_07.png"
+      },
+      {
+        "figure_number": "11",
+        "caption": "Measured electrode monitoring circuit output",
+        "image": "papers/2012-a-36v-biphasic-stimulator-with-electrode-monitoring-circuit/figures/figure_11.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "Die photo and Layout 8. Summary and Conclusion In this paper, a fast response current mirror and a HV switch for an input voltage range of approximately twice the VGS limit of the HV devices were proposed. The propose...",
+        "image": "papers/2012-a-36v-biphasic-stimulator-with-electrode-monitoring-circuit/figures/figure_08.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2012-a-36v-biphasic-stimulator-with-electrode-monitoring-circuit/analysis.md",
+    "paper_md_path": "papers/2012-a-36v-biphasic-stimulator-with-electrode-monitoring-circuit/paper.md",
+    "pdf_path": "papers/2012-a-36v-biphasic-stimulator-with-electrode-monitoring-circuit/paper.pdf"
+  },
+  {
+    "slug": "2012-a-high-performance-cmos-reference-current-generator-with-negative-feedback-loop-for-biomedical-neural-stimulator",
+    "title": "A High Performance CMOS Reference Current Generator with Negative Feedback Loop for Biomedical Neural Stimulator",
+    "authors": "Kyomuk Lim, Jindeok Seo, and Hyoungho Ko",
+    "affiliations": "1. Graduate School of Advanced Electronic Circuit Substrate Engineering, Chungnam National University, Daejeon, 305-764, Korea<br>2. Department of Electronics, Chungnam National University, Daejeon, 305-764, Korea",
+    "publication": "2012 12th International Conference on Control, Automation and Systems (ICCAS)",
+    "year": 2012,
+    "doi": "",
+    "tldr": "- **Problem:** Biomedical neural stimulators using current-mode functional electrical stimulation (FES) require stable, PVT-robust reference currents, whereas conventional CMOS references remain sensitive to process and temperature variations.\n- **Method:** Proposes a 0.5-$\\mu\\text{m}$ CMOS current reference combining mutual compensation of NMOS threshold voltage ($V_{THN}$, negative tempco) and carrier mobility ($\\mu_n$, positive tempco) with a two-transistor negative feedback loop ($M_{10}$, $M_{14}$) and a wide-swing cascode current mirror.\n- **Main result:** Achieves a nominal 4 $\\mu\\text{A}$ output current with a simulated temperature deviation of 0.2 $\\mu\\text{A}$ and temperature coefficient of 312 ppm/°C across $-45$ °C to 125 °C (listed as $-40/125$ °C in Table 1), a worst-case process-corner variation of 0.75 $\\mu\\text{A}$ at 25 °C, and a fabricated silicon area of 6175 $\\mu\\text{m}^2$.\n- **Why it matters:** Provides a compact, BJT-free CMOS current reference topology that boosts output resistance via negative feedback ($R_{out} \\approx g_{m14} r_{o14} \\cdot g_{m10} r_{o10} \\cdot R_2$) for implantable neural stimulation front-ends.",
+    "structured_digest": {
+      "problem": "Biomedical neural stimulators using current-mode functional electrical stimulation (FES) require stable, PVT-robust reference currents, whereas conventional CMOS references remain sensitive to process and temperature variations.",
+      "method": "Proposes a 0.5-$\\mu\\text{m}$ CMOS current reference combining mutual compensation of NMOS threshold voltage ($V_{THN}$, negative tempco) and carrier mobility ($\\mu_n$, positive tempco) with a two-transistor negative feedback loop ($M_{10}$, $M_{14}$) and a wide-swing cascode current mirror.",
+      "result": "Achieves a nominal 4 $\\mu\\text{A}$ output current with a simulated temperature deviation of 0.2 $\\mu\\text{A}$ and temperature coefficient of 312 ppm/°C across $-45$ °C to 125 °C (listed as $-40/125$ °C in Table 1), a worst-case process-corner variation of 0.75 $\\mu\\text{A}$ at 25 °C, and a fabricated silicon area of 6175 $\\mu\\text{m}^2$.\n- **Why it matters:** Provides a compact, BJT-free CMOS current reference topology that boosts output resistance via negative feedback ($R_{out} \\approx g_{m14} r_{o14} \\cdot g_{m10} r_{o10} \\cdot R_2$) for implantable neural stimulation front-ends."
+    },
+    "archetype": {
+      "id": "ccs",
+      "name": "Current-Controlled Stimulator (CCS)",
+      "badge": "Current-Mode",
+      "color": "#3b82f6",
+      "description": "Current-DAC or current-source output stages delivering programmable biphasic/monophasic rectangular current pulses with active or passive charge balancing."
+    },
+    "technology": "0.5 µm standard CMOS",
+    "voltage_compliance": "Not reported",
+    "supply_voltage": "Not reported",
+    "max_current": "4 µA",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "6175 mm²",
+    "standby_power": "Not reported",
+    "validation_model": "Bench Electrical (Dummy Load)",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Schematic of proposed current reference",
+        "image": "papers/2012-a-high-performance-cmos-reference-current-generator-with-negative-feedback-loop-for-biomedical-neural-stimulator/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "(a) and 2(b) show the schematic and small-signal model of the negative feedback loop, respectively. The M10 and M14 consists a negative feedback loop for temperature compensation. The conceptual operation of this nega...",
+        "image": "papers/2012-a-high-performance-cmos-reference-current-generator-with-negative-feedback-loop-for-biomedical-neural-stimulator/figures/figure_02.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Fabricated current reference circuit",
+        "image": "papers/2012-a-high-performance-cmos-reference-current-generator-with-negative-feedback-loop-for-biomedical-neural-stimulator/figures/figure_04.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Worst case simulation results",
+        "image": "papers/2012-a-high-performance-cmos-reference-current-generator-with-negative-feedback-loop-for-biomedical-neural-stimulator/figures/figure_03.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": "1",
+        "caption": "Performance Comparison Results",
+        "image": "papers/2012-a-high-performance-cmos-reference-current-generator-with-negative-feedback-loop-for-biomedical-neural-stimulator/tables/table_01.png",
+        "md_file": "papers/2012-a-high-performance-cmos-reference-current-generator-with-negative-feedback-loop-for-biomedical-neural-stimulator/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2012-a-high-performance-cmos-reference-current-generator-with-negative-feedback-loop-for-biomedical-neural-stimulator/analysis.md",
+    "paper_md_path": "papers/2012-a-high-performance-cmos-reference-current-generator-with-negative-feedback-loop-for-biomedical-neural-stimulator/paper.md",
+    "pdf_path": "papers/2012-a-high-performance-cmos-reference-current-generator-with-negative-feedback-loop-for-biomedical-neural-stimulator/paper.pdf"
+  },
+  {
     "slug": "2012-a-neural-stimulator-frontend-with-high-voltage-compliance-and-programmable-pulse-shape-for-epiretinal-implants",
     "title": "A Neural Stimulator Frontend With High-Voltage Compliance and Programmable Pulse Shape for Epiretinal Implants",
     "authors": "Emilia Noorsal, Kriangkrai Sooksood, Hongcheng Xu, Ralf Hornig, Joachim Becker, Maurits Ortmanns",
@@ -9328,6 +9581,82 @@
     "analysis_path": "papers/2012-a-neural-stimulator-frontend-with-high-voltage-compliance-and-programmable-pulse-shape-for-epiretinal-implants/analysis.md",
     "paper_md_path": "papers/2012-a-neural-stimulator-frontend-with-high-voltage-compliance-and-programmable-pulse-shape-for-epiretinal-implants/paper.md",
     "pdf_path": "papers/2012-a-neural-stimulator-frontend-with-high-voltage-compliance-and-programmable-pulse-shape-for-epiretinal-implants/paper.pdf"
+  },
+  {
+    "slug": "2012-a-wirelessly-powered-log-based-closed-loop-deep-brain-stimulation-soc-with-two-way-wireless-telemetry-for-treatment-of-neurological-disorders",
+    "title": "A Wirelessly Powered Log-based Closed-loop Deep Brain Stimulation SoC with Two-way Wireless Telemetry for Treatment of Neurological Disorders",
+    "authors": "Hyo-Gyuem Rhew¹, Jaehun Jeong¹, Jeffrey A. Fredenburg¹, Sunjay Dodani², Parag Patil³, Michael P. Flynn¹",
+    "affiliations": "¹Electrical Engineering and Computer Science, University of Michigan, Ann Arbor, MI; ²Biomedical Engineering, University of Michigan, Ann Arbor, MI; ³Department of Neurosurgery, University of Michigan, Ann Arbor, MI",
+    "publication": "2012 Symposium on VLSI Circuits Digest of Technical Papers",
+    "year": 2012,
+    "doi": "",
+    "tldr": "- Problem: Existing deep brain stimulation (DBS) systems require periodic manual clinician tuning, while prior neural recording/stimulation SoCs either lack closed-loop control or rely on computationally heavy spike sorting/PCA that precludes RF-powered operation.\n- Method: A 2×2 mm² 180 nm CMOS SoC implements a complete log-domain neural recording and processing chain (4 LNAs, dead-zone-free 8-bit 100 kS/s pipeline log-ADC, 15th-order FIR log-filters, and a log-DSP with a programmable PI controller using LFP energy) paired with 8 biphasic current stimulators, a 915 MHz RF energy harvester, and a 2.4 GHz two-way wireless transceiver.\n- Main Result: The prototype consumes 468 µW total (245 µW AFE, 138 µW digital, 5 µW TX, 4.6 µW RX), achieves 54 dB LNA gain (0.64 Hz–6 kHz), 35.5 dB AFE SNDR, 59 dB log-ADC dynamic range, 48% digital filter power reduction vs. linear equivalents, and 6.25 pJ/b 800 kbps backscatter telemetry.\n- Why It Matters: Demonstrates the first self-contained, wirelessly powered closed-loop DBS SoC using LFP-energy feedback, enabling battery-less neural sensing/processing/telemetry (with only high-current stimulation DACs requiring a 5 V battery).",
+    "structured_digest": {
+      "problem": "Existing deep brain stimulation (DBS) systems require periodic manual clinician tuning, while prior neural recording/stimulation SoCs either lack closed-loop control or rely on computationally heavy spike sorting/PCA that precludes RF-powered operation.\n- Method: A 2×2 mm² 180 nm CMOS SoC implements a complete log-domain neural recording and processing chain (4 LNAs, dead-zone-free 8-bit 100 kS/s pipeline log-ADC, 15th-order FIR log-filters, and a log-DSP with a programmable PI controller using LFP energy) paired with 8 biphasic current stimulators, a 915 MHz RF energy harvester, and a 2.4 GHz two-way wireless transceiver.\n- Main Result: The prototype consumes 468 µW total (245 µW AFE, 138 µW digital, 5 µW TX, 4.6 µW RX), achieves 54 dB LNA gain (0.64 Hz–6 kHz), 35.5 dB AFE SNDR, 59 dB log-ADC dynamic range, 48% digital filter power reduction vs. linear equivalents, and 6.25 pJ/b 800 kbps backscatter telemetry.\n- Why It Matters: Demonstrates the first self-contained, wirelessly powered closed-loop DBS SoC using LFP-energy feedback, enabling battery-less neural sensing/processing/telemetry (with only high-current stimulation DACs requiring a 5 V battery).",
+      "method": "A 2×2 mm² 180 nm CMOS SoC implements a complete log-domain neural recording and processing chain (4 LNAs, dead-zone-free 8-bit 100 kS/s pipeline log-ADC, 15th-order FIR log-filters, and a log-DSP with a programmable PI controller using LFP energy) paired with 8 biphasic current stimulators, a 915 MHz RF energy harvester, and a 2.4 GHz two-way wireless transceiver.\n- Main Result: The prototype consumes 468 µW total (245 µW AFE, 138 µW digital, 5 µW TX, 4.6 µW RX), achieves 54 dB LNA gain (0.64 Hz–6 kHz), 35.5 dB AFE SNDR, 59 dB log-ADC dynamic range, 48% digital filter power reduction vs. linear equivalents, and 6.25 pJ/b 800 kbps backscatter telemetry.\n- Why It Matters: Demonstrates the first self-contained, wirelessly powered closed-loop DBS SoC using LFP-energy feedback, enabling battery-less neural sensing/processing/telemetry (with only high-current stimulation DACs requiring a 5 V battery).",
+      "result": "The prototype consumes 468 µW total (245 µW AFE, 138 µW digital, 5 µW TX, 4.6 µW RX), achieves 54 dB LNA gain (0.64 Hz–6 kHz), 35.5 dB AFE SNDR, 59 dB log-ADC dynamic range, 48% digital filter power reduction vs. linear equivalents, and 6.25 pJ/b 800 kbps backscatter telemetry.\n- Why It Matters: Demonstrates the first self-contained, wirelessly powered closed-loop DBS SoC using LFP-energy feedback, enabling battery-less neural sensing/processing/telemetry (with only high-current stimulation DACs requiring a 5 V battery)."
+    },
+    "archetype": {
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
+    },
+    "technology": "180 nm CMOS",
+    "voltage_compliance": "Not reported",
+    "supply_voltage": "Not reported",
+    "max_current": "116 µA",
+    "efficiency": "52% @ ILOAD = 350 µA",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "468 µW",
+    "validation_model": "Bench Electrical (Dummy Load)",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Overall system block diagram of the proposed log-based closed-loop DBS system.",
+        "image": "papers/2012-a-wirelessly-powered-log-based-closed-loop-deep-brain-stimulation-soc-with-two-way-wireless-telemetry-for-treatment-of-neurological-disorders/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Simplified schematic and operation of log-ADC.",
+        "image": "papers/2012-a-wirelessly-powered-log-based-closed-loop-deep-brain-stimulation-soc-with-two-way-wireless-telemetry-for-treatment-of-neurological-disorders/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Block diagram of logarithmic digital filters.",
+        "image": "papers/2012-a-wirelessly-powered-log-based-closed-loop-deep-brain-stimulation-soc-with-two-way-wireless-telemetry-for-treatment-of-neurological-disorders/figures/figure_03.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Measured stimulation current waveforms at 27˚C.",
+        "image": "papers/2012-a-wirelessly-powered-log-based-closed-loop-deep-brain-stimulation-soc-with-two-way-wireless-telemetry-for-treatment-of-neurological-disorders/figures/figure_05.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Measured performance of RF transmitter at 27˚C.",
+        "image": "papers/2012-a-wirelessly-powered-log-based-closed-loop-deep-brain-stimulation-soc-with-two-way-wireless-telemetry-for-treatment-of-neurological-disorders/figures/figure_06.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Die photo and power breakdown for the prototype system.",
+        "image": "papers/2012-a-wirelessly-powered-log-based-closed-loop-deep-brain-stimulation-soc-with-two-way-wireless-telemetry-for-treatment-of-neurological-disorders/figures/figure_07.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Measured performance of AFE (LNAs+log-ADC) and logarithmic digital low-pass and high-pass filters at 27˚C.",
+        "image": "papers/2012-a-wirelessly-powered-log-based-closed-loop-deep-brain-stimulation-soc-with-two-way-wireless-telemetry-for-treatment-of-neurological-disorders/figures/figure_04.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2012-a-wirelessly-powered-log-based-closed-loop-deep-brain-stimulation-soc-with-two-way-wireless-telemetry-for-treatment-of-neurological-disorders/analysis.md",
+    "paper_md_path": "papers/2012-a-wirelessly-powered-log-based-closed-loop-deep-brain-stimulation-soc-with-two-way-wireless-telemetry-for-treatment-of-neurological-disorders/paper.md",
+    "pdf_path": "papers/2012-a-wirelessly-powered-log-based-closed-loop-deep-brain-stimulation-soc-with-two-way-wireless-telemetry-for-treatment-of-neurological-disorders/paper.pdf"
   },
   {
     "slug": "2012-an-energy-efficient-adiabatic-electrode-stimulator-with-inductive-energy-recycling-and-feedback-current-regulation",
@@ -9622,6 +9951,190 @@
     "analysis_path": "papers/2012-an-energy-efficient-dynamic-voltage-scaling-neural-stimulator-for-a-proprioceptive-prosthesis/analysis.md",
     "paper_md_path": "papers/2012-an-energy-efficient-dynamic-voltage-scaling-neural-stimulator-for-a-proprioceptive-prosthesis/paper.md",
     "pdf_path": "papers/2012-an-energy-efficient-dynamic-voltage-scaling-neural-stimulator-for-a-proprioceptive-prosthesis/paper.pdf"
+  },
+  {
+    "slug": "2012-an-implantable-3-d-vestibular-stimulator-with-neural-recording",
+    "title": "An Implantable 3-D Vestibular Stimulator with Neural Recording",
+    "authors": "Dai Jiang, Andreas Demosthenous, Timothy A. Perkins, Dominik Cirmirakis, Xiao Liu, and Nick Donaldson",
+    "affiliations": "1: Dept. of Electronic and Electrical Engineering, University College London, London WC1E 7JE, UK; 2: Dept. of Medical Physics and Bioengineering, University College London, London WC1E 6BT, UK; 3: School of Engineering and Design, Brunel University, Uxbridge, UB8 3PH, UK",
+    "publication": "IEEE Conference Proceedings (ISBN 978-1-4673-2213-3/12)",
+    "year": 2012,
+    "doi": "",
+    "tldr": "- Presents a three-ASIC (1 Master, 2 Slaves) implantable 3-D vestibular stimulator fabricated in X-FAB 0.6-μm HV CMOS that delivers independent parallel biphasic stimulation to all three semicircular canals.\n- Implements a switched-capacitor power-isolation technique (using 2 μF storage capacitors and integrated HV power switches) to cut off inter-canal current return paths during overlapping stimulation pulses.\n- Integrates a real-time neural recording front-end (INA, LPF, and bypassable PGA) on the Master ASIC to monitor neural responses in a programmable window between biphasic pulses.\n- Demonstrates in physiological saline that switched-capacitor isolation reduces inter-canal charge loss from ~6 nC (~15%) down to < 1 nC during overlapping 200 μA, 200 μs pulses across a 1.5 mm gap.\n- Achieves ≤ 1 mA biphasic stimulation at 1–500 pps (≤ 0.5 pps resolution) and consumes 29.7 mW at 1 mA stimulus on all three canals with a 19.2 ms recording window.",
+    "structured_digest": {},
+    "archetype": {
+      "id": "qcs",
+      "name": "Charge-Controlled & Switched-Capacitor",
+      "badge": "Charge-Metering",
+      "color": "#06b6d4",
+      "description": "Flying-capacitor charge redistribution, charge-metering packets, and multi-phase capacitive pumps ensuring inherent charge neutrality."
+    },
+    "technology": "X-FAB 0.6 µm HV CMOS",
+    "voltage_compliance": "Bounded by supply (5 V)",
+    "supply_voltage": "5 V (digital circuits, DAC, amplifier)<br>12 V (stimulator output stage)<br>(Slave ASICs are supplied by the Master ASIC at 12 V)",
+    "max_current": "≤ 1 mA",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Master ASIC: 21.42 mm²<br>Slave ASIC: 3.90 mm²",
+    "standby_power": "29.7 mW @ 1 mA stimulus on all three canals and 19.2 ms recording window",
+    "validation_model": "In-Vitro Saline / MEA",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "System architecture of the implantable vestibular stimulation system with presence of an inductive coil and three sets of electrodes.",
+        "image": "papers/2012-an-implantable-3-d-vestibular-stimulator-with-neural-recording/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Circuit of the Master stimulator unit with recording amplifier.",
+        "image": "papers/2012-an-implantable-3-d-vestibular-stimulator-with-neural-recording/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "State machine for stimulation control in the Master management unit.",
+        "image": "papers/2012-an-implantable-3-d-vestibular-stimulator-with-neural-recording/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "State machine for stimulation control in the Slave management unit.",
+        "image": "papers/2012-an-implantable-3-d-vestibular-stimulator-with-neural-recording/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Block diagram of the recording unit.",
+        "image": "papers/2012-an-implantable-3-d-vestibular-stimulator-with-neural-recording/figures/figure_05.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "Oscillogram showing the current pulses on both the Master (Canal 1) and Slave ASIC (Canal 2): (a) without the switched-capacitor arrangement; (b) with the switched-capacitor arrangement.",
+        "image": "papers/2012-an-implantable-3-d-vestibular-stimulator-with-neural-recording/figures/figure_08.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Oscillogram showing current pulses from the Master and Slave ASICs and the amplifier output.",
+        "image": "papers/2012-an-implantable-3-d-vestibular-stimulator-with-neural-recording/figures/figure_07.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": "I",
+        "caption": "SUMMARY OF FEATURES AND PERORMANCE",
+        "image": "papers/2012-an-implantable-3-d-vestibular-stimulator-with-neural-recording/tables/table_01.png",
+        "md_file": "papers/2012-an-implantable-3-d-vestibular-stimulator-with-neural-recording/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2012-an-implantable-3-d-vestibular-stimulator-with-neural-recording/analysis.md",
+    "paper_md_path": "papers/2012-an-implantable-3-d-vestibular-stimulator-with-neural-recording/paper.md",
+    "pdf_path": "papers/2012-an-implantable-3-d-vestibular-stimulator-with-neural-recording/paper.pdf"
+  },
+  {
+    "slug": "2012-animal-experiments-with-the-microelectronics-neural-bridge-ic",
+    "title": "Animal Experiments with the Microelectronics Neural Bridge IC",
+    "authors": "Wenyuan Li\\, Fei Pei, Zhigong Wang (Senior Member, IEEE), Xiaoying Lü",
+    "affiliations": "Institute of RF- & OE-ICs, Southeast University, 210096 Nanjing, China (W. Li, F. Pei, Z. Wang); State Key Laboratory of Bioelectronics, Southeast University, 210096 Nanjing, China (X. Lü)",
+    "publication": "34th Annual International Conference of the IEEE EMBS (San Diego, California USA, 28 August – 1 September, 2012)",
+    "year": 2012,
+    "doi": "",
+    "tldr": "- **Problem:** Damaged nerves cannot be reliably bridged by traditional surgery or physical training alone, and implantable neural bridge electronics must amplify weak low-frequency neural signals (400 Hz–4 kHz) despite high CMOS $1/f$ noise, 1–2 V electrode DC offsets, and strong myoelectric/biological interference.\n- **Method:** A microelectronics neural bridge IC is designed in a CSMC 0.5 µm CMOS process (1050 µm × 850 µm layout) integrating a 3-op-amp instrumentation amplifier detector, an op-amp scaling amplifier with off-chip adjustable gain ($R$), a DC offset compensating loop with off-chip 33 nF capacitor ($C$, $-3\\text{ dB}$ cutoff at 100 Hz), and a unit-gain buffer stimulation stage, built around low-noise telescopic op-amps and constant-$g_m$ rail-to-rail op-amps.\n- **Main results:** Post-layout Spectre simulation shows 145 dB system CMRR and 4.57 mW DC power consumption at $\\pm 2.5\\text{ V}$; benchtop testing confirms amplification of a 1 mV, 1 kHz sinusoidal input; and an in vivo two-toad sciatic-nerve bridging experiment at a chip gain of 7000 (~1 V peak-to-peak output) demonstrates synchronized left-hind-leg withdrawal in the spinal-cord-lesioned controlled toad when the source toad is stimulated with 5% acetum.\n- **Significance:** Provides end-to-end silicon-to-animal functional validation of an integrated CMOS neural bridge module capable of detecting endogenous sciatic action potentials and driving functional electrical stimulation across severed neural pathways.",
+    "structured_digest": {
+      "problem": "Damaged nerves cannot be reliably bridged by traditional surgery or physical training alone, and implantable neural bridge electronics must amplify weak low-frequency neural signals (400 Hz–4 kHz) despite high CMOS $1/f$ noise, 1–2 V electrode DC offsets, and strong myoelectric/biological interference.",
+      "method": "A microelectronics neural bridge IC is designed in a CSMC 0.5 µm CMOS process (1050 µm × 850 µm layout) integrating a 3-op-amp instrumentation amplifier detector, an op-amp scaling amplifier with off-chip adjustable gain ($R$), a DC offset compensating loop with off-chip 33 nF capacitor ($C$, $-3\\text{ dB}$ cutoff at 100 Hz), and a unit-gain buffer stimulation stage, built around low-noise telescopic op-amps and constant-$g_m$ rail-to-rail op-amps.\n- **Main results:** Post-layout Spectre simulation shows 145 dB system CMRR and 4.57 mW DC power consumption at $\\pm 2.5\\text{ V}$; benchtop testing confirms amplification of a 1 mV, 1 kHz sinusoidal input; and an in vivo two-toad sciatic-nerve bridging experiment at a chip gain of 7000 (~1 V peak-to-peak output) demonstrates synchronized left-hind-leg withdrawal in the spinal-cord-lesioned controlled toad when the source toad is stimulated with 5% acetum.",
+      "result": "** Post-layout Spectre simulation shows 145 dB system CMRR and 4.57 mW DC power consumption at $\\pm 2.5\\text{ V}$; benchtop testing confirms amplification of a 1 mV, 1 kHz sinusoidal input; and an in vivo two-toad sciatic-nerve bridging experiment at a chip gain of 7000 (~1 V peak-to-peak output) demonstrates synchronized left-hind-leg withdrawal in the spinal-cord-lesioned controlled toad when the source toad is stimulated with 5% acetum.",
+      "significance": "Provides end-to-end silicon-to-animal functional validation of an integrated CMOS neural bridge module capable of detecting endogenous sciatic action potentials and driving functional electrical stimulation across severed neural pathways."
+    },
+    "archetype": {
+      "id": "ccs",
+      "name": "Current-Controlled Stimulator (CCS)",
+      "badge": "Current-Mode",
+      "color": "#3b82f6",
+      "description": "Current-DAC or current-source output stages delivering programmable biphasic/monophasic rectangular current pulses with active or passive charge balancing."
+    },
+    "technology": "0.5 µm CMOS",
+    "voltage_compliance": "Bounded by supply (± 2.5 V)",
+    "supply_voltage": "± 2.5 V",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "0.613 mW",
+    "validation_model": "In-Vivo Biological",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "SYSTEM DIAGRAM OF THE",
+        "image": "papers/2012-animal-experiments-with-the-microelectronics-neural-bridge-ic/figures/figure_01.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "IC LAYOUT",
+        "image": "papers/2012-animal-experiments-with-the-microelectronics-neural-bridge-ic/figures/figure_04.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "SCHEMATIC OF LOW NOISE OP-AMP",
+        "image": "papers/2012-animal-experiments-with-the-microelectronics-neural-bridge-ic/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "SCHEMATIC OF CONSTANT-GM RAIL-TO-RAIL",
+        "image": "papers/2012-animal-experiments-with-the-microelectronics-neural-bridge-ic/figures/figure_03.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "THE DIAGRAM OF THE NEURAL REGENERATION",
+        "image": "papers/2012-animal-experiments-with-the-microelectronics-neural-bridge-ic/figures/figure_07.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "THE DIAGRAM OF THE CHIP’ PADS",
+        "image": "papers/2012-animal-experiments-with-the-microelectronics-neural-bridge-ic/figures/figure_05.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "THE PHOTO OF THE NEURAL REGENERATION MODULE",
+        "image": "papers/2012-animal-experiments-with-the-microelectronics-neural-bridge-ic/figures/figure_08.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "THE OUTPUT SIGNAL FOR THE INPUT SIGNAL AMPLITUDE OF 1 MV, FREQUENCY OF 1 KHZ SINUSOIDAL",
+        "image": "papers/2012-animal-experiments-with-the-microelectronics-neural-bridge-ic/figures/figure_06.png"
+      },
+      {
+        "figure_number": "9",
+        "caption": "PHOTO OF THE ANIMAL EXPERIMENT",
+        "image": "papers/2012-animal-experiments-with-the-microelectronics-neural-bridge-ic/figures/figure_09.png"
+      },
+      {
+        "figure_number": "10",
+        "caption": "THE ACTION POTENTIAL SIGNAL DETECTED",
+        "image": "papers/2012-animal-experiments-with-the-microelectronics-neural-bridge-ic/figures/figure_10.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": "1",
+        "caption": "POST-SIMULATION RESULTS OF LOW NOISE OPAMP",
+        "image": "papers/2012-animal-experiments-with-the-microelectronics-neural-bridge-ic/tables/table_01.png",
+        "md_file": "papers/2012-animal-experiments-with-the-microelectronics-neural-bridge-ic/tables/table_01.md"
+      },
+      {
+        "table_number": "2",
+        "caption": "POST-SIMULATION RESULTS OF CONSTANT-GM",
+        "image": "papers/2012-animal-experiments-with-the-microelectronics-neural-bridge-ic/tables/table_01.png",
+        "md_file": "papers/2012-animal-experiments-with-the-microelectronics-neural-bridge-ic/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2012-animal-experiments-with-the-microelectronics-neural-bridge-ic/analysis.md",
+    "paper_md_path": "papers/2012-animal-experiments-with-the-microelectronics-neural-bridge-ic/paper.md",
+    "pdf_path": "papers/2012-animal-experiments-with-the-microelectronics-neural-bridge-ic/paper.pdf"
   },
   {
     "slug": "2013-64-channel-uwb-wireless-neural-vector-analyzer-soc-with-a-closed-loop-phase-synchrony-triggered-neurostimulator",
