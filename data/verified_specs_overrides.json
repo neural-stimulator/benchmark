@@ -120,7 +120,9 @@
     "max_current": "4 mA"
   },
   "2016-22-6-a-22v-compliant-56-w-active-charge-balancer-enabling-100-charge-compensation-even-in-monophasic-and-36-amplitude-correction-in-biphasic-neural-stimu": {
-    "area_per_channel": "0.55 mm² (Chip 1) / 0.26 mm² (Chip 2)"
+    "area_per_channel": "0.55 mm² (Chip 1) / 0.26 mm² (Chip 2)",
+    "supply_voltage": "3 V / 22 V",
+    "max_current": "5.12 mA"
   },
   "2016-design-and-analysis-of-a-high-bandwidth-rectifying-regulator-with-pwm-and-pfm-modes": {
     "standby_power": "19 µW (PWM)"
@@ -445,5 +447,21 @@
   },
   "2010-a-cmos-based-multichip-flexible-retinal-stimulator-for-simultaneous-multi-site-stimulation": {
     "max_current": "1.05 mA (50–400 µA)"
+  },
+  "2012-a-high-performance-cmos-reference-current-generator-with-negative-feedback-loop-for-biomedical-neural-stimulator": {
+    "area_per_channel": "6175 µm²"
+  },
+  "2012-a-wirelessly-powered-log-based-closed-loop-deep-brain-stimulation-soc-with-two-way-wireless-telemetry-for-treatment-of-neurological-disorders": {
+    "area_per_channel": "2 × 2 mm² (total)",
+    "supply_voltage": "5 V (DAC) / RF",
+    "efficiency": "52% (rectifier)"
+  },
+  "2012-biphasic-stimulator-circuit-for-a-wide-range-of-electrode-tissue-impedance-dedicated-to-cochlear-implants": {
+    "efficiency": "48%",
+    "residual_charge_after_charge_balancing": "-7.4 pC",
+    "residual_dc_current_error_after_charge_balancing": "0.2–12 nA (0.02%)"
+  },
+  "2014-18-2-a-fully-implantable-cochlear-implant-soc-with-piezoelectric-middle-ear-sensor-and-energy-efficient-stimulation-in-0-18-m-hvcmos": {
+    "supply_voltage": "0.6 V / 1.5 V / 3.3 V / 5–10 V (VMID)"
   }
 }

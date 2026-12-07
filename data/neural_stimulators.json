@@ -9604,15 +9604,15 @@
       "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
     },
     "technology": "180 nm CMOS",
-    "voltage_compliance": "Not reported",
-    "supply_voltage": "Not reported",
+    "voltage_compliance": "Bounded by supply (5 V)",
+    "supply_voltage": "5 V (DAC) / RF",
     "max_current": "116 µA",
     "efficiency": "52% @ ILOAD = 350 µA",
     "num_channels": "1",
     "charge_balancing": "Passive Shorting",
     "residual_charge_after_charge_balancing": null,
     "residual_dc_current_error_after_charge_balancing": null,
-    "area_per_channel": "Not reported",
+    "area_per_channel": "2 × 2 mm² (total)",
     "standby_power": "468 µW",
     "validation_model": "Bench Electrical (Dummy Load)",
     "artifact_tolerance": "N/A (Stimulator Only)",
@@ -10157,7 +10157,7 @@
     "voltage_compliance": "Bounded by supply (18 V)",
     "supply_voltage": "18 V",
     "max_current": "10 µA",
-    "efficiency": "Not reported",
+    "efficiency": "48%",
     "num_channels": "1",
     "charge_balancing": "Passive Shorting",
     "residual_charge_after_charge_balancing": "7.4 pC",
@@ -11384,6 +11384,187 @@
     "analysis_path": "papers/2013-64-channel-uwb-wireless-neural-vector-analyzer-soc-with-a-closed-loop-phase-synchrony-triggered-neurostimulator/analysis.md",
     "paper_md_path": "papers/2013-64-channel-uwb-wireless-neural-vector-analyzer-soc-with-a-closed-loop-phase-synchrony-triggered-neurostimulator/paper.md",
     "pdf_path": "papers/2013-64-channel-uwb-wireless-neural-vector-analyzer-soc-with-a-closed-loop-phase-synchrony-triggered-neurostimulator/paper.pdf"
+  },
+  {
+    "slug": "2013-a-16-channel-neural-stimulator-with-dac-sharing-scheme-for-visual-prostheses",
+    "title": "A 16-channel Neural Stimulator with DAC Sharing Scheme for Visual Prostheses",
+    "authors": "Kyomuk Lim, Jindeok Seo, Changho Seok, and Hyoungho Ko",
+    "affiliations": "1. Graduate School of Advanced Electronic Circuit Substrate Engineering, Chungnam National University, Daejeon, Korea; 2. Department of Electronics, Chungnam National University, Daejeon, Korea (`hhko@cnu.ac.kr`)",
+    "publication": "IEEE Conference Proceedings (ISBN 978-1-4673-5762-3)",
+    "year": 2013,
+    "doi": "",
+    "tldr": "- Problem: Conventional implantable visual prosthesis stimulator ICs place a dedicated DAC inside every unit pixel, consuming excessive silicon area and limiting channel-count scaling for high-resolution retinal stimulation.\n- Method: A 16-channel current-mode neural stimulator IC in standard 0.18 μm 1P6M CMOS shares a single 6-bit current-mode DAC across all pixels using an in-pixel sample-and-hold (S&H) switch (`SEL`) and holding capacitor (`C_HOLD`), paired with a compact `PUSH`/`PUSHB`-controlled biphasic current driver.\n- Main result: The DAC-sharing architecture reduces the 16-channel stimulator pixel array layout area to 26% of a conventional per-pixel-DAC design (437 μm × 501 μm total chip area excluding I/O cells), maintains simultaneous multi-pixel stimulation, and exhibits +2.3% to +1% output current deviation across 10 kΩ–50 kΩ load impedances at 30 μA.\n- Why it matters: Area savings scale with channel count (projected 79% area reduction at 1024 channels), enabling higher-density retinal stimulator arrays within strict implantable die-size constraints.",
+    "structured_digest": {
+      "problem": "Conventional implantable visual prosthesis stimulator ICs place a dedicated DAC inside every unit pixel, consuming excessive silicon area and limiting channel-count scaling for high-resolution retinal stimulation.\n- Method: A 16-channel current-mode neural stimulator IC in standard 0.18 μm 1P6M CMOS shares a single 6-bit current-mode DAC across all pixels using an in-pixel sample-and-hold (S&H) switch (`SEL`) and holding capacitor (`C_HOLD`), paired with a compact `PUSH`/`PUSHB`-controlled biphasic current driver.\n- Main result: The DAC-sharing architecture reduces the 16-channel stimulator pixel array layout area to 26% of a conventional per-pixel-DAC design (437 μm × 501 μm total chip area excluding I/O cells), maintains simultaneous multi-pixel stimulation, and exhibits +2.3% to +1% output current deviation across 10 kΩ–50 kΩ load impedances at 30 μA.\n- Why it matters: Area savings scale with channel count (projected 79% area reduction at 1024 channels), enabling higher-density retinal stimulator arrays within strict implantable die-size constraints.",
+      "method": "A 16-channel current-mode neural stimulator IC in standard 0.18 μm 1P6M CMOS shares a single 6-bit current-mode DAC across all pixels using an in-pixel sample-and-hold (S&H) switch (`SEL`) and holding capacitor (`C_HOLD`), paired with a compact `PUSH`/`PUSHB`-controlled biphasic current driver.\n- Main result: The DAC-sharing architecture reduces the 16-channel stimulator pixel array layout area to 26% of a conventional per-pixel-DAC design (437 μm × 501 μm total chip area excluding I/O cells), maintains simultaneous multi-pixel stimulation, and exhibits +2.3% to +1% output current deviation across 10 kΩ–50 kΩ load impedances at 30 μA.\n- Why it matters: Area savings scale with channel count (projected 79% area reduction at 1024 channels), enabling higher-density retinal stimulator arrays within strict implantable die-size constraints.",
+      "result": "The DAC-sharing architecture reduces the 16-channel stimulator pixel array layout area to 26% of a conventional per-pixel-DAC design (437 μm × 501 μm total chip area excluding I/O cells), maintains simultaneous multi-pixel stimulation, and exhibits +2.3% to +1% output current deviation across 10 kΩ–50 kΩ load impedances at 30 μA.\n- Why it matters: Area savings scale with channel count (projected 79% area reduction at 1024 channels), enabling higher-density retinal stimulator arrays within strict implantable die-size constraints."
+    },
+    "archetype": {
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
+    },
+    "technology": "0.18 µm 1P6M CMOS",
+    "voltage_compliance": "Not reported",
+    "supply_voltage": "Not reported",
+    "max_current": "±40 µA",
+    "efficiency": "Not reported",
+    "num_channels": "16",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "Bench Electrical (Dummy Load)",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Concept of visual prostheses",
+        "image": "papers/2013-a-16-channel-neural-stimulator-with-dac-sharing-scheme-for-visual-prostheses/figures/figure_01.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "DAC Sharing scheme",
+        "image": "papers/2013-a-16-channel-neural-stimulator-with-dac-sharing-scheme-for-visual-prostheses/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Biphasic current driver circuit",
+        "image": "papers/2013-a-16-channel-neural-stimulator-with-dac-sharing-scheme-for-visual-prostheses/figures/figure_04.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Top level architecture of stimulator IC.",
+        "image": "papers/2013-a-16-channel-neural-stimulator-with-dac-sharing-scheme-for-visual-prostheses/figures/figure_02.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Biphasic current flow",
+        "image": "papers/2013-a-16-channel-neural-stimulator-with-dac-sharing-scheme-for-visual-prostheses/figures/figure_05.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "Stimulation current with varying load impedance",
+        "image": "papers/2013-a-16-channel-neural-stimulator-with-dac-sharing-scheme-for-visual-prostheses/figures/figure_08.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Stimulation current with pixel select signal",
+        "image": "papers/2013-a-16-channel-neural-stimulator-with-dac-sharing-scheme-for-visual-prostheses/figures/figure_06.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Output stimulation current with increasing DAC input",
+        "image": "papers/2013-a-16-channel-neural-stimulator-with-dac-sharing-scheme-for-visual-prostheses/figures/figure_07.png"
+      },
+      {
+        "figure_number": "9",
+        "caption": "16-channel neural stimulator layout",
+        "image": "papers/2013-a-16-channel-neural-stimulator-with-dac-sharing-scheme-for-visual-prostheses/figures/figure_09.png"
+      },
+      {
+        "figure_number": "10",
+        "caption": "Estimated stimulator pixel array size",
+        "image": "papers/2013-a-16-channel-neural-stimulator-with-dac-sharing-scheme-for-visual-prostheses/figures/figure_10.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": "I",
+        "caption": "SIZE OF DAC AND BIPHASIC CURRENT DRIVER",
+        "image": "papers/2013-a-16-channel-neural-stimulator-with-dac-sharing-scheme-for-visual-prostheses/tables/table_01.png",
+        "md_file": "papers/2013-a-16-channel-neural-stimulator-with-dac-sharing-scheme-for-visual-prostheses/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2013-a-16-channel-neural-stimulator-with-dac-sharing-scheme-for-visual-prostheses/analysis.md",
+    "paper_md_path": "papers/2013-a-16-channel-neural-stimulator-with-dac-sharing-scheme-for-visual-prostheses/paper.md",
+    "pdf_path": "papers/2013-a-16-channel-neural-stimulator-with-dac-sharing-scheme-for-visual-prostheses/paper.pdf"
+  },
+  {
+    "slug": "2013-a-7-8v-neurostimulator-based-on-cascoded-low-voltage-silicon-on-sapphire-mos-transistors",
+    "title": "A 7.8V Neurostimulator Based on Cascoded Low Voltage Silicon-on-Sapphire MOS Transistors",
+    "authors": "Cesar Rodrigues, Asish Zac Alex, Torsten Lehmann",
+    "affiliations": "Gmicro - Center of Technology, Federal University of Santa Maria, Santa Maria, Brazil (C. Rodrigues); School of Electrical Engineering and Telecommunication, The University of New South Wales, Sydney, Australia (A. Z. Alex, T. Lehmann)",
+    "publication": "2013 IEEE 56th International Midwest Symposium on Circuits and Systems (MWSCAS)",
+    "year": 2013,
+    "doi": "10.1109/MWSCAS.2013.6674642",
+    "tldr": "- **Problem:** Implantable retinal neurostimulators require >5 V compliance to drive high-impedance microelectrodes, whereas biocompatible Silicon-on-Sapphire (SoS) CMOS processes (e.g., 0.5 µm UltraCMOS) are limited to 3.3 V maximum transistor ratings.\n- **Method:** A 7.8 V H-bridge stimulator is implemented using only standard 3.3 V low-voltage transistors in a 0.5 µm/FC SoS process, combining 4-transistor cascoded NMOS/PMOS switches with diode-connected MOS voltage-divider biasing, a 5-bit current-steering DAC, and two-stage modified charge-pump clock level-shifters.\n- **Main result:** Post-layout simulations (with extracted parasitics and pads) demonstrate biphasic stimulation currents up to 1 mA across a 7.8 V supply span (+5.2 V to −2.6 V) while keeping every transistor's $V_{DS} < 2.6\\text{ V}$, achieving 52.1% full-scale efficiency at 13 mW power consumption in an area $< 55,620\\text{ }\\mu\\text{m}^2$ ($< 206 \\times 270\\text{ }\\mu\\text{m}^2$).\n- **Why it matters:** Avoiding high-voltage process modifications lowers fabrication cost and enables compact, biocompatible, mechanically robust SoS retinal implants with >22× smaller area than prior charge-pump-based HV stimulators.",
+    "structured_digest": {
+      "problem": "Implantable retinal neurostimulators require >5 V compliance to drive high-impedance microelectrodes, whereas biocompatible Silicon-on-Sapphire (SoS) CMOS processes (e.g., 0.5 µm UltraCMOS) are limited to 3.3 V maximum transistor ratings.",
+      "method": "A 7.8 V H-bridge stimulator is implemented using only standard 3.3 V low-voltage transistors in a 0.5 µm/FC SoS process, combining 4-transistor cascoded NMOS/PMOS switches with diode-connected MOS voltage-divider biasing, a 5-bit current-steering DAC, and two-stage modified charge-pump clock level-shifters.",
+      "result": "Post-layout simulations (with extracted parasitics and pads) demonstrate biphasic stimulation currents up to 1 mA across a 7.8 V supply span (+5.2 V to −2.6 V) while keeping every transistor's $V_{DS} < 2.6\\text{ V}$, achieving 52.1% full-scale efficiency at 13 mW power consumption in an area $< 55,620\\text{ }\\mu\\text{m}^2$ ($< 206 \\times 270\\text{ }\\mu\\text{m}^2$).\n- **Why it matters:** Avoiding high-voltage process modifications lowers fabrication cost and enables compact, biocompatible, mechanically robust SoS retinal implants with >22× smaller area than prior charge-pump-based HV stimulators."
+    },
+    "archetype": {
+      "id": "hv_bcd",
+      "name": "High-Voltage BCD & Output Drivers",
+      "badge": "High-Voltage",
+      "color": "#f59e0b",
+      "description": "High-voltage BCD, DMOS, or stacked CMOS drivers providing >12V to 100V compliance for high-impedance microelectrodes and deep neural tissue."
+    },
+    "technology": "0.5 µm (SoS)",
+    "voltage_compliance": ">5 V",
+    "supply_voltage": "9.9 V",
+    "max_current": "1000 µa",
+    "efficiency": "52.1 %",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "<55 µm²,620",
+    "standby_power": "13 mW",
+    "validation_model": "Simulation Only",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Block diagram of the stimulator. Main blocks are: \"High-voltage\" NMOS (N) and PMOS (P) current sources, clock level shifters, and",
+        "image": "papers/2013-a-7-8v-neurostimulator-based-on-cascoded-low-voltage-silicon-on-sapphire-mos-transistors/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Schematic diagrams of: a) \"N\", and b) \"P\" high-voltage switches. c) Voltages transitions on indicated nodes of the \"P\" current source",
+        "image": "papers/2013-a-7-8v-neurostimulator-based-on-cascoded-low-voltage-silicon-on-sapphire-mos-transistors/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Schematics of the DAC used to control the amplitude of IST.",
+        "image": "papers/2013-a-7-8v-neurostimulator-based-on-cascoded-low-voltage-silicon-on-sapphire-mos-transistors/figures/figure_03.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Principal waveforms from the circuit: (a) Shifted clock signals for controling (b) the stimulation current IST. Voltage drops from all transistors at (c) N0 and (d) P0 for decreasing stimulation currents being set",
+        "image": "papers/2013-a-7-8v-neurostimulator-based-on-cascoded-low-voltage-silicon-on-sapphire-mos-transistors/figures/figure_05.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "a) Clock level-shifter block. b) Representation of input clock signal 0,1, voltage at C+, and shifted clock signal 0,1. c) The charge-pump",
+        "image": "papers/2013-a-7-8v-neurostimulator-based-on-cascoded-low-voltage-silicon-on-sapphire-mos-transistors/figures/figure_04.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Electric model for the electrode-tissue interface.",
+        "image": "papers/2013-a-7-8v-neurostimulator-based-on-cascoded-low-voltage-silicon-on-sapphire-mos-transistors/figures/figure_06.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Circuit layout.",
+        "image": "papers/2013-a-7-8v-neurostimulator-based-on-cascoded-low-voltage-silicon-on-sapphire-mos-transistors/figures/figure_07.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": "I",
+        "caption": "STIMULATOR CHARACTERISTICS",
+        "image": "papers/2013-a-7-8v-neurostimulator-based-on-cascoded-low-voltage-silicon-on-sapphire-mos-transistors/tables/table_01.png",
+        "md_file": "papers/2013-a-7-8v-neurostimulator-based-on-cascoded-low-voltage-silicon-on-sapphire-mos-transistors/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2013-a-7-8v-neurostimulator-based-on-cascoded-low-voltage-silicon-on-sapphire-mos-transistors/analysis.md",
+    "paper_md_path": "papers/2013-a-7-8v-neurostimulator-based-on-cascoded-low-voltage-silicon-on-sapphire-mos-transistors/paper.md",
+    "pdf_path": "papers/2013-a-7-8v-neurostimulator-based-on-cascoded-low-voltage-silicon-on-sapphire-mos-transistors/paper.pdf"
   },
   {
     "slug": "2013-a-fully-integrated-high-compliance-voltage-soc-for-epi-retinal-and-neural-prostheses",
@@ -13364,7 +13545,7 @@
     },
     "technology": "0.35 µm CMOS",
     "voltage_compliance": "22 V",
-    "supply_voltage": "Not reported",
+    "supply_voltage": "3 V / 22 V",
     "max_current": "±500 µA",
     "efficiency": "Not reported",
     "num_channels": "1",
