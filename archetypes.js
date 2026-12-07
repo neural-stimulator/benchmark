@@ -343,7 +343,9 @@ function groupPointsByFabrication(circuits, mapper) {
  * @param {'max'|'min'} yDir - Optimization direction for Y axis
  */
 function withParetoEnvelope(datasets, xDir = 'max', yDir = 'max') {
-  const allPts = datasets.flatMap(ds => ds.data || []);
+  const allPts = datasets
+    .flatMap(ds => ds.data || [])
+    .filter(pt => pt.fabStatus !== 'simulation');
   if (allPts.length < 2) return datasets;
 
   const sorted = [...allPts].sort((a, b) => {
@@ -404,7 +406,7 @@ function updateZoomLabel(canvasId, chart) {
   }
 }
 
-window.zoomChart = function(canvasId, factor) {
+window.zoomChart = function (canvasId, factor) {
   const chart = window.CHART_INSTANCES[canvasId];
   if (!chart) return;
 
@@ -446,7 +448,7 @@ window.zoomChart = function(canvasId, factor) {
   }
 };
 
-window.resetChartZoom = function(canvasId) {
+window.resetChartZoom = function (canvasId) {
   const chart = window.CHART_INSTANCES[canvasId];
   if (!chart) return;
   if (typeof chart.resetZoom === 'function') {
@@ -467,7 +469,7 @@ window.resetChartZoom = function(canvasId) {
   if (lbl) lbl.textContent = '100%';
 };
 
-window.downloadChartPng = function(canvasId, filename) {
+window.downloadChartPng = function (canvasId, filename) {
   const canvas = document.getElementById(canvasId);
   if (!canvas) return;
 
@@ -489,7 +491,7 @@ window.downloadChartPng = function(canvasId, filename) {
   a.remove();
 };
 
-window.exportChartSvg = function(canvasId, filename) {
+window.exportChartSvg = function (canvasId, filename) {
   const canvas = document.getElementById(canvasId);
   if (!canvas) return;
 
@@ -551,10 +553,10 @@ function getCommonOptions(xLabel, yLabel, xType = 'linear', yType = 'linear', sh
             enabled: true
           },
           mode: 'xy',
-          onZoom: function({ chart }) {
+          onZoom: function ({ chart }) {
             updateZoomLabel(chart.canvas.id, chart);
           },
-          onZoomComplete: function({ chart }) {
+          onZoomComplete: function ({ chart }) {
             updateZoomLabel(chart.canvas.id, chart);
           }
         }
@@ -571,14 +573,14 @@ function getCommonOptions(xLabel, yLabel, xType = 'linear', yType = 'linear', sh
         boxPadding: 4,
         cornerRadius: 4,
         callbacks: {
-          title: function(items) {
+          title: function (items) {
             const raw = items[0].raw;
             if (raw && raw.isTrendline) {
               return 'Stevenson Scaling Frontier (~3.2 yr doubling)';
             }
             return raw && raw.title ? raw.title.slice(0, 52) + (raw.title.length > 52 ? '...' : '') : 'Circuit';
           },
-          label: function(item) {
+          label: function (item) {
             const raw = item.raw;
             if (raw && raw.isTrendline) {
               return [

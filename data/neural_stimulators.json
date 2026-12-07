@@ -13396,18 +13396,17 @@
   },
   {
     "slug": "2014-a-1-6-ns-16-w-30v-gm-c-integrator-for-offset-voltage-monitoring-in-neural-stimulators",
-    "title": "A 1.6 nS, 16 μW, 30 V Gm-C Integrator for Offset Voltage Monitoring in Neural Stimulators",
-    "authors": "Natalie Muller, Yiannos Manoli, Matthias Kuhl",
-    "affiliations": "1. Fritz Huettinger Chair of Microelectronics, Department of Microsystems Engineering - IMTEK, University of Freiburg, Germany; 2. HSG-IMIT - Institute of Micromachining and Information Technology, Villingen-Schwenningen, Germany",
-    "publication": "IEEE International Symposium on Circuits and Systems (ISCAS)",
+    "title": "A 1.6 nS, 16 µW, 30 V Gm-C Integrator for Offset Voltage Monitoring in Neural Stimulators",
+    "authors": "Natalie Muller¹, Yiannos Manoli¹,², Matthias Kuhl¹",
+    "affiliations": "¹Fritz Huettinger Chair of Microelectronics, Department of Microsystems Engineering - IMTEK, University of Freiburg, Germany; ²HSG-IMIT - Institute of Micromachining and Information Technology, Villingen-Schwenningen, Germany",
+    "publication": "2014 IEEE International Symposium on Circuits and Systems (ISCAS)",
     "year": 2014,
-    "doi": "10.1109/ISCAS.2014.6865117",
-    "tldr": "- **Problem:** Implantable neural stimulators using biphasic current pulses suffer from fabrication-induced current mismatch, leaving a residual DC electrode voltage $U_{\\text{DC}}$ that can cause irreversible Faradaic reactions, electrode dissolution, and tissue damage if it exceeds safety limits ($\\pm 100\\text{ mV}$ around $U_{\\text{CM}}$).\n- **Method:** A fully differential open-loop $G_{\\text{m}}$-$C$ integrator in $0.35\\ \\mu\\text{m}$ HV CMOS (30 V supply) using cross-coupled differential input pairs (`M1`, `M2`) for current cancellation and 3rd-order distortion cancellation, combined with HV-PMOS/LV-NMOS cascode level shifting (`M3`, `M4`) and a DDA CMFB with a 7-bit offset-trimming DAC.\n- **Main result:** Achieves $G_{\\text{m}} = 1.6\\text{ nS}$, $C_{\\text{int}} = 12\\text{ pF}$, and $\\tau = 7.5\\text{ ms}$ over a $\\pm 3\\text{ V}$ linear input range (15 $\\pm$ 3 V input CM) shifted to a $1.65\\text{ V}$ LV output CM, consuming $16\\ \\mu\\text{W}$ (including DDA and DAC) and $0.39\\text{ mm}^2$ in analog-extracted layout simulations.\n- **Significance:** Enables active long-term charge balancing that directly interfaces a 30 V stimulation electrode node to 3.3 V post-processing circuitry with small on-chip capacitance and low power.",
+    "doi": "",
+    "tldr": "- **Problem:** Biphasic neural stimulators suffer from fabrication mismatch between positive and negative current pulses, causing residual DC electrode voltages ($U_{\\mathrm{DC}}$) that can exceed safe limits ($\\pm 100\\text{ mV}$) and cause irreversible Faradaic reactions, electrode dissolution, and tissue damage; monitoring this offset requires a high-voltage (30 V) compliant integrator with a millisecond-scale time constant, low power, and small die area.\n- **Method:** The authors design a fully differential open-loop $G_{\\mathrm{m}}$-$C$ integrator in 0.35 µm CMOS using cross-coupled differential input pairs operating in saturation with $3^{\\mathrm{rd}}$-order distortion cancellation, combined with a cascode HV-to-LV voltage level shift from a 15 V input common-mode (CM) to a 1.65 V output CM (3.3 V domain) regulated by a differential difference amplifier (DDA) CMFB and a 7-bit offset-compensation current DAC.\n- **Main result:** Analog layout-extracted BSIM simulations demonstrate $G_{\\mathrm{m}} = 1.6\\text{ nS}$ and $C_{\\mathrm{int}} = 12\\text{ pF}$ ($\\tau = 7.5\\text{ ms}$) over a $\\pm 3\\text{ V}$ linear input range (15±3 V), 56.9 dB mean DC gain, 89.9° phase margin, 21.3 Hz UGBW, 8.8 mV input-referred rms noise (0.1 Hz–10 kHz), 16 µW total power consumption (including DDA and DAC), and 0.39 mm² chip area.\n- **Why it matters:** Replacing large passive RC networks or off-chip DC-blocking capacitors with a compact, nano-siemens $G_{\\mathrm{m}}$-$C$ integrator enables fully integrated active charge balancing in 30 V implantable stimulators while bridging the 30 V electrode interface to low-power 3.3 V post-processing.",
     "structured_digest": {
-      "problem": "Implantable neural stimulators using biphasic current pulses suffer from fabrication-induced current mismatch, leaving a residual DC electrode voltage $U_{\\text{DC}}$ that can cause irreversible Faradaic reactions, electrode dissolution, and tissue damage if it exceeds safety limits ($\\pm 100\\text{ mV}$ around $U_{\\text{CM}}$).",
-      "method": "A fully differential open-loop $G_{\\text{m}}$-$C$ integrator in $0.35\\ \\mu\\text{m}$ HV CMOS (30 V supply) using cross-coupled differential input pairs (`M1`, `M2`) for current cancellation and 3rd-order distortion cancellation, combined with HV-PMOS/LV-NMOS cascode level shifting (`M3`, `M4`) and a DDA CMFB with a 7-bit offset-trimming DAC.",
-      "result": "Achieves $G_{\\text{m}} = 1.6\\text{ nS}$, $C_{\\text{int}} = 12\\text{ pF}$, and $\\tau = 7.5\\text{ ms}$ over a $\\pm 3\\text{ V}$ linear input range (15 $\\pm$ 3 V input CM) shifted to a $1.65\\text{ V}$ LV output CM, consuming $16\\ \\mu\\text{W}$ (including DDA and DAC) and $0.39\\text{ mm}^2$ in analog-extracted layout simulations.",
-      "significance": "Enables active long-term charge balancing that directly interfaces a 30 V stimulation electrode node to 3.3 V post-processing circuitry with small on-chip capacitance and low power."
+      "problem": "Biphasic neural stimulators suffer from fabrication mismatch between positive and negative current pulses, causing residual DC electrode voltages ($U_{\\mathrm{DC}}$) that can exceed safe limits ($\\pm 100\\text{ mV}$) and cause irreversible Faradaic reactions, electrode dissolution, and tissue damage; monitoring this offset requires a high-voltage (30 V) compliant integrator with a millisecond-scale time constant, low power, and small die area.",
+      "method": "The authors design a fully differential open-loop $G_{\\mathrm{m}}$-$C$ integrator in 0.35 µm CMOS using cross-coupled differential input pairs operating in saturation with $3^{\\mathrm{rd}}$-order distortion cancellation, combined with a cascode HV-to-LV voltage level shift from a 15 V input common-mode (CM) to a 1.65 V output CM (3.3 V domain) regulated by a differential difference amplifier (DDA) CMFB and a 7-bit offset-compensation current DAC.",
+      "result": "Analog layout-extracted BSIM simulations demonstrate $G_{\\mathrm{m}} = 1.6\\text{ nS}$ and $C_{\\mathrm{int}} = 12\\text{ pF}$ ($\\tau = 7.5\\text{ ms}$) over a $\\pm 3\\text{ V}$ linear input range (15±3 V), 56.9 dB mean DC gain, 89.9° phase margin, 21.3 Hz UGBW, 8.8 mV input-referred rms noise (0.1 Hz–10 kHz), 16 µW total power consumption (including DDA and DAC), and 0.39 mm² chip area.\n- **Why it matters:** Replacing large passive RC networks or off-chip DC-blocking capacitors with a compact, nano-siemens $G_{\\mathrm{m}}$-$C$ integrator enables fully integrated active charge balancing in 30 V implantable stimulators while bridging the 30 V electrode interface to low-power 3.3 V post-processing."
     },
     "archetype": {
       "id": "hv_bcd",
@@ -13419,7 +13418,7 @@
     "technology": "0.35 µm CMOS",
     "voltage_compliance": "Bounded by supply (30 V)",
     "supply_voltage": "30 V",
-    "max_current": "Not reported",
+    "max_current": "± 5 mA",
     "efficiency": "Not reported",
     "num_channels": "1",
     "charge_balancing": "Active charge balancing",
@@ -13465,6 +13464,264 @@
     "analysis_path": "papers/2014-a-1-6-ns-16-w-30v-gm-c-integrator-for-offset-voltage-monitoring-in-neural-stimulators/analysis.md",
     "paper_md_path": "papers/2014-a-1-6-ns-16-w-30v-gm-c-integrator-for-offset-voltage-monitoring-in-neural-stimulators/paper.md",
     "pdf_path": "papers/2014-a-1-6-ns-16-w-30v-gm-c-integrator-for-offset-voltage-monitoring-in-neural-stimulators/paper.pdf"
+  },
+  {
+    "slug": "2014-a-1024-channel-6-mw-mm2-optical-stimulator-for-in-vitro-neuroscience-experiments",
+    "title": "A 1024-channel 6 mW/mm² Optical Stimulator for In-Vitro Neuroscience Experiments",
+    "authors": "Lei Cai¹, Baitong Wang¹, Xiuxiang Huang¹, and Zhi Yang¹,²",
+    "affiliations": "¹Department of Electrical and Computer Engineering, National University of Singapore; ²Interactive & Digital Media Institute, National University of Singapore (`eleyangz@nus.edu.sg`)",
+    "publication": "2014 36th Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC)",
+    "year": 2014,
+    "doi": "10.1109/EMBC.2014.6945029",
+    "tldr": "- Problem: Existing electrical microelectrode arrays (MEAs) lack cell-type specificity and introduce stimulation artifacts, while prior optogenetic stimulators (arc lamps, lasers, DMDs, or flat LED arrays) struggle to combine high channel count (≥1024), fast spatiotemporal refresh (>20 Hz), and ≥1 mW/mm² irradiance at ~470 nm.\n- Method: A 32×32 (1024-channel) high-power blue LED array where each LED has a narrow-beam optical package (15° spread angle) and is individually angled toward a projection lens (`LMVZ256`, default distance 200 mm) mounted on an inverted microscope, driven in four 8×32 blocks via `PIC32MX340F128L`, `PIC18F4550` USB-SPI, `TIP127` row Darlingtons, and `STP16DP05` 20 mA constant-current sinks.\n- Results: Achieves >6 mW/mm² irradiance (460–480 nm, centered at 470 nm with 20 nm FWHM) on neural tissue, 5×10⁻⁵ power efficiency (up from 0.8×10⁻⁶ without optical packaging), tunable spot size from 18 µm to 40 µm (24 µm typical at 200 mm) with 5–10 µm inter-spot separation, <10% cross-channel interference, >20 Hz frame refresh (<50 ms frame switching, ≥6 ms on-time per selected channel), and Z-depth selectivity up to 300 µm.\n- Significance: Demonstrates a scalable, PC-programmable, high-irradiance optical stimulation platform for in-vitro optogenetics that can theoretically scale up to 10,000 channels within an 80° lens field of view.",
+    "structured_digest": {
+      "problem": "Existing electrical microelectrode arrays (MEAs) lack cell-type specificity and introduce stimulation artifacts, while prior optogenetic stimulators (arc lamps, lasers, DMDs, or flat LED arrays) struggle to combine high channel count (≥1024), fast spatiotemporal refresh (>20 Hz), and ≥1 mW/mm² irradiance at ~470 nm.\n- Method: A 32×32 (1024-channel) high-power blue LED array where each LED has a narrow-beam optical package (15° spread angle) and is individually angled toward a projection lens (`LMVZ256`, default distance 200 mm) mounted on an inverted microscope, driven in four 8×32 blocks via `PIC32MX340F128L`, `PIC18F4550` USB-SPI, `TIP127` row Darlingtons, and `STP16DP05` 20 mA constant-current sinks.\n- Results: Achieves >6 mW/mm² irradiance (460–480 nm, centered at 470 nm with 20 nm FWHM) on neural tissue, 5×10⁻⁵ power efficiency (up from 0.8×10⁻⁶ without optical packaging), tunable spot size from 18 µm to 40 µm (24 µm typical at 200 mm) with 5–10 µm inter-spot separation, <10% cross-channel interference, >20 Hz frame refresh (<50 ms frame switching, ≥6 ms on-time per selected channel), and Z-depth selectivity up to 300 µm.\n- Significance: Demonstrates a scalable, PC-programmable, high-irradiance optical stimulation platform for in-vitro optogenetics that can theoretically scale up to 10,000 channels within an 80° lens field of view.",
+      "method": "A 32×32 (1024-channel) high-power blue LED array where each LED has a narrow-beam optical package (15° spread angle) and is individually angled toward a projection lens (`LMVZ256`, default distance 200 mm) mounted on an inverted microscope, driven in four 8×32 blocks via `PIC32MX340F128L`, `PIC18F4550` USB-SPI, `TIP127` row Darlingtons, and `STP16DP05` 20 mA constant-current sinks.\n- Results: Achieves >6 mW/mm² irradiance (460–480 nm, centered at 470 nm with 20 nm FWHM) on neural tissue, 5×10⁻⁵ power efficiency (up from 0.8×10⁻⁶ without optical packaging), tunable spot size from 18 µm to 40 µm (24 µm typical at 200 mm) with 5–10 µm inter-spot separation, <10% cross-channel interference, >20 Hz frame refresh (<50 ms frame switching, ≥6 ms on-time per selected channel), and Z-depth selectivity up to 300 µm.\n- Significance: Demonstrates a scalable, PC-programmable, high-irradiance optical stimulation platform for in-vitro optogenetics that can theoretically scale up to 10,000 channels within an 80° lens field of view.",
+      "result": "Achieves >6 mW/mm² irradiance (460–480 nm, centered at 470 nm with 20 nm FWHM) on neural tissue, 5×10⁻⁵ power efficiency (up from 0.8×10⁻⁶ without optical packaging), tunable spot size from 18 µm to 40 µm (24 µm typical at 200 mm) with 5–10 µm inter-spot separation, <10% cross-channel interference, >20 Hz frame refresh (<50 ms frame switching, ≥6 ms on-time per selected channel), and Z-depth selectivity up to 300 µm.\n- Significance: Demonstrates a scalable, PC-programmable, high-irradiance optical stimulation platform for in-vitro optogenetics that can theoretically scale up to 10,000 channels within an 80° lens field of view.",
+      "significance": "Demonstrates a scalable, PC-programmable, high-irradiance optical stimulation platform for in-vitro optogenetics that can theoretically scale up to 10,000 channels within an 80° lens field of view."
+    },
+    "archetype": {
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
+    },
+    "technology": "Discrete / Board-Level PCB",
+    "voltage_compliance": "Not reported",
+    "supply_voltage": "Not reported",
+    "max_current": "2.56 A",
+    "efficiency": "Not reported",
+    "num_channels": "1024",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "In-Vitro Saline / MEA",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Illustration of the proposed optical stimulator with 1024 channels.The light produced by the LED array is collected by a lens and projectedonto neural tissues.",
+        "image": "papers/2014-a-1024-channel-6-mw-mm2-optical-stimulator-for-in-vitro-neuroscience-experiments/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "LED stimulation pattern Examples. It takes less than 50ms to switch one entire frame to another. Each selected channel within one frame is onfor at least 6ms.",
+        "image": "papers/2014-a-1024-channel-6-mw-mm2-optical-stimulator-for-in-vitro-neuroscience-experiments/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Illustration of the light path from one single LED. Only light in a very small Wn can penetrate through the lens.",
+        "image": "papers/2014-a-1024-channel-6-mw-mm2-optical-stimulator-for-in-vitro-neuroscience-experiments/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Measured LED radiation patterns. Brown plot and light blue plotare measurement with and without optical package.",
+        "image": "papers/2014-a-1024-channel-6-mw-mm2-optical-stimulator-for-in-vitro-neuroscience-experiments/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "The trade off between the channel count and the irradiance intensity.(a) illustrates LEDs with wide spread angle but low irradiance. (b) illustratesLEDs with small spread angle but high irradiance intensity. (c) sketc...",
+        "image": "papers/2014-a-1024-channel-6-mw-mm2-optical-stimulator-for-in-vitro-neuroscience-experiments/figures/figure_05.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Illustration of the stimulator drivers and controller.",
+        "image": "papers/2014-a-1024-channel-6-mw-mm2-optical-stimulator-for-in-vitro-neuroscience-experiments/figures/figure_06.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "(a) LED luminous intensity vs. current duty cycle, (b) LED powerspectrum, (c) shows the radiant angle of an LED, (d) shows the allowabledistance between the LED array and the lens 131mm-272mm.",
+        "image": "papers/2014-a-1024-channel-6-mw-mm2-optical-stimulator-for-in-vitro-neuroscience-experiments/figures/figure_07.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "(a) shows the proposed stimulator prototype,where the LEDs are controlled by the customized soft-ware/hardware interface. The diameter of each light spot is24 µm, measured by a high precision imager. A snapshot ofmeas...",
+        "image": "papers/2014-a-1024-channel-6-mw-mm2-optical-stimulator-for-in-vitro-neuroscience-experiments/figures/figure_08.png"
+      },
+      {
+        "figure_number": "9",
+        "caption": "(a) Measured irradiance distribution in XY plane. (b) Measured irradiance along one dimension to sketch possible cross-channel interference.",
+        "image": "papers/2014-a-1024-channel-6-mw-mm2-optical-stimulator-for-in-vitro-neuroscience-experiments/figures/figure_09.png"
+      },
+      {
+        "figure_number": "10",
+        "caption": "(a) Simulated irradiance (by TRACEPRO) in XZ plane with focal place set at z=60µm. Liquid and neural tissues have been added into thesimulation model. (b) Contour map of the irradiance in (a).",
+        "image": "papers/2014-a-1024-channel-6-mw-mm2-optical-stimulator-for-in-vitro-neuroscience-experiments/figures/figure_10.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2014-a-1024-channel-6-mw-mm2-optical-stimulator-for-in-vitro-neuroscience-experiments/analysis.md",
+    "paper_md_path": "papers/2014-a-1024-channel-6-mw-mm2-optical-stimulator-for-in-vitro-neuroscience-experiments/paper.md",
+    "pdf_path": "papers/2014-a-1024-channel-6-mw-mm2-optical-stimulator-for-in-vitro-neuroscience-experiments/paper.pdf"
+  },
+  {
+    "slug": "2014-a-20v-compliance-implantable-neural-stimulator-ic-with-closed-loop-power-control-active-charge-balancing-and-electrode-impedance-check",
+    "title": "A 20V-Compliance Implantable Neural Stimulator IC with Closed-Loop Power Control, Active Charge Balancing, and Electrode Impedance Check",
+    "authors": "Lei Yao, Jianming Zhao, Peng Li, Rui-Feng Xue, Yong Ping Xu, and Minkyu Je",
+    "affiliations": "1. Institute of Microelectronics, ASTAR (Agency for Science, Technology and Research), Singapore; 2. Department of Electrical and Computer Engineering, National University of Singapore, Singapore; 3. Department of Information and Communication Engineering, DGIST, Korea",
+    "publication": "IEEE Asian Solid-State Circuits Conference (A-SSCC)",
+    "year": 2014,
+    "doi": "",
+    "tldr": "- Presents an inductively powered (13.56 MHz) implantable neural stimulator IC in 0.18-μm CMOS with 24 V LDMOS option, achieving 20 V compliance voltage and up to 1.24 mA biphasic stimulation current (1.2 μA–1.24 mA).\n- Uses a single RX coil pair with a two-stage rectifier (`VDC1` = 2.1–2.5 V, `VDC2` = 4.2–5 V) and a DC-DC charge pump to generate 1.8 V, 3.3 V, and 20 V supplies while supporting closed-loop power control (CLPC) via 33.3 kbps ASK/LSK bi-directional telemetry.\n- Introduces a capacitive voltage attenuator (`C1`, `C2`, effective capacitance < 1 pF) at the working electrode (`WE`) to map 0–20 V pulses down to 0–3.3 V, eliminating high-voltage (HV) transistors from both the active charge balancing (ACB) and electrode impedance check (EIC) circuits.\n- Proposes a self-clocked, delay-line-oscillator (DLO)-like pulse-insertion ACB scheme that eliminates HV references and dedicated clock sources, reducing resting electrode potential `Vres` from ~1 V (ACB off) to < 50 mV (ACB on).",
+    "structured_digest": {},
+    "archetype": {
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
+    },
+    "technology": "0.18 µm CMOS process with 24 V LDMOS",
+    "voltage_compliance": "20 V",
+    "supply_voltage": "20 V",
+    "max_current": "1.24 mA",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Active charge balancing",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "Bench Electrical (Dummy Load)",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "System architecture of the proposed implantable stimulator IC.",
+        "image": "papers/2014-a-20v-compliance-implantable-neural-stimulator-ic-with-closed-loop-power-control-active-charge-balancing-and-electrode-impedance-check/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Schematic of SFE.",
+        "image": "papers/2014-a-20v-compliance-implantable-neural-stimulator-ic-with-closed-loop-power-control-active-charge-balancing-and-electrode-impedance-check/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Schematic of self-clocked ACB based on DLO-like operation shown in the inset.",
+        "image": "papers/2014-a-20v-compliance-implantable-neural-stimulator-ic-with-closed-loop-power-control-active-charge-balancing-and-electrode-impedance-check/figures/figure_03.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "(a) Start-up of wireless power management, and (b) closed-loop power control test.",
+        "image": "papers/2014-a-20v-compliance-implantable-neural-stimulator-ic-with-closed-loop-power-control-active-charge-balancing-and-electrode-impedance-check/figures/figure_05.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "(a) Chip micrograph, and (b) integrated implantable stimulator device.",
+        "image": "papers/2014-a-20v-compliance-implantable-neural-stimulator-ic-with-closed-loop-power-control-active-charge-balancing-and-electrode-impedance-check/figures/figure_04.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Test results of stimulator configration and triggering.",
+        "image": "papers/2014-a-20v-compliance-implantable-neural-stimulator-ic-with-closed-loop-power-control-active-charge-balancing-and-electrode-impedance-check/figures/figure_06.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "(a) Stimulation pulse train with ACB, and (b) without ACB; (c)stimualtion waveform and LSK data with RL = 10k, and (d) RL = 20k.",
+        "image": "papers/2014-a-20v-compliance-implantable-neural-stimulator-ic-with-closed-loop-power-control-active-charge-balancing-and-electrode-impedance-check/figures/figure_07.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": "I",
+        "caption": "Perfomance Summary and Benchmark Table",
+        "image": "papers/2014-a-20v-compliance-implantable-neural-stimulator-ic-with-closed-loop-power-control-active-charge-balancing-and-electrode-impedance-check/tables/table_01.png",
+        "md_file": "papers/2014-a-20v-compliance-implantable-neural-stimulator-ic-with-closed-loop-power-control-active-charge-balancing-and-electrode-impedance-check/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2014-a-20v-compliance-implantable-neural-stimulator-ic-with-closed-loop-power-control-active-charge-balancing-and-electrode-impedance-check/analysis.md",
+    "paper_md_path": "papers/2014-a-20v-compliance-implantable-neural-stimulator-ic-with-closed-loop-power-control-active-charge-balancing-and-electrode-impedance-check/paper.md",
+    "pdf_path": "papers/2014-a-20v-compliance-implantable-neural-stimulator-ic-with-closed-loop-power-control-active-charge-balancing-and-electrode-impedance-check/paper.pdf"
+  },
+  {
+    "slug": "2014-a-32-channel-modular-bi-directional-neural-interface-system-with-embedded-dsp-for-closed-loop-operation",
+    "title": "A 32-Channel Modular Bi-directional Neural Interface System with Embedded DSP for Closed-Loop Operation",
+    "authors": "Peng Cong, Piyush Karande, Jonathan Landes, Rob Corey, Scott Stanslaski, Wes Santa, Randy Jensen, Forrest Pape, Dan Moran, and Tim Denison",
+    "affiliations": "1. Medtronic Neuromodulation, 7000 Central Avenue NE, Minneapolis, MN, USA; 2. Department of Biomedical Engineering, Washington University, St Louis, MO, USA",
+    "publication": "2014 IEEE Conference Proceedings (ISBN 978-1-4799-5696-8/14)",
+    "year": 2014,
+    "doi": "",
+    "tldr": "- Presents a modular, multi-chip bi-directional neural interface prototype combining 32-electrode stimulation, 32:8 multiplexed low-noise bio-potential sensing with on-chip digital FFT, an 8 Mbit SRAM for loop recording, and a 90 nm ARM Cortex-M3 microprocessor for closed-loop control.\n- Achieves <100 nV/√Hz sensing noise floor at ~1 µA (2 V AVDD) using a fully differential chopper-stabilized (CHS) front-end amplifier, followed by a 13-bit continuous-time sigma-delta ADC consuming ~100 nA (12-bit ENOB at 250 Hz data rate, $f_S = 33\\text{ kHz}$).\n- Integrates a cached digital FFT hardware subroutine (64/256/1024-point, 1–8 Hz rates, 500 nA per 256-pt FFT) directly on the sensing IC, avoiding inter-chip raw-data transfer and the 2× noise power penalty of analog I/Q spectral extraction; 40-feature extraction at 1 Hz consumes ~2 µA total digital current.\n- Demonstrates real-time 2-D cursor control in a non-human primate brain–machine interface (BMI) model using 20 spectral features across 4 motor-cortex channels (~1 µVrms signal separation), achieving 84.21% accuracy (AUC 0.82 Left/Right, 0.76 Down/Up) compared against a commercial Tucker-Davis Technologies (TDT) control system.",
+    "structured_digest": {},
+    "archetype": {
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
+    },
+    "technology": "0.25 µm HV-CMOS",
+    "voltage_compliance": "Not reported",
+    "supply_voltage": "Not reported",
+    "max_current": "12 mA",
+    "efficiency": "Not reported",
+    "num_channels": "32",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "In-Vivo Biological",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Prototyped bi-directional neural interface system.",
+        "image": "papers/2014-a-32-channel-modular-bi-directional-neural-interface-system-with-embedded-dsp-for-closed-loop-operation/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Illustration of digital FFT for multiple power bands extraction.",
+        "image": "papers/2014-a-32-channel-modular-bi-directional-neural-interface-system-with-embedded-dsp-for-closed-loop-operation/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Signal chain of digital bio-potential measurement IC.",
+        "image": "papers/2014-a-32-channel-modular-bi-directional-neural-interface-system-with-embedded-dsp-for-closed-loop-operation/figures/figure_03.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Continuous-time sigma delta ADC with 8-bit DAC.",
+        "image": "papers/2014-a-32-channel-modular-bi-directional-neural-interface-system-with-embedded-dsp-for-closed-loop-operation/figures/figure_06.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Chopping scheme of the proposed fully differential chopping stabilization amplifier.",
+        "image": "papers/2014-a-32-channel-modular-bi-directional-neural-interface-system-with-embedded-dsp-for-closed-loop-operation/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Schematic of the front-end amplifier. 2) Continous-time sigma delta ADC with 8-bit DAC and dynamic bit error averaging Continuous-time sigma delta ADC is attractive for this application because of its immunity to sign...",
+        "image": "papers/2014-a-32-channel-modular-bi-directional-neural-interface-system-with-embedded-dsp-for-closed-loop-operation/figures/figure_05.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "Sensing channel output FFT with 10uV test signal at 19Hz.",
+        "image": "papers/2014-a-32-channel-modular-bi-directional-neural-interface-system-with-embedded-dsp-for-closed-loop-operation/figures/figure_08.png"
+      },
+      {
+        "figure_number": "11",
+        "caption": "ROC curve.",
+        "image": "papers/2014-a-32-channel-modular-bi-directional-neural-interface-system-with-embedded-dsp-for-closed-loop-operation/figures/figure_11.png"
+      },
+      {
+        "figure_number": "9",
+        "caption": "Illustration of the setup for 2-D BMI control.",
+        "image": "papers/2014-a-32-channel-modular-bi-directional-neural-interface-system-with-embedded-dsp-for-closed-loop-operation/figures/figure_09.png"
+      },
+      {
+        "figure_number": "10",
+        "caption": "Histograms of two features with the longest X and Y direction vectors and the highest separation (~1Vrms).",
+        "image": "papers/2014-a-32-channel-modular-bi-directional-neural-interface-system-with-embedded-dsp-for-closed-loop-operation/figures/figure_10.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2014-a-32-channel-modular-bi-directional-neural-interface-system-with-embedded-dsp-for-closed-loop-operation/analysis.md",
+    "paper_md_path": "papers/2014-a-32-channel-modular-bi-directional-neural-interface-system-with-embedded-dsp-for-closed-loop-operation/paper.md",
+    "pdf_path": "papers/2014-a-32-channel-modular-bi-directional-neural-interface-system-with-embedded-dsp-for-closed-loop-operation/paper.pdf"
   },
   {
     "slug": "2014-a-complete-256-electrode-retinal-prosthesis-chip",
@@ -13977,6 +14234,89 @@
     "analysis_path": "papers/2014-a-fully-self-contained-logarithmic-closed-loop-deep-brain-stimulation-soc-with-wireless-telemetry-and-wireless-power-management/analysis.md",
     "paper_md_path": "papers/2014-a-fully-self-contained-logarithmic-closed-loop-deep-brain-stimulation-soc-with-wireless-telemetry-and-wireless-power-management/paper.md",
     "pdf_path": "papers/2014-a-fully-self-contained-logarithmic-closed-loop-deep-brain-stimulation-soc-with-wireless-telemetry-and-wireless-power-management/paper.pdf"
+  },
+  {
+    "slug": "2014-a-multichannel-corticospinal-interface-ic-for-intracortical-spike-recording-and-distinct-muscle-pattern-activation-via-intraspinal-microstimulation",
+    "title": "A Multichannel Corticospinal Interface IC for Intracortical Spike Recording and Distinct Muscle Pattern Activation via Intraspinal Microstimulation",
+    "authors": "Shahab Shahdoost, Pedram Mohseni, Shawn Frost, Randolph Nudo",
+    "affiliations": "Electrical Engineering and Computer Science Dept, Case Western Reserve University, Cleveland, OH, USA (Shahdoost, Mohseni); Molecular and Integrative Physiology Dept, University of Kansas Medical Center, Kansas City, KS, USA (Frost, Nudo)",
+    "publication": "2014 IEEE 57th International Midwest Symposium on Circuits and Systems (MWSCAS)",
+    "year": 2014,
+    "doi": "10.1109/MWSCAS.2014.6908414",
+    "tldr": "- Problem: Spinal cord injury (SCI) disrupts descending motor pathways between the brain and spinal cord while neural circuits above and below the lesion generally remain intact, requiring a compact, low-noise, multichannel bidirectional IC to bridge cortical recording and intraspinal microstimulation (ISMS).\n- Method: A ~2.9 mm × 2.9 mm prototype IC fabricated in AMS 0.35 µm 2P/4M CMOS integrates a 2-channel 1.5 V recording front-end (LNA, tunable HPF, VGA, 10-bit SAR ADC) and a 4-channel 5 V constant-current stimulating back-end sharing a 6-bit current DAC with 4-bit PV-variation trim and passive discharge.\n- Main result: The recording front-end achieves 49–65.6 dB gain, 3 µVrms input-referred noise (NEF = 2.47), 56 dB SNDR / 9-bit ENOB at 65 kSa/s, and 31.9 µW power dissipation; the stimulating back-end delivers up to 100 µA anodic (4.75 V compliance, 96.1% current efficiency) and 33.3 µA cathodic (4.85 V compliance, 94.7% current efficiency) with >100 MΩ output impedance.\n- In vivo validation: Demonstrated in anesthetized rats via acute cortical spike recording and 4-channel sequential ISMS (25 µA, 200 µs monophasic pulses with 1 s inter-channel delay) evoking distinct hindlimb EMG patterns across three muscles (Gastrocnemius, Biceps Femoris, Vastus Lateralis).",
+    "structured_digest": {
+      "problem": "Spinal cord injury (SCI) disrupts descending motor pathways between the brain and spinal cord while neural circuits above and below the lesion generally remain intact, requiring a compact, low-noise, multichannel bidirectional IC to bridge cortical recording and intraspinal microstimulation (ISMS).\n- Method: A ~2.9 mm × 2.9 mm prototype IC fabricated in AMS 0.35 µm 2P/4M CMOS integrates a 2-channel 1.5 V recording front-end (LNA, tunable HPF, VGA, 10-bit SAR ADC) and a 4-channel 5 V constant-current stimulating back-end sharing a 6-bit current DAC with 4-bit PV-variation trim and passive discharge.\n- Main result: The recording front-end achieves 49–65.6 dB gain, 3 µVrms input-referred noise (NEF = 2.47), 56 dB SNDR / 9-bit ENOB at 65 kSa/s, and 31.9 µW power dissipation; the stimulating back-end delivers up to 100 µA anodic (4.75 V compliance, 96.1% current efficiency) and 33.3 µA cathodic (4.85 V compliance, 94.7% current efficiency) with >100 MΩ output impedance.\n- In vivo validation: Demonstrated in anesthetized rats via acute cortical spike recording and 4-channel sequential ISMS (25 µA, 200 µs monophasic pulses with 1 s inter-channel delay) evoking distinct hindlimb EMG patterns across three muscles (Gastrocnemius, Biceps Femoris, Vastus Lateralis).",
+      "method": "A ~2.9 mm × 2.9 mm prototype IC fabricated in AMS 0.35 µm 2P/4M CMOS integrates a 2-channel 1.5 V recording front-end (LNA, tunable HPF, VGA, 10-bit SAR ADC) and a 4-channel 5 V constant-current stimulating back-end sharing a 6-bit current DAC with 4-bit PV-variation trim and passive discharge.\n- Main result: The recording front-end achieves 49–65.6 dB gain, 3 µVrms input-referred noise (NEF = 2.47), 56 dB SNDR / 9-bit ENOB at 65 kSa/s, and 31.9 µW power dissipation; the stimulating back-end delivers up to 100 µA anodic (4.75 V compliance, 96.1% current efficiency) and 33.3 µA cathodic (4.85 V compliance, 94.7% current efficiency) with >100 MΩ output impedance.\n- In vivo validation: Demonstrated in anesthetized rats via acute cortical spike recording and 4-channel sequential ISMS (25 µA, 200 µs monophasic pulses with 1 s inter-channel delay) evoking distinct hindlimb EMG patterns across three muscles (Gastrocnemius, Biceps Femoris, Vastus Lateralis).",
+      "result": "The recording front-end achieves 49–65.6 dB gain, 3 µVrms input-referred noise (NEF = 2.47), 56 dB SNDR / 9-bit ENOB at 65 kSa/s, and 31.9 µW power dissipation; the stimulating back-end delivers up to 100 µA anodic (4.75 V compliance, 96.1% current efficiency) and 33.3 µA cathodic (4.85 V compliance, 94.7% current efficiency) with >100 MΩ output impedance.\n- In vivo validation: Demonstrated in anesthetized rats via acute cortical spike recording and 4-channel sequential ISMS (25 µA, 200 µs monophasic pulses with 1 s inter-channel delay) evoking distinct hindlimb EMG patterns across three muscles (Gastrocnemius, Biceps Femoris, Vastus Lateralis)."
+    },
+    "archetype": {
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
+    },
+    "technology": "0.35 µm CMOS",
+    "voltage_compliance": "4.75 V (anodic)",
+    "supply_voltage": "5 V",
+    "max_current": "100 µA",
+    "efficiency": "Not reported",
+    "num_channels": "2",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "31.9 µW",
+    "validation_model": "In-Vivo Biological",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "System architecture and die micrograph of the corticospinal interface IC fabricated in AMS 0.35µm 2P/4M CMOS. current pulses (0 to ~100µA) followed by passive discharge. In its nominal mode of operation for benchtop a...",
+        "image": "papers/2014-a-multichannel-corticospinal-interface-ic-for-intracortical-spike-recording-and-distinct-muscle-pattern-activation-via-intraspinal-microstimulation/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Circuit schematic of one channel in the recording front-end. distortion ratio (SNDR) of 56dB (i.e., ENOB of 9b) at a maximum sampling frequency of 65kSa/s.",
+        "image": "papers/2014-a-multichannel-corticospinal-interface-ic-for-intracortical-spike-recording-and-distinct-muscle-pattern-activation-via-intraspinal-microstimulation/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "A shows the circuit schematic of the stimulating back-end, incorporating four identical electrode drivers that share a 6b current-based DAC. Each electrode driver operates from 5V and integrates a pair of pMOS (anodic...",
+        "image": "papers/2014-a-multichannel-corticospinal-interface-ic-for-intracortical-spike-recording-and-distinct-muscle-pattern-activation-via-intraspinal-microstimulation/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Top – Measured frequency response (left) and input noise (right) of the analog recording front-end. Bottom – Measured SNDR of the entire recording front-end vs. input amplitude (left) and frequency (right).",
+        "image": "papers/2014-a-multichannel-corticospinal-interface-ic-for-intracortical-spike-recording-and-distinct-muscle-pattern-activation-via-intraspinal-microstimulation/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Top – Measured stimulator output current vs. output voltage in anodic (left) and cathodic (right) phases. Bottom – Measured DAC INL (left) and DNL (right) in both anodic and cathodic phases.",
+        "image": "papers/2014-a-multichannel-corticospinal-interface-ic-for-intracortical-spike-recording-and-distinct-muscle-pattern-activation-via-intraspinal-microstimulation/figures/figure_05.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "2-second window of recorded data from the rat’s cerebral cortex using the IC and an expanded view of neural spikes discriminated offline.",
+        "image": "papers/2014-a-multichannel-corticospinal-interface-ic-for-intracortical-spike-recording-and-distinct-muscle-pattern-activation-via-intraspinal-microstimulation/figures/figure_06.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Recorded EMG signals from 3 hindlimb muscles activated via multichannel sequential ISMS in the rat’s spinal cord using the IC.",
+        "image": "papers/2014-a-multichannel-corticospinal-interface-ic-for-intracortical-spike-recording-and-distinct-muscle-pattern-activation-via-intraspinal-microstimulation/figures/figure_07.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": "I",
+        "caption": "SUMMARY OF MEASURED IC PERFORMANCE",
+        "image": "papers/2014-a-multichannel-corticospinal-interface-ic-for-intracortical-spike-recording-and-distinct-muscle-pattern-activation-via-intraspinal-microstimulation/tables/table_01.png",
+        "md_file": "papers/2014-a-multichannel-corticospinal-interface-ic-for-intracortical-spike-recording-and-distinct-muscle-pattern-activation-via-intraspinal-microstimulation/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2014-a-multichannel-corticospinal-interface-ic-for-intracortical-spike-recording-and-distinct-muscle-pattern-activation-via-intraspinal-microstimulation/analysis.md",
+    "paper_md_path": "papers/2014-a-multichannel-corticospinal-interface-ic-for-intracortical-spike-recording-and-distinct-muscle-pattern-activation-via-intraspinal-microstimulation/paper.md",
+    "pdf_path": "papers/2014-a-multichannel-corticospinal-interface-ic-for-intracortical-spike-recording-and-distinct-muscle-pattern-activation-via-intraspinal-microstimulation/paper.pdf"
   },
   {
     "slug": "2014-safety-ensuring-retinal-prosthesis-with-precise-charge-balance-and-low-power-consumption",
