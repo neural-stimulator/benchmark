@@ -11,11 +11,13 @@
   --cream: #fffaf0;
   --white: #ffffff;
 
-  /* Accent neo colors */
-  --cyan: #22bfd7;
-  --cyan-soft: #c9f3f4;
-  --teal: #0d9488;
-  --teal-soft: #ccfbf1;
+  /* Unified Accent Colors (1 Blue, 1 Red, 1 Green, 1 Yellow, 1 Purple) */
+  --blue: #3b82f6;
+  --blue-soft: #dbeafe;
+  --cyan: var(--blue);
+  --cyan-soft: var(--blue-soft);
+  --teal: var(--blue);
+  --teal-soft: var(--blue-soft);
   --lime: #b7df69;
   --lime-soft: #e7f4c8;
   --yellow: #ffc83e;
@@ -24,24 +26,15 @@
   --coral-soft: #ffd8ce;
   --purple: #8275e8;
   --purple-soft: #e2dfff;
-  --blue: #3b82f6;
-  --blue-soft: #dbeafe;
 
-  /* Archetype Color Coding */
-  --archetype-ccs: #ffc83e;
-  /* Yellow */
-  --archetype-dvs: #b7df69;
-  /* Lime */
-  --archetype-hv: #f38469;
-  /* Coral */
-  --archetype-vcs: #22bfd7;
-  /* Cyan */
-  --archetype-qcs: #8275e8;
-  /* Purple */
-  --archetype-density: #0d9488;
-  /* Teal */
-  --archetype-closedloop: #3b82f6;
-  /* Blue */
+  /* Archetype Color Coding (mapped to unified palette) */
+  --archetype-ccs: var(--yellow);
+  --archetype-dvs: var(--lime);
+  --archetype-hv: var(--coral);
+  --archetype-vcs: var(--blue);
+  --archetype-qcs: var(--purple);
+  --archetype-density: var(--lime);
+  --archetype-closedloop: var(--blue);
 
   /* Neo-Brutalist Borders & Hard Shadows */
   --border-ink: 2px solid var(--ink);
@@ -223,8 +216,10 @@ a {
   box-shadow: 1px 1px 0px #000;
 }
 
-.btn-cyan {
-  background: var(--cyan);
+.btn-cyan,
+.btn-blue {
+  background: var(--blue);
+  color: #fff;
 }
 
 .btn-yellow {
@@ -589,23 +584,23 @@ a {
 }
 
 .neo-table th.group-meta {
-  background: #f2ebd2;
+  background: var(--paper-warm);
 }
 
 .neo-table th.group-tech {
-  background: #eceff8;
+  background: var(--blue-soft);
 }
 
 .neo-table th.group-electrical {
-  background: #eaf4f2;
+  background: var(--lime-soft);
 }
 
 .neo-table th.group-integration {
-  background: #f4efdf;
+  background: var(--yellow-soft);
 }
 
 .neo-table th.group-validation {
-  background: #f3ebf8;
+  background: var(--purple-soft);
 }
 
 .neo-table th.sorted-asc::after {
@@ -644,23 +639,23 @@ a {
 
 /* Subtle body tint per metric group for fast scanability */
 .neo-table tbody td.col-meta {
-  background: #fffef9;
+  background: var(--cream);
 }
 
 .neo-table tbody td.col-tech {
-  background: #f9fbff;
+  background: rgba(219, 234, 254, 0.35);
 }
 
 .neo-table tbody td.col-electrical {
-  background: #f7fcfb;
+  background: rgba(231, 244, 200, 0.35);
 }
 
 .neo-table tbody td.col-integration {
-  background: #fffdf5;
+  background: rgba(255, 240, 185, 0.35);
 }
 
 .neo-table tbody td.col-validation {
-  background: #fcf8ff;
+  background: rgba(226, 223, 255, 0.35);
 }
 
 /* Badges & Tags */
@@ -687,8 +682,11 @@ a {
   background: var(--lime);
 }
 
-.tag-cyan {
-  background: var(--cyan);
+.tag-cyan,
+.tag-teal,
+.tag-blue {
+  background: var(--blue);
+  color: #fff;
 }
 
 .tag-coral {
@@ -697,16 +695,6 @@ a {
 
 .tag-purple {
   background: var(--purple);
-  color: #fff;
-}
-
-.tag-teal {
-  background: var(--teal);
-  color: #fff;
-}
-
-.tag-blue {
-  background: var(--blue);
   color: #fff;
 }
 

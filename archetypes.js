@@ -230,8 +230,8 @@ function getFabricationStatus(c) {
       status: 'in_vitro',
       label: 'Fabricated: In-Vitro / Saline',
       badge: '✓ Fabricated: Saline',
-      tagClass: 'tag-cyan',
-      color: '#22bfd7',
+      tagClass: 'tag-blue',
+      color: '#3b82f6',
       pointStyle: 'rectRot'
     };
   }
@@ -281,7 +281,7 @@ function groupPointsByFabrication(circuits, mapper) {
     in_vitro: {
       label: '✓ Fabricated (In-Vitro / Saline)',
       data: [],
-      backgroundColor: '#22bfd7',
+      backgroundColor: '#3b82f6',
       borderColor: '#151b20',
       borderWidth: 1.5,
       pointStyle: 'rectRot',
@@ -596,13 +596,13 @@ function initArchetypeCharts(circuits) {
   const ctxGlobal = document.getElementById('chart-global-landscape')?.getContext('2d');
   if (ctxGlobal) {
     const archMeta = {
-      ccs: { label: 'CCS', color: '#ffc83e' },
-      dvs: { label: 'DVS', color: '#b7df69' },
-      hv_bcd: { label: 'HV-BCD', color: '#f38469' },
-      vcs: { label: 'VCS', color: '#22bfd7' },
-      qcs: { label: 'QCS', color: '#8275e8' },
-      modular: { label: 'Modular', color: '#0d9488' },
-      closed_loop: { label: 'Closed-Loop', color: '#3b82f6' }
+      ccs: { label: 'CCS', color: '#ffc83e', pointStyle: 'circle' },
+      dvs: { label: 'DVS', color: '#b7df69', pointStyle: 'triangle' },
+      hv_bcd: { label: 'HV-BCD', color: '#f38469', pointStyle: 'rectRot' },
+      vcs: { label: 'VCS', color: '#3b82f6', pointStyle: 'rect' },
+      qcs: { label: 'QCS', color: '#8275e8', pointStyle: 'star' },
+      modular: { label: 'Modular', color: '#b7df69', pointStyle: 'crossRot' },
+      closed_loop: { label: 'Closed-Loop', color: '#3b82f6', pointStyle: 'circle' }
     };
 
     const datasets = Object.keys(archMeta).map(archId => {
@@ -632,6 +632,7 @@ function initArchetypeCharts(circuits) {
         backgroundColor: archMeta[archId].color,
         borderColor: inkColor,
         borderWidth: 2,
+        pointStyle: archMeta[archId].pointStyle,
         pointRadius: 6,
         pointHoverRadius: 9
       };
@@ -645,7 +646,8 @@ function initArchetypeCharts(circuits) {
         font: { family: chartFontFamily, size: 11, weight: 'bold' },
         color: inkColor,
         boxWidth: 12,
-        padding: 12
+        padding: 12,
+        usePointStyle: true
       }
     };
 

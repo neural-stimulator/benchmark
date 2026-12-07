@@ -1,27 +1,35 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>NS-BENCH — The 7 Foundational Circuit Archetypes of Neural Stimulators</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
-  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js" onload="if (window.renderMathInElement) renderMathInElement(document.body, {delimiters: [{left: '$$', right: '$$', display: true}, {left: '$', right: '$', display: false}], throwOnError: false});"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+    onload="if (window.renderMathInElement) renderMathInElement(document.body, {delimiters: [{left: '$$', right: '$$', display: true}, {left: '$', right: '$', display: false}], throwOnError: false});"></script>
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.6.2/dist/chart.umd.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/hammerjs@2.0.8/hammer.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-zoom@3.0.2/dist/chartjs-plugin-zoom.min.js"></script>
-  <link rel="stylesheet" href="styles.css?v=20261207b">
+  <link rel="stylesheet" href="styles.css?v=20261207c">
 </head>
+
 <body>
   <!-- Header Top Bar -->
   <header class="site-header">
     <div class="header-inner">
       <a class="brand-group" href="index.html">
         <div class="brand-badge">
-          <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 14H9v-2h2v2zm0-4H9V7h2v5zm4 4h-2v-2h2v2zm0-4h-2V7h2v5z"/></svg>
+          <svg viewBox="0 0 24 24">
+            <path
+              d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 14H9v-2h2v2zm0-4H9V7h2v5zm4 4h-2v-2h2v2zm0-4h-2V7h2v5z" />
+          </svg>
           <span>NS-BENCH</span>
         </div>
         <div class="brand-meta">
@@ -34,8 +42,12 @@
         <a class="btn-neo btn-yellow" href="index.html">
           <span>&#9878; Leaderboard</span>
         </a>
-        <a class="btn-neo btn-cyan" href="https://github.com/neural-stimulator/benchmark" target="_blank" rel="noopener noreferrer" title="Star on GitHub" aria-label="Star on GitHub">
-          <svg viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+        <a class="btn-neo btn-cyan" href="https://github.com/neural-stimulator/benchmark" target="_blank"
+          rel="noopener noreferrer" title="Star on GitHub" aria-label="Star on GitHub">
+          <svg viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true">
+            <path
+              d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z" />
+          </svg>
           <span>&#9733; Star</span>
           <span id="github-star-count" class="badge-count">1</span>
         </a>
@@ -59,33 +71,45 @@
         The 7 Foundational Circuit Archetypes of <span class="score-highlight">Neural Stimulators</span>
       </h1>
       <p class="hero-desc">
-        Across <strong id="arch-hero-total">245 verified silicon &amp; bio-interface implementations</strong> from the IEEE solid-state (JSSC, ISSCC), bio-circuits (TBioCAS, BioCAS), and neural engineering literature, neural interface front-ends partition into <strong>exactly 7 foundational circuit archetypes</strong>. Each archetype reflects a fundamental design choice balancing compliance voltage, energy efficiency, charge balancing safety, channel integration density, and stimulation artifact recovery.
+        Across <strong id="arch-hero-total">245 verified silicon &amp; bio-interface implementations</strong> from the
+        IEEE solid-state (JSSC, ISSCC), bio-circuits (TBioCAS, BioCAS), and neural engineering literature, neural
+        interface front-ends partition into <strong>exactly 7 foundational circuit archetypes</strong>. Each archetype
+        reflects a fundamental design choice balancing compliance voltage, energy efficiency, charge balancing safety,
+        channel integration density, and stimulation artifact recovery.
       </p>
 
       <!-- Statistical Archetype Jump Bar -->
       <div style="margin-top: 20px; display: flex; flex-wrap: wrap; gap: 10px;">
-        <a id="jump-ccs" class="tag-neo tag-yellow" href="#archetype-ccs" style="text-decoration:none; font-weight:800; padding:6px 12px;">
+        <a id="jump-ccs" class="tag-neo tag-yellow" href="#archetype-ccs"
+          style="text-decoration:none; font-weight:800; padding:6px 12px;">
           1. CCS (52 Circuits &bull; 21.2%)
         </a>
-        <a id="jump-dvs" class="tag-neo tag-lime" href="#archetype-dvs" style="text-decoration:none; font-weight:800; padding:6px 12px;">
+        <a id="jump-dvs" class="tag-neo tag-lime" href="#archetype-dvs"
+          style="text-decoration:none; font-weight:800; padding:6px 12px;">
           2. DVS &amp; Adiabatic (15 Circuits &bull; 6.1%)
         </a>
-        <a id="jump-hv_bcd" class="tag-neo tag-coral" href="#archetype-hv" style="text-decoration:none; font-weight:800; padding:6px 12px;">
+        <a id="jump-hv_bcd" class="tag-neo tag-coral" href="#archetype-hv"
+          style="text-decoration:none; font-weight:800; padding:6px 12px;">
           3. HV BCD &amp; Stacked (40 Circuits &bull; 16.3%)
         </a>
-        <a id="jump-vcs" class="tag-neo tag-cyan" href="#archetype-vcs" style="text-decoration:none; font-weight:800; padding:6px 12px;">
+        <a id="jump-vcs" class="tag-neo tag-cyan" href="#archetype-vcs"
+          style="text-decoration:none; font-weight:800; padding:6px 12px;">
           4. VCS &amp; Voltage-Mode (4 Circuits &bull; 1.6%)
         </a>
-        <a id="jump-qcs" class="tag-neo tag-purple" href="#archetype-qcs" style="text-decoration:none; font-weight:800; padding:6px 12px;">
+        <a id="jump-qcs" class="tag-neo tag-purple" href="#archetype-qcs"
+          style="text-decoration:none; font-weight:800; padding:6px 12px;">
           5. QCS Switched-Cap (8 Circuits &bull; 3.3%)
         </a>
-        <a id="jump-modular" class="tag-neo tag-teal" href="#archetype-density" style="text-decoration:none; font-weight:800; padding:6px 12px;">
+        <a id="jump-modular" class="tag-neo tag-teal" href="#archetype-density"
+          style="text-decoration:none; font-weight:800; padding:6px 12px;">
           6. High-Density Modular (4 Circuits &bull; 1.6%)
         </a>
-        <a id="jump-closed_loop" class="tag-neo tag-blue" href="#archetype-closedloop" style="text-decoration:none; font-weight:800; padding:6px 12px;">
+        <a id="jump-closed_loop" class="tag-neo tag-blue" href="#archetype-closedloop"
+          style="text-decoration:none; font-weight:800; padding:6px 12px;">
           7. Closed-Loop &amp; Artifact (122 Circuits &bull; 49.8%)
         </a>
-        <a class="tag-neo" href="#scaling-laws" style="text-decoration:none; font-weight:800; padding:6px 12px; background: #fff; border: 2px solid var(--ink);">
+        <a class="tag-neo" href="#scaling-laws"
+          style="text-decoration:none; font-weight:800; padding:6px 12px; background: #fff; border: 2px solid var(--ink);">
           📈 Silicon Scaling Laws (2006–2026)
         </a>
       </div>
@@ -93,10 +117,12 @@
 
     <!-- Master Architectural Trade-off Matrix -->
     <section class="neo-card" style="margin-bottom: 32px;">
-      <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; flex-wrap: wrap; gap: 8px;">
+      <div
+        style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; flex-wrap: wrap; gap: 8px;">
         <div>
           <h2 style="font-size: 1.35rem; font-weight: 900; margin: 0;">Master Architectural Trade-off Matrix</h2>
-          <p style="font-size: 0.85rem; color: var(--ink-muted); margin: 4px 0 0;">Comprehensive cross-archetype comparison across physics, power, compliance, safety, and clinical application.</p>
+          <p style="font-size: 0.85rem; color: var(--ink-muted); margin: 4px 0 0;">Comprehensive cross-archetype
+            comparison across physics, power, compliance, safety, and clinical application.</p>
         </div>
         <span id="arch-table-total" class="tag-neo tag-yellow" style="font-size: 0.8rem;">245 Circuits Analyzed</span>
       </div>
@@ -127,7 +153,8 @@
               <td>Standard blanking ($> 2\text{ ms}$)</td>
               <td>Cochlear prostheses, spinal cord, DBS</td>
               <td style="text-align: center;">
-                <a id="tbl-view-ccs" class="btn-neo btn-yellow" href="index.html?archetype=ccs" style="padding: 4px 8px; font-size: 0.75rem;">View 52</a>
+                <a id="tbl-view-ccs" class="btn-neo btn-yellow" href="index.html?archetype=ccs"
+                  style="padding: 4px 8px; font-size: 0.75rem;">View 52</a>
               </td>
             </tr>
             <tr>
@@ -140,7 +167,8 @@
               <td>Moderate ($1\text{–}2\text{ ms}$)</td>
               <td>High-channel retinal &amp; visual implants</td>
               <td style="text-align: center;">
-                <a id="tbl-view-dvs" class="btn-neo btn-lime" href="index.html?archetype=dvs" style="padding: 4px 8px; font-size: 0.75rem;">View 15</a>
+                <a id="tbl-view-dvs" class="btn-neo btn-lime" href="index.html?archetype=dvs"
+                  style="padding: 4px 8px; font-size: 0.75rem;">View 15</a>
               </td>
             </tr>
             <tr>
@@ -153,7 +181,8 @@
               <td>Slow ($> 5\text{ ms}$)</td>
               <td>Deep brain stimulation, peripheral nerve, TENS</td>
               <td style="text-align: center;">
-                <a id="tbl-view-hv_bcd" class="btn-neo btn-coral" href="index.html?archetype=hv_bcd" style="padding: 4px 8px; font-size: 0.75rem;">View 40</a>
+                <a id="tbl-view-hv_bcd" class="btn-neo btn-coral" href="index.html?archetype=hv_bcd"
+                  style="padding: 4px 8px; font-size: 0.75rem;">View 40</a>
               </td>
             </tr>
             <tr>
@@ -166,7 +195,8 @@
               <td>Sub-millisecond pulse clamp</td>
               <td>Impedance tracking, pain relief, wireless motes</td>
               <td style="text-align: center;">
-                <a id="tbl-view-vcs" class="btn-neo btn-cyan" href="index.html?archetype=vcs" style="padding: 4px 8px; font-size: 0.75rem;">View 4</a>
+                <a id="tbl-view-vcs" class="btn-neo btn-cyan" href="index.html?archetype=vcs"
+                  style="padding: 4px 8px; font-size: 0.75rem;">View 4</a>
               </td>
             </tr>
             <tr>
@@ -179,7 +209,8 @@
               <td>Inherent zero-residual settling</td>
               <td>Opto-electrical DBS, safe retinal arrays</td>
               <td style="text-align: center;">
-                <a id="tbl-view-qcs" class="btn-neo btn-purple" href="index.html?archetype=qcs" style="padding: 4px 8px; font-size: 0.75rem;">View 8</a>
+                <a id="tbl-view-qcs" class="btn-neo btn-purple" href="index.html?archetype=qcs"
+                  style="padding: 4px 8px; font-size: 0.75rem;">View 8</a>
               </td>
             </tr>
             <tr>
@@ -192,11 +223,13 @@
               <td>Localized blanking ($1\text{–}3\text{ ms}$)</td>
               <td>Ultra-dense cortical BCI (100–1024+ channels)</td>
               <td style="text-align: center;">
-                <a id="tbl-view-modular" class="btn-neo btn-teal" href="index.html?archetype=modular" style="padding: 4px 8px; font-size: 0.75rem;">View 4</a>
+                <a id="tbl-view-modular" class="btn-neo btn-teal" href="index.html?archetype=modular"
+                  style="padding: 4px 8px; font-size: 0.75rem;">View 4</a>
               </td>
             </tr>
             <tr>
-              <td><span class="tag-neo tag-blue">7. Closed-Loop</span><br><strong>Bidirectional Transceivers</strong></td>
+              <td><span class="tag-neo tag-blue">7. Closed-Loop</span><br><strong>Bidirectional Transceivers</strong>
+              </td>
               <td>Co-integrated stimulator + low-noise AFEs</td>
               <td>$1.8\text{–}12\text{ V}$</td>
               <td>$50\%\text{–}75\%$ (AFE + stim balance)</td>
@@ -205,7 +238,8 @@
               <td><strong>$&lt; 1.0\text{ ms}$</strong> (sub-ms auto-recovery)</td>
               <td>Adaptive epilepsy suppression, closed-loop BCIs</td>
               <td style="text-align: center;">
-                <a id="tbl-view-closed_loop" class="btn-neo btn-blue" href="index.html?archetype=closed_loop" style="padding: 4px 8px; font-size: 0.75rem;">View 122</a>
+                <a id="tbl-view-closed_loop" class="btn-neo btn-blue" href="index.html?archetype=closed_loop"
+                  style="padding: 4px 8px; font-size: 0.75rem;">View 122</a>
               </td>
             </tr>
           </tbody>
@@ -215,20 +249,31 @@
 
     <!-- Global Silicon Landscape Chart Card -->
     <section class="neo-card" style="margin-bottom: 32px;">
-      <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; flex-wrap: wrap; gap: 8px;">
+      <div
+        style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; flex-wrap: wrap; gap: 8px;">
         <div>
-          <h2 id="arch-landscape-title" style="font-size: 1.35rem; font-weight: 900; margin: 0;">The 7 Archetypes Silicon Landscape (245 Circuits)</h2>
-          <p id="arch-landscape-sub" style="font-size: 0.85rem; color: var(--ink-muted); margin: 4px 0 0;">Interactive 2D map comparing Compliance Voltage ($V_{\text{comp}}$) against Active Channel Count across all 245 circuits. Click any circuit point to view its grounded truth.</p>
+          <h2 id="arch-landscape-title" style="font-size: 1.35rem; font-weight: 900; margin: 0;">The 7 Archetypes
+            Silicon Landscape (245 Circuits)</h2>
+          <p id="arch-landscape-sub" style="font-size: 0.85rem; color: var(--ink-muted); margin: 4px 0 0;">Interactive
+            2D map comparing Compliance Voltage ($V_{\text{comp}}$) against Active Channel Count across all 245
+            circuits. Click any circuit point to view its grounded truth.</p>
         </div>
         <div style="display: flex; gap: 8px; align-items: center; flex-wrap: wrap;">
           <span class="tag-neo tag-cyan" style="font-size: 0.8rem;">Double-Logarithmic Scale</span>
           <div class="chart-toolbar">
-            <button class="btn-mini" onclick="zoomChart('chart-global-landscape', 0.8)" title="Zoom Out Both Scales">Zoom -</button>
+            <button class="btn-mini" onclick="zoomChart('chart-global-landscape', 0.8)"
+              title="Zoom Out Both Scales">Zoom -</button>
             <span id="chart-global-landscape-zoom-lbl" class="zoom-label">100%</span>
-            <button class="btn-mini" onclick="zoomChart('chart-global-landscape', 1.25)" title="Zoom In Both Scales">Zoom +</button>
-            <button class="btn-mini" onclick="resetChartZoom('chart-global-landscape')" title="Reset Both Scales">Reset</button>
-            <button class="btn-mini" onclick="downloadChartPng('chart-global-landscape', 'ns_bench_7_archetypes_landscape.png')" title="Download PNG (High-Res)">Download PNG</button>
-            <button class="btn-mini btn-mini-lime" onclick="exportChartSvg('chart-global-landscape', 'ns_bench_7_archetypes_landscape.svg')" title="Export SVG">Export SVG</button>
+            <button class="btn-mini" onclick="zoomChart('chart-global-landscape', 1.25)"
+              title="Zoom In Both Scales">Zoom +</button>
+            <button class="btn-mini" onclick="resetChartZoom('chart-global-landscape')"
+              title="Reset Both Scales">Reset</button>
+            <button class="btn-mini"
+              onclick="downloadChartPng('chart-global-landscape', 'ns_bench_7_archetypes_landscape.png')"
+              title="Download PNG (High-Res)">Download PNG</button>
+            <button class="btn-mini btn-mini-lime"
+              onclick="exportChartSvg('chart-global-landscape', 'ns_bench_7_archetypes_landscape.svg')"
+              title="Export SVG">Export SVG</button>
           </div>
         </div>
       </div>
@@ -239,21 +284,32 @@
 
     <!-- Silicon Scaling Laws & Channel Density Roadmap Card -->
     <section class="neo-card" id="scaling-laws" style="margin-bottom: 32px;">
-      <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; flex-wrap: wrap; gap: 8px;">
+      <div
+        style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; flex-wrap: wrap; gap: 8px;">
         <div>
-          <h2 style="font-size: 1.35rem; font-weight: 900; margin: 0;">Silicon Scaling Laws &amp; Channel Density Roadmap (2006–2026)</h2>
-          <p style="font-size: 0.85rem; color: var(--ink-muted); margin: 4px 0 0;">Empirical progression of active channel count across 20 years of published silicon against physical, lithographic, electrochemical, and thermal boundaries.</p>
+          <h2 style="font-size: 1.35rem; font-weight: 900; margin: 0;">Silicon Scaling Laws &amp; Channel Density
+            Roadmap (2006–2026)</h2>
+          <p style="font-size: 0.85rem; color: var(--ink-muted); margin: 4px 0 0;">Empirical progression of active
+            channel count across 20 years of published silicon against physical, lithographic, electrochemical, and
+            thermal boundaries.</p>
         </div>
         <div style="display: flex; gap: 8px; align-items: center; flex-wrap: wrap;">
           <span class="tag-neo tag-yellow" style="font-size: 0.8rem;">Frontier Doubling ~3.2 Yrs</span>
           <span class="tag-neo tag-cyan" style="font-size: 0.8rem;">Log Scale</span>
           <div class="chart-toolbar">
-            <button class="btn-mini" onclick="zoomChart('chart-scaling-law', 0.8)" title="Zoom Out Both Scales">Zoom -</button>
+            <button class="btn-mini" onclick="zoomChart('chart-scaling-law', 0.8)" title="Zoom Out Both Scales">Zoom
+              -</button>
             <span id="chart-scaling-law-zoom-lbl" class="zoom-label">100%</span>
-            <button class="btn-mini" onclick="zoomChart('chart-scaling-law', 1.25)" title="Zoom In Both Scales">Zoom +</button>
-            <button class="btn-mini" onclick="resetChartZoom('chart-scaling-law')" title="Reset Both Scales">Reset</button>
-            <button class="btn-mini" onclick="downloadChartPng('chart-scaling-law', 'ns_bench_channel_scaling_roadmap.png')" title="Download PNG (High-Res)">Download PNG</button>
-            <button class="btn-mini btn-mini-lime" onclick="exportChartSvg('chart-scaling-law', 'ns_bench_channel_scaling_roadmap.svg')" title="Export SVG">Export SVG</button>
+            <button class="btn-mini" onclick="zoomChart('chart-scaling-law', 1.25)" title="Zoom In Both Scales">Zoom
+              +</button>
+            <button class="btn-mini" onclick="resetChartZoom('chart-scaling-law')"
+              title="Reset Both Scales">Reset</button>
+            <button class="btn-mini"
+              onclick="downloadChartPng('chart-scaling-law', 'ns_bench_channel_scaling_roadmap.png')"
+              title="Download PNG (High-Res)">Download PNG</button>
+            <button class="btn-mini btn-mini-lime"
+              onclick="exportChartSvg('chart-scaling-law', 'ns_bench_channel_scaling_roadmap.svg')"
+              title="Export SVG">Export SVG</button>
           </div>
         </div>
       </div>
@@ -262,17 +318,21 @@
       </div>
 
       <!-- 4 Mathematical Scaling Law Cards -->
-      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; margin-top: 24px;">
+      <div
+        style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; margin-top: 24px;">
         <div class="fom-card">
           <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px;">
             <strong style="font-size: 0.95rem; color: var(--ink);">1. Stevenson's Scaling Law</strong>
             <span class="tag-neo tag-yellow" style="font-size: 0.7rem;">Active Channels</span>
           </div>
-          <div style="background: var(--bg); padding: 10px; border: var(--border-ink); border-radius: var(--radius-sm); margin-bottom: 8px; font-size: 0.95rem; text-align: center; overflow-x: auto; overflow-y: hidden;">
+          <div
+            style="background: var(--bg); padding: 10px; border: var(--border-ink); border-radius: var(--radius-sm); margin-bottom: 8px; font-size: 0.95rem; text-align: center; overflow-x: auto; overflow-y: hidden;">
             $$N_{\text{ch}}(t) = N_0 \cdot 2^{\frac{t - t_0}{\tau}}$$
           </div>
           <p style="font-size: 0.82rem; color: var(--ink-muted); margin: 0; line-height: 1.45;">
-            Frontier doubling time $\tau_{\text{peak}} \approx 3.2\text{ years}$ ($R^2 = 0.84$) scaling from $16\text{–}32$ channels in 2006 to $1,280+$ channels in 2026. Literature median doubling time is $\tau_{\text{median}} \approx 6.5\text{ years}$.
+            Frontier doubling time $\tau_{\text{peak}} \approx 3.2\text{ years}$ ($R^2 = 0.84$) scaling from
+            $16\text{–}32$ channels in 2006 to $1,280+$ channels in 2026. Literature median doubling time is
+            $\tau_{\text{median}} \approx 6.5\text{ years}$.
           </p>
         </div>
 
@@ -281,12 +341,14 @@
             <strong style="font-size: 0.95rem; color: var(--ink);">2. Silicon Area Scaling</strong>
             <span class="tag-neo tag-cyan" style="font-size: 0.7rem;">Lithography</span>
           </div>
-          <div style="background: var(--bg); padding: 10px; border: var(--border-ink); border-radius: var(--radius-sm); margin-bottom: 8px; font-size: 0.95rem; text-align: center; overflow-x: auto; overflow-y: hidden;">
+          <div
+            style="background: var(--bg); padding: 10px; border: var(--border-ink); border-radius: var(--radius-sm); margin-bottom: 8px; font-size: 0.95rem; text-align: center; overflow-x: auto; overflow-y: hidden;">
             $$A_{\text{ch}} \propto L_{\text{proc}}^\alpha \quad (\alpha \approx 1.2\text{–}1.6)$$
           </div>
           <p style="font-size: 0.82rem; color: var(--ink-muted); margin: 0; line-height: 1.45;">
-            Silicon area per channel dropped from $\sim 0.5\text{–}1.0\text{ mm}^2/\text{ch}$ in $0.5\ \mu\text{m}$ to $< 0.015\text{ mm}^2/\text{ch}$ in $22\text{ nm FDSOI}$ ($100\text{–}150\ \mu\text{m}$ pitch matching). High-voltage devices prevent pure digital $\alpha=2$ scaling.
-          </p>
+            Silicon area per channel dropped from $\sim 0.5\text{–}1.0\text{ mm}^2/\text{ch}$ in $0.5\ \mu\text{m}$ to $
+            < 0.015\text{ mm}^2/\text{ch}$ in $22\text{ nm FDSOI}$ ($100\text{–}150\ \mu\text{m}$ pitch matching).
+              High-voltage devices prevent pure digital $\alpha=2$ scaling. </p>
         </div>
 
         <div class="fom-card">
@@ -294,73 +356,88 @@
             <strong style="font-size: 0.95rem; color: var(--ink);">3. Shannon &amp; Cogan Boundary</strong>
             <span class="tag-neo tag-coral" style="font-size: 0.7rem;">Electrochemical</span>
           </div>
-          <div style="background: var(--bg); padding: 10px; border: var(--border-ink); border-radius: var(--radius-sm); margin-bottom: 8px; font-size: 0.95rem; text-align: center; overflow-x: auto; overflow-y: hidden;">
-            $$\begin{gathered} \log(D) = 1.75 - 0.5\log(A) \\ \implies Q_{\text{inj}} < 10^{1.75} \cdot A^{0.5} \end{gathered}$$
+          <div
+            style="background: var(--bg); padding: 10px; border: var(--border-ink); border-radius: var(--radius-sm); margin-bottom: 8px; font-size: 0.95rem; text-align: center; overflow-x: auto; overflow-y: hidden;">
+            $$\begin{gathered} \log(D) = 1.75 - 0.5\log(A) \\ \implies Q_{\text{inj}} < 10^{1.75} \cdot A^{0.5}
+              \end{gathered}$$ </div>
+              <p style="font-size: 0.82rem; color: var(--ink-muted); margin: 0; line-height: 1.45;">
+                As microelectrode geometry shrinks from $1\text{ mm}^2$ to $< 400\ \mu\text{m}^2$, per-site safe charge
+                  drops, forcing modern high-channel ICs from single-site monophasic pulses to multi-site cooperative
+                  current steering. </p>
           </div>
-          <p style="font-size: 0.82rem; color: var(--ink-muted); margin: 0; line-height: 1.45;">
-            As microelectrode geometry shrinks from $1\text{ mm}^2$ to $< 400\ \mu\text{m}^2$, per-site safe charge drops, forcing modern high-channel ICs from single-site monophasic pulses to multi-site cooperative current steering.
-          </p>
+
+          <div class="fom-card">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px;">
+              <strong style="font-size: 0.95rem; color: var(--ink);">4. Pennes' Bioheat Ceiling</strong>
+              <span class="tag-neo tag-blue" style="font-size: 0.7rem;">Thermal Limit</span>
+            </div>
+            <div
+              style="background: var(--bg); padding: 10px; border: var(--border-ink); border-radius: var(--radius-sm); margin-bottom: 8px; font-size: 0.95rem; text-align: center; overflow-x: auto; overflow-y: hidden;">
+              $$\Delta T_{\text{tissue}} = \frac{P_{\text{diss}}}{4\pi k_{\text{tissue}} r_{\text{eff}}} \le
+              1.0^\circ\text{C}$$
+            </div>
+            <p style="font-size: 0.82rem; color: var(--ink-muted); margin: 0; line-height: 1.45;">
+              Cortical safety standards mandate maximum temperature rise $\le 1.0^\circ\text{C}$ ($q_{\text{flux}} \le
+              10\text{–}40\text{ mW/cm}^2$). At $1,000+$ channels, this ceiling makes Dynamic Voltage Scaling and
+              adiabatic recycling essential.
+            </p>
+          </div>
         </div>
 
-        <div class="fom-card">
-          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px;">
-            <strong style="font-size: 0.95rem; color: var(--ink);">4. Pennes' Bioheat Ceiling</strong>
-            <span class="tag-neo tag-blue" style="font-size: 0.7rem;">Thermal Limit</span>
-          </div>
-          <div style="background: var(--bg); padding: 10px; border: var(--border-ink); border-radius: var(--radius-sm); margin-bottom: 8px; font-size: 0.95rem; text-align: center; overflow-x: auto; overflow-y: hidden;">
-            $$\Delta T_{\text{tissue}} = \frac{P_{\text{diss}}}{4\pi k_{\text{tissue}} r_{\text{eff}}} \le 1.0^\circ\text{C}$$
-          </div>
-          <p style="font-size: 0.82rem; color: var(--ink-muted); margin: 0; line-height: 1.45;">
-            Cortical safety standards mandate maximum temperature rise $\le 1.0^\circ\text{C}$ ($q_{\text{flux}} \le 10\text{–}40\text{ mW/cm}^2$). At $1,000+$ channels, this ceiling makes Dynamic Voltage Scaling and adiabatic recycling essential.
-          </p>
+        <!-- Historical 4-Era Roadmap Table -->
+        <div style="margin-top: 24px; overflow-x: auto;">
+          <h3 style="font-size: 1.05rem; font-weight: 800; margin-bottom: 10px;">The 4 Eras of Neural Stimulation
+            Silicon (2006–2026)</h3>
+          <table class="neo-table" style="width: 100%; font-size: 0.85rem;">
+            <thead>
+              <tr>
+                <th style="width: 15%;">Era &amp; Period</th>
+                <th style="width: 15%;">CMOS Process Nodes</th>
+                <th style="width: 15%;">Channel Count</th>
+                <th style="width: 15%;">Area / Channel</th>
+                <th style="width: 40%;">Architectural Paradigm &amp; Key Milestones</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Era 1 (2006–2010)</strong><br><span
+                    style="color: var(--ink-muted); font-size: 0.75rem;">Discrete HV Era</span></td>
+                <td><code>0.5 µm</code>, <code>0.35 µm</code> HV CMOS</td>
+                <td>4 – 32 ch</td>
+                <td>$0.35\text{–}1.0\text{ mm}^2$</td>
+                <td>Single-supply cascode CCS, fixed $\pm 5\text{V}$ to $\pm 12\text{V}$ compliance rails, off-chip
+                  DC-blocking capacitors, basic SPI control.</td>
+              </tr>
+              <tr>
+                <td><strong>Era 2 (2011–2015)</strong><br><span
+                    style="color: var(--ink-muted); font-size: 0.75rem;">Planar Integration</span></td>
+                <td><code>0.18 µm</code>, <code>0.35 µm</code> std/HV</td>
+                <td>32 – 128 ch</td>
+                <td>$0.08\text{–}0.25\text{ mm}^2$</td>
+                <td>Integrated active charge balancing, DAC-per-channel current steering, shared multiplexed DAC
+                  matrixes, retinal and cortical arrays.</td>
+              </tr>
+              <tr>
+                <td><strong>Era 3 (2016–2020)</strong><br><span
+                    style="color: var(--ink-muted); font-size: 0.75rem;">Energy Efficiency Era</span></td>
+                <td><code>0.18 µm</code>, <code>130 nm</code>, <code>65 nm</code></td>
+                <td>64 – 512 ch</td>
+                <td>$0.02\text{–}0.08\text{ mm}^2$</td>
+                <td>Dynamic Voltage Scaling (DVS) with step-up DC-DC tracking, adiabatic charge recycling, on-chip
+                  artifact suppression.</td>
+              </tr>
+              <tr>
+                <td><strong>Era 4 (2021–2026)</strong><br><span
+                    style="color: var(--ink-muted); font-size: 0.75rem;">Massive Parallel Era</span></td>
+                <td><code>65 nm</code>, <code>28 nm</code>, <code>22 nm FDSOI</code></td>
+                <td>256 – 1,280+ ch</td>
+                <td>$&lt; 0.015\text{ mm}^2$</td>
+                <td>Sub-150 µm pitch matching, dual-slope quantizing current steering, sub-ms artifact cancellation,
+                  massively parallel closed-loop BCIs.</td>
+              </tr>
+            </tbody>
+          </table>
         </div>
-      </div>
-
-      <!-- Historical 4-Era Roadmap Table -->
-      <div style="margin-top: 24px; overflow-x: auto;">
-        <h3 style="font-size: 1.05rem; font-weight: 800; margin-bottom: 10px;">The 4 Eras of Neural Stimulation Silicon (2006–2026)</h3>
-        <table class="neo-table" style="width: 100%; font-size: 0.85rem;">
-          <thead>
-            <tr>
-              <th style="width: 15%;">Era &amp; Period</th>
-              <th style="width: 15%;">CMOS Process Nodes</th>
-              <th style="width: 15%;">Channel Count</th>
-              <th style="width: 15%;">Area / Channel</th>
-              <th style="width: 40%;">Architectural Paradigm &amp; Key Milestones</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td><strong>Era 1 (2006–2010)</strong><br><span style="color: var(--ink-muted); font-size: 0.75rem;">Discrete HV Era</span></td>
-              <td><code>0.5 µm</code>, <code>0.35 µm</code> HV CMOS</td>
-              <td>4 – 32 ch</td>
-              <td>$0.35\text{–}1.0\text{ mm}^2$</td>
-              <td>Single-supply cascode CCS, fixed $\pm 5\text{V}$ to $\pm 12\text{V}$ compliance rails, off-chip DC-blocking capacitors, basic SPI control.</td>
-            </tr>
-            <tr>
-              <td><strong>Era 2 (2011–2015)</strong><br><span style="color: var(--ink-muted); font-size: 0.75rem;">Planar Integration</span></td>
-              <td><code>0.18 µm</code>, <code>0.35 µm</code> std/HV</td>
-              <td>32 – 128 ch</td>
-              <td>$0.08\text{–}0.25\text{ mm}^2$</td>
-              <td>Integrated active charge balancing, DAC-per-channel current steering, shared multiplexed DAC matrixes, retinal and cortical arrays.</td>
-            </tr>
-            <tr>
-              <td><strong>Era 3 (2016–2020)</strong><br><span style="color: var(--ink-muted); font-size: 0.75rem;">Energy Efficiency Era</span></td>
-              <td><code>0.18 µm</code>, <code>130 nm</code>, <code>65 nm</code></td>
-              <td>64 – 512 ch</td>
-              <td>$0.02\text{–}0.08\text{ mm}^2$</td>
-              <td>Dynamic Voltage Scaling (DVS) with step-up DC-DC tracking, adiabatic charge recycling, on-chip artifact suppression.</td>
-            </tr>
-            <tr>
-              <td><strong>Era 4 (2021–2026)</strong><br><span style="color: var(--ink-muted); font-size: 0.75rem;">Massive Parallel Era</span></td>
-              <td><code>65 nm</code>, <code>28 nm</code>, <code>22 nm FDSOI</code></td>
-              <td>256 – 1,280+ ch</td>
-              <td>$&lt; 0.015\text{ mm}^2$</td>
-              <td>Sub-150 µm pitch matching, dual-slope quantizing current steering, sub-ms artifact cancellation, massively parallel closed-loop BCIs.</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
     </section>
 
     <!-- 7 Archetype In-Depth Deep Dives -->
@@ -375,30 +452,43 @@
           </div>
           <div style="display:flex; align-items:center; gap:8px;">
             <span id="card-count-ccs" class="tag-neo">52 Grounded Circuits</span>
-            <a class="btn-neo btn-yellow" href="index.html?archetype=ccs" style="padding:4px 10px; font-size:0.8rem;">Explore in Leaderboard &rarr;</a>
+            <a class="btn-neo btn-yellow" href="index.html?archetype=ccs"
+              style="padding:4px 10px; font-size:0.8rem;">Explore in Leaderboard &rarr;</a>
           </div>
         </div>
         <div class="archetype-card-body">
           <div class="archetype-text-block">
             <h4>Core Circuit Topology &amp; Operation Mechanism</h4>
             <p>
-              Current-Controlled Stimulators utilize high-output-impedance current digital-to-analog converters (IDACs) to deliver deterministic rectangular biphasic current pulses ($I_{\text{stim}}$) independent of fluctuations in electrode-tissue interface impedance ($Z_{\text{tissue}}$). The output driver topology typically features regulated cascodes, folded cascodes, or active operational transconductance amplifier (OTA) gain-boosted current mirrors driving an H-bridge polarity-reversing switch matrix.
+              Current-Controlled Stimulators utilize high-output-impedance current digital-to-analog converters (IDACs)
+              to deliver deterministic rectangular biphasic current pulses ($I_{\text{stim}}$) independent of
+              fluctuations in electrode-tissue interface impedance ($Z_{\text{tissue}}$). The output driver topology
+              typically features regulated cascodes, folded cascodes, or active operational transconductance amplifier
+              (OTA) gain-boosted current mirrors driving an H-bridge polarity-reversing switch matrix.
             </p>
             <h4>Fundamental Equations &amp; Physics</h4>
             <div class="equation-box">
-              $$Q_{\text{inj}} = \int_0^{T_{\text{pulse}}} I_{\text{stim}}(t)\,dt = I_{\text{stim}} \cdot T_{\text{pulse}}$$
-              $$r_{\text{out}} \approx g_{m,\text{casc}} \cdot r_{o,\text{casc}} \cdot r_{o,\text{src}} \gg |Z_{\text{tissue}}| \quad (r_{\text{out}} > 50\text{–}100\text{ M}\Omega)$$
-              $$P_{\text{loss}} = \left(V_{\text{DD}} - V_{\text{elec}}(t)\right) \cdot I_{\text{stim}} \quad \text{where } V_{\text{elec}}(t) = I R_s + \frac{I t}{C_{\text{dl}}}$$
+              $$Q_{\text{inj}} = \int_0^{T_{\text{pulse}}} I_{\text{stim}}(t)\,dt = I_{\text{stim}} \cdot
+              T_{\text{pulse}}$$
+              $$r_{\text{out}} \approx g_{m,\text{casc}} \cdot r_{o,\text{casc}} \cdot r_{o,\text{src}} \gg
+              |Z_{\text{tissue}}| \quad (r_{\text{out}} > 50\text{–}100\text{ M}\Omega)$$
+              $$P_{\text{loss}} = \left(V_{\text{DD}} - V_{\text{elec}}(t)\right) \cdot I_{\text{stim}} \quad
+              \text{where } V_{\text{elec}}(t) = I R_s + \frac{I t}{C_{\text{dl}}}$$
             </div>
             <h4>Charge Balancing &amp; Safety Mechanisms</h4>
             <p>
-              Electrochemical safety requires net residual DC current $I_{\text{DC}} < 100\text{ nA}$ to prevent toxic electrode electrolysis and tissue pH changes. CCS designs achieve this via anodic/cathodic pulse-width modulation (PWM), auxiliary fine-current trimming DACs, and low-impedance passive shorting switches ($R_{\text{on}} < 50\ \Omega$) deployed between stimulation bursts.
-            </p>
+              Electrochemical safety requires net residual DC current $I_{\text{DC}} < 100\text{ nA}$ to prevent toxic
+                electrode electrolysis and tissue pH changes. CCS designs achieve this via anodic/cathodic pulse-width
+                modulation (PWM), auxiliary fine-current trimming DACs, and low-impedance passive shorting switches
+                ($R_{\text{on}} < 50\ \Omega$) deployed between stimulation bursts. </p>
           </div>
           <div class="archetype-text-block">
             <h4>Key Circuit Bottlenecks &amp; Trade-offs</h4>
             <p>
-              Because the supply rail $V_{\text{DD}}$ must accommodate the peak polarization voltage at the end of the pulse plus the cascode saturation headroom ($2 V_{\text{ds,sat}}$), a large voltage drop ($V_{\text{DD}} - V_{\text{elec}}$) is dropped across driving transistors during the early phase of stimulation, resulting in low thermodynamic power conversion efficiency ($30\%\text{–}60\%$).
+              Because the supply rail $V_{\text{DD}}$ must accommodate the peak polarization voltage at the end of the
+              pulse plus the cascode saturation headroom ($2 V_{\text{ds,sat}}$), a large voltage drop ($V_{\text{DD}} -
+              V_{\text{elec}}$) is dropped across driving transistors during the early phase of stimulation, resulting
+              in low thermodynamic power conversion efficiency ($30\%\text{–}60\%$).
             </p>
             <h4>Representative Grounded Silicon Implementations</h4>
             <div class="table-wrap" style="margin-top: 8px;">
@@ -420,7 +510,8 @@
                     <td>$\pm 2.0\text{ V}$</td>
                     <td>$500\ \mu\text{A}$ (8-bit)</td>
                     <td>4 ch / 32 sites</td>
-                    <td><span class="tag-neo tag-lime" style="font-size: 0.72rem;">✓ Fabricated: In-Vivo (Guinea Pig)</span></td>
+                    <td><span class="tag-neo tag-lime" style="font-size: 0.72rem;">✓ Fabricated: In-Vivo (Guinea
+                        Pig)</span></td>
                   </tr>
                   <tr>
                     <td><strong>Schüffny et al. (NEWCAS 2023)</strong></td>
@@ -428,7 +519,8 @@
                     <td>$3.3\text{ V}$</td>
                     <td>63 steps</td>
                     <td>1 ch ($0.0128\ \text{mm}^2$)</td>
-                    <td><span class="tag-neo tag-yellow" style="font-size: 0.72rem;">✓ Fabricated: Bench Electrical</span></td>
+                    <td><span class="tag-neo tag-yellow" style="font-size: 0.72rem;">✓ Fabricated: Bench
+                        Electrical</span></td>
                   </tr>
                   <tr>
                     <td><strong>Son &amp; Cha (IEEE Access 2020)</strong></td>
@@ -444,7 +536,8 @@
                     <td>$15\text{ V}$</td>
                     <td>$1\text{ mA}$</td>
                     <td>32 ch ($< 0.5\%\text{ mismatch}$)</td>
-                    <td><span class="tag-neo tag-lime" style="font-size: 0.72rem;">✓ Fabricated: In-Vivo (Rabbit Retina)</span></td>
+                    <td><span class="tag-neo tag-lime" style="font-size: 0.72rem;">✓ Fabricated: In-Vivo (Rabbit
+                        Retina)</span></td>
                   </tr>
                 </tbody>
               </table>
@@ -460,25 +553,33 @@
               <h4>CCS Figure of Merit: $\text{FoM}_{\text{CCS}}$</h4>
             </div>
             <div class="equation-box">
-              $$\text{FoM}_{\text{CCS}} = \frac{I_{\text{stim,max}} \cdot V_{\text{compliance}}}{P_{\text{quiescent}} \cdot A_{\text{ch}}} \quad \left[\frac{\text{mA} \cdot \text{V}}{\text{mW} \cdot \text{mm}^2}\right]$$
+              $$\text{FoM}_{\text{CCS}} = \frac{I_{\text{stim,max}} \cdot V_{\text{compliance}}}{P_{\text{quiescent}}
+              \cdot A_{\text{ch}}} \quad \left[\frac{\text{mA} \cdot \text{V}}{\text{mW} \cdot \text{mm}^2}\right]$$
             </div>
             <p class="fom-desc">
-              Normalizes current drive capability and voltage compliance against static quiescent power dissipation and channel silicon footprint. Higher values quantify superior electrical charge delivery per unit silicon area and static power.
+              Normalizes current drive capability and voltage compliance against static quiescent power dissipation and
+              channel silicon footprint. Higher values quantify superior electrical charge delivery per unit silicon
+              area and static power.
             </p>
           </div>
           <div class="plot-card">
             <div class="plot-header">
               <div>
                 <h4>Silicon Benchmark: CCS Figure of Merit ($\text{FoM}_{\text{CCS}}$)</h4>
-                <span style="font-size:0.75rem; color:var(--ink-muted);">Click points to compare in Leaderboard &bull; Colored by Fabrication Status</span>
+                <span style="font-size:0.75rem; color:var(--ink-muted);">Click points to compare in Leaderboard &bull;
+                  Colored by Fabrication Status</span>
               </div>
               <div class="chart-toolbar">
-                <button class="btn-mini" onclick="zoomChart('chart-ccs', 0.8)" title="Zoom Out Both Scales">Zoom -</button>
+                <button class="btn-mini" onclick="zoomChart('chart-ccs', 0.8)" title="Zoom Out Both Scales">Zoom
+                  -</button>
                 <span id="chart-ccs-zoom-lbl" class="zoom-label">100%</span>
-                <button class="btn-mini" onclick="zoomChart('chart-ccs', 1.25)" title="Zoom In Both Scales">Zoom +</button>
+                <button class="btn-mini" onclick="zoomChart('chart-ccs', 1.25)" title="Zoom In Both Scales">Zoom
+                  +</button>
                 <button class="btn-mini" onclick="resetChartZoom('chart-ccs')" title="Reset Both Scales">Reset</button>
-                <button class="btn-mini" onclick="downloadChartPng('chart-ccs', 'ns_bench_archetype1_ccs.png')" title="Download PNG">PNG</button>
-                <button class="btn-mini btn-mini-lime" onclick="exportChartSvg('chart-ccs', 'ns_bench_archetype1_ccs.svg')" title="Export SVG">SVG</button>
+                <button class="btn-mini" onclick="downloadChartPng('chart-ccs', 'ns_bench_archetype1_ccs.png')"
+                  title="Download PNG">PNG</button>
+                <button class="btn-mini btn-mini-lime"
+                  onclick="exportChartSvg('chart-ccs', 'ns_bench_archetype1_ccs.svg')" title="Export SVG">SVG</button>
               </div>
             </div>
             <div class="chart-wrapper">
@@ -497,80 +598,96 @@
           </div>
           <div style="display:flex; align-items:center; gap:8px;">
             <span id="card-count-dvs" class="tag-neo">15 Grounded Circuits</span>
-            <a class="btn-neo btn-lime" href="index.html?archetype=dvs" style="padding:4px 10px; font-size:0.8rem;">Explore in Leaderboard &rarr;</a>
+            <a class="btn-neo btn-lime" href="index.html?archetype=dvs"
+              style="padding:4px 10px; font-size:0.8rem;">Explore in Leaderboard &rarr;</a>
           </div>
         </div>
         <div class="archetype-card-body">
           <div class="archetype-text-block">
             <h4>Core Circuit Topology &amp; Operation Mechanism</h4>
             <p>
-              To eliminate the massive transistor dropout losses of traditional CCS drivers, DVS stimulators synthesize an adaptive supply voltage $V_{\text{DD}}(t)$ that dynamically tracks the rising electrode electrochemical potential in real time. Architectures incorporate synchronous inductive buck/boost converters with zero-voltage switching (ZVS), multi-tap secondary telemetry coils, or resonant switched-capacitor charge pumps.
+              To eliminate the massive transistor dropout losses of traditional CCS drivers, DVS stimulators synthesize
+              an adaptive supply voltage $V_{\text{DD}}(t)$ that dynamically tracks the rising electrode electrochemical
+              potential in real time. Architectures incorporate synchronous inductive buck/boost converters with
+              zero-voltage switching (ZVS), multi-tap secondary telemetry coils, or resonant switched-capacitor charge
+              pumps.
             </p>
             <h4>Fundamental Equations &amp; Physics</h4>
             <div class="equation-box">
-              $$V_{\text{DD}}(t) = V_{\text{elec}}(t) + V_{\text{headroom}} \quad \text{where } V_{\text{headroom}} \approx V_{\text{ds,sat}} \approx 150\text{–}300\text{ mV}$$
-              $$\eta_{\text{stim}} = \frac{\int_0^T I_{\text{stim}}(t) V_{\text{elec}}(t)\,dt}{\int_0^T I_{\text{stim}}(t) V_{\text{DD}}(t)\,dt} \ge 80\%\text{–}90\%$$
-              $$P_{\text{min,theory}} = \frac{4 R_s Q^2}{T^2} \quad \text{with energy recycling: } E_{\text{rec}} \approx \frac{1}{2} C_{\text{dl}} V_{\text{peak}}^2$$
+              $$V_{\text{DD}}(t) = V_{\text{elec}}(t) + V_{\text{headroom}} \quad \text{where } V_{\text{headroom}}
+              \approx V_{\text{ds,sat}} \approx 150\text{–}300\text{ mV}$$
+              $$\eta_{\text{stim}} = \frac{\int_0^T I_{\text{stim}}(t) V_{\text{elec}}(t)\,dt}{\int_0^T
+              I_{\text{stim}}(t) V_{\text{DD}}(t)\,dt} \ge 80\%\text{–}90\%$$
+              $$P_{\text{min,theory}} = \frac{4 R_s Q^2}{T^2} \quad \text{with energy recycling: } E_{\text{rec}}
+              \approx \frac{1}{2} C_{\text{dl}} V_{\text{peak}}^2$$
             </div>
             <h4>Charge Balancing &amp; Adiabatic Recycling</h4>
             <p>
-              During the reverse pulse phase, stored electrostatic charge on the double-layer capacitance $C_{\text{dl}}$ is not dumped to ground through a resistor. Instead, it is stepped back through the multi-rail supply capacitors, transferring charge back into the supply tank (adiabatic energy recycling) while ensuring near-zero residual DC accumulation.
+              During the reverse pulse phase, stored electrostatic charge on the double-layer capacitance
+              $C_{\text{dl}}$ is not dumped to ground through a resistor. Instead, it is stepped back through the
+              multi-rail supply capacitors, transferring charge back into the supply tank (adiabatic energy recycling)
+              while ensuring near-zero residual DC accumulation.
             </p>
           </div>
           <div class="archetype-text-block">
             <h4>Key Circuit Bottlenecks &amp; Trade-offs</h4>
             <p>
-              Tracking control loops must maintain high loop gain and fast transient response ($< 1\ \mu\text{s}$) to prevent current source saturation during steep edge transitions. Multi-level switched capacitors and discrete inductors impose significant package volume and board-area constraints in micro-implants.
-            </p>
-            <h4>Representative Grounded Silicon Implementations</h4>
-            <div class="table-wrap" style="margin-top: 8px;">
-              <table class="neo-table" style="font-size: 0.8rem;">
-                <thead>
-                  <tr>
-                    <th>Paper / Year</th>
-                    <th>Process</th>
-                    <th>Compliance</th>
-                    <th>Efficiency / Power</th>
-                    <th>Channels</th>
-                    <th>Fabrication / Validation</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  <tr>
-                    <td><strong>Kelly &amp; Wyatt (TBioCAS 2011)</strong></td>
-                    <td>1.5 µm CMOS</td>
-                    <td>Multi-level step</td>
-                    <td>$125\ \mu\text{W/ch}$ ($53\%\text{--}66\%\text{ saved}$)</td>
-                    <td>15 ch (AIROF saline)</td>
-                    <td><span class="tag-neo tag-cyan" style="font-size: 0.72rem;">✓ Fabricated: Saline (AIROF)</span></td>
-                  </tr>
-                  <tr>
-                    <td><strong>Lee et al. (ESSCIRC 2023)</strong></td>
-                    <td>180 nm CMOS</td>
-                    <td>$15.7\text{ V}$</td>
-                    <td>$86\%\text{ peak efficiency}$</td>
-                    <td>Adaptive tracking</td>
-                    <td><span class="tag-neo tag-lime" style="font-size: 0.72rem;">✓ Fabricated: In-Vivo (Sciatic)</span></td>
-                  </tr>
-                  <tr>
-                    <td><strong>Proprioceptive Prosthesis (2012)</strong></td>
-                    <td>0.35 µm CMOS</td>
-                    <td>$3.0\text{ V}$</td>
-                    <td>$504\ \mu\text{A}$ dynamic DVS</td>
-                    <td>Multi-channel</td>
-                    <td><span class="tag-neo tag-lime" style="font-size: 0.72rem;">✓ Fabricated: In-Vivo (Cat)</span></td>
-                  </tr>
-                  <tr>
-                    <td><strong>Ultra-HF Neurostimulator (2019)</strong></td>
-                    <td>0.18 µm CMOS</td>
-                    <td>$1.8\text{ V}$</td>
-                    <td>$68\%\text{ peak efficiency}$</td>
-                    <td>8 ch ($< 10\text{ mA}$)</td>
-                    <td><span class="tag-neo tag-yellow" style="font-size: 0.72rem;">✓ Fabricated: Bench Electrical</span></td>
-                  </tr>
-                </tbody>
-              </table>
-            </div>
+              Tracking control loops must maintain high loop gain and fast transient response ($< 1\ \mu\text{s}$) to
+                prevent current source saturation during steep edge transitions. Multi-level switched capacitors and
+                discrete inductors impose significant package volume and board-area constraints in micro-implants. </p>
+                <h4>Representative Grounded Silicon Implementations</h4>
+                <div class="table-wrap" style="margin-top: 8px;">
+                  <table class="neo-table" style="font-size: 0.8rem;">
+                    <thead>
+                      <tr>
+                        <th>Paper / Year</th>
+                        <th>Process</th>
+                        <th>Compliance</th>
+                        <th>Efficiency / Power</th>
+                        <th>Channels</th>
+                        <th>Fabrication / Validation</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <td><strong>Kelly &amp; Wyatt (TBioCAS 2011)</strong></td>
+                        <td>1.5 µm CMOS</td>
+                        <td>Multi-level step</td>
+                        <td>$125\ \mu\text{W/ch}$ ($53\%\text{--}66\%\text{ saved}$)</td>
+                        <td>15 ch (AIROF saline)</td>
+                        <td><span class="tag-neo tag-cyan" style="font-size: 0.72rem;">✓ Fabricated: Saline
+                            (AIROF)</span></td>
+                      </tr>
+                      <tr>
+                        <td><strong>Lee et al. (ESSCIRC 2023)</strong></td>
+                        <td>180 nm CMOS</td>
+                        <td>$15.7\text{ V}$</td>
+                        <td>$86\%\text{ peak efficiency}$</td>
+                        <td>Adaptive tracking</td>
+                        <td><span class="tag-neo tag-lime" style="font-size: 0.72rem;">✓ Fabricated: In-Vivo
+                            (Sciatic)</span></td>
+                      </tr>
+                      <tr>
+                        <td><strong>Proprioceptive Prosthesis (2012)</strong></td>
+                        <td>0.35 µm CMOS</td>
+                        <td>$3.0\text{ V}$</td>
+                        <td>$504\ \mu\text{A}$ dynamic DVS</td>
+                        <td>Multi-channel</td>
+                        <td><span class="tag-neo tag-lime" style="font-size: 0.72rem;">✓ Fabricated: In-Vivo
+                            (Cat)</span></td>
+                      </tr>
+                      <tr>
+                        <td><strong>Ultra-HF Neurostimulator (2019)</strong></td>
+                        <td>0.18 µm CMOS</td>
+                        <td>$1.8\text{ V}$</td>
+                        <td>$68\%\text{ peak efficiency}$</td>
+                        <td>8 ch ($< 10\text{ mA}$)</td>
+                        <td><span class="tag-neo tag-yellow" style="font-size: 0.72rem;">✓ Fabricated: Bench
+                            Electrical</span></td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
           </div>
         </div>
 
@@ -582,25 +699,33 @@
               <h4>DVS Figure of Merit: $\text{FoM}_{\text{DVS}}$</h4>
             </div>
             <div class="equation-box">
-              $$\text{FoM}_{\text{DVS}} = \eta_{\text{peak}} \times \left(1 - \frac{V_{\text{ds,sat}}}{V_{\text{DD,max}}}\right) \cdot \frac{E_{\text{recovered}}}{E_{\text{delivered}}} \quad [\%]$$
+              $$\text{FoM}_{\text{DVS}} = \eta_{\text{peak}} \times \left(1 -
+              \frac{V_{\text{ds,sat}}}{V_{\text{DD,max}}}\right) \cdot \frac{E_{\text{recovered}}}{E_{\text{delivered}}}
+              \quad [\%]$$
             </div>
             <p class="fom-desc">
-              Quantifies end-to-end stimulation power efficiency factored by dynamic headroom tracking precision and adiabatic energy recovery fraction.
+              Quantifies end-to-end stimulation power efficiency factored by dynamic headroom tracking precision and
+              adiabatic energy recovery fraction.
             </p>
           </div>
           <div class="plot-card">
             <div class="plot-header">
               <div>
                 <h4>Silicon Benchmark: DVS Efficiency Figure of Merit ($\text{FoM}_{\text{DVS}}$)</h4>
-                <span style="font-size:0.75rem; color:var(--ink-muted);">Click points to compare in Leaderboard &bull; Colored by Fabrication Status</span>
+                <span style="font-size:0.75rem; color:var(--ink-muted);">Click points to compare in Leaderboard &bull;
+                  Colored by Fabrication Status</span>
               </div>
               <div class="chart-toolbar">
-                <button class="btn-mini" onclick="zoomChart('chart-dvs', 0.8)" title="Zoom Out Both Scales">Zoom -</button>
+                <button class="btn-mini" onclick="zoomChart('chart-dvs', 0.8)" title="Zoom Out Both Scales">Zoom
+                  -</button>
                 <span id="chart-dvs-zoom-lbl" class="zoom-label">100%</span>
-                <button class="btn-mini" onclick="zoomChart('chart-dvs', 1.25)" title="Zoom In Both Scales">Zoom +</button>
+                <button class="btn-mini" onclick="zoomChart('chart-dvs', 1.25)" title="Zoom In Both Scales">Zoom
+                  +</button>
                 <button class="btn-mini" onclick="resetChartZoom('chart-dvs')" title="Reset Both Scales">Reset</button>
-                <button class="btn-mini" onclick="downloadChartPng('chart-dvs', 'ns_bench_archetype2_dvs.png')" title="Download PNG">PNG</button>
-                <button class="btn-mini btn-mini-lime" onclick="exportChartSvg('chart-dvs', 'ns_bench_archetype2_dvs.svg')" title="Export SVG">SVG</button>
+                <button class="btn-mini" onclick="downloadChartPng('chart-dvs', 'ns_bench_archetype2_dvs.png')"
+                  title="Download PNG">PNG</button>
+                <button class="btn-mini btn-mini-lime"
+                  onclick="exportChartSvg('chart-dvs', 'ns_bench_archetype2_dvs.svg')" title="Export SVG">SVG</button>
               </div>
             </div>
             <div class="chart-wrapper">
@@ -619,30 +744,44 @@
           </div>
           <div style="display:flex; align-items:center; gap:8px;">
             <span id="card-count-hv_bcd" class="tag-neo">40 Grounded Circuits</span>
-            <a class="btn-neo btn-coral" href="index.html?archetype=hv_bcd" style="padding:4px 10px; font-size:0.8rem;">Explore in Leaderboard &rarr;</a>
+            <a class="btn-neo btn-coral" href="index.html?archetype=hv_bcd"
+              style="padding:4px 10px; font-size:0.8rem;">Explore in Leaderboard &rarr;</a>
           </div>
         </div>
         <div class="archetype-card-body">
           <div class="archetype-text-block">
             <h4>Core Circuit Topology &amp; Operation Mechanism</h4>
             <p>
-              When driving high-impedance intraneural microelectrodes ($Z_E > 50\text{–}200\text{ k}\Omega$) or conducting transcutaneous stimulation through skin/skull, compliance voltages of $15\text{ V}$ to $100\text{ V}$ are mandatory. HV archetypes utilize specialized Bipolar-CMOS-DMOS (BCD), Silicon-on-Insulator (SOI), or high-voltage extended-drain MOS (EDMOS/LDMOS) transistors. Floating level-shifters and bootstrap gate-drive circuits translate low-voltage digital controls across $20\text{–}50\text{ V}$ potential barriers.
+              When driving high-impedance intraneural microelectrodes ($Z_E > 50\text{–}200\text{ k}\Omega$) or
+              conducting transcutaneous stimulation through skin/skull, compliance voltages of $15\text{ V}$ to
+              $100\text{ V}$ are mandatory. HV archetypes utilize specialized Bipolar-CMOS-DMOS (BCD),
+              Silicon-on-Insulator (SOI), or high-voltage extended-drain MOS (EDMOS/LDMOS) transistors. Floating
+              level-shifters and bootstrap gate-drive circuits translate low-voltage digital controls across
+              $20\text{–}50\text{ V}$ potential barriers.
             </p>
             <h4>Fundamental Equations &amp; Physics</h4>
             <div class="equation-box">
               $$V_{\text{compliance}} = V_{\text{DD,HV}} - 2 \cdot V_{\text{ds,sat}} > 20\text{–}100\text{ V}$$
-              $$\text{Safe Operating Area (SOA):} \quad \max(V_{\text{gs}}, V_{\text{gd}}, V_{\text{ds}}) \le V_{\text{breakdown}}$$
-              $$P_{\text{quiescent}} = V_{\text{DD,HV}} \cdot I_{\text{bias,levelshift}} \quad (V_{\text{stress}} \text{ clamps required})$$
+              $$\text{Safe Operating Area (SOA):} \quad \max(V_{\text{gs}}, V_{\text{gd}}, V_{\text{ds}}) \le
+              V_{\text{breakdown}}$$
+              $$P_{\text{quiescent}} = V_{\text{DD,HV}} \cdot I_{\text{bias,levelshift}} \quad (V_{\text{stress}} \text{
+              clamps required})$$
             </div>
             <h4>Safety &amp; ESD Protection in High-Voltage Domains</h4>
             <p>
-              Standard $5\text{ V}$ I/O ESD structures cannot handle $> 20\text{ V}$ swings. Advanced designs (e.g. Ortmanns 2007) harness the intrinsic drain-bulk parasitic diodes of massive output cascode transistors ($A \ge 400\ \mu\text{m}^2$) to achieve $2\text{ kV}$ HBM ESD protection without dedicated pad arrays, combined with high-side fault-current cutoff comparators ($\pm 20\ \mu\text{A}$ detection window).
+              Standard $5\text{ V}$ I/O ESD structures cannot handle $> 20\text{ V}$ swings. Advanced designs (e.g.
+              Ortmanns 2007) harness the intrinsic drain-bulk parasitic diodes of massive output cascode transistors ($A
+              \ge 400\ \mu\text{m}^2$) to achieve $2\text{ kV}$ HBM ESD protection without dedicated pad arrays,
+              combined with high-side fault-current cutoff comparators ($\pm 20\ \mu\text{A}$ detection window).
             </p>
           </div>
           <div class="archetype-text-block">
             <h4>Key Circuit Bottlenecks &amp; Trade-offs</h4>
             <p>
-              High-voltage junction isolation wells and guard rings impose a substantial silicon area penalty ($> 0.1\text{–}0.5\ \text{mm}^2/\text{channel}$), capping integration density. Rapid power-rail transients risk gate-oxide dielectric breakdown unless bidirectional Zener clamps are integrated across gate-source terminals.
+              High-voltage junction isolation wells and guard rings impose a substantial silicon area penalty ($>
+              0.1\text{–}0.5\ \text{mm}^2/\text{channel}$), capping integration density. Rapid power-rail transients
+              risk gate-oxide dielectric breakdown unless bidirectional Zener clamps are integrated across gate-source
+              terminals.
             </p>
             <h4>Representative Grounded Silicon Implementations</h4>
             <div class="table-wrap" style="margin-top: 8px;">
@@ -664,7 +803,8 @@
                     <td>$> \pm 10\text{ V}$ ($22.5\text{ V}_{\text{typ}}$, $35\text{ V}_{\text{max}}$)</td>
                     <td>$992\ \mu\text{A}$ (5-bit, 4 ranges)</td>
                     <td>232 electrodes (116 parallel)</td>
-                    <td><span class="tag-neo tag-cyan" style="font-size: 0.72rem;">✓ Fabricated: Saline (Retina)</span></td>
+                    <td><span class="tag-neo tag-cyan" style="font-size: 0.72rem;">✓ Fabricated: Saline (Retina)</span>
+                    </td>
                   </tr>
                   <tr>
                     <td><strong>Taschwer et al. (BioCAS 2018)</strong></td>
@@ -672,7 +812,8 @@
                     <td>$3.3\text{ V to } 49\text{ V}$</td>
                     <td>$1.5\text{ mA}$</td>
                     <td>8 ch wide-compliance</td>
-                    <td><span class="tag-neo tag-yellow" style="font-size: 0.72rem;">✓ Fabricated: Bench High-Voltage</span></td>
+                    <td><span class="tag-neo tag-yellow" style="font-size: 0.72rem;">✓ Fabricated: Bench
+                        High-Voltage</span></td>
                   </tr>
                   <tr>
                     <td><strong>Uehlin et al. (JSSC 2020)</strong></td>
@@ -680,7 +821,8 @@
                     <td>Stacked $10\text{ V}$</td>
                     <td>$1\text{ mA}$</td>
                     <td>HV bidirectional</td>
-                    <td><span class="tag-neo tag-yellow" style="font-size: 0.72rem;">✓ Fabricated: Bench Electrical</span></td>
+                    <td><span class="tag-neo tag-yellow" style="font-size: 0.72rem;">✓ Fabricated: Bench
+                        Electrical</span></td>
                   </tr>
                   <tr>
                     <td><strong>Jiang &amp; Bembenek (2008)</strong></td>
@@ -688,7 +830,8 @@
                     <td>$18\text{ V}$ charge pump</td>
                     <td>$1\text{ mA}$</td>
                     <td>Fail-safe, no caps</td>
-                    <td><span class="tag-neo tag-lime" style="font-size: 0.72rem;">✓ Fabricated: In-Vivo (Sciatic)</span></td>
+                    <td><span class="tag-neo tag-lime" style="font-size: 0.72rem;">✓ Fabricated: In-Vivo
+                        (Sciatic)</span></td>
                   </tr>
                 </tbody>
               </table>
@@ -704,25 +847,32 @@
               <h4>HV Figure of Merit: $\text{FoM}_{\text{HV}}$</h4>
             </div>
             <div class="equation-box">
-              $$\text{FoM}_{\text{HV}} = \frac{V_{\text{compliance}}^2 \cdot I_{\text{stim,max}}}{A_{\text{ch}} \cdot V_{\text{breakdown}}} \quad \left[\frac{\text{V} \cdot \text{mA}}{\text{mm}^2}\right]$$
+              $$\text{FoM}_{\text{HV}} = \frac{V_{\text{compliance}}^2 \cdot I_{\text{stim,max}}}{A_{\text{ch}} \cdot
+              V_{\text{breakdown}}} \quad \left[\frac{\text{V} \cdot \text{mA}}{\text{mm}^2}\right]$$
             </div>
             <p class="fom-desc">
-              Measures high-voltage driving power density normalized by the transistor dielectric breakdown limit and channel layout area.
+              Measures high-voltage driving power density normalized by the transistor dielectric breakdown limit and
+              channel layout area.
             </p>
           </div>
           <div class="plot-card">
             <div class="plot-header">
               <div>
                 <h4>Silicon Benchmark: High-Voltage Power-Density FoM ($\text{FoM}_{\text{HV}}$)</h4>
-                <span style="font-size:0.75rem; color:var(--ink-muted);">Click points to compare in Leaderboard &bull; Colored by Fabrication Status</span>
+                <span style="font-size:0.75rem; color:var(--ink-muted);">Click points to compare in Leaderboard &bull;
+                  Colored by Fabrication Status</span>
               </div>
               <div class="chart-toolbar">
-                <button class="btn-mini" onclick="zoomChart('chart-hv', 0.8)" title="Zoom Out Both Scales">Zoom -</button>
+                <button class="btn-mini" onclick="zoomChart('chart-hv', 0.8)" title="Zoom Out Both Scales">Zoom
+                  -</button>
                 <span id="chart-hv-zoom-lbl" class="zoom-label">100%</span>
-                <button class="btn-mini" onclick="zoomChart('chart-hv', 1.25)" title="Zoom In Both Scales">Zoom +</button>
+                <button class="btn-mini" onclick="zoomChart('chart-hv', 1.25)" title="Zoom In Both Scales">Zoom
+                  +</button>
                 <button class="btn-mini" onclick="resetChartZoom('chart-hv')" title="Reset Both Scales">Reset</button>
-                <button class="btn-mini" onclick="downloadChartPng('chart-hv', 'ns_bench_archetype3_hv_bcd.png')" title="Download PNG">PNG</button>
-                <button class="btn-mini btn-mini-lime" onclick="exportChartSvg('chart-hv', 'ns_bench_archetype3_hv_bcd.svg')" title="Export SVG">SVG</button>
+                <button class="btn-mini" onclick="downloadChartPng('chart-hv', 'ns_bench_archetype3_hv_bcd.png')"
+                  title="Download PNG">PNG</button>
+                <button class="btn-mini btn-mini-lime"
+                  onclick="exportChartSvg('chart-hv', 'ns_bench_archetype3_hv_bcd.svg')" title="Export SVG">SVG</button>
               </div>
             </div>
             <div class="chart-wrapper">
@@ -741,30 +891,40 @@
           </div>
           <div style="display:flex; align-items:center; gap:8px;">
             <span id="card-count-vcs" class="tag-neo">4 Grounded Circuits</span>
-            <a class="btn-neo btn-cyan" href="index.html?archetype=vcs" style="padding:4px 10px; font-size:0.8rem;">Explore in Leaderboard &rarr;</a>
+            <a class="btn-neo btn-cyan" href="index.html?archetype=vcs"
+              style="padding:4px 10px; font-size:0.8rem;">Explore in Leaderboard &rarr;</a>
           </div>
         </div>
         <div class="archetype-card-body">
           <div class="archetype-text-block">
             <h4>Core Circuit Topology &amp; Operation Mechanism</h4>
             <p>
-              Voltage-Controlled Stimulators enforce a low output impedance ($r_{\text{out}} \approx 0\ \Omega$) by applying defined rectangular or exponential voltage pulses directly across the tissue load using push-pull class-AB buffers or high-speed MOS switch bridges. The resulting current profile is dictated by the biological Helmholtz double-layer impedance ($R_s$ in series with $C_{\text{dl}}$).
+              Voltage-Controlled Stimulators enforce a low output impedance ($r_{\text{out}} \approx 0\ \Omega$) by
+              applying defined rectangular or exponential voltage pulses directly across the tissue load using push-pull
+              class-AB buffers or high-speed MOS switch bridges. The resulting current profile is dictated by the
+              biological Helmholtz double-layer impedance ($R_s$ in series with $C_{\text{dl}}$).
             </p>
             <h4>Fundamental Equations &amp; Physics</h4>
             <div class="equation-box">
-              $$I_{\text{stim}}(t) = \frac{V_{\text{pulse}} - V_c(t)}{R_s} = \frac{V_{\text{pulse}}}{R_s} e^{-t / (R_s C_{\text{dl}})}$$
-              $$E_{\text{diss}} = \frac{1}{2} C_{\text{dl}} V_{\text{pulse}}^2 + R_s \int_0^{T_{\text{pulse}}} I(t)^2\,dt$$
+              $$I_{\text{stim}}(t) = \frac{V_{\text{pulse}} - V_c(t)}{R_s} = \frac{V_{\text{pulse}}}{R_s} e^{-t / (R_s
+              C_{\text{dl}})}$$
+              $$E_{\text{diss}} = \frac{1}{2} C_{\text{dl}} V_{\text{pulse}}^2 + R_s \int_0^{T_{\text{pulse}}}
+              I(t)^2\,dt$$
               $$\text{Peak Initial Current:} \quad I_{\text{peak}} = \frac{V_{\text{pulse}}}{R_s}$$
             </div>
             <h4>Active Pulse-Clamp Discharge</h4>
             <p>
-              Because current decays exponentially, residual charge remains trapped on $C_{\text{dl}}$. VCS circuits deploy active pulse-clamp discharge amplifiers that switch the electrode to a virtual ground reference immediately after the pulse, forcing rapid discharge within $< 500\ \mu\text{s}$.
-            </p>
+              Because current decays exponentially, residual charge remains trapped on $C_{\text{dl}}$. VCS circuits
+              deploy active pulse-clamp discharge amplifiers that switch the electrode to a virtual ground reference
+              immediately after the pulse, forcing rapid discharge within $< 500\ \mu\text{s}$. </p>
           </div>
           <div class="archetype-text-block">
             <h4>Key Circuit Bottlenecks &amp; Trade-offs</h4>
             <p>
-              Delivered charge is highly sensitive to biological electrode impedance drifts. If tissue encapsulation or protein fouling increases $R_s$, the injected charge drops significantly. Conversely, lower impedance causes large initial current spikes that can exceed safe Faradaic limits unless hardware current limiters are implemented.
+              Delivered charge is highly sensitive to biological electrode impedance drifts. If tissue encapsulation or
+              protein fouling increases $R_s$, the injected charge drops significantly. Conversely, lower impedance
+              causes large initial current spikes that can exceed safe Faradaic limits unless hardware current limiters
+              are implemented.
             </p>
             <h4>Representative Grounded Silicon Implementations</h4>
             <div class="table-wrap" style="margin-top: 8px;">
@@ -786,7 +946,8 @@
                     <td>$15\text{ V}$</td>
                     <td>$0.009\ \text{mm}^3$ die volume</td>
                     <td>Wireless micro-stimulator</td>
-                    <td><span class="tag-neo tag-lime" style="font-size: 0.72rem;">✓ Fabricated: In-Vivo (Hydra)</span></td>
+                    <td><span class="tag-neo tag-lime" style="font-size: 0.72rem;">✓ Fabricated: In-Vivo (Hydra)</span>
+                    </td>
                   </tr>
                   <tr>
                     <td><strong>Trigeminal RF (IEEE 2021)</strong></td>
@@ -794,7 +955,8 @@
                     <td>$10\text{ V}$</td>
                     <td>6-bit DAC voltage drive</td>
                     <td>Trigeminal neuralgia</td>
-                    <td><span class="tag-neo tag-lime" style="font-size: 0.72rem;">✓ Fabricated: In-Vivo (Rat Cortex)</span></td>
+                    <td><span class="tag-neo tag-lime" style="font-size: 0.72rem;">✓ Fabricated: In-Vivo (Rat
+                        Cortex)</span></td>
                   </tr>
                   <tr>
                     <td><strong>Impedance Platform (2024)</strong></td>
@@ -818,25 +980,32 @@
               <h4>VCS Figure of Merit: $\text{FoM}_{\text{VCS}}$</h4>
             </div>
             <div class="equation-box">
-              $$\text{FoM}_{\text{VCS}} = \frac{V_{\text{swing}}}{T_{\text{clamp}} \cdot P_{\text{quiescent}}} \quad \left[\frac{\text{V}}{\mu\text{s} \cdot \mu\text{W}}\right]$$
+              $$\text{FoM}_{\text{VCS}} = \frac{V_{\text{swing}}}{T_{\text{clamp}} \cdot P_{\text{quiescent}}} \quad
+              \left[\frac{\text{V}}{\mu\text{s} \cdot \mu\text{W}}\right]$$
             </div>
             <p class="fom-desc">
-              Measures voltage swing delivery and pulse-clamp recovery speed normalized against quiescent power dissipation.
+              Measures voltage swing delivery and pulse-clamp recovery speed normalized against quiescent power
+              dissipation.
             </p>
           </div>
           <div class="plot-card">
             <div class="plot-header">
               <div>
                 <h4>Silicon Benchmark: VCS Speed-Power Figure of Merit ($\text{FoM}_{\text{VCS}}$)</h4>
-                <span style="font-size:0.75rem; color:var(--ink-muted);">Click points to compare in Leaderboard &bull; Colored by Fabrication Status</span>
+                <span style="font-size:0.75rem; color:var(--ink-muted);">Click points to compare in Leaderboard &bull;
+                  Colored by Fabrication Status</span>
               </div>
               <div class="chart-toolbar">
-                <button class="btn-mini" onclick="zoomChart('chart-vcs', 0.8)" title="Zoom Out Both Scales">Zoom -</button>
+                <button class="btn-mini" onclick="zoomChart('chart-vcs', 0.8)" title="Zoom Out Both Scales">Zoom
+                  -</button>
                 <span id="chart-vcs-zoom-lbl" class="zoom-label">100%</span>
-                <button class="btn-mini" onclick="zoomChart('chart-vcs', 1.25)" title="Zoom In Both Scales">Zoom +</button>
+                <button class="btn-mini" onclick="zoomChart('chart-vcs', 1.25)" title="Zoom In Both Scales">Zoom
+                  +</button>
                 <button class="btn-mini" onclick="resetChartZoom('chart-vcs')" title="Reset Both Scales">Reset</button>
-                <button class="btn-mini" onclick="downloadChartPng('chart-vcs', 'ns_bench_archetype4_vcs.png')" title="Download PNG">PNG</button>
-                <button class="btn-mini btn-mini-lime" onclick="exportChartSvg('chart-vcs', 'ns_bench_archetype4_vcs.svg')" title="Export SVG">SVG</button>
+                <button class="btn-mini" onclick="downloadChartPng('chart-vcs', 'ns_bench_archetype4_vcs.png')"
+                  title="Download PNG">PNG</button>
+                <button class="btn-mini btn-mini-lime"
+                  onclick="exportChartSvg('chart-vcs', 'ns_bench_archetype4_vcs.svg')" title="Export SVG">SVG</button>
               </div>
             </div>
             <div class="chart-wrapper">
@@ -855,30 +1024,40 @@
           </div>
           <div style="display:flex; align-items:center; gap:8px;">
             <span id="card-count-qcs" class="tag-neo">8 Grounded Circuits</span>
-            <a class="btn-neo btn-purple" href="index.html?archetype=qcs" style="padding:4px 10px; font-size:0.8rem;">Explore in Leaderboard &rarr;</a>
+            <a class="btn-neo btn-purple" href="index.html?archetype=qcs"
+              style="padding:4px 10px; font-size:0.8rem;">Explore in Leaderboard &rarr;</a>
           </div>
         </div>
         <div class="archetype-card-body">
           <div class="archetype-text-block">
             <h4>Core Circuit Topology &amp; Operation Mechanism</h4>
             <p>
-              Charge-Controlled Stimulators abandon continuous current/voltage driving altogether. Instead, they meter stimulation through flying capacitors ($C_{\text{fly}}$) switched across non-overlapping multi-phase clocks ($\Phi_1, \Phi_2$). Each cycle transfers a discrete charge quantum $\Delta Q = C_{\text{fly}} \cdot \Delta V$ into the tissue, bounding total delivered charge by fundamental capacitance physics.
+              Charge-Controlled Stimulators abandon continuous current/voltage driving altogether. Instead, they meter
+              stimulation through flying capacitors ($C_{\text{fly}}$) switched across non-overlapping multi-phase
+              clocks ($\Phi_1, \Phi_2$). Each cycle transfers a discrete charge quantum $\Delta Q = C_{\text{fly}} \cdot
+              \Delta V$ into the tissue, bounding total delivered charge by fundamental capacitance physics.
             </p>
             <h4>Fundamental Equations &amp; Physics</h4>
             <div class="equation-box">
               $$\Delta Q_{\text{packet}} = C_{\text{fly}} \cdot (V_{\text{charge}} - V_{\text{discharge}})$$
-              $$Q_{\text{total}} = N_{\text{cycles}} \cdot \Delta Q_{\text{packet}}, \quad I_{\text{eff}} = f_{\text{clk}} \cdot \Delta Q_{\text{packet}}$$
-              $$\Delta Q_{\text{residual}} = Q_{\text{cathodic}} - Q_{\text{anodic}} \rightarrow 0 \quad (\text{inherent symmetry})$$
+              $$Q_{\text{total}} = N_{\text{cycles}} \cdot \Delta Q_{\text{packet}}, \quad I_{\text{eff}} =
+              f_{\text{clk}} \cdot \Delta Q_{\text{packet}}$$
+              $$\Delta Q_{\text{residual}} = Q_{\text{cathodic}} - Q_{\text{anodic}} \rightarrow 0 \quad (\text{inherent
+              symmetry})$$
             </div>
             <h4>Inherent Fail-Safe Charge Neutrality</h4>
             <p>
-              Because no DC conductive path ever connects the power supplies to the tissue, a catastrophic transistor short-circuit fault cannot produce continuous DC leakage current. This provides the highest intrinsic hardware patient safety among all archetypes without requiring bulky off-chip DC-blocking capacitors.
+              Because no DC conductive path ever connects the power supplies to the tissue, a catastrophic transistor
+              short-circuit fault cannot produce continuous DC leakage current. This provides the highest intrinsic
+              hardware patient safety among all archetypes without requiring bulky off-chip DC-blocking capacitors.
             </p>
           </div>
           <div class="archetype-text-block">
             <h4>Key Circuit Bottlenecks &amp; Trade-offs</h4>
             <p>
-              Integrated capacitors (MIM or deep-trench MoM) require large die area: delivering therapeutic charges of $10\text{–}100\text{ nC}$ requires either massive capacitors ($> 1\ \text{nF}$) or high clock frequencies ($f_{\text{clk}} > 1\text{ MHz}$) that exacerbate parasitic switch charge injection and clock feedthrough.
+              Integrated capacitors (MIM or deep-trench MoM) require large die area: delivering therapeutic charges of
+              $10\text{–}100\text{ nC}$ requires either massive capacitors ($> 1\ \text{nF}$) or high clock frequencies
+              ($f_{\text{clk}} > 1\text{ MHz}$) that exacerbate parasitic switch charge injection and clock feedthrough.
             </p>
             <h4>Representative Grounded Silicon Implementations</h4>
             <div class="table-wrap" style="margin-top: 8px;">
@@ -900,7 +1079,8 @@
                     <td>$\pm 10\text{ V}$</td>
                     <td>$0.5\text{ mA}$ equivalent</td>
                     <td>Electrical / Optical DBS</td>
-                    <td><span class="tag-neo tag-lime" style="font-size: 0.72rem;">✓ Fabricated: In-Vivo (Rat DBS)</span></td>
+                    <td><span class="tag-neo tag-lime" style="font-size: 0.72rem;">✓ Fabricated: In-Vivo (Rat
+                        DBS)</span></td>
                   </tr>
                   <tr>
                     <td><strong>Self-Calibrating Retina (2013)</strong></td>
@@ -916,7 +1096,8 @@
                     <td>Wireless packet</td>
                     <td>Quantized burst transfer</td>
                     <td>Distributed bio-stimulation</td>
-                    <td><span class="tag-neo tag-lime" style="font-size: 0.72rem;">✓ Fabricated: In-Vivo (Hydra)</span></td>
+                    <td><span class="tag-neo tag-lime" style="font-size: 0.72rem;">✓ Fabricated: In-Vivo (Hydra)</span>
+                    </td>
                   </tr>
                 </tbody>
               </table>
@@ -932,7 +1113,8 @@
               <h4>QCS Figure of Merit: $\text{FoM}_{\text{QCS}}$</h4>
             </div>
             <div class="equation-box">
-              $$\text{FoM}_{\text{QCS}} = \frac{Q_{\text{packet}}}{A_{\text{cap}} \cdot |\Delta Q_{\text{residual}}|} \quad \left[\frac{\text{nC}}{\text{mm}^2 \cdot \text{pC}}\right]$$
+              $$\text{FoM}_{\text{QCS}} = \frac{Q_{\text{packet}}}{A_{\text{cap}} \cdot |\Delta Q_{\text{residual}}|}
+              \quad \left[\frac{\text{nC}}{\text{mm}^2 \cdot \text{pC}}\right]$$
             </div>
             <p class="fom-desc">
               Measures injected charge density per capacitor area normalized against residual Faradaic charge error.
@@ -942,15 +1124,20 @@
             <div class="plot-header">
               <div>
                 <h4>Silicon Benchmark: QCS Quantization Figure of Merit ($\text{FoM}_{\text{QCS}}$)</h4>
-                <span style="font-size:0.75rem; color:var(--ink-muted);">Click points to compare in Leaderboard &bull; Colored by Fabrication Status</span>
+                <span style="font-size:0.75rem; color:var(--ink-muted);">Click points to compare in Leaderboard &bull;
+                  Colored by Fabrication Status</span>
               </div>
               <div class="chart-toolbar">
-                <button class="btn-mini" onclick="zoomChart('chart-qcs', 0.8)" title="Zoom Out Both Scales">Zoom -</button>
+                <button class="btn-mini" onclick="zoomChart('chart-qcs', 0.8)" title="Zoom Out Both Scales">Zoom
+                  -</button>
                 <span id="chart-qcs-zoom-lbl" class="zoom-label">100%</span>
-                <button class="btn-mini" onclick="zoomChart('chart-qcs', 1.25)" title="Zoom In Both Scales">Zoom +</button>
+                <button class="btn-mini" onclick="zoomChart('chart-qcs', 1.25)" title="Zoom In Both Scales">Zoom
+                  +</button>
                 <button class="btn-mini" onclick="resetChartZoom('chart-qcs')" title="Reset Both Scales">Reset</button>
-                <button class="btn-mini" onclick="downloadChartPng('chart-qcs', 'ns_bench_archetype5_qcs.png')" title="Download PNG">PNG</button>
-                <button class="btn-mini btn-mini-lime" onclick="exportChartSvg('chart-qcs', 'ns_bench_archetype5_qcs.svg')" title="Export SVG">SVG</button>
+                <button class="btn-mini" onclick="downloadChartPng('chart-qcs', 'ns_bench_archetype5_qcs.png')"
+                  title="Download PNG">PNG</button>
+                <button class="btn-mini btn-mini-lime"
+                  onclick="exportChartSvg('chart-qcs', 'ns_bench_archetype5_qcs.svg')" title="Export SVG">SVG</button>
               </div>
             </div>
             <div class="chart-wrapper">
@@ -969,64 +1156,77 @@
           </div>
           <div style="display:flex; align-items:center; gap:8px;">
             <span id="card-count-modular" class="tag-neo">4 Grounded Circuits</span>
-            <a class="btn-neo btn-teal" href="index.html?archetype=modular" style="padding:4px 10px; font-size:0.8rem;">Explore in Leaderboard &rarr;</a>
+            <a class="btn-neo btn-teal" href="index.html?archetype=modular"
+              style="padding:4px 10px; font-size:0.8rem;">Explore in Leaderboard &rarr;</a>
           </div>
         </div>
         <div class="archetype-card-body">
           <div class="archetype-text-block">
             <h4>Core Circuit Topology &amp; Operation Mechanism</h4>
             <p>
-              High-Density Modular stimulators target high channel counts ($100\text{ to } 1024+\text{ channels}$) by matching the output driver area directly to the microelectrode pad pitch ($< 150\times 150\ \mu\text{m}^2$, or $< 0.0225\ \text{mm}^2/\text{channel}$). Output stages are distributed in a 2D matrix directly beneath microelectrode sites, eliminating long routing traces and parasitic wire capacitance.
-            </p>
-            <h4>Fundamental Equations &amp; Physics</h4>
-            <div class="equation-box">
-              $$\text{Channel Integration Density} = \frac{N_{\text{channels}}}{\text{Active Die Area}} \ge 20\text{–}100\ \text{channels/mm}^2$$
-              $$\text{Max Tissue Heating:} \quad \Delta T_{\text{tissue}} \approx \frac{P_{\text{total,diss}}}{4 \pi k_{\text{tissue}} r_{\text{eff}}} \le 1.0^\circ\text{C}$$
-              $$\text{Corridor Routing Width:} \quad W_{\text{wire}} \le \frac{\text{Pitch} - W_{\text{driver}}}{N_{\text{channels/col}}}$$
-            </div>
-            <h4>Per-Electrode Dynamic Current Copying</h4>
-            <p>
-              To maintain sub-percent charge balancing without bulky blocking caps in a tiny $< 0.05\ \text{mm}^2$ footprint, modular cells employ dynamic current copying: the cathodic current is stored onto a tiny intra-cell MIM capacitor ($\approx 2\text{–}6\text{ pF}$) during phase 1 and used to calibrate the anodic mirror during phase 2 ($< 0.5\%\text{ mismatch}$).
-            </p>
+              High-Density Modular stimulators target high channel counts ($100\text{ to } 1024+\text{ channels}$) by
+              matching the output driver area directly to the microelectrode pad pitch ($< 150\times 150\
+                \mu\text{m}^2$, or $< 0.0225\ \text{mm}^2/\text{channel}$). Output stages are distributed in a 2D matrix
+                directly beneath microelectrode sites, eliminating long routing traces and parasitic wire capacitance.
+                </p>
+                <h4>Fundamental Equations &amp; Physics</h4>
+                <div class="equation-box">
+                  $$\text{Channel Integration Density} = \frac{N_{\text{channels}}}{\text{Active Die Area}} \ge
+                  20\text{–}100\ \text{channels/mm}^2$$
+                  $$\text{Max Tissue Heating:} \quad \Delta T_{\text{tissue}} \approx \frac{P_{\text{total,diss}}}{4 \pi
+                  k_{\text{tissue}} r_{\text{eff}}} \le 1.0^\circ\text{C}$$
+                  $$\text{Corridor Routing Width:} \quad W_{\text{wire}} \le \frac{\text{Pitch} -
+                  W_{\text{driver}}}{N_{\text{channels/col}}}$$
+                </div>
+                <h4>Per-Electrode Dynamic Current Copying</h4>
+                <p>
+                  To maintain sub-percent charge balancing without bulky blocking caps in a tiny $< 0.05\ \text{mm}^2$
+                    footprint, modular cells employ dynamic current copying: the cathodic current is stored onto a tiny
+                    intra-cell MIM capacitor ($\approx 2\text{–}6\text{ pF}$) during phase 1 and used to calibrate the
+                    anodic mirror during phase 2 ($< 0.5\%\text{ mismatch}$). </p>
           </div>
           <div class="archetype-text-block">
             <h4>Key Circuit Bottlenecks &amp; Trade-offs</h4>
             <p>
-              Operating hundreds of channels concurrently creates strict localized thermal dissipation limits ($\Delta T < 1^\circ\text{C}$ to avoid brain tissue necrosis). Digital address decoding and serial configuration buses must be routed without inducing digital clock feedthrough into adjacent high-impedance stimulating sites.
-            </p>
-            <h4>Representative Grounded Silicon Implementations</h4>
-            <div class="table-wrap" style="margin-top: 8px;">
-              <table class="neo-table" style="font-size: 0.8rem;">
-                <thead>
-                  <tr>
-                    <th>Paper / Year</th>
-                    <th>Process</th>
-                    <th>Channel Count</th>
-                    <th>Pitch / Area</th>
-                    <th>Application</th>
-                    <th>Fabrication / Validation</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  <tr>
-                    <td><strong>100-Channel Wireless ASIC (JSSC 2009)</strong></td>
-                    <td>0.6 µm BiCMOS</td>
-                    <td>100 channels</td>
-                    <td>$0.3\text{ V compliance}$, $216\ \mu\text{A}$</td>
-                    <td>Wireless cortical stimulation</td>
-                    <td><span class="tag-neo tag-lime" style="font-size: 0.72rem;">✓ Fabricated: In-Vivo (Cat Tongue)</span></td>
-                  </tr>
-                  <tr>
-                    <td><strong>Current-Mode Stimulator (IEEE 2024)</strong></td>
-                    <td>0.18 µm CMOS</td>
-                    <td>Distributed matrix</td>
-                    <td>$3.3\text{ V supply}$, $60\ \mu\text{A}$</td>
-                    <td>High-density bio-interface</td>
-                    <td><span class="tag-neo tag-yellow" style="font-size: 0.72rem;">✓ Fabricated: Bench Electrical</span></td>
-                  </tr>
-                </tbody>
-              </table>
-            </div>
+              Operating hundreds of channels concurrently creates strict localized thermal dissipation limits ($\Delta T
+              < 1^\circ\text{C}$ to avoid brain tissue necrosis). Digital address decoding and serial configuration
+                buses must be routed without inducing digital clock feedthrough into adjacent high-impedance stimulating
+                sites. </p>
+                <h4>Representative Grounded Silicon Implementations</h4>
+                <div class="table-wrap" style="margin-top: 8px;">
+                  <table class="neo-table" style="font-size: 0.8rem;">
+                    <thead>
+                      <tr>
+                        <th>Paper / Year</th>
+                        <th>Process</th>
+                        <th>Channel Count</th>
+                        <th>Pitch / Area</th>
+                        <th>Application</th>
+                        <th>Fabrication / Validation</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <td><strong>100-Channel Wireless ASIC (JSSC 2009)</strong></td>
+                        <td>0.6 µm BiCMOS</td>
+                        <td>100 channels</td>
+                        <td>$0.3\text{ V compliance}$, $216\ \mu\text{A}$</td>
+                        <td>Wireless cortical stimulation</td>
+                        <td><span class="tag-neo tag-lime" style="font-size: 0.72rem;">✓ Fabricated: In-Vivo (Cat
+                            Tongue)</span></td>
+                      </tr>
+                      <tr>
+                        <td><strong>Current-Mode Stimulator (IEEE 2024)</strong></td>
+                        <td>0.18 µm CMOS</td>
+                        <td>Distributed matrix</td>
+                        <td>$3.3\text{ V supply}$, $60\ \mu\text{A}$</td>
+                        <td>High-density bio-interface</td>
+                        <td><span class="tag-neo tag-yellow" style="font-size: 0.72rem;">✓ Fabricated: Bench
+                            Electrical</span></td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
           </div>
         </div>
 
@@ -1038,25 +1238,36 @@
               <h4>Modular Figure of Merit: $\text{FoM}_{\text{Modular}}$</h4>
             </div>
             <div class="equation-box">
-              $$\text{FoM}_{\text{Modular}} = \frac{N_{\text{channels}} \cdot I_{\text{stim,max}}}{A_{\text{total}} \cdot \Delta T_{\text{thermal}}} \quad \left[\frac{\text{channels} \cdot \text{mA}}{\text{mm}^2 \cdot {}^\circ\text{C}}\right]$$
+              $$\text{FoM}_{\text{Modular}} = \frac{N_{\text{channels}} \cdot I_{\text{stim,max}}}{A_{\text{total}}
+              \cdot \Delta T_{\text{thermal}}} \quad \left[\frac{\text{channels} \cdot \text{mA}}{\text{mm}^2 \cdot
+              {}^\circ\text{C}}\right]$$
             </div>
             <p class="fom-desc">
-              Normalizes spatial channel integration density and drive current against localized thermal tissue heating dissipation.
+              Normalizes spatial channel integration density and drive current against localized thermal tissue heating
+              dissipation.
             </p>
           </div>
           <div class="plot-card">
             <div class="plot-header">
               <div>
                 <h4>Silicon Benchmark: Modular Thermal-Density FoM ($\text{FoM}_{\text{Modular}}$)</h4>
-                <span style="font-size:0.75rem; color:var(--ink-muted);">Click points to compare in Leaderboard &bull; Colored by Fabrication Status</span>
+                <span style="font-size:0.75rem; color:var(--ink-muted);">Click points to compare in Leaderboard &bull;
+                  Colored by Fabrication Status</span>
               </div>
               <div class="chart-toolbar">
-                <button class="btn-mini" onclick="zoomChart('chart-density', 0.8)" title="Zoom Out Both Scales">Zoom -</button>
+                <button class="btn-mini" onclick="zoomChart('chart-density', 0.8)" title="Zoom Out Both Scales">Zoom
+                  -</button>
                 <span id="chart-density-zoom-lbl" class="zoom-label">100%</span>
-                <button class="btn-mini" onclick="zoomChart('chart-density', 1.25)" title="Zoom In Both Scales">Zoom +</button>
-                <button class="btn-mini" onclick="resetChartZoom('chart-density')" title="Reset Both Scales">Reset</button>
-                <button class="btn-mini" onclick="downloadChartPng('chart-density', 'ns_bench_archetype6_modular_density.png')" title="Download PNG">PNG</button>
-                <button class="btn-mini btn-mini-lime" onclick="exportChartSvg('chart-density', 'ns_bench_archetype6_modular_density.svg')" title="Export SVG">SVG</button>
+                <button class="btn-mini" onclick="zoomChart('chart-density', 1.25)" title="Zoom In Both Scales">Zoom
+                  +</button>
+                <button class="btn-mini" onclick="resetChartZoom('chart-density')"
+                  title="Reset Both Scales">Reset</button>
+                <button class="btn-mini"
+                  onclick="downloadChartPng('chart-density', 'ns_bench_archetype6_modular_density.png')"
+                  title="Download PNG">PNG</button>
+                <button class="btn-mini btn-mini-lime"
+                  onclick="exportChartSvg('chart-density', 'ns_bench_archetype6_modular_density.svg')"
+                  title="Export SVG">SVG</button>
               </div>
             </div>
             <div class="chart-wrapper">
@@ -1075,167 +1286,206 @@
           </div>
           <div style="display:flex; align-items:center; gap:8px;">
             <span id="card-count-closed_loop" class="tag-neo">122 Grounded Circuits (Dominant Paradigm)</span>
-            <a class="btn-neo btn-blue" href="index.html?archetype=closed_loop" style="padding:4px 10px; font-size:0.8rem;">Explore in Leaderboard &rarr;</a>
+            <a class="btn-neo btn-blue" href="index.html?archetype=closed_loop"
+              style="padding:4px 10px; font-size:0.8rem;">Explore in Leaderboard &rarr;</a>
           </div>
         </div>
         <div class="archetype-card-body">
           <div class="archetype-text-block">
             <h4>Core Circuit Topology &amp; Operation Mechanism</h4>
             <p>
-              The dominant paradigm in modern neuromodulation combines high-voltage stimulation drivers with ultra-low-noise bio-potential recording amplifiers on the same microelectrode array. To prevent the massive stimulation artifact ($0.5\text{–}10\text{ V}$) from saturating sensitive recording front-ends ($10\text{–}100\ \mu\text{V}$ spikes), these transceivers integrate front-end blanking switches, tunable pseudo-resistors, sampled electrochemical offset tracking, and closed-loop active transconductance discharge amplifiers.
+              The dominant paradigm in modern neuromodulation combines high-voltage stimulation drivers with
+              ultra-low-noise bio-potential recording amplifiers on the same microelectrode array. To prevent the
+              massive stimulation artifact ($0.5\text{–}10\text{ V}$) from saturating sensitive recording front-ends
+              ($10\text{–}100\ \mu\text{V}$ spikes), these transceivers integrate front-end blanking switches, tunable
+              pseudo-resistors, sampled electrochemical offset tracking, and closed-loop active transconductance
+              discharge amplifiers.
             </p>
             <h4>Fundamental Equations &amp; Physics</h4>
             <div class="equation-box">
-              $$\text{Artifact-to-Neural Ratio (ANR):} \quad 20 \log_{10} \left(\frac{V_{\text{artifact}}}{V_{\text{neural}}}\right) \approx 80\text{–}120\text{ dB}$$
-              $$T_{\text{recovery}} = \frac{C_{\text{in}} \cdot V_{\text{artifact}}}{I_{\text{discharge}}} \le 1.0\text{ ms} \quad (\text{clinical target: } < 1\text{ ms})$$
-              $$\text{Noise Efficiency Factor:} \quad \text{NEF} = V_{\text{ni,rms}} \sqrt{\frac{2 I_{\text{tot}}}{\pi \cdot U_T \cdot 4 k T \cdot \text{BW}}} \le 2\text{–}4$$
+              $$\text{Artifact-to-Neural Ratio (ANR):} \quad 20 \log_{10}
+              \left(\frac{V_{\text{artifact}}}{V_{\text{neural}}}\right) \approx 80\text{–}120\text{ dB}$$
+              $$T_{\text{recovery}} = \frac{C_{\text{in}} \cdot V_{\text{artifact}}}{I_{\text{discharge}}} \le 1.0\text{
+              ms} \quad (\text{clinical target: } < 1\text{ ms})$$ $$\text{Noise Efficiency Factor:} \quad
+                \text{NEF}=V_{\text{ni,rms}} \sqrt{\frac{2 I_{\text{tot}}}{\pi \cdot U_T \cdot 4 k T \cdot \text{BW}}}
+                \le 2\text{–}4$$ </div>
+                <h4>Electrochemical Baseline Tracking</h4>
+                <p>
+                  Simple shorting to ground fails because the electrode sits at a non-zero open-circuit electrochemical
+                  resting potential ($V_{\text{offset}}$). Pioneered by Blum et al. (TCAS-I 2007), advanced front-ends
+                  sample $V_{\text{offset}}$ onto feedback capacitors before stimulation and use a closed-loop
+                  transconductance amplifier during phase 3 to actively force the electrode back to its exact
+                  pre-stimulation baseline within $< 1\text{ ms}$. </p>
             </div>
-            <h4>Electrochemical Baseline Tracking</h4>
-            <p>
-              Simple shorting to ground fails because the electrode sits at a non-zero open-circuit electrochemical resting potential ($V_{\text{offset}}$). Pioneered by Blum et al. (TCAS-I 2007), advanced front-ends sample $V_{\text{offset}}$ onto feedback capacitors before stimulation and use a closed-loop transconductance amplifier during phase 3 to actively force the electrode back to its exact pre-stimulation baseline within $< 1\text{ ms}$.
-            </p>
-          </div>
-          <div class="archetype-text-block">
-            <h4>Key Circuit Bottlenecks &amp; Trade-offs</h4>
-            <p>
-              Residual Faradaic polarization tails can persist for hundreds of milliseconds if charge balance is imperfect. High-pass filtering corners must be adapted dynamically to prevent baseline wander without filtering out low-frequency local field potentials (LFPs, $1\text{–}100\text{ Hz}$).
-            </p>
-            <h4>Representative Grounded Silicon Implementations</h4>
-            <div class="table-wrap" style="margin-top: 8px;">
-              <table class="neo-table" style="font-size: 0.8rem;">
-                <thead>
-                  <tr>
-                    <th>Paper / Year</th>
-                    <th>Process</th>
-                    <th>Noise / AFE</th>
-                    <th>Artifact Recovery</th>
-                    <th>Channels</th>
-                    <th>Fabrication / Validation</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  <tr>
-                    <td><strong>Blum et al. (TCAS-I 2007)</strong></td>
-                    <td>0.5 µm AMI CMOS</td>
-                    <td>$4.8\ \mu\text{V}_{\text{rms}}$ ($30\text{ Hz}\text{--}3\text{ kHz}$)</td>
-                    <td><strong>$< 1.0\text{ ms}$</strong> (active offset tracking)</td>
-                    <td>16 ch bidirectional</td>
-                    <td><span class="tag-neo tag-lime" style="font-size: 0.72rem;">✓ Fabricated: In-Vivo (Rat Cortex)</span></td>
-                  </tr>
-                  <tr>
-                    <td><strong>Sit &amp; Sarpeshkar (TBioCAS 2007)</strong></td>
-                    <td>0.7 µm AMI HV</td>
-                    <td>$< 6\text{ nA}$ DC error</td>
-                    <td>Blocking-cap-free safe balance</td>
-                    <td>1 ch ($1\text{ mA}$)</td>
-                    <td><span class="tag-neo tag-cyan" style="font-size: 0.72rem;">✓ Fabricated: Saline Load</span></td>
-                  </tr>
-                  <tr>
-                    <td><strong>Raducanu et al. (ESSCIRC 2023)</strong></td>
-                    <td>65 nm CMOS</td>
-                    <td>$4.5\ \mu\text{V}_{\text{rms}}$</td>
-                    <td>$< 1.0\text{ ms}$ under $6\text{ V}_{\text{pp}}$ artifact</td>
-                    <td>64 ch AFE</td>
-                    <td><span class="tag-neo tag-yellow" style="font-size: 0.72rem;">✓ Fabricated: Bench Electrical</span></td>
-                  </tr>
-                  <tr>
-                    <td><strong>Zeinolabedin et al. (TBioCAS 2022)</strong></td>
-                    <td>22 nm FDSOI</td>
-                    <td>$2.8\ \mu\text{V}_{\text{rms}}$</td>
-                    <td>Real-time DNN spike classifier</td>
-                    <td>16 ch closed-loop SoC</td>
-                    <td><span class="tag-neo tag-lime" style="font-size: 0.72rem;">✓ Fabricated: In-Vivo (Epilepsy)</span></td>
-                  </tr>
-                </tbody>
-              </table>
+            <div class="archetype-text-block">
+              <h4>Key Circuit Bottlenecks &amp; Trade-offs</h4>
+              <p>
+                Residual Faradaic polarization tails can persist for hundreds of milliseconds if charge balance is
+                imperfect. High-pass filtering corners must be adapted dynamically to prevent baseline wander without
+                filtering out low-frequency local field potentials (LFPs, $1\text{–}100\text{ Hz}$).
+              </p>
+              <h4>Representative Grounded Silicon Implementations</h4>
+              <div class="table-wrap" style="margin-top: 8px;">
+                <table class="neo-table" style="font-size: 0.8rem;">
+                  <thead>
+                    <tr>
+                      <th>Paper / Year</th>
+                      <th>Process</th>
+                      <th>Noise / AFE</th>
+                      <th>Artifact Recovery</th>
+                      <th>Channels</th>
+                      <th>Fabrication / Validation</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td><strong>Blum et al. (TCAS-I 2007)</strong></td>
+                      <td>0.5 µm AMI CMOS</td>
+                      <td>$4.8\ \mu\text{V}_{\text{rms}}$ ($30\text{ Hz}\text{--}3\text{ kHz}$)</td>
+                      <td><strong>$< 1.0\text{ ms}$</strong> (active offset tracking)</td>
+                      <td>16 ch bidirectional</td>
+                      <td><span class="tag-neo tag-lime" style="font-size: 0.72rem;">✓ Fabricated: In-Vivo (Rat
+                          Cortex)</span></td>
+                    </tr>
+                    <tr>
+                      <td><strong>Sit &amp; Sarpeshkar (TBioCAS 2007)</strong></td>
+                      <td>0.7 µm AMI HV</td>
+                      <td>$< 6\text{ nA}$ DC error</td>
+                      <td>Blocking-cap-free safe balance</td>
+                      <td>1 ch ($1\text{ mA}$)</td>
+                      <td><span class="tag-neo tag-cyan" style="font-size: 0.72rem;">✓ Fabricated: Saline Load</span>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td><strong>Raducanu et al. (ESSCIRC 2023)</strong></td>
+                      <td>65 nm CMOS</td>
+                      <td>$4.5\ \mu\text{V}_{\text{rms}}$</td>
+                      <td>$< 1.0\text{ ms}$ under $6\text{ V}_{\text{pp}}$ artifact</td>
+                      <td>64 ch AFE</td>
+                      <td><span class="tag-neo tag-yellow" style="font-size: 0.72rem;">✓ Fabricated: Bench
+                          Electrical</span></td>
+                    </tr>
+                    <tr>
+                      <td><strong>Zeinolabedin et al. (TBioCAS 2022)</strong></td>
+                      <td>22 nm FDSOI</td>
+                      <td>$2.8\ \mu\text{V}_{\text{rms}}$</td>
+                      <td>Real-time DNN spike classifier</td>
+                      <td>16 ch closed-loop SoC</td>
+                      <td><span class="tag-neo tag-lime" style="font-size: 0.72rem;">✓ Fabricated: In-Vivo
+                          (Epilepsy)</span></td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
             </div>
           </div>
-        </div>
 
-        <!-- Dedicated FoM & Interactive Plot Section -->
-        <div class="archetype-bench-section">
-          <div class="fom-card">
-            <div class="fom-header">
-              <span class="tag-neo tag-blue">Figure of Merit</span>
-              <h4>Closed-Loop Figure of Merit: $\text{FoM}_{\text{CL}}$</h4>
-            </div>
-            <div class="equation-box">
-              $$\text{FoM}_{\text{CL}} = \frac{\text{ANR} \cdot \text{DR}_{\text{stim}}}{T_{\text{recovery}} \cdot \text{NEF}^2 \cdot P_{\text{AFE}}} \times 10^3 \quad \left[\frac{\text{dB}^2}{\text{ms} \cdot \mu\text{W}}\right]$$
-            </div>
-            <p class="fom-desc">
-              Measures artifact suppression dynamic range ($\text{ANR}$) and stimulation dynamic range ($\text{DR}_{\text{stim}}$) against post-stimulus recovery dead-time ($T_{\text{recovery}}$), Noise Efficiency Factor ($\text{NEF}$), and AFE power consumption.
-            </p>
-          </div>
-          <div class="plot-card">
-            <div class="plot-header">
-              <div>
-                <h4>Silicon Benchmark: Closed-Loop Figure of Merit ($\text{FoM}_{\text{CL}}$)</h4>
-                <span style="font-size:0.75rem; color:var(--ink-muted);">Click points to compare in Leaderboard &bull; Colored by Fabrication Status</span>
+          <!-- Dedicated FoM & Interactive Plot Section -->
+          <div class="archetype-bench-section">
+            <div class="fom-card">
+              <div class="fom-header">
+                <span class="tag-neo tag-blue">Figure of Merit</span>
+                <h4>Closed-Loop Figure of Merit: $\text{FoM}_{\text{CL}}$</h4>
               </div>
-              <div class="chart-toolbar">
-                <button class="btn-mini" onclick="zoomChart('chart-closedloop', 0.8)" title="Zoom Out Both Scales">Zoom -</button>
-                <span id="chart-closedloop-zoom-lbl" class="zoom-label">100%</span>
-                <button class="btn-mini" onclick="zoomChart('chart-closedloop', 1.25)" title="Zoom In Both Scales">Zoom +</button>
-                <button class="btn-mini" onclick="resetChartZoom('chart-closedloop')" title="Reset Both Scales">Reset</button>
-                <button class="btn-mini" onclick="downloadChartPng('chart-closedloop', 'ns_bench_archetype7_closed_loop.png')" title="Download PNG">PNG</button>
-                <button class="btn-mini btn-mini-lime" onclick="exportChartSvg('chart-closedloop', 'ns_bench_archetype7_closed_loop.svg')" title="Export SVG">SVG</button>
+              <div class="equation-box">
+                $$\text{FoM}_{\text{CL}} = \frac{\text{ANR} \cdot \text{DR}_{\text{stim}}}{T_{\text{recovery}} \cdot
+                \text{NEF}^2 \cdot P_{\text{AFE}}} \times 10^3 \quad \left[\frac{\text{dB}^2}{\text{ms} \cdot
+                \mu\text{W}}\right]$$
+              </div>
+              <p class="fom-desc">
+                Measures artifact suppression dynamic range ($\text{ANR}$) and stimulation dynamic range
+                ($\text{DR}_{\text{stim}}$) against post-stimulus recovery dead-time ($T_{\text{recovery}}$), Noise
+                Efficiency Factor ($\text{NEF}$), and AFE power consumption.
+              </p>
+            </div>
+            <div class="plot-card">
+              <div class="plot-header">
+                <div>
+                  <h4>Silicon Benchmark: Closed-Loop Figure of Merit ($\text{FoM}_{\text{CL}}$)</h4>
+                  <span style="font-size:0.75rem; color:var(--ink-muted);">Click points to compare in Leaderboard &bull;
+                    Colored by Fabrication Status</span>
+                </div>
+                <div class="chart-toolbar">
+                  <button class="btn-mini" onclick="zoomChart('chart-closedloop', 0.8)"
+                    title="Zoom Out Both Scales">Zoom -</button>
+                  <span id="chart-closedloop-zoom-lbl" class="zoom-label">100%</span>
+                  <button class="btn-mini" onclick="zoomChart('chart-closedloop', 1.25)"
+                    title="Zoom In Both Scales">Zoom +</button>
+                  <button class="btn-mini" onclick="resetChartZoom('chart-closedloop')"
+                    title="Reset Both Scales">Reset</button>
+                  <button class="btn-mini"
+                    onclick="downloadChartPng('chart-closedloop', 'ns_bench_archetype7_closed_loop.png')"
+                    title="Download PNG">PNG</button>
+                  <button class="btn-mini btn-mini-lime"
+                    onclick="exportChartSvg('chart-closedloop', 'ns_bench_archetype7_closed_loop.svg')"
+                    title="Export SVG">SVG</button>
+                </div>
+              </div>
+              <div class="chart-wrapper">
+                <canvas id="chart-closedloop"></canvas>
               </div>
             </div>
-            <div class="chart-wrapper">
-              <canvas id="chart-closedloop"></canvas>
-            </div>
           </div>
-        </div>
       </article>
 
     </div>
 
     <!-- Clinical Application & Selection Guide -->
     <section class="neo-card" style="margin-top: 36px; margin-bottom: 40px;">
-      <h2 style="font-size: 1.35rem; font-weight: 900; margin-bottom: 12px;">Clinical Application &amp; Archetype Selection Guide</h2>
+      <h2 style="font-size: 1.35rem; font-weight: 900; margin-bottom: 12px;">Clinical Application &amp; Archetype
+        Selection Guide</h2>
       <p style="font-size: 0.92rem; color: var(--ink-light); line-height: 1.6; margin-bottom: 18px;">
-        Choosing the optimal circuit archetype depends on the anatomical target, electrode impedance profile, channel count scaling, and whether concurrent neural sensing is required:
+        Choosing the optimal circuit archetype depends on the anatomical target, electrode impedance profile, channel
+        count scaling, and whether concurrent neural sensing is required:
       </p>
 
       <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px;">
-        <div style="background: var(--white); padding: 16px; border: var(--border-ink); border-radius: var(--radius-sm); box-shadow: var(--hard-shadow-sm);">
+        <div
+          style="background: var(--white); padding: 16px; border: var(--border-ink); border-radius: var(--radius-sm); box-shadow: var(--hard-shadow-sm);">
           <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
             <strong style="font-size: 1.0rem;">Cochlear Implants</strong>
             <span class="tag-neo tag-yellow">CCS / QCS</span>
           </div>
           <p style="font-size: 0.85rem; color: var(--ink-light); line-height: 1.5; margin: 0;">
-            Requires 16–32 channels, $\pm 2\text{–}5\text{ V}$ compliance, tight current-matching ($< 1\%$), and high pulse repetition rates ($> 1\text{–}5\text{ kHz}$) to preserve residual hearing and speech tonal resolution.
+            Requires 16–32 channels, $\pm 2\text{–}5\text{ V}$ compliance, tight current-matching ($< 1\%$), and high
+              pulse repetition rates ($> 1\text{–}5\text{ kHz}$) to preserve residual hearing and speech tonal
+              resolution.
           </p>
         </div>
 
-        <div style="background: var(--white); padding: 16px; border: var(--border-ink); border-radius: var(--radius-sm); box-shadow: var(--hard-shadow-sm);">
+        <div
+          style="background: var(--white); padding: 16px; border: var(--border-ink); border-radius: var(--radius-sm); box-shadow: var(--hard-shadow-sm);">
           <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
             <strong style="font-size: 1.0rem;">Epiretinal / Visual Prostheses</strong>
             <span class="tag-neo tag-lime">DVS / Modular</span>
           </div>
           <p style="font-size: 0.85rem; color: var(--ink-light); line-height: 1.5; margin: 0;">
-            Requires 100–1024+ parallel channels, $< 1^\circ\text{C}$ ocular tissue heating constraint, and dynamic voltage tracking to overcome high-impedance platinum or diamond electrode polarization.
-          </p>
+            Requires 100–1024+ parallel channels, $< 1^\circ\text{C}$ ocular tissue heating constraint, and dynamic
+              voltage tracking to overcome high-impedance platinum or diamond electrode polarization. </p>
         </div>
 
-        <div style="background: var(--white); padding: 16px; border: var(--border-ink); border-radius: var(--radius-sm); box-shadow: var(--hard-shadow-sm);">
+        <div
+          style="background: var(--white); padding: 16px; border: var(--border-ink); border-radius: var(--radius-sm); box-shadow: var(--hard-shadow-sm);">
           <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
             <strong style="font-size: 1.0rem;">Deep Brain Stimulation (DBS)</strong>
             <span class="tag-neo tag-coral">HV BCD / DVS</span>
           </div>
           <p style="font-size: 0.85rem; color: var(--ink-light); line-height: 1.5; margin: 0;">
-            Requires $10\text{–}25\text{ V}$ compliance to drive macro-electrode fibrous encapsulation tissues, multi-year battery life, and high output current up to $5\text{–}10\text{ mA}$ for Parkinson's and tremor control.
+            Requires $10\text{–}25\text{ V}$ compliance to drive macro-electrode fibrous encapsulation tissues,
+            multi-year battery life, and high output current up to $5\text{–}10\text{ mA}$ for Parkinson's and tremor
+            control.
           </p>
         </div>
 
-        <div style="background: var(--white); padding: 16px; border: var(--border-ink); border-radius: var(--radius-sm); box-shadow: var(--hard-shadow-sm);">
+        <div
+          style="background: var(--white); padding: 16px; border: var(--border-ink); border-radius: var(--radius-sm); box-shadow: var(--hard-shadow-sm);">
           <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
             <strong style="font-size: 1.0rem;">Closed-Loop BCI &amp; Epilepsy</strong>
             <span class="tag-neo tag-blue">Closed-Loop Transceiver</span>
           </div>
           <p style="font-size: 0.85rem; color: var(--ink-light); line-height: 1.5; margin: 0;">
-            Requires concurrent low-noise spike/LFP acquisition ($< 5\ \mu\text{V}_{\text{rms}}$), sub-millisecond post-stimulus artifact recovery ($< 1\text{ ms}$), and on-chip classification accelerators.
-          </p>
+            Requires concurrent low-noise spike/LFP acquisition ($< 5\ \mu\text{V}_{\text{rms}}$), sub-millisecond
+              post-stimulus artifact recovery ($< 1\text{ ms}$), and on-chip classification accelerators. </p>
         </div>
       </div>
     </section>
@@ -1244,10 +1494,13 @@
   <!-- Footer -->
   <footer class="site-footer">
     <p>
-      <strong>NS-BENCH</strong> — Open Neural Stimulation Benchmark Platform &bull; Developed by <a href="https://github.com/neural-stimulator" target="_blank" rel="noopener noreferrer">neural-stimulator</a> &bull; Grounded on <span id="arch-footer-total">245</span>+ Silicon &amp; Bio-Interface Implementations.
+      <strong>NS-BENCH</strong> — Open Neural Stimulation Benchmark Platform &bull; Developed by <a
+        href="https://github.com/neural-stimulator" target="_blank" rel="noopener noreferrer">neural-stimulator</a>
+      &bull; Grounded on <span id="arch-footer-total">245</span>+ Silicon &amp; Bio-Interface Implementations.
     </p>
   </footer>
 
-  <script src="archetypes.js?v=20261206d"></script>
+  <script src="archetypes.js?v=20261207c"></script>
 </body>
+
 </html>

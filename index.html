@@ -1,24 +1,32 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>NS-BENCH — Open Neural Stimulation Benchmark & Circuit Archetype Platform</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
-  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js" onload="if (window.renderMathInElement) renderMathInElement(document.body, {delimiters: [{left: '$$', right: '$$', display: true}, {left: '$', right: '$', display: false}], throwOnError: false});"></script>
-  <link rel="stylesheet" href="styles.css?v=20261207b">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+    onload="if (window.renderMathInElement) renderMathInElement(document.body, {delimiters: [{left: '$$', right: '$$', display: true}, {left: '$', right: '$', display: false}], throwOnError: false});"></script>
+  <link rel="stylesheet" href="styles.css?v=20261207c">
 </head>
+
 <body>
   <!-- Header Top Bar -->
   <header class="site-header">
     <div class="header-inner">
       <a class="brand-group" href="index.html">
         <div class="brand-badge">
-          <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 14H9v-2h2v2zm0-4H9V7h2v5zm4 4h-2v-2h2v2zm0-4h-2V7h2v5z"/></svg>
+          <svg viewBox="0 0 24 24">
+            <path
+              d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 14H9v-2h2v2zm0-4H9V7h2v5zm4 4h-2v-2h2v2zm0-4h-2V7h2v5z" />
+          </svg>
           <span>NS-BENCH</span>
         </div>
         <div class="brand-meta">
@@ -28,12 +36,17 @@
       </a>
 
       <div class="header-actions">
-        <button id="open-compare-btn" class="btn-neo btn-yellow" title="Compare up to 4 circuits side-by-side (Keyboard: C)">
+        <button id="open-compare-btn" class="btn-neo btn-yellow"
+          title="Compare up to 4 circuits side-by-side (Keyboard: C)">
           <span>&#9878; Compare</span>
           <span id="compare-count-badge" class="badge-count">0</span>
         </button>
-        <a class="btn-neo btn-cyan" href="https://github.com/neural-stimulator/benchmark" target="_blank" rel="noopener noreferrer" title="Star on GitHub" aria-label="Star on GitHub">
-          <svg viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+        <a class="btn-neo btn-cyan" href="https://github.com/neural-stimulator/benchmark" target="_blank"
+          rel="noopener noreferrer" title="Star on GitHub" aria-label="Star on GitHub">
+          <svg viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true">
+            <path
+              d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z" />
+          </svg>
           <span>&#9733; Star</span>
           <span id="github-star-count" class="badge-count">1</span>
         </a>
@@ -56,10 +69,14 @@
       <div class="hero-header">
         <div>
           <h1 class="hero-title">
-            Open Neural Stimulation Benchmark: <span class="score-highlight" id="hero-total-highlight">245 Circuits Across 7 Archetypes</span>
+            Open Neural Stimulation Benchmark: <span class="score-highlight" id="hero-total-highlight">245 Circuits
+              Across 7 Archetypes</span>
           </h1>
           <p class="hero-desc">
-            A grounded-truth open benchmark platform systematically extracting, classifying, and comparing <strong id="hero-desc-count">245 silicon &amp; bio-interface neural stimulator designs</strong>. Built directly from IEEE solid-state, bio-circuits, and neural engineering publications with 100% verified analytical digests.
+            A grounded-truth open benchmark platform systematically extracting, classifying, and comparing <strong
+              id="hero-desc-count">245 silicon &amp; bio-interface neural stimulator designs</strong>. Built directly
+            from IEEE solid-state, bio-circuits, and neural engineering publications with 100% verified analytical
+            digests.
           </p>
         </div>
       </div>
@@ -98,8 +115,9 @@
 
       <!-- Toolbar & Filters -->
       <div class="toolbar-wrap">
-        <input type="text" id="search-input" class="search-box" placeholder="Search by circuit name, author, process (e.g., 22nm FDSOI, BCD, 180nm), publication (ISSCC, JSSC, BioCAS), or compliance...">
-        
+        <input type="text" id="search-input" class="search-box"
+          placeholder="Search by circuit name, author, process (e.g., 22nm FDSOI, BCD, 180nm), publication (ISSCC, JSSC, BioCAS), or compliance...">
+
         <!-- 7 Archetype Filter Pills -->
         <div class="archetype-pills">
           <button class="pill-btn active" data-archetype="all">
@@ -196,7 +214,8 @@
         <div class="modal-title-group">
           <span style="font-size: 1.5rem;">&#9878;</span>
           <h3 class="modal-title">Side-by-Side Circuit Comparison Matrix</h3>
-          <button id="diff-toggle-btn" class="btn-neo btn-lime" style="font-size: 0.75rem; padding: 4px 10px;">Highlight Differences</button>
+          <button id="diff-toggle-btn" class="btn-neo btn-lime" style="font-size: 0.75rem; padding: 4px 10px;">Highlight
+            Differences</button>
         </div>
         <button id="compare-close-btn" class="modal-close-btn" title="Close modal">&times;</button>
       </div>
@@ -230,10 +249,13 @@
   <!-- Footer -->
   <footer class="site-footer">
     <p>
-      <strong>NS-BENCH</strong> — Open Neural Stimulation Benchmark Platform &bull; Developed by <a href="https://github.com/neural-stimulator" target="_blank" rel="noopener noreferrer">neural-stimulator</a> &bull; Grounded on <span id="footer-circuit-count">245</span>+ Silicon &amp; Bio-Interface Implementations.
+      <strong>NS-BENCH</strong> — Open Neural Stimulation Benchmark Platform &bull; Developed by <a
+        href="https://github.com/neural-stimulator" target="_blank" rel="noopener noreferrer">neural-stimulator</a>
+      &bull; Grounded on <span id="footer-circuit-count">245</span>+ Silicon &amp; Bio-Interface Implementations.
     </p>
   </footer>
 
   <script src="app.js?v=20261207a"></script>
 </body>
+
 </html>
