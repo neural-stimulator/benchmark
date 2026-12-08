@@ -29886,6 +29886,234 @@
     "pdf_path": "papers/2020-an-implantable-neural-stimulator-ic-with-anodic-current-pulse-modulation-based-active-charge-balancing/paper.pdf"
   },
   {
+    "slug": "2020-automated-distributed-element-model-generation-for-neural-interface-co-design",
+    "title": "Automated Distributed Element Model Generation for Neural Interface Co-Design",
+    "authors": "FNU Tala, Mehdi Bandali, and Benjamin C. Johnson",
+    "affiliations": "Electrical and Computer Engineering, Boise State University, Boise, ID, USA (`bcjohnson@boisestate.edu`)",
+    "publication": "2020 IEEE 63rd International Midwest Symposium on Circuits and Systems (MWSCAS)",
+    "year": 2020,
+    "doi": "10.1109/MWSCAS48704.2020.9184671",
+    "tldr": "- **Problem:** Lumped star-connected electrode-electrolyte models assume a single common solution node ($V_{\\text{SOL}}$), predicting purely common-mode stimulation artifacts and failing to capture spatial voltage gradients across multi-electrode arrays during co-simulation with neural recording and stimulation circuits.\n- **Method:** A scripted MATLAB-to-Cadence Virtuoso flow automatically generates 2D or 3D distributed RC mesh netlists (unit cells with $R_{\\text{sol}}$ and $C_{\\text{sol}}$) coupled with per-electrode Randles interface elements ($C_I$, $R_{CT}$) for transistor-level circuit co-simulation.\n- **Key Findings:** Stimulation artifact morphology depends strongly on stimulator architecture (bipolar dual-source H-bridge vs. single-source H-bridge vs. supply-tied) and electrode spacing; on a 200×200 2D mesh ($I_{\\text{STIM}} = 200\\,\\mu\\text{A}$), peak artifact amplitude exceeds $\\pm 1\\text{ V}$ as source-sink separation increases.\n- **Artifact Cancellation Result:** Combining simulated Architecture I artifacts with 30 s of non-human primate LFP data shows that time-domain linear interpolation (blanking) accurately recovers beta (13–30 Hz) and gamma (31–90 Hz) band power, outperforming high-dynamic-range (>110 dB) recording and 8th-order notch + 500 Hz low-pass filtering.",
+    "structured_digest": {
+      "problem": "Lumped star-connected electrode-electrolyte models assume a single common solution node ($V_{\\text{SOL}}$), predicting purely common-mode stimulation artifacts and failing to capture spatial voltage gradients across multi-electrode arrays during co-simulation with neural recording and stimulation circuits.",
+      "method": "A scripted MATLAB-to-Cadence Virtuoso flow automatically generates 2D or 3D distributed RC mesh netlists (unit cells with $R_{\\text{sol}}$ and $C_{\\text{sol}}$) coupled with per-electrode Randles interface elements ($C_I$, $R_{CT}$) for transistor-level circuit co-simulation.\n- **Key Findings:** Stimulation artifact morphology depends strongly on stimulator architecture (bipolar dual-source H-bridge vs. single-source H-bridge vs. supply-tied) and electrode spacing; on a 200×200 2D mesh ($I_{\\text{STIM}} = 200\\,\\mu\\text{A}$), peak artifact amplitude exceeds $\\pm 1\\text{ V}$ as source-sink separation increases.\n- **Artifact Cancellation Result:** Combining simulated Architecture I artifacts with 30 s of non-human primate LFP data shows that time-domain linear interpolation (blanking) accurately recovers beta (13–30 Hz) and gamma (31–90 Hz) band power, outperforming high-dynamic-range (>110 dB) recording and 8th-order notch + 500 Hz low-pass filtering.",
+      "result": "- **Stimulator architecture strongly shapes artifact common-mode and differential profiles (Fig. 5):**\n- *Architecture I:* Voltages at A and B are symmetric and opposite in polarity (approx. $\\pm 0.5\\text{ V}$ to $\\pm 0.65\\text{ V}$), so the geometric midpoint M experiences zero artifact in the ideal symmetric case. During phase P1, A jumps by $I_{\\text{STIM}} R_S$ and ramps as $C_I$ charges; during P2, reverse current discharges $C_I$, yielding a smaller peak magnitude in P2.",
+      "significance": "- Automated distributed element model generator: A scripted MATLAB-to-Cadence Virtuoso flow that generates process-portable 2D and 3D RC mesh netlists with Randles electrode interfaces for rapid co-simulation of neural stimulation/recording circuits and arbitrary electrode layouts.\n- Architectural and spatial artifact characterization: Demonstration that biphasic stimulation artifact morphology at stimulation and victim/midpoint nodes depends critically on stimulator H-bridge topology (Architectures I–III) and physical electrode spacing."
+    },
+    "archetype": {
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
+    },
+    "technology": "CMOS (Integrated Circuit)",
+    "voltage_compliance": "Not reported",
+    "supply_voltage": "Not reported",
+    "max_current": "200 µA",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "In-Vivo Biological",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Randles circuit model for the electrode-electrolyte interface.",
+        "image": "papers/2020-automated-distributed-element-model-generation-for-neural-interface-co-design/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Star connected load lumped solution model for estimating artifact.",
+        "image": "papers/2020-automated-distributed-element-model-generation-for-neural-interface-co-design/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Automated distributed element model generation process for 3D mesh.",
+        "image": "papers/2020-automated-distributed-element-model-generation-for-neural-interface-co-design/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "2D mesh model.",
+        "image": "papers/2020-automated-distributed-element-model-generation-for-neural-interface-co-design/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Biphasic artifacts for different stimulator architectures.",
+        "image": "papers/2020-automated-distributed-element-model-generation-for-neural-interface-co-design/figures/figure_05.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Spatial artifact voltage proﬁle, simulated using Architecture I. with a2D mesh, IST IM = 200µA, A is the stimulation source and B is the sink.",
+        "image": "papers/2020-automated-distributed-element-model-generation-for-neural-interface-co-design/figures/figure_06.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Time domain representations of the original LFP data and differentartifact cancellation approaches: high dynamic range, notch ﬁltered, and linearinterpolation.",
+        "image": "papers/2020-automated-distributed-element-model-generation-for-neural-interface-co-design/figures/figure_07.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "(a) Welch’s power spectral density estimates and (b) the RMS Voltagein beta (13-30Hz) and gamma (31-90Hz) bands for the original LFP data anddifferent artifact cancellation approaches.recording and stimulation circuit...",
+        "image": "papers/2020-automated-distributed-element-model-generation-for-neural-interface-co-design/figures/figure_08.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2020-automated-distributed-element-model-generation-for-neural-interface-co-design/analysis.md",
+    "paper_md_path": "papers/2020-automated-distributed-element-model-generation-for-neural-interface-co-design/paper.md",
+    "pdf_path": "papers/2020-automated-distributed-element-model-generation-for-neural-interface-co-design/paper.pdf"
+  },
+  {
+    "slug": "2020-circuit-design-considerations-for-power-efficient-and-safe-implantable-electrical-neurostimulators",
+    "title": "Circuit Design Considerations for Power-Efficient and Safe Implantable Electrical Neurostimulators",
+    "authors": "Rui Guan†, Pedro G. Zufiria†, Vasiliki Giagka, and Wouter A. Serdijn (†equal contribution)",
+    "affiliations": "1: Section Bioelectronics, Dept. Microelectronics, Faculty EEMCS, Delft University of Technology, Delft, The Netherlands; 2: Technologies for Bioelectronics Group, Fraunhofer Institute for Reliability and Microintegration IZM, Berlin, Germany",
+    "publication": "2020 IEEE 11th Latin American Symposium on Circuits & Systems (LASCAS)",
+    "year": 2020,
+    "doi": "",
+    "tldr": "- Reviews and proposes circuit-level design strategies for implantable electrical neurostimulators across two distinct stimulation modalities: low-frequency (LF, ≤ ~100 Hz) neural activation and kilohertz-frequency alternating current (KHFAC) conduction block.\n- Addresses power efficiency and implant miniaturization by pairing wireless power transfer (WPT) or battery sources with ultra-high-frequency (UHF, MHz-range) pulsed stimulation using filterless DC-DC conversion or direct full-wave rectification, eliminating bulky filtering and blocking capacitors.\n- Introduces a **preventive** active charge-balancing (CB) architecture for LF stimulation that reuses a double-branch picofarad charge-metering circuit ($C_{Unit} \\times V_{ref}$) to monitor electrode voltage mid-pulse and terminate the second phase once inside the safety window.\n- Demonstrates a **continuous negative-feedback PWM** active CB loop for KHFAC stimulation on a PCB driving a titanium electrode array in PBS, keeping electrode offset voltage $V_{os}$ within the ±50 mV safety window across 5%–95% boost-converter duty cycles (compared to up to 1.3 V without CB).",
+    "structured_digest": {
+      "problem": "Implantable electrical neurostimulators must simultaneously satisfy tight power-efficiency budgets (to maximize battery life or WPT link efficiency, minimize implant volume, and prevent tissue heating) and strict electrochemical safety limits (to avoid tissue damage and electrode degradation caused by residual charge and electrode offset voltage at the nonlinear electrode-tissue interface, ETI).",
+      "method": "- **Powering & Charge Efficacy (Section II):** When minimizing or removing the local energy-storage capacitor in a WPT-powered implant, fixed-duration CCS/CVS no longer delivers predictable charge. Charge-metering circuitry is introduced so delivered charge is tracked directly rather than inferred from pulse width.",
+      "result": "- **KHFAC PCB + PBS measurements (Fig. 4):**\n- **Without active CB:** Electrode offset voltage $V_{os}$ rises monotonically with stimulation intensity `D1`, exceeding the +50 mV safety bound above `D1` ≈ 10% and reaching **1.3 V** at `D1` = 95% due to ETI nonlinearity and cathodic/anodic charge mismatch.\n- **With active CB enabled:** $V_{os}$ remains within the **±50 mV** safety window across the entire tested stimulation intensity range (`D1` = 5% to 95%).",
+      "significance": "- Synthesizes circuit design considerations across powering (battery vs. WPT), power efficiency (UHF pulsed stimulation), and safety (active CB) for both LF and KHFAC implantable neurostimulators.\n- Proposes a preventive active CB scheme for LF stimulation that combines a double-branch picofarad charge-metering circuit (matching activation charge between subsequent pulses) with mid-pulse electrode-voltage sensing to terminate the balancing phase inside the safety window."
+    },
+    "archetype": {
+      "id": "qcs",
+      "name": "Charge-Controlled & Switched-Capacitor",
+      "badge": "Charge-Metering",
+      "color": "#06b6d4",
+      "description": "Flying-capacitor charge redistribution, charge-metering packets, and multi-phase capacitive pumps ensuring inherent charge neutrality."
+    },
+    "technology": "Discrete / Board-Level PCB",
+    "voltage_compliance": "Not reported",
+    "supply_voltage": "Not reported",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Charge-metering",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "In-Vitro Saline / MEA",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "2",
+        "caption": "Timing diagram of the proposed system. In this example, the counter is set to 8 counts to illustrate the concept more easily.",
+        "image": "papers/2020-circuit-design-considerations-for-power-efficient-and-safe-implantable-electrical-neurostimulators/figures/figure_02.png"
+      },
+      {
+        "figure_number": "1",
+        "caption": "Architecture of the charge-metering system (blue) in combination with the charge-balancing system (red).",
+        "image": "papers/2020-circuit-design-considerations-for-power-efficient-and-safe-implantable-electrical-neurostimulators/figures/figure_01.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "System overview of the stimulation system with active CB.",
+        "image": "papers/2020-circuit-design-considerations-for-power-efficient-and-safe-implantable-electrical-neurostimulators/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Measured electrode offset voltage as a function of stimulation intensity. The dashed lines indicate the safety window of ±50 mV.",
+        "image": "papers/2020-circuit-design-considerations-for-power-efficient-and-safe-implantable-electrical-neurostimulators/figures/figure_04.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2020-circuit-design-considerations-for-power-efficient-and-safe-implantable-electrical-neurostimulators/analysis.md",
+    "paper_md_path": "papers/2020-circuit-design-considerations-for-power-efficient-and-safe-implantable-electrical-neurostimulators/paper.md",
+    "pdf_path": "papers/2020-circuit-design-considerations-for-power-efficient-and-safe-implantable-electrical-neurostimulators/paper.pdf"
+  },
+  {
+    "slug": "2020-design-trade-offs-for-neural-stimulators-optimization",
+    "title": "Design Trade-offs for Neural Stimulators optimization",
+    "authors": "Ali H. Hassan†, Zyad E. Mohamed†, Ahmed E. Fahmy†, Hassan Mostafa†‡, and Ahmed M. Soliman†",
+    "affiliations": "† Electronics and Communications Engineering Department, Cairo University, Giza 12613, Egypt; ‡ Nanotechnology and Nanoelectronics Program, Zewail City of Science and Technology, October Gardens, 6th of October, Giza 12578, Egypt",
+    "publication": "2020 IEEE International Symposium on Circuits and Systems (ISCAS)",
+    "year": 2020,
+    "doi": "",
+    "tldr": "- Problem: Implantable neural stimulators for seizure suppression face competing design trade-offs among load-impedance adaptability, multi-waveform generation, output linearity, power efficiency, and silicon area.\n- Method: Presents two UMC 0.13 µm CMOS current-mode stimulator architectures: (1) an adaptable closed-loop biphasic high-voltage stimulator using an H-bridge output stage, anodic/cathodic current controllers, a DCO, and an NMOS-based modified Pelliconi charge pump; and (2) an open-loop unipolar multi-waveform stimulator operating in the subthreshold region with OTA sharing between rising/falling ramp generators and a 4-bit binary-weighted gain-boosted DAC.\n- Key results: In post-layout simulation, the adaptable stimulator handles 24 kΩ–150 kΩ electrode impedance variations (worst-case ±13% output current variation across ±10% supply and -40 °C to 85 °C), consumes ≤ 430 µW (429.68 µW in Abstract) and occupies 0.11 mm²; the multi-waveform stimulator delivers 0.001–1 mA (rising exponential, falling exponential, rectangular), achieves 96.47% power efficiency with 12.4 µW static power, and occupies 0.015 mm².\n- Significance: Demonstrates that partitioning stimulation requirements into an impedance-adaptive closed-loop HV driver vs. a subthreshold OTA-shared multi-waveform driver yields 1.3×–3× lower power than prior adaptive designs [8], [9] and 1.9× lower static power than prior multi-waveform design [15].",
+    "structured_digest": {
+      "problem": "Implantable neural stimulators for seizure suppression face competing design trade-offs among load-impedance adaptability, multi-waveform generation, output linearity, power efficiency, and silicon area.",
+      "method": "Presents two UMC 0.13 µm CMOS current-mode stimulator architectures: (1) an adaptable closed-loop biphasic high-voltage stimulator using an H-bridge output stage, anodic/cathodic current controllers, a DCO, and an NMOS-based modified Pelliconi charge pump; and (2) an open-loop unipolar multi-waveform stimulator operating in the subthreshold region with OTA sharing between rising/falling ramp generators and a 4-bit binary-weighted gain-boosted DAC.\n- Key results: In post-layout simulation, the adaptable stimulator handles 24 kΩ–150 kΩ electrode impedance variations (worst-case ±13% output current variation across ±10% supply and -40 °C to 85 °C), consumes ≤ 430 µW (429.68 µW in Abstract) and occupies 0.11 mm²; the multi-waveform stimulator delivers 0.001–1 mA (rising exponential, falling exponential, rectangular), achieves 96.47% power efficiency with 12.4 µW static power, and occupies 0.015 mm².",
+      "significance": "Demonstrates that partitioning stimulation requirements into an impedance-adaptive closed-loop HV driver vs. a subthreshold OTA-shared multi-waveform driver yields 1.3×–3× lower power than prior adaptive designs [8], [9] and 1.9× lower static power than prior multi-waveform design [15].",
+      "result": "- Adaptable High-Voltage Current Stimulator: Occupies 0.11 mm² (272.6 µm × 280.5 µm in Fig. 4(a) is 0.0765 mm²; reported total area is 0.11 mm²). Maintains ~30 µA biphasic current across 24–110 kΩ and drops slightly toward 150 kΩ (Fig. 5), with worst-case ±13% output current variation across ±10% supply and -40 °C to 85 °C. Charge-pump efficiency spans 44%–67%. Static/total power consumption is 429.68 µW (≤ 0.43 mW in Table I), which is 1.3× lower than [9] (≤ 0.56 mW) and 3× lower than [8] (≤ 1.4 mW)."
+    },
+    "archetype": {
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
+    },
+    "technology": "0.13 µm",
+    "voltage_compliance": "Bounded by supply (3.3 V)",
+    "supply_voltage": "3.3 V",
+    "max_current": "0.03 mA",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "0.11 mm²",
+    "standby_power": "≤ 0.43",
+    "validation_model": "Simulation Only",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Proposed Adaptable High-Voltage Current Stimulator",
+        "image": "papers/2020-design-trade-offs-for-neural-stimulators-optimization/figures/figure_01.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Proposed Low-Power Multi-Waveform Current Stimulator",
+        "image": "papers/2020-design-trade-offs-for-neural-stimulators-optimization/figures/figure_03.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "(a) One Stage Pelliconi Charge Pump (b) Proposed NMOS-BasedCharge Pump",
+        "image": "papers/2020-design-trade-offs-for-neural-stimulators-optimization/figures/figure_02.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Chip Layout for Both Stimulators",
+        "image": "papers/2020-design-trade-offs-for-neural-stimulators-optimization/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Output Stimulation Current Versus Electrode Impedance Variationsof Proposed Adaptable Stimulator",
+        "image": "papers/2020-design-trade-offs-for-neural-stimulators-optimization/figures/figure_05.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Monte-Carlo Analysis for Generated Ibias",
+        "image": "papers/2020-design-trade-offs-for-neural-stimulators-optimization/figures/figure_07.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Transient Simulation Waveforms of Proposed Multi-Waveform Stim-ulator",
+        "image": "papers/2020-design-trade-offs-for-neural-stimulators-optimization/figures/figure_06.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": "I",
+        "caption": "PERFORMANCE SUMMARY BETWEEN THIS WORK AND DIFFERENT NEURAL STIMULATORS",
+        "image": "papers/2020-design-trade-offs-for-neural-stimulators-optimization/tables/table_01.png",
+        "md_file": "papers/2020-design-trade-offs-for-neural-stimulators-optimization/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2020-design-trade-offs-for-neural-stimulators-optimization/analysis.md",
+    "paper_md_path": "papers/2020-design-trade-offs-for-neural-stimulators-optimization/paper.md",
+    "pdf_path": "papers/2020-design-trade-offs-for-neural-stimulators-optimization/paper.pdf"
+  },
+  {
     "slug": "2020-magni-a-magnetoelectrically-powered-and-controlled-wireless-neurostimulating-implant",
     "title": "MagNI: A Magnetoelectrically Powered and Controlled Wireless Neurostimulating Implant",
     "authors": "Zhanghao Yu, Fatima Alrashdan, Joshua C. Chen, Amanda Singer, Colin M. Duke, Margaret L. He, Jacob T. Robinson, and Kaiyuan Yang",
