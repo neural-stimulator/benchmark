@@ -19050,6 +19050,380 @@
     "pdf_path": "papers/2016-a-bidirectional-neural-interface-ic-with-high-voltage-compliance-and-spectral-separation/paper.pdf"
   },
   {
+    "slug": "2016-a-compact-low-power-fully-analog-implantable-microstimulator",
+    "title": "A Compact, Low-Power, Fully Analog Implantable Microstimulator",
+    "authors": "Adam Khalifa, Jie Zhang, Martina Leistner, Ralph Etienne-Cummings",
+    "affiliations": "Department of Electrical and Computer Engineering, Johns Hopkins University",
+    "publication": "2016 IEEE International Symposium on Circuits and Systems (ISCAS)",
+    "year": 2016,
+    "doi": "",
+    "tldr": "- Problem: Existing wirelessly powered neural implants are too bulky and power-hungry for minimally invasive deep-brain injection, largely due to digital control blocks, data demodulators, clocks, and multi-electrode interconnect routing.\n- Method: A fully analog, single-channel inductively powered \"micro-bead\" stimulator in 0.18 µm CMOS operating at 800 MHz–1.5 GHz, using resonant frequency selection (`C_res`) to address individual implants and RF power-on duration to control stimulation pulse width without any clock, demodulator, or digital controller.\n- Main result: Fabricated in 0.18 µm CMOS, the chip occupies 220 µm × 180 µm (0.0396 mm²), consumes ~16 µW quiescent power (plus 10 µW during 13 µA stimulation), and delivers measured 13 µA, ~700 µs monophasic current pulses.\n- Why it matters: Demonstrates that eliminating digital telemetry/control overhead enables sub-250 µm injectable neural microstimulators that can be deployed as distributed, individually addressable swarms across multiple brain regions.",
+    "structured_digest": {
+      "problem": "Existing wirelessly powered neural implants are too bulky and power-hungry for minimally invasive deep-brain injection, largely due to digital control blocks, data demodulators, clocks, and multi-electrode interconnect routing.",
+      "method": "A fully analog, single-channel inductively powered \"micro-bead\" stimulator in 0.18 µm CMOS operating at 800 MHz–1.5 GHz, using resonant frequency selection (`C_res`) to address individual implants and RF power-on duration to control stimulation pulse width without any clock, demodulator, or digital controller.",
+      "result": "Fabricated in 0.18 µm CMOS, the chip occupies 220 µm × 180 µm (0.0396 mm²), consumes ~16 µW quiescent power (plus 10 µW during 13 µA stimulation), and delivers measured 13 µA, ~700 µs monophasic current pulses.\n- Why it matters: Demonstrates that eliminating digital telemetry/control overhead enables sub-250 µm injectable neural microstimulators that can be deployed as distributed, individually addressable swarms across multiple brain regions.",
+      "significance": "- Proposed and fabricated a fully analog, clockless, demodulator-free, controller-free inductively powered neural microstimulator (\"micro-bead\") in 0.18 µm CMOS.\n- Demonstrated frequency-selective addressing of distributed single-channel micro-beads using distinct on-chip resonating capacitors $C_{res}$ in the 800 MHz–1.5 GHz band.\n- Achieved 220 µm × 180 µm (0.0396 mm²) silicon area—claimed as the smallest wirelessly powered stimulator chip to date across CMOS processes—by removing digital blocks and placing capacitors over transistors."
+    },
+    "archetype": {
+      "id": "modular",
+      "name": "High-Density & Distributed Modular",
+      "badge": "High-Density",
+      "color": "#ec4899",
+      "description": "Pad-pitch matched output stages (<0.05 mm²/ch), wireless micro-implants (ultrasound/RF/optical), and scalable 64-1024+ channel stimulators."
+    },
+    "technology": "180 nm",
+    "voltage_compliance": "Bounded by supply (1.8 V)",
+    "supply_voltage": "1.8 V",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "0.039 mm²",
+    "standby_power": "0.016 mW",
+    "validation_model": "Bench Electrical (Dummy Load)",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "A 3D drawing of the planned wirelessly powered micro-bead.",
+        "image": "papers/2016-a-compact-low-power-fully-analog-implantable-microstimulator/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "(Top) Block diagram of a conventional inductively poweredimplantable system for cortical stimulation. (Bottom) Block diagram of theinductively powered neural stimulator used in the micro-bead.",
+        "image": "papers/2016-a-compact-low-power-fully-analog-implantable-microstimulator/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Simulated frequency response of ﬁve micro-beads.",
+        "image": "papers/2016-a-compact-low-power-fully-analog-implantable-microstimulator/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Circuit diagram of the entire system.",
+        "image": "papers/2016-a-compact-low-power-fully-analog-implantable-microstimulator/figures/figure_04.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Simulated load transient response; Above (green) output voltage,below (red) load current.",
+        "image": "papers/2016-a-compact-low-power-fully-analog-implantable-microstimulator/figures/figure_06.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Measured stimulation waveforms.",
+        "image": "papers/2016-a-compact-low-power-fully-analog-implantable-microstimulator/figures/figure_07.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": "I",
+        "caption": "RECENT WORKS ON WIRELESSLY-POWERED NEURAL SYSTEMS.",
+        "image": "papers/2016-a-compact-low-power-fully-analog-implantable-microstimulator/tables/table_01.png",
+        "md_file": "papers/2016-a-compact-low-power-fully-analog-implantable-microstimulator/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2016-a-compact-low-power-fully-analog-implantable-microstimulator/analysis.md",
+    "paper_md_path": "papers/2016-a-compact-low-power-fully-analog-implantable-microstimulator/paper.md",
+    "pdf_path": "papers/2016-a-compact-low-power-fully-analog-implantable-microstimulator/paper.pdf"
+  },
+  {
+    "slug": "2016-a-distributed-current-stimulator-asic-for-high-density-neural-stimulation",
+    "title": "A Distributed Current Stimulator ASIC for High Density Neural Stimulation",
+    "authors": "Jeong Hoan Park, Chaebin Kim, Seung-Hee Ahn, Tae Mok Gwon, Joonsoo Jeong, Sang Beom Jun, Sung June Kim",
+    "affiliations": "Department of Electrical and Computer Engineering, Seoul National University, Seoul, Korea (J. H. Park, C. Kim, S.-H. Ahn, T. M. Gwon, J. Jeong, S. J. Kim); Department of Electronics Engineering, Ewha Womans University, Seoul, Korea (S. B. Jun)",
+    "publication": "2016 38th Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC)",
+    "year": 2016,
+    "doi": "10.1109/EMBC.2016.7591060",
+    "tldr": "- Problem: Conventional implantable multichannel neural prostheses place a single stimulator ASIC inside a hermetic package and route one wire per electrode through feedthroughs, causing feedthrough leakage/failure risks and excessive interconnect width as channel counts exceed 100.\n- Method: The authors propose a distributed current stimulator ASIC architecture where individual 0.3 mm² ASICs (0.18 μm BCDMOS) are embedded directly at each electrode site along a shared 4-bit-addressed power/data bus, paired with a multiplicative 6-bit current DAC and a 3-bit current-steering Virtual Channel Generator (VCG).\n- Main Result: A fabricated single-chip prototype (500 μm × 600 μm) mounted on a 15 mm diameter PCB with an inductive link demonstrated biphasic current stimulation from 98 to 3227 μA (6.4–204.8 μs duration) across 1 kΩ, asymmetric 150 Ω / 750 Ω, and PBS loads, with 8 virtual-channel steering steps per site (expandable to 16 ASICs / 108 virtual channels).\n- Why It Matters: Decoupling the number of package feedthroughs and shank metal lines from the stimulation channel count provides a compact, area-efficient pathway toward high-density cochlear, DBS, and cortical neural interfaces.",
+    "structured_digest": {
+      "problem": "Conventional implantable multichannel neural prostheses place a single stimulator ASIC inside a hermetic package and route one wire per electrode through feedthroughs, causing feedthrough leakage/failure risks and excessive interconnect width as channel counts exceed 100.",
+      "method": "The authors propose a distributed current stimulator ASIC architecture where individual 0.3 mm² ASICs (0.18 μm BCDMOS) are embedded directly at each electrode site along a shared 4-bit-addressed power/data bus, paired with a multiplicative 6-bit current DAC and a 3-bit current-steering Virtual Channel Generator (VCG).",
+      "result": "A fabricated single-chip prototype (500 μm × 600 μm) mounted on a 15 mm diameter PCB with an inductive link demonstrated biphasic current stimulation from 98 to 3227 μA (6.4–204.8 μs duration) across 1 kΩ, asymmetric 150 Ω / 750 Ω, and PBS loads, with 8 virtual-channel steering steps per site (expandable to 16 ASICs / 108 virtual channels).\n- Why It Matters: Decoupling the number of package feedthroughs and shank metal lines from the stimulation channel count provides a compact, area-efficient pathway toward high-density cochlear, DBS, and cortical neural interfaces.",
+      "significance": "- Proposed a distributed neural stimulator architecture that embeds individual current stimulator ASICs at each electrode site with a shared 4-bit-addressed data/power bus, keeping the number of package feedthroughs and shank metal lines fixed regardless of channel count.\n- Designed a compact 0.3 mm² (500 μm × 600 μm) stimulator ASIC in 0.18 μm BCDMOS combining a multiplicative dual 3-bit current DAC (for area reduction) and a 3-bit current-steering Virtual Channel Generator (VCG) to create 8 virtual channels per site."
+    },
+    "archetype": {
+      "id": "ccs",
+      "name": "Current-Controlled Stimulator (CCS)",
+      "badge": "Current-Mode",
+      "color": "#3b82f6",
+      "description": "Current-DAC or current-source output stages delivering programmable biphasic/monophasic rectangular current pulses with active or passive charge balancing."
+    },
+    "technology": "0.18 µm BCDMOS (3 Metal)",
+    "voltage_compliance": "Bounded by supply ( 1.8 V)",
+    "supply_voltage": "VDD,digital = 1.8 V, VDD = 2.5 V, VSS = -2.5 V",
+    "max_current": "70 µA",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "0.3 mm²",
+    "standby_power": "Not reported",
+    "validation_model": "In-Vivo Biological",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "System concept: (a) Conventional implantable multichannel neural stimulator (b) Proposed neural stimulator with distributed stimulator ASICs",
+        "image": "papers/2016-a-distributed-current-stimulator-asic-for-high-density-neural-stimulation/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Block diagram of the proposed neural stimulator with distributed current stimulator ASICs",
+        "image": "papers/2016-a-distributed-current-stimulator-asic-for-high-density-neural-stimulation/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "(a) PWM data structure (b) serial data format",
+        "image": "papers/2016-a-distributed-current-stimulator-asic-for-high-density-neural-stimulation/figures/figure_03.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Bench-top test setup: (a) while virtual channel mode is active (b) while virtual channel mode is inactive (c) while output is located in PBS solution.",
+        "image": "papers/2016-a-distributed-current-stimulator-asic-for-high-density-neural-stimulation/figures/figure_05.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "(a) Microphotograph of the fabricated current stimulator ASIC (b) Photograph of the prototype for the bench-top test",
+        "image": "papers/2016-a-distributed-current-stimulator-asic-for-high-density-neural-stimulation/figures/figure_04.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Ben-top test result: Oscilloscope waveform of (a) received data andmiddle output of prototype (virtual channel mode is inactive), and (b)received data and middle output in the PBS solution (virtual channel mode is ina...",
+        "image": "papers/2016-a-distributed-current-stimulator-asic-for-high-density-neural-stimulation/figures/figure_06.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": "I",
+        "caption": "SUMMARY OF STIMULATOR ASIC PERFORMANCE",
+        "image": "papers/2016-a-distributed-current-stimulator-asic-for-high-density-neural-stimulation/tables/table_01.png",
+        "md_file": "papers/2016-a-distributed-current-stimulator-asic-for-high-density-neural-stimulation/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2016-a-distributed-current-stimulator-asic-for-high-density-neural-stimulation/analysis.md",
+    "paper_md_path": "papers/2016-a-distributed-current-stimulator-asic-for-high-density-neural-stimulation/paper.md",
+    "pdf_path": "papers/2016-a-distributed-current-stimulator-asic-for-high-density-neural-stimulation/paper.pdf"
+  },
+  {
+    "slug": "2016-a-floating-high-voltage-level-shifter-with-high-area-efficiency-for-biomedical-implants",
+    "title": "A floating high-voltage level-shifter with high area efficiency for biomedical implants",
+    "authors": "Michael Haas and Maurits Ortmanns",
+    "affiliations": "Institute of Microelectronics, University of Ulm, Ulm, Germany",
+    "publication": "2016 12th Conference on Ph.D. Research in Microelectronics and Electronics (PRIME)",
+    "year": 2016,
+    "doi": "",
+    "tldr": "- Problem: Existing floating high-voltage (HV) level-shifters (LS) either consume large silicon area (dynamic positive-feedback topologies requiring multiple bulky HV devices) or suffer from poor floating supply accuracy and static inverter leakage (open-loop static topologies).\n- Method: The authors propose a static LS using only a single HV cascode transistor per LS, a two-diode LV PMOS/NMOS stack as the passive load, an active pull-up/pull-down circuit for fast transitions, and a shared closed-loop adaptive bias current generator.\n- Main result: Designed and fabricated in a standard 0.18 µm HV CMOS process, the up-shifter (0/3 V to 6/9 V) and down-shifter (0/3 V to -6/-9 V) achieve 250 ns and 150 ns simulated delays, areas of 54 µm × 35 µm and 65 µm × 33 µm, and Monte-Carlo steady-state level variations of ΔV₁ = 130 mV and ΔV₂ = 110 mV, with a shared bias loop consuming 94 µW total (40 µW up, 54 µW down) and 137 µm × 97 µm.\n- Why it matters: A 32-channel bidirectional neural interface with 4 HV control signals per channel requires 128 floating LS; sharing one adaptive bias generator across an arbitrarily large LS array makes area and bias power overhead negligible.",
+    "structured_digest": {
+      "problem": "Existing floating high-voltage (HV) level-shifters (LS) either consume large silicon area (dynamic positive-feedback topologies requiring multiple bulky HV devices) or suffer from poor floating supply accuracy and static inverter leakage (open-loop static topologies).",
+      "method": "The authors propose a static LS using only a single HV cascode transistor per LS, a two-diode LV PMOS/NMOS stack as the passive load, an active pull-up/pull-down circuit for fast transitions, and a shared closed-loop adaptive bias current generator.",
+      "result": "Designed and fabricated in a standard 0.18 µm HV CMOS process, the up-shifter (0/3 V to 6/9 V) and down-shifter (0/3 V to -6/-9 V) achieve 250 ns and 150 ns simulated delays, areas of 54 µm × 35 µm and 65 µm × 33 µm, and Monte-Carlo steady-state level variations of ΔV₁ = 130 mV and ΔV₂ = 110 mV, with a shared bias loop consuming 94 µW total (40 µW up, 54 µW down) and 137 µm × 97 µm.\n- Why it matters: A 32-channel bidirectional neural interface with 4 HV control signals per channel requires 128 floating LS; sharing one adaptive bias generator across an arbitrarily large LS array makes area and bias power overhead negligible.",
+      "significance": "- A compact static floating HV level-shifter architecture using only a single HV transistor per LS and matched LV diode stacks in the floating domain, achieving $54\\,\\mu\\text{m} \\times 35\\,\\mu\\text{m}$ (up) and $65\\,\\mu\\text{m} \\times 33\\,\\mu\\text{m}$ (down) in 0.18 µm HV CMOS.\n- A shared closed-loop adaptive bias current generator that regulates $I_{\\text{Bias}}$ against process, temperature, supply, and aging variations and mirrors it to an arbitrarily large LS array."
+    },
+    "archetype": {
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
+    },
+    "technology": "0.18 µm HV CMOS",
+    "voltage_compliance": "Bounded by supply (3 V)",
+    "supply_voltage": "3 V / 0 V",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "32",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "Bench Electrical (Dummy Load)",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Bidirectional, neural interface with ﬂoating high voltage level shifters",
+        "image": "papers/2016-a-floating-high-voltage-level-shifter-with-high-area-efficiency-for-biomedical-implants/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Floating LS circuits: a) Dynamic LS with positive feedback; b) StaticLS with predeﬁned reference current",
+        "image": "papers/2016-a-floating-high-voltage-level-shifter-with-high-area-efficiency-for-biomedical-implants/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Adaptive bias current generation",
+        "image": "papers/2016-a-floating-high-voltage-level-shifter-with-high-area-efficiency-for-biomedical-implants/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Static LS with adaptive bias current generation: a) Shift into a voltage domain with higher reference potential V SSH; b) Shift into a voltage domainwith lower reference potential V SSL",
+        "image": "papers/2016-a-floating-high-voltage-level-shifter-with-high-area-efficiency-for-biomedical-implants/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Monte-Carlo simulation of the transient switching behavior",
+        "image": "papers/2016-a-floating-high-voltage-level-shifter-with-high-area-efficiency-for-biomedical-implants/figures/figure_05.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Latched LS employing a T-FF and two regulated LS",
+        "image": "papers/2016-a-floating-high-voltage-level-shifter-with-high-area-efficiency-for-biomedical-implants/figures/figure_07.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Layout of the reference current generator and the two LS",
+        "image": "papers/2016-a-floating-high-voltage-level-shifter-with-high-area-efficiency-for-biomedical-implants/figures/figure_06.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2016-a-floating-high-voltage-level-shifter-with-high-area-efficiency-for-biomedical-implants/analysis.md",
+    "paper_md_path": "papers/2016-a-floating-high-voltage-level-shifter-with-high-area-efficiency-for-biomedical-implants/paper.md",
+    "pdf_path": "papers/2016-a-floating-high-voltage-level-shifter-with-high-area-efficiency-for-biomedical-implants/paper.pdf"
+  },
+  {
+    "slug": "2016-a-high-voltage-compliant-electrode-invariant-neural-stimulator-front-end-in-65nm-bulk-cmos",
+    "title": "A High-Voltage Compliant, Electrode-Invariant Neural Stimulator Front-End in 65nm Bulk-CMOS",
+    "authors": "Eric Pepin, John Uehlin, Daniel Micheletti, Steve I. Perlmutter, Jacques C. Rudell",
+    "affiliations": "1: Dept. of Electrical Engineering, University of Washington, Seattle, USA; 2: Dept. of Biophysics & Physiology, University of Washington, Seattle, USA; 3: Marvell Semiconductor, Boise, USA",
+    "publication": "ESSCIRC Conference 2016: 42nd European Solid-State Circuits Conference",
+    "year": 2016,
+    "doi": "10.1109/ESSCIRC.2016.7598284",
+    "tldr": "- **Problem:** Implantable bidirectional neural interfaces need SoC integration in standard bulk-CMOS alongside DSP, memory, and recording, but low transistor breakdown voltages (e.g. 1 V / 2.5 V in 65 nm) normally restrict stimulator compliance to $\\pm V_{DD}/2$, limiting current delivery across high-impedance or capacitive electrodes.\n- **Method:** A sink-regulated H-bridge front-end pairs two 8-stage switched-capacitor dynamic voltage supplies (DVSs) in positive-current driver (PCD) feedback loops (`SUPPLY` and `TRACK`) with 7-stage deep-n-well NMOS high-voltage adapters (HVAs) biased via a capacitive divider (C-DIV) and a shared low-voltage current-DAC (IDAC).\n- **Main results:** Fabricated in 9-metal TSMC 65 nm GP CMOS ($2\\text{ mm}^2$ active area), the stimulator achieves $\\pm 11\\text{ V}$ compliance at $50\\text{ }\\mu\\text{A}$ and $\\pm 10\\text{ V}$ at $2\\text{ mA}$ across resistive, parallel-RC, and capacitive electrode models, consuming $9.33\\text{ mW}$ at $300\\text{ Hz}$ ($2\\text{ mA}$, $200\\text{ }\\mu\\text{s}$ pulses) and $304\\text{ }\\mu\\text{W}$ in standby, with *in vivo* motor evoked potentials demonstrated in an anesthetized rat.\n- **Why it matters:** Decoupling stimulator compliance from transistor $V_{DD}$ ratings using switch-dominant DVS and C-DIV-biased HVA circuits provides a scalable path to $> \\pm 10\\text{ V}$ electrode-invariant stimulation in nanometer bulk-CMOS SoCs.",
+    "structured_digest": {
+      "problem": "Implantable bidirectional neural interfaces need SoC integration in standard bulk-CMOS alongside DSP, memory, and recording, but low transistor breakdown voltages (e.g. 1 V / 2.5 V in 65 nm) normally restrict stimulator compliance to $\\pm V_{DD}/2$, limiting current delivery across high-impedance or capacitive electrodes.",
+      "method": "A sink-regulated H-bridge front-end pairs two 8-stage switched-capacitor dynamic voltage supplies (DVSs) in positive-current driver (PCD) feedback loops (`SUPPLY` and `TRACK`) with 7-stage deep-n-well NMOS high-voltage adapters (HVAs) biased via a capacitive divider (C-DIV) and a shared low-voltage current-DAC (IDAC).",
+      "result": "Fabricated in 9-metal TSMC 65 nm GP CMOS ($2\\text{ mm}^2$ active area), the stimulator achieves $\\pm 11\\text{ V}$ compliance at $50\\text{ }\\mu\\text{A}$ and $\\pm 10\\text{ V}$ at $2\\text{ mA}$ across resistive, parallel-RC, and capacitive electrode models, consuming $9.33\\text{ mW}$ at $300\\text{ Hz}$ ($2\\text{ mA}$, $200\\text{ }\\mu\\text{s}$ pulses) and $304\\text{ }\\mu\\text{W}$ in standby, with *in vivo* motor evoked potentials demonstrated in an anesthetized rat.\n- **Why it matters:** Decoupling stimulator compliance from transistor $V_{DD}$ ratings using switch-dominant DVS and C-DIV-biased HVA circuits provides a scalable path to $> \\pm 10\\text{ V}$ electrode-invariant stimulation in nanometer bulk-CMOS SoCs.",
+      "significance": "- Demonstration of a $> \\pm 10\\text{ V}$ compliant, $50\\text{ }\\mu\\text{A}$–$2\\text{ mA}$ biphasic constant-current neural stimulator front-end in standard 65 nm bulk-CMOS using only 1 V and 2.5 V devices.\n- Integration of bidirectional (`SRC`/`SINK`) switched-capacitor DVSs in `SUPPLY` and `TRACK` PCD feedback loops with a 6-state H-bridge cycle to achieve electrode-invariant stimulation across resistive, RC, and capacitive loads."
+    },
+    "archetype": {
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
+    },
+    "technology": "65 nm GP bulk-CMOS",
+    "voltage_compliance": "± 11 V",
+    "supply_voltage": "2.5 V",
+    "max_current": "150 µA",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": "22 nC",
+    "residual_dc_current_error_after_charge_balancing": "2 µA",
+    "area_per_channel": "Not reported",
+    "standby_power": "9.33 mW",
+    "validation_model": "In-Vivo Biological",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Overview of proposed neural stimulator (a) H-bridge-based front-end interfaces with two electrodes (0 & 1); fictional op-amps model the behavior of two, multi-purpose positive-current drivers (PCDs); (b) PCD0(1) block...",
+        "image": "papers/2016-a-high-voltage-compliant-electrode-invariant-neural-stimulator-front-end-in-65nm-bulk-cmos/figures/figure_01.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "High-voltage adapter (HVA) circuit schematic and control summary; when ACTIVE, a C-DIV safely distributes DVS voltage (which closely tracks electrode voltage seen by HVA) across gates of M1 through MN.",
+        "image": "papers/2016-a-high-voltage-compliant-electrode-invariant-neural-stimulator-front-end-in-65nm-bulk-cmos/figures/figure_03.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Transient operation of stimulator front-end: (a) front-end “state-cycle” producing biphasic stimulus delivery; (b) illustrated electrode and DVS voltages during stimulus delivery; (c) PCD in SUPPLY feedback used to ac...",
+        "image": "papers/2016-a-high-voltage-compliant-electrode-invariant-neural-stimulator-front-end-in-65nm-bulk-cmos/figures/figure_02.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Annotated photo of the 9-metal TSMC 65nm CMOS (GP) chip.",
+        "image": "papers/2016-a-high-voltage-compliant-electrode-invariant-neural-stimulator-front-end-in-65nm-bulk-cmos/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Measured front-end signals during high-voltage, 2mA, 200µs pulse-width biphasic stimulus delivery to RC-modeled ZE (RSENSE = 200Ω current sense resistor); (a) DVS and electrode voltages for parallel-RC ZE,1; (b) activ...",
+        "image": "papers/2016-a-high-voltage-compliant-electrode-invariant-neural-stimulator-front-end-in-65nm-bulk-cmos/figures/figure_05.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Fabricated stimulator chip producing motor evoked potentials in an anesthetized rat. Electrodes: A1 is silver ball electrode at forelimb area of motor cortex, R1 is skull-screw return, A2 and R2 are 50µm Pt/Ir wires a...",
+        "image": "papers/2016-a-high-voltage-compliant-electrode-invariant-neural-stimulator-front-end-in-65nm-bulk-cmos/figures/figure_06.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2016-a-high-voltage-compliant-electrode-invariant-neural-stimulator-front-end-in-65nm-bulk-cmos/analysis.md",
+    "paper_md_path": "papers/2016-a-high-voltage-compliant-electrode-invariant-neural-stimulator-front-end-in-65nm-bulk-cmos/paper.md",
+    "pdf_path": "papers/2016-a-high-voltage-compliant-electrode-invariant-neural-stimulator-front-end-in-65nm-bulk-cmos/paper.pdf"
+  },
+  {
+    "slug": "2016-a-high-voltage-compliant-neural-stimulator-with-hf-wireless-power-and-uhf-backscatter-communication",
+    "title": "A High-Voltage Compliant Neural Stimulator With HF Wireless Power and UHF Backscatter Communication",
+    "authors": "Vaishnavi Ranganathan¹, Brody Mahoney¹, Eric Pepin¹, Michael D. Sunshine³, Chet T. Moritz³, Jacques C. Rudell¹, and Joshua R. Smith²,¹",
+    "affiliations": "¹Electrical Engineering, ²Computer Science and Engineering, ³Rehabilitation Medicine, University of Washington, Seattle, WA 98195, USA",
+    "publication": "2016 IEEE Wireless Power Transfer Conference (WPTC)",
+    "year": 2016,
+    "doi": "10.1109/WPT.2016.7498826",
+    "tldr": "- **Problem:** Implantable neuromodulation systems for spinal cord and cortical stimulation require high-voltage (HV) compliance ($\\ge \\pm 10\\text{ V}$) and higher power ($\\ge 1\\text{ mW/ch}$), whereas future bidirectional brain-computer interfaces (BBCIs) also need low-power, high-data-rate telemetry—a trade-off poorly served by single-band HF or UHF links.\n- **Method:** A dual-band wireless neural stimulator implemented on discrete PCBs combining near-field HF wireless power transfer (WPT) at $13.56\\text{ MHz}$ (class-E PA TX, full-bridge rectifier + LTC3115 buck-boost RX) with UHF backscatter communication (BSC) at $915\\text{ MHz}$ (EPC Gen2 RFID via MSP430FR5969 MCU) and a $\\pm 30\\text{ V}$ compliant, single-IDAC H-bridge stimulator with adaptive HVDD scaling (LT8410-1).\n- **Key Results:** HF WPT achieves $>80\\%$ link efficiency at $10\\text{–}20\\text{ mm}$ and meets the $\\sim 70\\text{ mW}$ system power budget up to $45\\text{ mm}$ from a $0.25\\text{ W}$ TX with $<0.5\\,^\\circ\\text{C}$ tissue heating ($100\\text{ mW}$ load, $7\\text{ min}$ in vivo). Simultaneous UHF BSC achieves $<0.2\\%$ packet error rate (PER) up to $20\\text{ mm}$ with $37.53\\text{ dBm}$ interference headroom, and the wirelessly powered stimulator successfully evokes triceps EMG responses during in vivo C6 spinal stimulation in a sedated rat across epidural and intra-spinal electrodes ($32\\text{ k}\\Omega$ and $400\\text{ k}\\Omega$).\n- **Significance:** Demonstrates negligible cross-band interference between high-power HF WPT and low-power UHF backscatter, validating a CMOS-compatible HV stimulator topology in vivo as a stepping stone toward fully integrated implantable BBCIs.",
+    "structured_digest": {
+      "problem": "Implantable neuromodulation systems for spinal cord and cortical stimulation require high-voltage (HV) compliance ($\\ge \\pm 10\\text{ V}$) and higher power ($\\ge 1\\text{ mW/ch}$), whereas future bidirectional brain-computer interfaces (BBCIs) also need low-power, high-data-rate telemetry—a trade-off poorly served by single-band HF or UHF links.",
+      "method": "A dual-band wireless neural stimulator implemented on discrete PCBs combining near-field HF wireless power transfer (WPT) at $13.56\\text{ MHz}$ (class-E PA TX, full-bridge rectifier + LTC3115 buck-boost RX) with UHF backscatter communication (BSC) at $915\\text{ MHz}$ (EPC Gen2 RFID via MSP430FR5969 MCU) and a $\\pm 30\\text{ V}$ compliant, single-IDAC H-bridge stimulator with adaptive HVDD scaling (LT8410-1).\n- **Key Results:** HF WPT achieves $>80\\%$ link efficiency at $10\\text{–}20\\text{ mm}$ and meets the $\\sim 70\\text{ mW}$ system power budget up to $45\\text{ mm}$ from a $0.25\\text{ W}$ TX with $<0.5\\,^\\circ\\text{C}$ tissue heating ($100\\text{ mW}$ load, $7\\text{ min}$ in vivo). Simultaneous UHF BSC achieves $<0.2\\%$ packet error rate (PER) up to $20\\text{ mm}$ with $37.53\\text{ dBm}$ interference headroom, and the wirelessly powered stimulator successfully evokes triceps EMG responses during in vivo C6 spinal stimulation in a sedated rat across epidural and intra-spinal electrodes ($32\\text{ k}\\Omega$ and $400\\text{ k}\\Omega$).",
+      "significance": "Demonstrates negligible cross-band interference between high-power HF WPT and low-power UHF backscatter, validating a CMOS-compatible HV stimulator topology in vivo as a stepping stone toward fully integrated implantable BBCIs.",
+      "result": "- **HF WPT performance:** Peak $|S_{21}|^2$ occurs at $13.56\\text{ MHz}$ in critical/undercoupled regimes (frequency splitting observed in over-coupled regime at $10\\text{ mm}$). Link efficiency exceeds $80\\%$ at $10\\text{–}20\\text{ mm}$ and meets the $\\sim 70\\text{ mW}$ system power budget up to $45\\text{ mm}$ with $0.25\\text{ W}$ TX output power.\n- **Thermal safety:** Implanted abdominal WPT driving $100\\text{ mW}$ for $7\\text{ min}$ produced $<0.5\\,^\\circ\\text{C}$ tissue temperature rise."
+    },
+    "archetype": {
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
+    },
+    "technology": "Discrete / Board-Level PCB",
+    "voltage_compliance": "± 10 V",
+    "supply_voltage": "Not reported",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "1 mW/ch",
+    "validation_model": "In-Vivo Biological",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "a) System architecture for TX and RX, b) labeled control PCB",
+        "image": "papers/2016-a-high-voltage-compliant-neural-stimulator-with-hf-wireless-power-and-uhf-backscatter-communication/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Design speciﬁcations for HF and UHF coils",
+        "image": "papers/2016-a-high-voltage-compliant-neural-stimulator-with-hf-wireless-power-and-uhf-backscatter-communication/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Characterization of a), b) HF WPT and c), d) and e) simultaneous UHF communication",
+        "image": "papers/2016-a-high-voltage-compliant-neural-stimulator-with-hf-wireless-power-and-uhf-backscatter-communication/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Power spectrum of UHF transmit power and interference ofHF on UHF data recorded post-ﬁltering on PCB",
+        "image": "papers/2016-a-high-voltage-compliant-neural-stimulator-with-hf-wireless-power-and-uhf-backscatter-communication/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "a) Schematic of the stimulator PCB, b) StTAs of triceps EMGresponse to spinal stimulation. Arrow indicates time at which stimuluswas delivered.",
+        "image": "papers/2016-a-high-voltage-compliant-neural-stimulator-with-hf-wireless-power-and-uhf-backscatter-communication/figures/figure_05.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2016-a-high-voltage-compliant-neural-stimulator-with-hf-wireless-power-and-uhf-backscatter-communication/analysis.md",
+    "paper_md_path": "papers/2016-a-high-voltage-compliant-neural-stimulator-with-hf-wireless-power-and-uhf-backscatter-communication/paper.md",
+    "pdf_path": "papers/2016-a-high-voltage-compliant-neural-stimulator-with-hf-wireless-power-and-uhf-backscatter-communication/paper.pdf"
+  },
+  {
     "slug": "2016-a-mixed-signal-vlsi-system-for-producing-temporally-adapting-intraspinal-microstimulation-patterns-for-locomotion",
     "title": "A Mixed-Signal VLSI System for Producing Temporally Adapting Intraspinal Microstimulation Patterns for Locomotion",
     "authors": "Kevin A. Mazurek, Patrick O. Pouliquen, and Ralph Etienne-Cummings",
