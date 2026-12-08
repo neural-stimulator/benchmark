@@ -18,6 +18,7 @@ document.addEventListener('DOMContentLoaded', async () => {
   sortData();
   updateSortHeaderClasses();
   renderLeaderboard();
+  renderFomTrendChart();
   const countBadge = document.getElementById('table-count-badge');
   if (countBadge) {
     countBadge.textContent = `Showing ${filteredData.length} Circuits`;
@@ -574,14 +575,14 @@ function renderFomTrendChart() {
   const statsEl = document.getElementById('fom-trend-stats');
   if (!el) return;
   const pts = [];
-  allData.forEach(c => {
+  circuitsData.forEach(c => {
     const y = parseInt(c.year, 10);
     const f = computeUnifiedFom(c);
     if (y >= 2005 && f.score !== null && f.score > 0) {
       pts.push({ y, score: f.score, tier: f.tier, arch: c.archetype ? c.archetype.id : 'ccs' });
     }
   });
-  if (statsEl) statsEl.textContent = `${pts.length} FoM-scored | ${allData.length} total circuits`;
+  if (statsEl) statsEl.textContent = `${pts.length} FoM-scored | ${circuitsData.length} total circuits`;
   if (pts.length > 0) {
     const W = 460, H = 165, padL = 46, padR = 12, padT = 12, padB = 24;
     const minY = 2005, maxY = 2026;
@@ -629,7 +630,7 @@ function renderTechScalingChart() {
     { key: 'hv', label: 'HV BCD', color: '#f38469' }
   ];
   const counts = eras.map(() => ({ disc: 0, mat: 0, std: 0, adv: 0, hv: 0, tot: 0 }));
-  allData.forEach(c => {
+  circuitsData.forEach(c => {
     const y = parseInt(c.year, 10);
     const ei = eras.findIndex(er => y >= er.min && y <= er.max);
     if (ei < 0) return;
@@ -672,7 +673,7 @@ function renderEffCompChart() {
   const el = document.getElementById('eff-comp-chart');
   if (!el) return;
   const pts = [];
-  allData.forEach(c => {
+  circuitsData.forEach(c => {
     const eff = parseEfficiencyFrac(c);
     const vc = parseComplianceV(c);
     if (eff && vc && vc >= 0.5 && vc <= 120) {
@@ -702,7 +703,7 @@ function renderChAreaChart() {
   const el = document.getElementById('ch-area-chart');
   if (!el) return;
   const pts = [];
-  allData.forEach(c => {
+  circuitsData.forEach(c => {
     const n = parseChannelsForSort(c);
     const a = parseAreaMm2(c);
     if (n >= 1 && a && a >= 1e-4 && a <= 100) {
