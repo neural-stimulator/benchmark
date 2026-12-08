@@ -22086,6 +22086,282 @@
     "pdf_path": "papers/2017-a-standard-cmos-neural-stimulator-ic-with-high-voltage-compliant-output-current-driver/paper.pdf"
   },
   {
+    "slug": "2017-a-true-full-duplex-32-channel-0-135cm3-neural-interface",
+    "title": "A True Full-Duplex 32-Channel 0.135cm³ Neural Interface",
+    "authors": "Dejan Rozgić, Vahagn Hokhikyan, Wenlong Jiang, Sina Basir-Kazeruni, Hariprasad Chandrakumar, Weiyu Leng, Dejan Marković",
+    "affiliations": "University of California, Los Angeles, CA",
+    "publication": "IEEE Biomedical Circuits and Systems Conference (BioCAS)",
+    "year": 2017,
+    "doi": "10.1109/BIOCAS.2017.8325193",
+    "tldr": "- Presents a miniaturized $0.135\\,\\text{cm}^3$ ($135\\,\\text{mm}^3$) implantable 32-channel neuromodulation (NM) module capable of true full-duplex concurrent neural stimulation and sensing without blanking.\n- Combines a 40-nm CMOS sensing front-end IC (32-channel VCO-based AFE with interleaved digital nonlinearity correction) and a HV 180-nm CMOS stimulation and power-management IC (4 differential 6-bit current-steering stim engines, 4:32 HV MUX, active rectifier, and $\\pm 7.5\\,\\text{V}$ charge pumps) with only 6 off-chip passives (5+1 crystal).\n- Achieves $100\\,\\text{mV}_{\\text{pp}}$ true linear input range, $>80\\,\\text{dB}$ SFDR, $12.8$-bit ENOB, $<4\\,\\mu\\text{V}_{\\text{rms}}$ integrated noise ($1\\text{–}200\\,\\text{Hz}$) at $10\\,\\mu\\text{A/ch}$ while delivering up to $3.1\\,\\text{mA}$ per driver ($12.4\\,\\text{mA}$ total) with $94\\%$ rail-to-rail compliance and $100\\text{s}\\,\\text{M}\\Omega\\text{–}1\\,\\text{G}\\Omega$ output impedance.\n- Demonstrates in-vitro concurrent $3\\,\\text{mA}$ biphasic stimulation and $7\\,\\text{Hz}$ $\\pm 3.5\\,\\text{mV}$ neural signal recording with $\\le 40\\,\\text{mV}$ stimulation artifact, zero front-end saturation, and up to $114\\,\\text{dB}$ in-band artifact attenuation via an adaptive digital rejection engine.",
+    "structured_digest": {
+      "problem": "Existing implantable deep-brain stimulation (DBS) devices have low channel counts (8 to 16 contacts) and limited sensing capabilities, preventing concurrent neural recording during stimulation. Network-scale neurological disorders such as depression or Alzheimer's disease require distributed, high-spatial-resolution sensing and stimulation across multiple brain regions rather than single-contact open-loop stimulation.",
+      "method": "- **Stimulation and Power Management IC (HV 180-nm, $2.59 \\times 3.6\\,\\text{mm}^2$):**",
+      "result": "- **AFE linearity & noise:** Measured input-referred noise is $<4\\,\\mu\\text{V}_{\\text{rms}}$ from $1\\text{–}200\\,\\text{Hz}$ (Fig. 5) at $10\\,\\mu\\text{A/channel}$. For a $100\\,\\text{mV}_{\\text{pp}}$ ($50\\,\\text{mV}$ amplitude), $203\\,\\text{Hz}$ input tone, SFDR is $>80\\,\\text{dB}$ ($81\\,\\text{dB}$ shown in Fig. 6c) and ENOB is $12.8\\,\\text{bits}$ over a $1\\text{–}250\\,\\text{Hz}$ signal bandwidth.",
+      "significance": "- First true full-duplex implant-scale 32-channel neuromodulation unit achieving $0.135\\,\\text{cm}^3$ volume ($20\\times$ miniaturization vs. $>3\\,\\text{cm}^3$ prior art) while meeting human-grade implant requirements."
+    },
+    "archetype": {
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
+    },
+    "technology": "40nm / HV 180nm",
+    "voltage_compliance": "Bounded by supply (1.8 V)",
+    "supply_voltage": "1.8 V/1.2 V/0.6 V/±7.5 V",
+    "max_current": "Not reported",
+    "efficiency": "82% peak efficiency",
+    "num_channels": "32",
+    "charge_balancing": "Active charge balancing",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "2.59x3.6 (STIM); 2.6x3.8 (SENSE)",
+    "standby_power": "Not reported",
+    "validation_model": "In-Vitro Saline / MEA",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [],
+    "tables": [],
+    "analysis_path": "papers/2017-a-true-full-duplex-32-channel-0-135cm3-neural-interface/analysis.md",
+    "paper_md_path": "papers/2017-a-true-full-duplex-32-channel-0-135cm3-neural-interface/paper.md",
+    "pdf_path": "papers/2017-a-true-full-duplex-32-channel-0-135cm3-neural-interface/paper.pdf"
+  },
+  {
+    "slug": "2017-a-wireless-neuroprosthetic-for-augmenting-perception-through-modulated-electrical-stimulation-of-somatosensory-cortex",
+    "title": "A Wireless Neuroprosthetic for Augmenting Perception Through Modulated Electrical Stimulation of Somatosensory Cortex",
+    "authors": "Xilin Liu\\, Milin Zhang\\†, Xiaotie Wu\\†, Andrew G. Richardson\\‡, Solymar T. Maldonado\\‡, Sam DeLuccia\\‡, Yohannes Ghenbot\\‡, Timothy H. Lucas\\‡, and Jan Van der Spiegel\\",
+    "affiliations": "\\Department of Electrical and Systems Engineering, University of Pennsylvania, Philadelphia, PA, USA; \\‡Department of Neurosurgery, University of Pennsylvania, Philadelphia, PA, USA; \\†Department of Electronic Engineering, Tsinghua University, Beijing, China",
+    "publication": "2017 IEEE International Symposium on Circuits and Systems (ISCAS)",
+    "year": 2017,
+    "doi": "",
+    "tldr": "- Presents a closed-loop perception-augmentation neuroprosthetic system combining a wireless waterproof bi-directional neural interface (180 nm CMOS ASIC + MCU/RF) and a custom 180×180 object-tracking image sensor (180 nm CMOS).\n- Replaces discrete land-based \"rat-robot\" mazes with a randomized-platform Morris water maze (MWM) paradigm so rats must learn generalized stimulus-dependent navigation rather than memorizing fixed contingencies.\n- Integrates an 8-channel programmable biphasic stimulator (1–255 uA, 6-bit DAC, 0.5–300 Hz), a 16-channel neural recording front-end (40 dB gain, 2.85 μV noise, NEF/PEF 1.58/4.5), and compliance-voltage impedance monitoring for water-short and open-electrode safety halting.\n- Demonstrates in-vivo rat navigation in the MWM over ~50 trials, with catch trials (no stimulation) confirming behavior is guided by modulated somatosensory cortex stimulation.",
+    "structured_digest": {
+      "problem": "Restoring or augmenting sensory feedback is essential for goal-directed behavior and effective use of brain-controlled motor prosthetics. Prior \"rat-robot\" sensory-encoding studies used land-based mazes with a discrete set of actions and fixed goal locations, leaving open the concern that animals could simply memorize a small set of stimulus-response contingencies rather than learning a generalized stimulus-dependent navigation strategy.",
+      "method": "- **Custom 180 nm CMOS ASIC:**\n- **8-channel neural stimulator:** Delivers unipolar or bipolar charge-balanced current pulses (stimulation phase $T_S$, reversal phase $T_R$, discharge phase $T_D$) with programmable pulse width ($1\\text{--}250\\ \\mu\\text{s}$), amplitude ($0\\text{--}255\\ \\mu\\text{A}$ in text / $1\\text{--}255\\ \\mu\\text{A}$ in Table I via a shared 6-bit current-mode DAC), pulse train frequency ($0.5\\text{--}300\\text{ Hz}$), and latency. Regulating amplifiers boost current sink/source output impedance.",
+      "result": "- **ASIC & device performance (Table I):** The recording LNA achieved 40 dB gain, 0.5 Hz–7 kHz bandwidth, 2.85 $\\mu$V input-referred noise, and NEF/PEF of 1.58/4.5, digitized by a 1 MSps SAR ADC with 9.1 ENOB. The image sensor achieved 47.1 dB dynamic range and <100 frames/s with a 5 MSps ADC. The packaged wireless unit measured 25×20×15 mm, weighed 12 g, covered 10 m indoors, and ran >2 hours on battery.",
+      "significance": "- Designed and fabricated two 180 nm CMOS ASICs: a wireless bi-directional neural interface (8-channel stimulator, 16-channel recording front-end, SAR ADC, DSP) and a 180×180 object-tracking image sensor with in-pixel intensity thresholding.\n- Implemented an active electrode-impedance and compliance-voltage safety monitoring mechanism ($V_1$, $V_2$) to detect water shorts or open/faulty electrodes and halt stimulation, plus a 6 s RF watchdog timer."
+    },
+    "archetype": {
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
+    },
+    "technology": "180 nm standard CMOS",
+    "voltage_compliance": "Not reported",
+    "supply_voltage": "Not reported",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "8",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "In-Vivo Biological",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Illustration of the developed perception augmentation experiment. (a)shows a rat wearing the developed wireless waterproof neuroprosthetic. Theelectrodes are chronically implanted in the somatosensory cortex. (b) show...",
+        "image": "papers/2017-a-wireless-neuroprosthetic-for-augmenting-perception-through-modulated-electrical-stimulation-of-somatosensory-cortex/figures/figure_01.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "(a) The equivalent circuit model for the electrode interface. (b) A typ-ical stimulation waveform between the electrodes 𝐸𝐴and 𝐸𝐶. Compliancevoltages at the beginning and end of the stimulation phase are measured fore...",
+        "image": "papers/2017-a-wireless-neuroprosthetic-for-augmenting-perception-through-modulated-electrical-stimulation-of-somatosensory-cortex/figures/figure_03.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "The block diagram for the neuroprosthetic system. (a) shows theproposed object tracking image sensor and the computer with wirelessdongle, and (b) shows the wireless bi-directional neural interface. The circuitschemat...",
+        "image": "papers/2017-a-wireless-neuroprosthetic-for-augmenting-perception-through-modulated-electrical-stimulation-of-somatosensory-cortex/figures/figure_02.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "The photo-diode and the in-pixel intensity thresholding circuit. Whenthe intensity crosses the threshold, an event signal is generated and combineswith all the other pixels in the same row and column in a wired-OR logic.",
+        "image": "papers/2017-a-wireless-neuroprosthetic-for-augmenting-perception-through-modulated-electrical-stimulation-of-somatosensory-cortex/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "The ﬂowchart of (a) the computer program, and the (b) neuroprostheticdevice.",
+        "image": "papers/2017-a-wireless-neuroprosthetic-for-augmenting-perception-through-modulated-electrical-stimulation-of-somatosensory-cortex/figures/figure_05.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "The microphotograph of the (a) fabricated object tracking imagesensor, and the layout of a pixel with embedded motion detection unit.The pixel size is 10𝜇m by 10𝜇m, with a ﬁll factor of 23%. (b) Themicrophotography of...",
+        "image": "papers/2017-a-wireless-neuroprosthetic-for-augmenting-perception-through-modulated-electrical-stimulation-of-somatosensory-cortex/figures/figure_06.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "(a) shows a prototype of the wireless waterproofneuroprosthetic, and (b) shows a rat wearing the device.Initially, the rats swam in random directions until the platformwas found or the trial timed out (60 s). A typica...",
+        "image": "papers/2017-a-wireless-neuroprosthetic-for-augmenting-perception-through-modulated-electrical-stimulation-of-somatosensory-cortex/figures/figure_07.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": "I",
+        "caption": "MEASURED SPECIFICATIONS SUMMARY",
+        "image": "papers/2017-a-wireless-neuroprosthetic-for-augmenting-perception-through-modulated-electrical-stimulation-of-somatosensory-cortex/tables/table_01.png",
+        "md_file": "papers/2017-a-wireless-neuroprosthetic-for-augmenting-perception-through-modulated-electrical-stimulation-of-somatosensory-cortex/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2017-a-wireless-neuroprosthetic-for-augmenting-perception-through-modulated-electrical-stimulation-of-somatosensory-cortex/analysis.md",
+    "paper_md_path": "papers/2017-a-wireless-neuroprosthetic-for-augmenting-perception-through-modulated-electrical-stimulation-of-somatosensory-cortex/paper.md",
+    "pdf_path": "papers/2017-a-wireless-neuroprosthetic-for-augmenting-perception-through-modulated-electrical-stimulation-of-somatosensory-cortex/paper.pdf"
+  },
+  {
+    "slug": "2017-an-active-charge-balancing-method-based-on-anodic-current-variation-monitoring",
+    "title": "An Active Charge Balancing Method Based on Anodic Current Variation Monitoring",
+    "authors": "Reza Ranjandish, Alexandre Schmid",
+    "affiliations": "1,2 Microelectronic Systems Laboratory, Swiss Federal Institute of Technology (EPFL), Switzerland",
+    "publication": "2017 IEEE Biomedical Circuits and Systems Conference (BioCAS)",
+    "year": 2017,
+    "doi": "10.1109/BIOCAS.2017.8325209",
+    "tldr": "- **Problem:** Biphasic current-mode neural stimulators suffer from 1%–5% cathodic/anodic current mismatch due to IC process variations, accumulating residual charge on the electrode-tissue interface; classical active charge balancers use integrator-based control loops that require long settling times, cause initial overshoot, alter cathodic current, or consume large silicon area.\n- **Method:** A window comparator monitors the remaining electrode voltage ($V_{CM} \\pm V_C$) after each biphasic pulse and directly switches a fixed balancing current ($I_{CBA} = I_{CB}$ or $I_{CBC} = I_{CB}$) into or out of the **anodic** current source only, with no integrator or control algorithm.\n- **Stability & scaling:** Closed-form stability bounds limit the single-reference dynamic range to $I_{\\max}/I_{\\min} < 3$, which is overcome using a binary-scaled mutual reference current $I_{\\text{ref}} \\in \\{1, 2, 4, 8, 16\\}\\text{ }\\mu\\text{A}$ with $I_{CB} = 2 I_{\\text{ref}}$ to cover $16\\text{–}496\\text{ }\\mu\\text{A}$ at up to 5% mismatch.\n- **Results:** MATLAB modeling and a discrete-component PCB prototype ($C_{dl} = 100\\text{ nF}$, $R_s = 10\\text{ k}\\Omega$, $Q_{\\max} = 50\\text{ nC}$, $V_C = 60\\text{ mV}$) confirm stable operation with zero control-loop settling time and remaining voltage bounded within $\\pm 85\\text{ mV}$ (below the $\\pm 100\\text{ mV}$ safe window).",
+    "structured_digest": {
+      "problem": "Biphasic current-mode neural stimulators suffer from 1%–5% cathodic/anodic current mismatch due to IC process variations, accumulating residual charge on the electrode-tissue interface; classical active charge balancers use integrator-based control loops that require long settling times, cause initial overshoot, alter cathodic current, or consume large silicon area.",
+      "method": "A window comparator monitors the remaining electrode voltage ($V_{CM} \\pm V_C$) after each biphasic pulse and directly switches a fixed balancing current ($I_{CBA} = I_{CB}$ or $I_{CBC} = I_{CB}$) into or out of the **anodic** current source only, with no integrator or control algorithm.\n- **Stability & scaling:** Closed-form stability bounds limit the single-reference dynamic range to $I_{\\max}/I_{\\min} < 3$, which is overcome using a binary-scaled mutual reference current $I_{\\text{ref}} \\in \\{1, 2, 4, 8, 16\\}\\text{ }\\mu\\text{A}$ with $I_{CB} = 2 I_{\\text{ref}}$ to cover $16\\text{–}496\\text{ }\\mu\\text{A}$ at up to 5% mismatch.",
+      "result": "MATLAB modeling and a discrete-component PCB prototype ($C_{dl} = 100\\text{ nF}$, $R_s = 10\\text{ k}\\Omega$, $Q_{\\max} = 50\\text{ nC}$, $V_C = 60\\text{ mV}$) confirm stable operation with zero control-loop settling time and remaining voltage bounded within $\\pm 85\\text{ mV}$ (below the $\\pm 100\\text{ mV}$ safe window).",
+      "significance": "- A simplified active charge-balancing architecture that monitors the post-pulse remaining voltage with a window comparator and directly adds/subtracts a fixed current ($I_{CB}$) only on the anodic phase, avoiding integrator-based control loops and preserving the cathodic stimulation current.\n- Closed-form mathematical stability analysis (Eqs. 1–8) deriving the maximum single-reference current dynamic range ($I_{\\max}/I_{\\min} < 3$), comparator threshold bounds ($V_C$), and worst-case remaining voltage ($V_{\\text{remaining,max}}$)."
+    },
+    "archetype": {
+      "id": "ccs",
+      "name": "Current-Controlled Stimulator (CCS)",
+      "badge": "Current-Mode",
+      "color": "#3b82f6",
+      "description": "Current-DAC or current-source output stages delivering programmable biphasic/monophasic rectangular current pulses with active or passive charge balancing."
+    },
+    "technology": "Discrete / Board-Level PCB",
+    "voltage_compliance": "Not reported",
+    "supply_voltage": "Not reported",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": "1% mismatch",
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "Bench Electrical (Dummy Load)",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Schematic of the proposed charge balancing system.",
+        "image": "papers/2017-an-active-charge-balancing-method-based-on-anodic-current-variation-monitoring/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Stability conditions for the proposed charge balancing system.",
+        "image": "papers/2017-an-active-charge-balancing-method-based-on-anodic-current-variation-monitoring/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Mathematical modeling results of the system for cathodic currentranging from 256-496 μA with Iref = 16 μA and ICB = 32 μA.",
+        "image": "papers/2017-an-active-charge-balancing-method-based-on-anodic-current-variation-monitoring/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "PCB implementation of the proposed charge balancer.",
+        "image": "papers/2017-an-active-charge-balancing-method-based-on-anodic-current-variation-monitoring/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Load voltage for a stimulation with Icat = 500 μA, Ian = 475μA, ICB = 32 μA. (a) An overview of the settling time of the remainingvoltage for the ﬁrst 100 ms. (b) Magniﬁcation of three stimulation cycles.",
+        "image": "papers/2017-an-active-charge-balancing-method-based-on-anodic-current-variation-monitoring/figures/figure_05.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2017-an-active-charge-balancing-method-based-on-anodic-current-variation-monitoring/analysis.md",
+    "paper_md_path": "papers/2017-an-active-charge-balancing-method-based-on-anodic-current-variation-monitoring/paper.md",
+    "pdf_path": "papers/2017-an-active-charge-balancing-method-based-on-anodic-current-variation-monitoring/paper.pdf"
+  },
+  {
+    "slug": "2017-an-artifact-suppressed-stimulator-for-simultaneous-neural-recording-and-stimulation-systems",
+    "title": "An Artifact-Suppressed Stimulator for Simultaneous Neural Recording and Stimulation Systems",
+    "authors": "Xu Liu¹,², Lei Yao³, Peng Li³, Lei Liu³, Xiaodan Zou³, Minkyu Je⁴, and Yong Ping Xu²",
+    "affiliations": "¹College of Microelectronics, Beijing University of Technology, China; ²Department of Electrical and Computer Engineering, National University of Singapore, Singapore; ³Institute of Microelectronics, Agency for Science, Technology and Research, Singapore; ⁴Korea Advanced Institute of Science and Technology, Korea",
+    "publication": "2017 39th Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC)",
+    "year": 2017,
+    "doi": "10.1109/EMBC.2017.8037272",
+    "tldr": "- Problem: Simultaneous neural recording and stimulation in closed-loop prostheses suffers from large stimulation-induced voltage artifacts (hundreds of mV to several V) that propagate through tissue, saturate high-gain recording front-ends (RFEs), and cause long recovery tails (2–10 ms) or false action potentials.\n- Method: Proposes a Referenced and Tuned Push-Pull Stimulation (RTPPS) scheme using a tri-polar electrode (`WE1`, `WE2`, and middle `RE`) driven by two out-of-phase, independently programmable 10-bit current generators—a Stimulation Current Generator (SCG) and a tunable Counter Current Generator (CCG)—with 16-step arbitrary waveform shaping and 24 V high-voltage current drivers (HVCDs).\n- Results: Fabricated in 0.18-µm HV CMOS with LDMOS option (2 mm × 2 mm, 4 REC + 4 STIM channels, 75.2 µW/ch quiescent stimulator power, ±12 V compliance, 1.4 µA–1.4 mA output); in-vitro PBS and in-vivo rat sciatic nerve experiments demonstrate intact ECG/CAP recording during stimulation, reducing the stimulation artifact to 80–150 mVpp (10%–20% of recorded CAPs) without blanking or DSP.\n- Significance: Shifts artifact cancellation from the recording/DSP domain to the stimulator front-end, avoiding neural signal loss during blanking windows and eliminating computationally intensive digital artifact-removal hardware.",
+    "structured_digest": {
+      "problem": "Simultaneous neural recording and stimulation in closed-loop prostheses suffers from large stimulation-induced voltage artifacts (hundreds of mV to several V) that propagate through tissue, saturate high-gain recording front-ends (RFEs), and cause long recovery tails (2–10 ms) or false action potentials.",
+      "method": "Proposes a Referenced and Tuned Push-Pull Stimulation (RTPPS) scheme using a tri-polar electrode (`WE1`, `WE2`, and middle `RE`) driven by two out-of-phase, independently programmable 10-bit current generators—a Stimulation Current Generator (SCG) and a tunable Counter Current Generator (CCG)—with 16-step arbitrary waveform shaping and 24 V high-voltage current drivers (HVCDs).",
+      "result": "Fabricated in 0.18-µm HV CMOS with LDMOS option (2 mm × 2 mm, 4 REC + 4 STIM channels, 75.2 µW/ch quiescent stimulator power, ±12 V compliance, 1.4 µA–1.4 mA output); in-vitro PBS and in-vivo rat sciatic nerve experiments demonstrate intact ECG/CAP recording during stimulation, reducing the stimulation artifact to 80–150 mVpp (10%–20% of recorded CAPs) without blanking or DSP.",
+      "significance": "Shifts artifact cancellation from the recording/DSP domain to the stimulator front-end, avoiding neural signal loss during blanking windows and eliminating computationally intensive digital artifact-removal hardware."
+    },
+    "archetype": {
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
+    },
+    "technology": "0.18 µm",
+    "voltage_compliance": "24 V",
+    "supply_voltage": "24 V",
+    "max_current": "1.4 mA",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "75.2 µW",
+    "validation_model": "In-Vivo Biological",
+    "artifact_tolerance": "RTPPS",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Concept of bionic neural link using a simultaneous neural recording and stimulation system.",
+        "image": "papers/2017-an-artifact-suppressed-stimulator-for-simultaneous-neural-recording-and-stimulation-systems/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "(a) Origin of the stimulation induced artifact and (b) recorded action potential with artifact.",
+        "image": "papers/2017-an-artifact-suppressed-stimulator-for-simultaneous-neural-recording-and-stimulation-systems/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Concept of the proposed RTPPS scheme for artifact suppression.",
+        "image": "papers/2017-an-artifact-suppressed-stimulator-for-simultaneous-neural-recording-and-stimulation-systems/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Schematic of HVAS (in each channel) with RTPPS.",
+        "image": "papers/2017-an-artifact-suppressed-stimulator-for-simultaneous-neural-recording-and-stimulation-systems/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "(a) 4-channel recording and stimulation IC microphotograph and (b) summary of measured IC performance. The stimulator includes a global digital controller (GDC), bandgap biasing (BIAS), and four HVAS channels.",
+        "image": "papers/2017-an-artifact-suppressed-stimulator-for-simultaneous-neural-recording-and-stimulation-systems/figures/figure_05.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "(a) Bench-top test setup and (b)-(d) Measurement results with and without RTPPS and comparison: the top and middle traces show recording outputs from REF channel 1 and 2, respectively. The bottom two traces are the measured voltages on two working stimulation electrodes. (RFE: 1 V/div, HVAS: 500 mV/div, time scale: 2 ms/div)",
+        "image": "papers/2017-an-artifact-suppressed-stimulator-for-simultaneous-neural-recording-and-stimulation-systems/figures/figure_06.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "(a) In-vivo test setup to observe stimulation artifact suppression and (b) test results including comparison to conventional bipolar stimulation. (RFE output: 500 mV/div, time scale: 20 ms/div)",
+        "image": "papers/2017-an-artifact-suppressed-stimulator-for-simultaneous-neural-recording-and-stimulation-systems/figures/figure_07.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": "I",
+        "caption": "COMPARISON OF STIMULATORS FOR STIM AND REC.",
+        "image": "papers/2017-an-artifact-suppressed-stimulator-for-simultaneous-neural-recording-and-stimulation-systems/tables/table_01.png",
+        "md_file": "papers/2017-an-artifact-suppressed-stimulator-for-simultaneous-neural-recording-and-stimulation-systems/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2017-an-artifact-suppressed-stimulator-for-simultaneous-neural-recording-and-stimulation-systems/analysis.md",
+    "paper_md_path": "papers/2017-an-artifact-suppressed-stimulator-for-simultaneous-neural-recording-and-stimulation-systems/paper.md",
+    "pdf_path": "papers/2017-an-artifact-suppressed-stimulator-for-simultaneous-neural-recording-and-stimulation-systems/paper.pdf"
+  },
+  {
     "slug": "2017-an-implantable-700-w-64-channel-neuromodulation-ic-for-simultaneous-recording-and-stimulation-with-rapid-artifact-recovery",
     "title": "An Implantable 700µW 64-Channel Neuromodulation IC for Simultaneous Recording and Stimulation With Rapid Artifact Recovery",
     "authors": "Benjamin C. Johnson, Simone Gambini, Igor Izyumin, Ali Moin, Andy Zhou, George Alexandrov, Samantha R. Santacruz, Jan M. Rabaey, Jose M. Carmena, and Rikky Muller",
