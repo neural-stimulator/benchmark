@@ -258,6 +258,7 @@ function applyFilters(query) {
 
   sortData();
   renderLeaderboard();
+  renderFomTrendChart();
 
   const countBadge = document.getElementById('table-count-badge');
   if (countBadge) {
@@ -365,6 +366,8 @@ function sortData() {
       return sortNumericMissingLast(parseResidualForSort(getResidualChargeAfterBalancing(a)), parseResidualForSort(getResidualChargeAfterBalancing(b)), factor);
     } else if (field === 'validation') {
       return (parseValidationRank(a) - parseValidationRank(b)) * factor;
+    } else if (field === 'fom') {
+      return sortNumericMissingLast(computeUnifiedFom(a).score, computeUnifiedFom(b).score, factor);
     }
 
     return va.toString().localeCompare(vb.toString()) * factor;
@@ -415,7 +418,7 @@ function renderLeaderboard() {
   tbody.innerHTML = '';
 
   if (filteredData.length === 0) {
-    tbody.innerHTML = `<tr><td colspan="12" style="text-align:center; padding: 32px; color: var(--ink-muted); font-weight:700;">No circuits matching your search criteria.</td></tr>`;
+    tbody.innerHTML = `<tr><td colspan="13" style="text-align:center; padding: 32px; color: var(--ink-muted); font-weight:700;">No circuits matching your search criteria.</td></tr>`;
     return;
   }
 
@@ -450,6 +453,7 @@ function renderLeaderboard() {
       <td class="col-validation">
         ${getFabricationBadge(c)}
       </td>
+      <td class="mono col-validation">${renderUnifiedFomCell(c)}</td>
     `;
 
     // Click row to view details
@@ -483,6 +487,114 @@ function getFabricationBadge(c) {
     return `<span class="tag-neo tag-coral" style="font-size: 0.72rem;" title="Review or comparative analytical survey paper">Review / Survey</span>`;
   }
   return `<span class="tag-neo tag-yellow" style="font-size: 0.72rem;" title="Fabricated silicon tested with electronic dummy load / oscilloscope">✓ Fabricated: Bench</span>`;
+}
+
+function parseEfficiencyFrac(c) {
+  const s = String(c.efficiency || '').trim();
+  if (!s || /not reported|n\/a|none/i.test(s)) return null;
+  const m = s.match(/([0-9]+(?:\.[0-9]+)?)\s*%/);
+  if (!m) return null;
+  const v = parseFloat(m[1]) / 100.0;
+  return (v >= 0.01 && v <= 1.0) ? v : null;
+}
+
+function parseResidualRatio(c) {
+  const dc = String(c.residual_dc_current_error_after_charge_balancing || '');
+  const qc = String(c.residual_charge_after_charge_balancing || '');
+  for (const s of [dc, qc]) {
+    if (!s || /not reported|n\/a|none/i.test(s)) continue;
+    const m = s.match(/([0-9]+(?:\.[0-9]+)?)\s*%/);
+    if (m) {
+      const r = parseFloat(m[1]) / 100.0;
+      if (r > 0 && r < 1.0) return r;
+    }
+  }
+  const mcUa = parseCurrentUaForSort(c);
+  if (mcUa && mcUa > 0 && dc && !/not reported|n\/a|none/i.test(dc)) {
+    const m = dc.match(/([0-9]+(?:\.[0-9]+)?)\s*(mA|µA|uA|nA|pA)/i);
+    if (m) {
+      const u = m[2].toLowerCase();
+      const scaleUa = u === 'ma' ? 1e3 : (u === 'na' ? 1e-3 : (u === 'pa' ? 1e-6 : 1.0));
+      const idcUa = parseFloat(m[1]) * scaleUa;
+      if (idcUa > 0 && idcUa < mcUa) return idcUa / mcUa;
+    }
+  }
+  return null;
+}
+
+function parseRecoveryMs(c) {
+  const s = String(c.artifact_tolerance || '');
+  if (!s || /not reported|n\/a|none/i.test(s)) return null;
+  const m = s.match(/([0-9]+(?:\.[0-9]+)?)\s*(ms|µs|us|ns|s)\b/i);
+  if (!m) return null;
+  const u = m[2].toLowerCase();
+  const scaleMs = u === 's' ? 1e3 : (u === 'ms' ? 1.0 : (u === 'ns' ? 1e-6 : 1e-3));
+  const v = parseFloat(m[1]) * scaleMs;
+  return v > 0 ? v : null;
+}
+
+function computeUnifiedFom(c) {
+  const eff = parseEfficiencyFrac(c);
+  const area = parseAreaMm2(c);
+  const nCh = parseChannelsForSort(c) || 1;
+  if (!eff || !area || area <= 0) return { score: null, tier: null };
+  const fomEd = (1.0 / eff) * (area / 0.05) / nCh;
+  const res = parseResidualRatio(c);
+  if (!res) return { score: fomEd, tier: 'ED' };
+  const fomSds = fomEd * res;
+  const tRec = parseRecoveryMs(c);
+  if (!tRec) return { score: fomSds, tier: 'SDS' };
+  return { score: fomSds * (tRec / 1.0), tier: 'NS' };
+}
+
+function renderUnifiedFomCell(c) {
+  const res = computeUnifiedFom(c);
+  if (res.score === null) return '<span style="color:var(--ink-muted);">—</span>';
+  const valStr = res.score < 0.01 ? res.score.toExponential(1) : res.score.toFixed(2);
+  const badgeColor = res.tier === 'NS' ? 'tag-lime' : (res.tier === 'SDS' ? 'tag-cyan' : 'tag-yellow');
+  return `<span title="Lower is better (tier: ${res.tier})">${valStr}</span> <span class="tag-neo ${badgeColor}" style="font-size:0.62rem; padding:1px 4px;">${res.tier}</span>`;
+}
+
+function renderFomTrendChart() {
+  const el = document.getElementById('fom-trend-chart');
+  const statsEl = document.getElementById('fom-trend-stats');
+  if (!el) return;
+  const pts = [];
+  allData.forEach(c => {
+    const y = parseInt(c.year, 10);
+    const f = computeUnifiedFom(c);
+    if (y >= 2005 && f.score !== null && f.score > 0) {
+      pts.push({ y, score: f.score, tier: f.tier, arch: c.archetype ? c.archetype.id : 'ccs' });
+    }
+  });
+  if (statsEl) statsEl.textContent = `${pts.length} circuits scored (NS/SDS/ED)`;
+  if (pts.length === 0) { el.innerHTML = ''; return; }
+
+  const W = 820, H = 170, padL = 52, padR = 16, padT = 14, padB = 26;
+  const minY = 2005, maxY = 2026;
+  const logs = pts.map(p => Math.log10(p.score));
+  const minL = Math.floor(Math.min(...logs)) - 0.3;
+  const maxL = Math.ceil(Math.max(...logs)) + 0.3;
+  const xOf = y => padL + ((y - minY) / (maxY - minY)) * (W - padL - padR);
+  const yOf = l => padT + ((maxL - l) / (maxL - minL)) * (H - padT - padB);
+
+  let svg = `<svg viewBox="0 0 ${W} ${H}" style="width:100%; max-width:${W}px; height:auto; display:block;">`;
+  for (let l = Math.ceil(minL); l <= Math.floor(maxL); l += 2) {
+    const yy = yOf(l);
+    svg += `<line x1="${padL}" y1="${yy}" x2="${W - padR}" y2="${yy}" stroke="#e2e8f0" stroke-dasharray="3,3"/>`;
+    svg += `<text x="${padL - 6}" y="${yy + 3}" text-anchor="end" font-size="9" fill="#64748b">1e${l}</text>`;
+  }
+  for (let y = 2005; y <= 2025; y += 5) {
+    const xx = xOf(y);
+    svg += `<text x="${xx}" y="${H - 8}" text-anchor="middle" font-size="9" fill="#64748b">${y}</text>`;
+  }
+  pts.forEach(p => {
+    const cx = xOf(p.y).toFixed(1), cy = yOf(Math.log10(p.score)).toFixed(1);
+    const col = p.tier === 'NS' ? '#059669' : (p.tier === 'SDS' ? '#0891b2' : '#2563eb');
+    svg += `<circle cx="${cx}" cy="${cy}" r="3.2" fill="${col}" fill-opacity="0.72" stroke="#fff" stroke-width="0.6"/>`;
+  });
+  svg += `</svg>`;
+  el.innerHTML = svg;
 }
 
 function getResidualChargeAfterBalancing(c) {

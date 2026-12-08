@@ -162,7 +162,19 @@
         </div>
       </div>
 
-      <!-- Leaderboard Table -->
+      <!-- Unified FoM Convergence Trend Panel (Synchronized with Review Paper) -->
+    <section class="neo-card" style="margin-bottom: 20px; padding: 16px 20px;" id="fom-trend-section">
+      <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; margin-bottom:10px;">
+        <div>
+          <strong style="font-size:0.95rem;">Unified Neural Stimulation FoM ($\mathrm{FOM}_{\text{NS}}$) Convergence (2005–2026)</strong>
+          <span style="font-size:0.78rem; color:var(--ink-muted); margin-left:8px;">Lower is better &bull; $\mathrm{FOM}_{\text{NS}} = \frac{E_{\text{ECS}}\cdot(A_{\text{ch}}/0.05)\cdot(T_{\text{rec}}/1\,\text{ms})}{N\cdot 2^{\text{SENOB}}}$</span>
+        </div>
+        <span id="fom-trend-stats" class="mono" style="font-size:0.75rem; color:var(--ink-muted);"></span>
+      </div>
+      <div id="fom-trend-chart" style="width:100%; overflow-x:auto;"></div>
+    </section>
+
+    <!-- Leaderboard Table -->
       <div class="table-wrap">
         <table class="neo-table" id="benchmark-table">
           <thead>
@@ -172,7 +184,7 @@
               <th colspan="2" class="group-tech">Technology</th>
               <th colspan="5" class="group-electrical">Electrical Drive</th>
               <th colspan="1" class="group-integration">Integration</th>
-              <th colspan="1" class="group-validation">Validation</th>
+              <th colspan="2" class="group-validation">Validation &amp; FoM</th>
             </tr>
             <tr>
               <th class="sortable sorted-desc group-meta" data-sort="year">Year</th>
@@ -186,6 +198,7 @@
               <th class="sortable group-electrical" data-sort="residual">Residual Charge</th>
               <th class="sortable group-integration" data-sort="channels">Channels</th>
               <th class="sortable group-validation" data-sort="validation">Fabrication / Validation</th>
+              <th class="sortable group-validation" data-sort="fom" title="Unified Neural Stimulation FoM (lower is better)">Unified FoM</th>
             </tr>
           </thead>
           <tbody id="table-body">
