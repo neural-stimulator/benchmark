@@ -36404,6 +36404,282 @@
     "pdf_path": "papers/2022-high-pixel-density-960-540-flip-chip-algainp-red-microled-display/paper.pdf"
   },
   {
+    "slug": "2022-implantable-radio-frequency-powered-gastric-electrical-stimulator",
+    "title": "Implantable Radio Frequency Powered Gastric Electrical Stimulator",
+    "authors": "Souvik Dubey, J.-C. Chiao",
+    "affiliations": "Souvik Dubey: R&D unit of Cardiac Rhythm Management Division, Abbott Laboratories, Sylmar, Los Angeles, CA 91342, USA; J.-C. Chiao: Electrical and Computer Engineering Department, Southern Methodist University (SMU), Dallas, TX 75275, USA",
+    "publication": "IEEE Journal of Electromagnetics, RF, and Microwaves in Medicine and Biology (JERM)",
+    "year": 2022,
+    "doi": "10.1109/JERM.2021.3125400",
+    "tldr": "- Problem: Commercial FDA-approved gastric electrical stimulators (e.g., Medtronic Enterra) rely on bulky batteries (5.5 cm × 6 cm × 1 cm) requiring invasive surgery, periodic replacement every 3–7 years, and a dedicated 175-kHz wireless communication link/antenna that further increases implant size and power consumption.\n- Method: The authors develop a miniature, batteryless, PDMS-encapsulated gastrostimulator (1.9 cm × 1.5 cm × 0.6 cm receiver footprint; 1.3 cm × 0.72 cm × 0.16 cm dual-layer PWB) powered via 1.3-MHz near-field inductive wireless power transfer (WPT) using a wearable 7-cm-radius spiral Litz-wire transmitter and an 18-turn 7.8-µH Litz-wire radial receiver coil, combined with a carrier-frequency-shift coding scheme counted by an 8-bit PIC12LF1840 microcontroller on boot-up to reconfigure stimulation dosages without an extra RF transceiver or antenna.\n- Main Result: The 18-turn Litz-wire receiver achieved up to 570 mW received power (2–4 cm in air) and 20.2% WPT efficiency at 4 cm (11.8% higher power than 24-AWG wire), and in a ground-pork/saline torso mannequin model delivered >160 mW across a 370-kHz bandwidth (1.0–1.39 MHz) with ±1.5 cm lateral misalignment tolerance and 4-kHz frequency resolution up to 6 cm (supporting up to 92 distinct stimulation settings).\n- Why It Matters: Eliminates the implant battery and secondary telemetry radio, enabling outpatient endoscopic or minimally invasive laparoscopic delivery while preserving post-implantation dosage programmability.",
+    "structured_digest": {
+      "problem": "Commercial FDA-approved gastric electrical stimulators (e.g., Medtronic Enterra) rely on bulky batteries (5.5 cm × 6 cm × 1 cm) requiring invasive surgery, periodic replacement every 3–7 years, and a dedicated 175-kHz wireless communication link/antenna that further increases implant size and power consumption.",
+      "method": "The authors develop a miniature, batteryless, PDMS-encapsulated gastrostimulator (1.9 cm × 1.5 cm × 0.6 cm receiver footprint; 1.3 cm × 0.72 cm × 0.16 cm dual-layer PWB) powered via 1.3-MHz near-field inductive wireless power transfer (WPT) using a wearable 7-cm-radius spiral Litz-wire transmitter and an 18-turn 7.8-µH Litz-wire radial receiver coil, combined with a carrier-frequency-shift coding scheme counted by an 8-bit PIC12LF1840 microcontroller on boot-up to reconfigure stimulation dosages without an extra RF transceiver or antenna.",
+      "result": "The 18-turn Litz-wire receiver achieved up to 570 mW received power (2–4 cm in air) and 20.2% WPT efficiency at 4 cm (11.8% higher power than 24-AWG wire), and in a ground-pork/saline torso mannequin model delivered >160 mW across a 370-kHz bandwidth (1.0–1.39 MHz) with ±1.5 cm lateral misalignment tolerance and 4-kHz frequency resolution up to 6 cm (supporting up to 92 distinct stimulation settings).\n- Why It Matters: Eliminates the implant battery and secondary telemetry radio, enabling outpatient endoscopic or minimally invasive laparoscopic delivery while preserving post-implantation dosage programmability.",
+      "significance": "- Designed and fabricated a miniaturized, batteryless, PDMS-encapsulated RF-powered gastrostimulator (1.9 cm × 1.5 cm × 0.6 cm) suitable for endoscopic or minimally invasive laparoscopic delivery.\n- Systematically evaluated 14 receiver coil configurations (46/154 Litz wire vs. 24-AWG wire, 6–18 turns) and demonstrated superior power (570 mW) and efficiency (20.2% at 4 cm) with an 18-turn Litz-wire radial coil."
+    },
+    "archetype": {
+      "id": "ccs",
+      "name": "Current-Controlled Stimulator (CCS)",
+      "badge": "Current-Mode",
+      "color": "#3b82f6",
+      "description": "Current-DAC or current-source output stages delivering programmable biphasic/monophasic rectangular current pulses with active or passive charge balancing."
+    },
+    "technology": "Discrete / Board-Level PCB",
+    "voltage_compliance": "Not reported",
+    "supply_voltage": "Not reported",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "In-Vitro Saline / MEA",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "2",
+        "caption": "Equivalent circuit model of the wireless power transfer system.",
+        "image": "papers/2022-implantable-radio-frequency-powered-gastric-electrical-stimulator/figures/figure_02.png"
+      },
+      {
+        "figure_number": "1",
+        "caption": "Wireless power transfer circuit conﬁguration.",
+        "image": "papers/2022-implantable-radio-frequency-powered-gastric-electrical-stimulator/figures/figure_01.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Transmitter (Tx1) and receiver antennas (Rx1-14).",
+        "image": "papers/2022-implantable-radio-frequency-powered-gastric-electrical-stimulator/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Typical stimulation cycle.",
+        "image": "papers/2022-implantable-radio-frequency-powered-gastric-electrical-stimulator/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "(a) Simpliﬁed stimulator circuit. (b) The packaged implant with thereceiver coil antenna, encapsulated in PDMS for biocompatibility.",
+        "image": "papers/2022-implantable-radio-frequency-powered-gastric-electrical-stimulator/figures/figure_05.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Reconﬁguration algorithm for mode changing of the gastric stimulator.VARf is a variable to indicate the number of times the frequency was measuredto calculate the average and S[0:m] denotes stimulator settings.",
+        "image": "papers/2022-implantable-radio-frequency-powered-gastric-electrical-stimulator/figures/figure_06.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "(a) Power received by the AWG wire receiver antennas and (b) Litz wire receiver antennas at various distances. (c) Power transfer efﬁciencies of the AWGwire receiver antennas and (d) Litz wire receiver antennas at var...",
+        "image": "papers/2022-implantable-radio-frequency-powered-gastric-electrical-stimulator/figures/figure_07.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "(a) Output powers and (b) power transfer efﬁciencies of the 18-turnsLitz wire receiver coil at various distances as function of frequency.",
+        "image": "papers/2022-implantable-radio-frequency-powered-gastric-electrical-stimulator/figures/figure_08.png"
+      },
+      {
+        "figure_number": "9",
+        "caption": "(a) Experimental setup for re-conﬁgurability test of the gastric stimu-lator. (b) Experimental setup of the mannequin model.",
+        "image": "papers/2022-implantable-radio-frequency-powered-gastric-electrical-stimulator/figures/figure_09.png"
+      },
+      {
+        "figure_number": "10",
+        "caption": "(a) Functionality test of the stimulator for misalignment in the mannequin model. (b) Output power variation in the mannequin model. The horizontaldashed line indicates the required power level for the stimulator to d...",
+        "image": "papers/2022-implantable-radio-frequency-powered-gastric-electrical-stimulator/figures/figure_10.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": "I",
+        "caption": "LITZ WIRE COIL PARAMETERS",
+        "image": "papers/2022-implantable-radio-frequency-powered-gastric-electrical-stimulator/tables/table_01.png",
+        "md_file": "papers/2022-implantable-radio-frequency-powered-gastric-electrical-stimulator/tables/table_01.md"
+      },
+      {
+        "table_number": "II",
+        "caption": "AWG WIRE COIL PARAMETERS",
+        "image": "papers/2022-implantable-radio-frequency-powered-gastric-electrical-stimulator/tables/table_01.png",
+        "md_file": "papers/2022-implantable-radio-frequency-powered-gastric-electrical-stimulator/tables/table_01.md"
+      },
+      {
+        "table_number": "III",
+        "caption": "PULSE TRAIN SPECIFICATION FOR GASTRIC STIMULATION",
+        "image": "papers/2022-implantable-radio-frequency-powered-gastric-electrical-stimulator/tables/table_01.png",
+        "md_file": "papers/2022-implantable-radio-frequency-powered-gastric-electrical-stimulator/tables/table_01.md"
+      },
+      {
+        "table_number": "IV",
+        "caption": "RECONFIGURATION TESTS",
+        "image": "papers/2022-implantable-radio-frequency-powered-gastric-electrical-stimulator/tables/table_01.png",
+        "md_file": "papers/2022-implantable-radio-frequency-powered-gastric-electrical-stimulator/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2022-implantable-radio-frequency-powered-gastric-electrical-stimulator/analysis.md",
+    "paper_md_path": "papers/2022-implantable-radio-frequency-powered-gastric-electrical-stimulator/paper.md",
+    "pdf_path": "papers/2022-implantable-radio-frequency-powered-gastric-electrical-stimulator/paper.pdf"
+  },
+  {
+    "slug": "2022-research-on-microelectronic-system-of-antagonism-inhibiting-spasticity-based-on-electro-myo-graphic-bridge",
+    "title": "Research on Microelectronic System of Antagonism Inhibiting Spasticity Based on Electro-Myo-Graphic Bridge",
+    "authors": "Peng-Yu Lou^1,2^, Yun-Hua Feng, Yun-Long Wang, Xiao-Ying Lü (Corresponding author), Zhi-Gong Wang (Corresponding author)",
+    "affiliations": "^1^College of Computer and Information, Hohai University, Nanjing, China; ^2^School of Software, Pingdingshan University, Pingdingshan, China; State Key Lab of Bioelectronics, Southeast University, Nanjing, China (Feng, Y.-L. Wang, Lü); Institute of RF- & OE-ICs, Southeast University, Nanjing, China (Z.-G. Wang)",
+    "publication": "2022 The 7th International Conference on Integrated Circuits and Microsystems (ICICM)",
+    "year": 2022,
+    "doi": "10.1109/ICICM56102.2022.10011297",
+    "tldr": "- Problem: Post-stroke and spinal-cord-injury (SCI) patients suffer from spastic paralysis, and conventional functional electrical stimulation (FES) systems lack adaptive spasm detection and antagonistic muscle stimulation control to suppress spasticity while mitigating stimulation-induced EMG artifacts.\n- Method: Builds a dual-armband wearable Electro-Myo-Graphic Bridge (EMGB) system using a 4-channel dry-electrode sEMG detection armband (`STM32F407`, 1 kHz 12-bit ADC, 20–450 Hz, 61 dB gain) with LDA/Hudgins TD classification, BMFLC frequency-similarity (>60%) spasm detection, BLE wireless transmission (`USR-BLE101`), and a dual-channel biphasic asymmetric H-bridge stimulator (`STM32F103`, 12 V battery, ±60 V DC-DC).\n- Experimental validation: Tested on healthy subjects performing simulated wrist flexor spasticity while stimulating the antagonistic wrist extensor muscle (1.2 ms pulse width; amplitude sweep from 10 mA in 2 mA steps; frequency sweep 5–25 Hz at 14 mA and 30–50 Hz at 8 mA), plus a grounded shielding armband between detection and stimulation electrodes.\n- Key result: Spasticity inhibition rate (`Sup_rate`) increases with both stimulation amplitude (up to a saturation point at fixed frequency) and stimulation frequency; however, frequencies >=30 Hz at 14 mA induce tonic contraction, requiring amplitude reduction to 8 mA, and periodic stimulation interference persists despite the grounded shielding armband.",
+    "structured_digest": {
+      "problem": "Post-stroke and spinal-cord-injury (SCI) patients suffer from spastic paralysis, and conventional functional electrical stimulation (FES) systems lack adaptive spasm detection and antagonistic muscle stimulation control to suppress spasticity while mitigating stimulation-induced EMG artifacts.",
+      "method": "Builds a dual-armband wearable Electro-Myo-Graphic Bridge (EMGB) system using a 4-channel dry-electrode sEMG detection armband (`STM32F407`, 1 kHz 12-bit ADC, 20–450 Hz, 61 dB gain) with LDA/Hudgins TD classification, BMFLC frequency-similarity (>60%) spasm detection, BLE wireless transmission (`USR-BLE101`), and a dual-channel biphasic asymmetric H-bridge stimulator (`STM32F103`, 12 V battery, ±60 V DC-DC).\n- Experimental validation: Tested on healthy subjects performing simulated wrist flexor spasticity while stimulating the antagonistic wrist extensor muscle (1.2 ms pulse width; amplitude sweep from 10 mA in 2 mA steps; frequency sweep 5–25 Hz at 14 mA and 30–50 Hz at 8 mA), plus a grounded shielding armband between detection and stimulation electrodes.\n- Key result: Spasticity inhibition rate (`Sup_rate`) increases with both stimulation amplitude (up to a saturation point at fixed frequency) and stimulation frequency; however, frequencies >=30 Hz at 14 mA induce tonic contraction, requiring amplitude reduction to 8 mA, and periodic stimulation interference persists despite the grounded shielding armband.",
+      "result": "- **Amplitude dependence:** At a fixed stimulation frequency and 1.2 ms pulse width (baseline RMS 0.91 V), increasing stimulation amplitude from 10 mA in 2 mA steps increases the spasticity inhibition rate ($Sup_{\\text{rate}}$) until it saturates at a certain amplitude.",
+      "significance": "- Designed a wearable microelectronic FES spasticity-suppression system based on the Electro-Myo-Graphic Bridge (EMGB) architecture (`STM32F407` detection armband + `STM32F103` dual-channel H-bridge stimulator + BLE wireless link).\n- Implemented an adaptive spasm recognition method using BMFLC frequency-component matching (>60% similarity threshold) to trigger antagonistic muscle stimulation.\n- Evaluated the effects of stimulation amplitude and frequency on spasticity inhibition rate in healthy subjects with simulated wrist-flexor spasticity."
+    },
+    "archetype": {
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
+    },
+    "technology": "Discrete / Board-Level PCB",
+    "voltage_compliance": "Not reported",
+    "supply_voltage": "Not reported",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "4",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "Bench Electrical",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Illustration of the MENB. (a) Simplified sagittal view of the intactspinal cord. (b) Simplified sagittal view of the complete spinal cord transectionand the concept of MENB.",
+        "image": "papers/2022-research-on-microelectronic-system-of-antagonism-inhibiting-spasticity-based-on-electro-myo-graphic-bridge/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Upper limb dual-channel Electro-Myo-Graphic Bridge",
+        "image": "papers/2022-research-on-microelectronic-system-of-antagonism-inhibiting-spasticity-based-on-electro-myo-graphic-bridge/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Flow Chart of Learning and Bridging Phase of Electro-Myo-GraphicBridge of Upper Limb",
+        "image": "papers/2022-research-on-microelectronic-system-of-antagonism-inhibiting-spasticity-based-on-electro-myo-graphic-bridge/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Distribution of muscle and artery of forearm of upper limb and map ofdetection area",
+        "image": "papers/2022-research-on-microelectronic-system-of-antagonism-inhibiting-spasticity-based-on-electro-myo-graphic-bridge/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Design block diagram of the dual channel functional electricalstimulator",
+        "image": "papers/2022-research-on-microelectronic-system-of-antagonism-inhibiting-spasticity-based-on-electro-myo-graphic-bridge/figures/figure_05.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Schematic diagram of spasticity inhibition experiment",
+        "image": "papers/2022-research-on-microelectronic-system-of-antagonism-inhibiting-spasticity-based-on-electro-myo-graphic-bridge/figures/figure_07.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Schematic diagram of the principle of spasticity inhibition",
+        "image": "papers/2022-research-on-microelectronic-system-of-antagonism-inhibiting-spasticity-based-on-electro-myo-graphic-bridge/figures/figure_06.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "Simulated Spasm sEMG Detected during Antagonistic Stimulation",
+        "image": "papers/2022-research-on-microelectronic-system-of-antagonism-inhibiting-spasticity-based-on-electro-myo-graphic-bridge/figures/figure_08.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2022-research-on-microelectronic-system-of-antagonism-inhibiting-spasticity-based-on-electro-myo-graphic-bridge/analysis.md",
+    "paper_md_path": "papers/2022-research-on-microelectronic-system-of-antagonism-inhibiting-spasticity-based-on-electro-myo-graphic-bridge/paper.md",
+    "pdf_path": "papers/2022-research-on-microelectronic-system-of-antagonism-inhibiting-spasticity-based-on-electro-myo-graphic-bridge/paper.pdf"
+  },
+  {
+    "slug": "2022-soc-for-retinal-ganglion-cell-stimulation-with-integrated-sinusoidal-kilohertz-frequency-waveform-generation",
+    "title": "SoC for Retinal Ganglion Cell Stimulation with Integrated Sinusoidal Kilohertz Frequency Waveform Generation",
+    "authors": "Philipp Löhler\\, Andreas Pickhinke\\, Andreas Erbslöh\\, Rainer Kokozinski\\†, and Karsten Seidl\\†",
+    "affiliations": "\\University of Duisburg-Essen, Chair for Electronic Components and Circuits, Duisburg, Germany; †Fraunhofer Institute for Microelectronic Circuits and Systems, Duisburg, Germany",
+    "publication": "2022 17th Conference on Ph.D Research in Microelectronics and Electronics (PRIME), Villasimius, Italy",
+    "year": 2022,
+    "doi": "10.1109/PRIME55000.2022.9816766",
+    "tldr": "- **Problem:** Conventional epiretinal implants modulate only current amplitude at low frequencies (20–500 Hz) with rectangular pulses, causing unspecific activation of retinal ganglion cells (RGCs) and requiring high supply voltages due to capacitive electrode impedance.\n- **Method:** A 180 nm CMOS 42-channel current-controlled stimulator (CCS) SoC (\"Selective RGC Stimulation MPC1\") using a split global-cluster topology (14 clusters × 3 channels), clock-driven sine lookup tables with 2L-L 6-bit DACs, serial current distribution (SCD), 4-bit amplitude-modulation DACs, and a bipolar ±1.8 V / 0 V cascode output stage.\n- **Main result:** Transient Cadence Virtuoso ADE simulations with a worst-case Randles electrode-tissue model ($R_{\\mathrm{far}} = 1\\text{ G}\\Omega$, $C_{\\mathrm{dl}} = 10\\text{ nF}$, $R_{\\mathrm{tis}} = 10\\text{ k}\\Omega$) achieve up to 190 µA at 1 kHz and 196 µA at 10 kHz (200 µA target) with 87.34% power efficiency ($P_{\\mathrm{u}} = 360\\text{ }\\mu\\text{W}$, $P_{\\mathrm{d}} = 52.2\\text{ }\\mu\\text{W}$) and 0.0071 mm² area per stimulator.\n- **Significance:** Demonstrates that kilohertz sinusoidal stimulation allows low-voltage (±1.8 V) operation and compact per-channel area while supporting selective RGC subtype excitation and arbitrary wavelet patterns (e.g., Interferential Neural Stimulation).",
+    "structured_digest": {
+      "problem": "Conventional epiretinal implants modulate only current amplitude at low frequencies (20–500 Hz) with rectangular pulses, causing unspecific activation of retinal ganglion cells (RGCs) and requiring high supply voltages due to capacitive electrode impedance.",
+      "method": "A 180 nm CMOS 42-channel current-controlled stimulator (CCS) SoC (\"Selective RGC Stimulation MPC1\") using a split global-cluster topology (14 clusters × 3 channels), clock-driven sine lookup tables with 2L-L 6-bit DACs, serial current distribution (SCD), 4-bit amplitude-modulation DACs, and a bipolar ±1.8 V / 0 V cascode output stage.",
+      "result": "Transient Cadence Virtuoso ADE simulations with a worst-case Randles electrode-tissue model ($R_{\\mathrm{far}} = 1\\text{ G}\\Omega$, $C_{\\mathrm{dl}} = 10\\text{ nF}$, $R_{\\mathrm{tis}} = 10\\text{ k}\\Omega$) achieve up to 190 µA at 1 kHz and 196 µA at 10 kHz (200 µA target) with 87.34% power efficiency ($P_{\\mathrm{u}} = 360\\text{ }\\mu\\text{W}$, $P_{\\mathrm{d}} = 52.2\\text{ }\\mu\\text{W}$) and 0.0071 mm² area per stimulator.",
+      "significance": "Demonstrates that kilohertz sinusoidal stimulation allows low-voltage (±1.8 V) operation and compact per-channel area while supporting selective RGC subtype excitation and arbitrary wavelet patterns (e.g., Interferential Neural Stimulation)."
+    },
+    "archetype": {
+      "id": "ccs",
+      "name": "Current-Controlled Stimulator (CCS)",
+      "badge": "Current-Mode",
+      "color": "#3b82f6",
+      "description": "Current-DAC or current-source output stages delivering programmable biphasic/monophasic rectangular current pulses with active or passive charge balancing."
+    },
+    "technology": "180 nm CMOS",
+    "voltage_compliance": "Bounded by supply (0 V)",
+    "supply_voltage": "0 V",
+    "max_current": "190 µA",
+    "efficiency": "Not reported",
+    "num_channels": "42",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": "500 nA",
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "Simulation Only",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Electrode-tissue interface described by a Randlesequivalent circuit with Rfar = 1 GΩ, Cdl=10 nF,Rtis = 10 kΩ.",
+        "image": "papers/2022-soc-for-retinal-ganglion-cell-stimulation-with-integrated-sinusoidal-kilohertz-frequency-waveform-generation/figures/figure_01.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Signal flow diagram of the entire system fromimage acquisition to stimulation current generation. Frequencygeneration takes place in the global entity and amplitudemodulation within the cluster.",
+        "image": "papers/2022-soc-for-retinal-ganglion-cell-stimulation-with-integrated-sinusoidal-kilohertz-frequency-waveform-generation/figures/figure_04.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Block diagram of the global-cluster-topology de-picting the global modules and two cluster entities. Eachcluster includes three stimulation channels and one recordingunit. Internal communication is managed by an I2C b...",
+        "image": "papers/2022-soc-for-retinal-ganglion-cell-stimulation-with-integrated-sinusoidal-kilohertz-frequency-waveform-generation/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Layout of one stimulation/recording cluster featuringthe digital control unit (DIG) with three stimulation channels(ELEC0 ... ELEC2) and one recording unit (REC). One clustersize is 370 µm x 275 µm.",
+        "image": "papers/2022-soc-for-retinal-ganglion-cell-stimulation-with-integrated-sinusoidal-kilohertz-frequency-waveform-generation/figures/figure_03.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Absolute (blue) and differential (orange) outputcurrent of the 6 bit DAC at biasing current Ibias of 250 nA.",
+        "image": "papers/2022-soc-for-retinal-ganglion-cell-stimulation-with-integrated-sinusoidal-kilohertz-frequency-waveform-generation/figures/figure_05.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Schematic of the output stage that generates anodicand cathodic phases from a monophasic input current. Φanoand Φcat denote the control voltages for either anodic orcathodic stimulation.",
+        "image": "papers/2022-soc-for-retinal-ganglion-cell-stimulation-with-integrated-sinusoidal-kilohertz-frequency-waveform-generation/figures/figure_06.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Output currents (blue) and voltages (orange) at(a) 1 kHz and (b) 10 kHz.",
+        "image": "papers/2022-soc-for-retinal-ganglion-cell-stimulation-with-integrated-sinusoidal-kilohertz-frequency-waveform-generation/figures/figure_07.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2022-soc-for-retinal-ganglion-cell-stimulation-with-integrated-sinusoidal-kilohertz-frequency-waveform-generation/analysis.md",
+    "paper_md_path": "papers/2022-soc-for-retinal-ganglion-cell-stimulation-with-integrated-sinusoidal-kilohertz-frequency-waveform-generation/paper.md",
+    "pdf_path": "papers/2022-soc-for-retinal-ganglion-cell-stimulation-with-integrated-sinusoidal-kilohertz-frequency-waveform-generation/paper.pdf"
+  },
+  {
     "slug": "2023-a-128-channel-neural-stimulation-and-recording-asic-for-scalable-cortical-visual-prosthesis",
     "title": "A 128-channel neural stimulation and recording ASIC for scalable cortical visual prosthesis",
     "authors": "Bogdan C. Raducanu, Patrick Hendrickx, Joan Aymerich, Wen-Yang Hsu, Carolina Mora Lopez",
@@ -36898,6 +37174,126 @@
     "analysis_path": "papers/2023-a-9v-tolerant-71-4-efficiency-stacked-switched-capacitor-stimulation-system-with-level-adaptive-switching-control-and-rapid-stimulus-synchronized-charge-b/analysis.md",
     "paper_md_path": "papers/2023-a-9v-tolerant-71-4-efficiency-stacked-switched-capacitor-stimulation-system-with-level-adaptive-switching-control-and-rapid-stimulus-synchronized-charge-b/paper.md",
     "pdf_path": "papers/2023-a-9v-tolerant-71-4-efficiency-stacked-switched-capacitor-stimulation-system-with-level-adaptive-switching-control-and-rapid-stimulus-synchronized-charge-b/paper.pdf"
+  },
+  {
+    "slug": "2023-a-fully-implantable-and-programmable-epidural-spinal-cord-stimulation-system-for-rats-with-spinal-cord-injury",
+    "title": "A Fully Implantable and Programmable Epidural Spinal Cord Stimulation System for Rats With Spinal Cord Injury",
+    "authors": "Guangwei Mao, Zhijun Zhou, Hao Su, Yaozhong Chen, Jianjun Zhang, Chiyuan Zhang, Zhigong Wang, and Xiaoying Lü",
+    "affiliations": "State Key Laboratory of Bioelectronics, Southeast University, Nanjing 210009, China (G. Mao, H. Su, J. Zhang, X. Lü); Institute of RF- and OE-ICs, Southeast University, Nanjing 210009, China (Z. Zhou, C. Zhang, Z. Wang); Zhongda Hospital, Southeast University, Nanjing 210009, China (Y. Chen)",
+    "publication": "IEEE Transactions on Neural Systems and Rehabilitation Engineering (TNSRE)",
+    "year": 2023,
+    "doi": "10.1109/TNSRE.2023.3234580",
+    "tldr": "- **Problem:** Existing clinical implantable stimulators are too large, costly, and closed for rat spinal cord injury (SCI) studies, while prior animal stimulators suffer from incomplete implantation (tethered/battery-less), low channel count, or narrow parameter ranges.\n- **Method:** The authors built a fully implantable, 8-channel, constant-current epidural spinal cord stimulation (ESCS) system using commercial discrete components on a 4-layer PCB ($25 \\times 25 \\times 1.2\\text{ mm}^3$), featuring an STM32F103RET6 MCU, BLE-103 wireless link, improved complementary Wilson current-mirror driver with MAX4968 H-bridge/TDM switches, inductive wireless charging (XKT-801/XKT-R2, 150-mAh Li-battery), a 9-electrode Pt/silicone array, and a $3 \\times 3 \\times 1\\text{ cm}^3$ zirconia ceramic shell.\n- **Main result:** Across 5 complete-SCI Sprague-Dawley rats over 2 months, the implant remained stable, charged wirelessly at 1.5 cm in ~20 min (420 mA) without anesthesia, and effectively activated vastus lateralis (VL) and gastrocnemius (MG) muscles; two-month SCI rats required significantly higher current thresholds than one-month rats ($P < 0.01$).\n- **Why it matters:** Provides a low-cost, untethered, wirelessly rechargeable and smartphone-programmable platform for chronic ESCS parameter optimization and rehabilitation studies in freely moving rodent SCI models, and serves as the stimulation backend for the authors' microelectronic neural bridge (MENB).",
+    "structured_digest": {
+      "problem": "Existing clinical implantable stimulators are too large, costly, and closed for rat spinal cord injury (SCI) studies, while prior animal stimulators suffer from incomplete implantation (tethered/battery-less), low channel count, or narrow parameter ranges.",
+      "method": "The authors built a fully implantable, 8-channel, constant-current epidural spinal cord stimulation (ESCS) system using commercial discrete components on a 4-layer PCB ($25 \\times 25 \\times 1.2\\text{ mm}^3$), featuring an STM32F103RET6 MCU, BLE-103 wireless link, improved complementary Wilson current-mirror driver with MAX4968 H-bridge/TDM switches, inductive wireless charging (XKT-801/XKT-R2, 150-mAh Li-battery), a 9-electrode Pt/silicone array, and a $3 \\times 3 \\times 1\\text{ cm}^3$ zirconia ceramic shell.",
+      "result": "Across 5 complete-SCI Sprague-Dawley rats over 2 months, the implant remained stable, charged wirelessly at 1.5 cm in ~20 min (420 mA) without anesthesia, and effectively activated vastus lateralis (VL) and gastrocnemius (MG) muscles; two-month SCI rats required significantly higher current thresholds than one-month rats ($P < 0.01$).\n- **Why it matters:** Provides a low-cost, untethered, wirelessly rechargeable and smartphone-programmable platform for chronic ESCS parameter optimization and rehabilitation studies in freely moving rodent SCI models, and serves as the stimulation backend for the authors' microelectronic neural bridge (MENB).",
+      "significance": "- Developed a fully implantable, 8-channel, constant-current ESCS system for untethered SCI rat studies using low-cost commercial discrete components ($25 \\times 25 \\times 1.2\\text{ mm}^3$ PCB).\n- Integrated wireless inductive charging (charging through zirconia at 1.5 cm in ~20 min without anesthesia) and BLE smartphone control (constant, programmable, and memory stimulation modes) with wide parameter ranges (0–10 mA at 1-µA step, 1–1000 Hz at 1-Hz step, 0–2000 µs at 5-µs step)."
+    },
+    "archetype": {
+      "id": "vcs",
+      "name": "Voltage-Controlled Stimulator (VCS)",
+      "badge": "Voltage-Mode",
+      "color": "#8b5cf6",
+      "description": "Direct voltage-pulse stimulation, active pulse-clamp discharge, or H-bridge switched stimulus drivers."
+    },
+    "technology": "Discrete / Board-Level PCB",
+    "voltage_compliance": "± 10 V",
+    "supply_voltage": "Not reported",
+    "max_current": "10 mA",
+    "efficiency": "86% reduction",
+    "num_channels": "8",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "In-Vivo Biological",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Illustration of the stimulating system for ESCS.The IPG andstimulating electrode are implanted in the SCI rat. The researcherscan use APP to program stimulation parameters. The external wirelesscharging module charges...",
+        "image": "papers/2023-a-fully-implantable-and-programmable-epidural-spinal-cord-stimulation-system-for-rats-with-spinal-cord-injury/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Illustration of the IPG. (a) Block diagram of the IPG. (b) Circuitboards of the IPG. APP: Android application. DAC: digital to analogconverter. IPG: implantable pulse generator. MCU: microcontroller unit.",
+        "image": "papers/2023-a-fully-implantable-and-programmable-epidural-spinal-cord-stimulation-system-for-rats-with-spinal-cord-injury/figures/figure_02.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "The schematic diagram of H-Bridge circuit and 8-channels timedivision multiplexing circuit.",
+        "image": "papers/2023-a-fully-implantable-and-programmable-epidural-spinal-cord-stimulation-system-for-rats-with-spinal-cord-injury/figures/figure_04.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "The schematic diagram of the stimulating driving circuit in theIPG. DAC: digital to analog converter.OPA: operational ampliﬁer.",
+        "image": "papers/2023-a-fully-implantable-and-programmable-epidural-spinal-cord-stimulation-system-for-rats-with-spinal-cord-injury/figures/figure_03.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Illustration of the stimulating electrode. The electrode array wasmade of silica gel and platinum wires. The electrode array has nineelectrodes and leads. The diameter of the electrode point is 0.1 mm. Thewidth of the...",
+        "image": "papers/2023-a-fully-implantable-and-programmable-epidural-spinal-cord-stimulation-system-for-rats-with-spinal-cord-injury/figures/figure_06.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Wireless power transmission circuit. (a) Schematic diagram of thewireless receiving circuit. (b) Schematic diagram of wireless transmittingcircuit. (c) Wireless transmitting circuit and coils.",
+        "image": "papers/2023-a-fully-implantable-and-programmable-epidural-spinal-cord-stimulation-system-for-rats-with-spinal-cord-injury/figures/figure_05.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Screenshot of the Android APP interface.",
+        "image": "papers/2023-a-fully-implantable-and-programmable-epidural-spinal-cord-stimulation-system-for-rats-with-spinal-cord-injury/figures/figure_07.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "Illustration of the IPG Encapsulation. (a) The part implantedin SCI rats of the stimulating system. (b) The IPG encapsulated with azirconia shell.",
+        "image": "papers/2023-a-fully-implantable-and-programmable-epidural-spinal-cord-stimulation-system-for-rats-with-spinal-cord-injury/figures/figure_08.png"
+      },
+      {
+        "figure_number": "9",
+        "caption": "Illustration of the operation. (a) The suture of the electrode array.(b) The deconstructed parts of the stimulation system that are implantedin the SCI rats.",
+        "image": "papers/2023-a-fully-implantable-and-programmable-epidural-spinal-cord-stimulation-system-for-rats-with-spinal-cord-injury/figures/figure_09.png"
+      },
+      {
+        "figure_number": "10",
+        "caption": "The impedances of electrode arrays. The data are expressedas the mean ± standard deviation.",
+        "image": "papers/2023-a-fully-implantable-and-programmable-epidural-spinal-cord-stimulation-system-for-rats-with-spinal-cord-injury/figures/figure_10.png"
+      },
+      {
+        "figure_number": "11",
+        "caption": "Output current test of the IPGs in vitro. (a) The relationshipbetween ideal and measured output current amplitudes of the ﬁve IPGswith the 1k\u0002 load impedance. The data are expressed as the mean ±standard deviation. (b...",
+        "image": "papers/2023-a-fully-implantable-and-programmable-epidural-spinal-cord-stimulation-system-for-rats-with-spinal-cord-injury/figures/figure_11.png"
+      },
+      {
+        "figure_number": "12",
+        "caption": "The rat implanted with IPG. (a) The zirconia shell with IPG wasimplanted in the rat during operation.(b) The wound of the rat healed inseven weeks after operation.",
+        "image": "papers/2023-a-fully-implantable-and-programmable-epidural-spinal-cord-stimulation-system-for-rats-with-spinal-cord-injury/figures/figure_12.png"
+      },
+      {
+        "figure_number": "13",
+        "caption": "The stimulating responses. (a) The current threshold of SCI ratsat one-month and two-month. The data are expressed as the mean ±standard deviation(n = 5).There was a signiﬁcant difference between thethresholds of the...",
+        "image": "papers/2023-a-fully-implantable-and-programmable-epidural-spinal-cord-stimulation-system-for-rats-with-spinal-cord-injury/figures/figure_13.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": "I",
+        "caption": "KEY PARAMETERS OF THE STIMULATING SYSTEM OF ESCS",
+        "image": "papers/2023-a-fully-implantable-and-programmable-epidural-spinal-cord-stimulation-system-for-rats-with-spinal-cord-injury/tables/table_01.png",
+        "md_file": "papers/2023-a-fully-implantable-and-programmable-epidural-spinal-cord-stimulation-system-for-rats-with-spinal-cord-injury/tables/table_01.md"
+      },
+      {
+        "table_number": "II",
+        "caption": "A SUMMARY OF COMPARISONS OF THE STIMULATING SYSTEM",
+        "image": "papers/2023-a-fully-implantable-and-programmable-epidural-spinal-cord-stimulation-system-for-rats-with-spinal-cord-injury/tables/table_01.png",
+        "md_file": "papers/2023-a-fully-implantable-and-programmable-epidural-spinal-cord-stimulation-system-for-rats-with-spinal-cord-injury/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2023-a-fully-implantable-and-programmable-epidural-spinal-cord-stimulation-system-for-rats-with-spinal-cord-injury/analysis.md",
+    "paper_md_path": "papers/2023-a-fully-implantable-and-programmable-epidural-spinal-cord-stimulation-system-for-rats-with-spinal-cord-injury/paper.md",
+    "pdf_path": "papers/2023-a-fully-implantable-and-programmable-epidural-spinal-cord-stimulation-system-for-rats-with-spinal-cord-injury/paper.pdf"
   },
   {
     "slug": "2023-a-low-noise-neural-recording-frontend-ic-with-power-management-for-closed-loop-brain-machine-interface-application",
