@@ -22436,6 +22436,95 @@
     "pdf_path": "papers/2017-an-implantable-700-w-64-channel-neuromodulation-ic-for-simultaneous-recording-and-stimulation-with-rapid-artifact-recovery/paper.pdf"
   },
   {
+    "slug": "2017-cmos-based-opto-electric-neural-interface-devices-for-optogenetics",
+    "title": "CMOS-based Opto-Electric Neural Interface Devices for Optogenetics",
+    "authors": "Takashi Tokuda, Makito Haruta, Toshihiko Noda, Kiyotaka Sasagawa, and Jun Ohta",
+    "affiliations": "Graduate School of Materials Science, Nara Institute of Science and Technology, Ikoma, Nara, 630-0192, Japan",
+    "publication": "2017 IEEE 60th International Midwest Symposium on Circuits and Systems (MWSCAS)",
+    "year": 2017,
+    "doi": "",
+    "tldr": "- Presents two CMOS-based opto-electric neural interface device architectures for optogenetics, both fabricated in a 0.35 μm 2-poly 4-metal standard CMOS process.\n- **Type 1 (On-chip CMOS image sensor + InGaN LEDs):** Integrates an 80-channel 5 V addressable electrode array above a 3.3 V $260 \\times 244$ 3-Tr APS image sensor ($7.5\\text{ }\\mu\\text{m} \\times 7.5\\text{ }\\mu\\text{m}$ pixels, $2200\\text{ }\\mu\\text{m} \\times 2500\\text{ }\\mu\\text{m}$ chip) with flip-chip-bonded $470 \\pm 5\\text{ nm}$ InGaN blue LEDs and 535 nm green illumination LEDs.\n- Demonstrated *in vivo* on an anesthetized ChR2-expressing mouse brain cortex: simultaneous on-chip blood-vessel/LED-operation imaging and optically evoked extracellular spikes ($1\\text{ mW/mm}^2$, 20 ms pulses, 10× at 5 Hz), with wild-type mouse negative control.\n- **Type 2 (Wide-area multi-node architecture):** Uses 32-channel $1700\\text{ }\\mu\\text{m} \\times 1700\\text{ }\\mu\\text{m}$ CMOS chips (3.3 V, asynchronous sequencer + CMOS multiplexers + optional neural amp and $100\\text{ }\\mu\\text{m} \\times 1700\\text{ }\\mu\\text{m}$ photosensor) mounted on hexagonal rigid PCB nodes ($a = 2\\text{--}5\\text{ mm}$) bridged by flexible PCBs.\n- Wide-area prototype achieves up to $5\\text{ mW/mm}^2$ addressable optical stimulation confined to $150\\text{ }\\mu\\text{m}$-diameter PCB VIA holes, along with addressable electrical stimulation/measurement.",
+    "structured_digest": {
+      "problem": "Optogenetic experiments require localized, addressable optical stimulation of light-sensitive membrane proteins (such as Channelrhodopsin-2, ChR2) alongside electrical neural recording/stimulation and optical monitoring of the target tissue. Conventional setups rely on bulky external optics and separate electrodes, making chronic or fully implanted operation difficult—particularly when verifying LED illumination beneath skin or conforming to curved brain surfaces over large areas.",
+      "method": "- **Dual-supply CMOS IC (Fig. 2, Table I):** Designed in 0.35 μm 2-poly 4-metal standard CMOS ($2200\\text{ }\\mu\\text{m} \\times 2500\\text{ }\\mu\\text{m}$, 9 I/O pads along one edge for implantable assembly).\n- **Image sensor component (3.3 V):** $260 \\times 244$ pixel array of $7.5\\text{ }\\mu\\text{m} \\times 7.5\\text{ }\\mu\\text{m}$ 3-Tr APS pixels with N-well/P-sub photodiodes, Y-Scanner, X-Scanner, Column Readout, Power-on-Reset (`POR`), Bias Generator, and Output Buffer (`Vout`).",
+      "result": "- **Simultaneous *in vivo* imaging and LED monitoring (Fig. 5):** On-chip CMOS images clearly resolve cortical blood vessels (matching an external microscope reference) despite shadows from the InGaN LED array metal electrodes, and directly visualize active blue LED emission—enabling verification of LED operation beneath opaque skin.",
+      "significance": "- Designed and fabricated a multifunctional 0.35 μm CMOS image sensor ($260 \\times 244$ pixels, 3.3 V) integrated with an 80-channel 5 V addressable electrode array and flip-chip-bonded $470 \\pm 5\\text{ nm}$ InGaN LEDs (both arrayed and discrete/Si-interposer variants).\n- Demonstrated *in vivo* simultaneous optical stimulation, cortical blood-vessel imaging, LED-operation monitoring, and evoked extracellular spike recording in a ChR2-expressing mouse."
+    },
+    "archetype": {
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
+    },
+    "technology": "0.35 µm 2-poly 4-metal standard CMOS process",
+    "voltage_compliance": "Not reported",
+    "supply_voltage": "Not reported",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "32",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "2200 µm × 2500 µm",
+    "standby_power": "Not reported",
+    "validation_model": "In-Vivo Biological",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "On-chip CMOS image sensor with neural interfacing capability.",
+        "image": "papers/2017-cmos-based-opto-electric-neural-interface-devices-for-optogenetics/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "(a) Layout and (b) block diagram of the multifunctional CMOS image sensor.",
+        "image": "papers/2017-cmos-based-opto-electric-neural-interface-devices-for-optogenetics/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "CMOS image sensors integrated with (a) arrayed and (b) discrete InGaN LEDs for optogenetic stimulation. A different CMOS chip version was used for (b).",
+        "image": "papers/2017-cmos-based-opto-electric-neural-interface-devices-for-optogenetics/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Packaging structure for in vivo optical stimulation and imaging.",
+        "image": "papers/2017-cmos-based-opto-electric-neural-interface-devices-for-optogenetics/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Images of brain surface taken using (a) an external microscope, (b), (c) the CMOS image sensor. (c) was taken while an LED was in operation.",
+        "image": "papers/2017-cmos-based-opto-electric-neural-interface-devices-for-optogenetics/figures/figure_05.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Concept of wide-area CMOS-based opto-electric neural interface device.",
+        "image": "papers/2017-cmos-based-opto-electric-neural-interface-devices-for-optogenetics/figures/figure_07.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Optically induced response in brain cortex of ChR2-expressing mouse.",
+        "image": "papers/2017-cmos-based-opto-electric-neural-interface-devices-for-optogenetics/figures/figure_06.png"
+      },
+      {
+        "figure_number": "9",
+        "caption": "(a) Rigid and (b) flexible PCBs for packaging and (c) prototype device with addressable optical stimulation function.",
+        "image": "papers/2017-cmos-based-opto-electric-neural-interface-devices-for-optogenetics/figures/figure_09.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": "I",
+        "caption": "SPECIFICATIONS OF THE MULTIFUNCTIONAL CMOS IMAGE SENSOR.",
+        "image": "papers/2017-cmos-based-opto-electric-neural-interface-devices-for-optogenetics/tables/table_01.png",
+        "md_file": "papers/2017-cmos-based-opto-electric-neural-interface-devices-for-optogenetics/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2017-cmos-based-opto-electric-neural-interface-devices-for-optogenetics/analysis.md",
+    "paper_md_path": "papers/2017-cmos-based-opto-electric-neural-interface-devices-for-optogenetics/paper.md",
+    "pdf_path": "papers/2017-cmos-based-opto-electric-neural-interface-devices-for-optogenetics/paper.pdf"
+  },
+  {
     "slug": "2017-compact-energy-efficient-high-frequency-switched-capacitor-neural-stimulator-with-active-charge-balancing",
     "title": "Compact, Energy-Efficient High-Frequency Switched Capacitor Neural Stimulator With Active Charge Balancing",
     "authors": "Wen-Yang Hsu and Alexandre Schmid",
@@ -22568,6 +22657,90 @@
     "analysis_path": "papers/2017-compact-energy-efficient-high-frequency-switched-capacitor-neural-stimulator-with-active-charge-balancing/analysis.md",
     "paper_md_path": "papers/2017-compact-energy-efficient-high-frequency-switched-capacitor-neural-stimulator-with-active-charge-balancing/paper.md",
     "pdf_path": "papers/2017-compact-energy-efficient-high-frequency-switched-capacitor-neural-stimulator-with-active-charge-balancing/paper.pdf"
+  },
+  {
+    "slug": "2017-design-considerations-and-clinical-applications-of-closed-loop-neural-disorder-control-socs",
+    "title": "Design Considerations and Clinical Applications of Closed-Loop Neural Disorder Control SoCs",
+    "authors": "Chung-Yu Wu¹, Cheng-Hsiang Cheng¹, Yi-Huan Ou-Yang¹, Chiung-Chu Chen², Wei-Ming Chen¹, Ming-Dou Ker¹, Chen-Yi Lee¹, Sheng-Fu Liang³, Fu-Zen Shaw³",
+    "affiliations": "¹ National Chiao Tung University, Hsinchu 300, Taiwan; ² Chang Gung Memorial Hospital and University, Taoyuan 333, Taiwan; ³ National Cheng Kung University, Tainan 701, Taiwan",
+    "publication": "2017 22nd Asia and South Pacific Design Automation Conference (ASP-DAC)",
+    "year": 2017,
+    "doi": "10.1109/ASPDAC.2017.7858362",
+    "tldr": "- Problem: Commercial open-loop deep brain stimulators (DBSs) deliver continuous stimulation, causing high power dissipation, frequent battery replacement, and potential disruption of cortico-basal ganglia network synchrony; meanwhile, roughly one-third of epilepsy patients are drug-resistant or suffer adverse drug effects.\n- Method: Presents two closed-loop neuromodulation architectures: (1) an external IEC 60601-1-compliant closed-loop DBS prototype for Parkinson's disease using TI ADS1299, an NI platform (LabVIEW), and NI 9269 biphasic voltage stimulation triggered by subthalamic nucleus (STN) LFP β-band (12–30 Hz) power; and (2) an implantable 0.18-μm CMOS 8-channel closed-loop seizure control SoC integrating ARCCIA front-ends, a 10-bit DMSAR ADC, a bio-signal processor (4–64 Hz PSD + entropy + LLS classifier), a 10-V-tolerant 30-μA biphasic current stimulator, 13.56-MHz wireless power, and a 401–406 MHz OOK MedRadio transceiver.\n- Main Results: The external DBS prototype achieves 5 V input common-mode range, 1 μVpp input-referred noise, 110 dB CMRR, and 21.48-bit ENOB; the 0.18-μm seizure control SoC achieves 5.23 μVrms input-referred noise (NEF 1.77), 92% seizure detection accuracy, 0.8 s latency, 84% rectifier power transfer efficiency, 4 Mbps telemetry, and 2.8 mW standby power, validated in four Long-Evans rats.\n- Why It Matters: Establishes practical front-end, processor, high-voltage stimulator, and wireless telemetry design considerations bridging benchtop/clinical pre-implant DBS parameter tuning and fully implantable closed-loop CMOS SoCs.",
+    "structured_digest": {
+      "problem": "Commercial open-loop deep brain stimulators (DBSs) deliver continuous stimulation, causing high power dissipation, frequent battery replacement, and potential disruption of cortico-basal ganglia network synchrony; meanwhile, roughly one-third of epilepsy patients are drug-resistant or suffer adverse drug effects.",
+      "method": "Presents two closed-loop neuromodulation architectures: (1) an external IEC 60601-1-compliant closed-loop DBS prototype for Parkinson's disease using TI ADS1299, an NI platform (LabVIEW), and NI 9269 biphasic voltage stimulation triggered by subthalamic nucleus (STN) LFP β-band (12–30 Hz) power; and (2) an implantable 0.18-μm CMOS 8-channel closed-loop seizure control SoC integrating ARCCIA front-ends, a 10-bit DMSAR ADC, a bio-signal processor (4–64 Hz PSD + entropy + LLS classifier), a 10-V-tolerant 30-μA biphasic current stimulator, 13.56-MHz wireless power, and a 401–406 MHz OOK MedRadio transceiver.",
+      "result": "The external DBS prototype achieves 5 V input common-mode range, 1 μVpp input-referred noise, 110 dB CMRR, and 21.48-bit ENOB; the 0.18-μm seizure control SoC achieves 5.23 μVrms input-referred noise (NEF 1.77), 92% seizure detection accuracy, 0.8 s latency, 84% rectifier power transfer efficiency, 4 Mbps telemetry, and 2.8 mW standby power, validated in four Long-Evans rats.\n- Why It Matters: Establishes practical front-end, processor, high-voltage stimulator, and wireless telemetry design considerations bridging benchtop/clinical pre-implant DBS parameter tuning and fully implantable closed-loop CMOS SoCs.",
+      "significance": "- Presents a complete closed-loop neural disorder control framework addressing both Parkinson's disease (external IEC 60601-1 DBS prototype) and epilepsy (implantable 0.18-μm CMOS SoC).\n- Identifies key circuit- and system-level design considerations for concurrent sensing and stimulation, including high common-mode range / CMRR front-ends, auto-reset charge discharge paths, < 1 s / > 90% seizure detection constraints, adaptive high-voltage stimulation in standard CMOS, and multi-domain power isolation."
+    },
+    "archetype": {
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
+    },
+    "technology": "0.18 µm standard CMOS",
+    "voltage_compliance": "Bounded by supply (5 V)",
+    "supply_voltage": "5 V",
+    "max_current": "30 µA",
+    "efficiency": "Not reported",
+    "num_channels": "8",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "2.8 mW (standby)",
+    "validation_model": "In-Vivo Biological",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Block diagram of the closed-loop DBS system prototype used externally for Parkinson's patients. B. Closed-Loop Implantable SoC for Seizure Control Fig. 2 shows the block diagram of the closed-loop implantable SoC for...",
+        "image": "papers/2017-design-considerations-and-clinical-applications-of-closed-loop-neural-disorder-control-socs/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Block diagram of the closed-loop implantable SoC for seizure control [4].",
+        "image": "papers/2017-design-considerations-and-clinical-applications-of-closed-loop-neural-disorder-control-socs/figures/figure_02.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "\u0002-band power spectral density and stimulation control panel. TABLE I Experimental results of closed-loop DBS system for Parkinson's disease Parameter Experimental result LFP signal acquisition unit Input common range...",
+        "image": "papers/2017-design-considerations-and-clinical-applications-of-closed-loop-neural-disorder-control-socs/figures/figure_05.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Measurement setup of the proposed closed-loop DBS system.",
+        "image": "papers/2017-design-considerations-and-clinical-applications-of-closed-loop-neural-disorder-control-socs/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Recorded LFP and \u0002-band power spectral density.",
+        "image": "papers/2017-design-considerations-and-clinical-applications-of-closed-loop-neural-disorder-control-socs/figures/figure_04.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Function validation of the closed-loop seizure control SoC on rats [4].",
+        "image": "papers/2017-design-considerations-and-clinical-applications-of-closed-loop-neural-disorder-control-socs/figures/figure_06.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Block diagram of closed-loop implantable DBS SoC with wireless telemetry. Acknowledgements The authors would like to thank Biomedical Electronics Translational Research Center, National Chiao Tung University for desig...",
+        "image": "papers/2017-design-considerations-and-clinical-applications-of-closed-loop-neural-disorder-control-socs/figures/figure_07.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": "II",
+        "caption": "Experimental results of closed-loop SoC for seizure control Parameter Experimental result Signal acquisition unit",
+        "image": "papers/2017-design-considerations-and-clinical-applications-of-closed-loop-neural-disorder-control-socs/tables/table_01.png",
+        "md_file": "papers/2017-design-considerations-and-clinical-applications-of-closed-loop-neural-disorder-control-socs/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2017-design-considerations-and-clinical-applications-of-closed-loop-neural-disorder-control-socs/analysis.md",
+    "paper_md_path": "papers/2017-design-considerations-and-clinical-applications-of-closed-loop-neural-disorder-control-socs/paper.md",
+    "pdf_path": "papers/2017-design-considerations-and-clinical-applications-of-closed-loop-neural-disorder-control-socs/paper.pdf"
   },
   {
     "slug": "2017-design-of-a-closed-loop-bidirectional-brain-machine-interface-system-with-energy-efficient-neural-feature-extraction-and-pid-control",
@@ -22744,6 +22917,75 @@
     "analysis_path": "papers/2017-design-of-a-closed-loop-bidirectional-brain-machine-interface-system-with-energy-efficient-neural-feature-extraction-and-pid-control/analysis.md",
     "paper_md_path": "papers/2017-design-of-a-closed-loop-bidirectional-brain-machine-interface-system-with-energy-efficient-neural-feature-extraction-and-pid-control/paper.md",
     "pdf_path": "papers/2017-design-of-a-closed-loop-bidirectional-brain-machine-interface-system-with-energy-efficient-neural-feature-extraction-and-pid-control/paper.pdf"
+  },
+  {
+    "slug": "2017-electromyographic-bridge-a-multi-movement-volitional-control-method-for-functional-electrical-stimulation-prototype-system-design-and-experimental-val",
+    "title": "Electromyographic Bridge—A Multi-Movement Volitional Control Method for Functional Electrical Stimulation: Prototype System Design and Experimental Validation",
+    "authors": "Yu-Xuan Zhou, Hai-Peng Wang, Xiao-Peng Cao, Zheng-Yang Bi, Yu-Jie Gao, Xiao-Bin Chen, Xiao-Ying Lü, and Zhi-Gong Wang (Senior Member, IEEE)",
+    "affiliations": "State Key Lab of Bioelectronics, Southeast University, Nanjing, China (Y.-X. Zhou, X.-Y. Lü, X.-P. Cao, Z.-Y. Bi, Y.-J. Gao, X.-B. Chen); Institute of RF & OE-ICs, Southeast University, Nanjing, China (H.-P. Wang, Z.-G. Wang); Co-innovation Center of Neuroregeneration, Nantong University, 226001 Nantong, China (X.-Y. Lü, Z.-G. Wang); Department of Biomedical Engineering, Nanjing Medical University, Nanjing, China (Y.-X. Zhou)",
+    "publication": "2017 39th Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC)",
+    "year": 2017,
+    "doi": "10.1109/EMBC.2017.8036798",
+    "tldr": "- Problem: Existing volitional functional electrical stimulation (FES) paradigms (EMG-triggered, proportional EMG-controlled, and contralaterally controlled FES) only support a single movement at a time, whereas functional upper-limb tasks require coordinated multi-muscle control.\n- Method: The authors propose the \"EMG Bridge\" (EMGB) prototype, pairing a dual-MCU embedded processor (STM32F407 for real-time LDA motion classification over Hudgins time-domain features; STM32F103 for MAV/NSS dual-coding pulse-width and frequency co-modulation) with a 4-channel Delsys sEMG front-end and a 4-channel isolated current stimulator.\n- Results: Across 6 healthy subjects (6 controller–controlee pairs) performing four hand movements (palmar grasp, finger extension, wrist flexion, wrist extension), EMGB achieved a 92.5 ± 3.5% movement success rate, maximum cross-correlation of 0.86 ± 0.05 (wrist joint) and 0.88 ± 0.07 (metacarpal-phalangeal joint), and average latencies of 260 ± 74.8 ms and 293 ± 48.4 ms, respectively.\n- Significance: Demonstrates real-time, multi-movement volitional FES control on low-power embedded MCUs (< 300 ms latency) without requiring a PC host, while identifying late-trial fatigue/electrode-interface drift as the primary failure mode (97.5% of failures occurred in the second half of trials).",
+    "structured_digest": {
+      "problem": "Existing volitional functional electrical stimulation (FES) paradigms (EMG-triggered, proportional EMG-controlled, and contralaterally controlled FES) only support a single movement at a time, whereas functional upper-limb tasks require coordinated multi-muscle control.",
+      "method": "The authors propose the \"EMG Bridge\" (EMGB) prototype, pairing a dual-MCU embedded processor (STM32F407 for real-time LDA motion classification over Hudgins time-domain features; STM32F103 for MAV/NSS dual-coding pulse-width and frequency co-modulation) with a 4-channel Delsys sEMG front-end and a 4-channel isolated current stimulator.",
+      "result": "Across 6 healthy subjects (6 controller–controlee pairs) performing four hand movements (palmar grasp, finger extension, wrist flexion, wrist extension), EMGB achieved a 92.5 ± 3.5% movement success rate, maximum cross-correlation of 0.86 ± 0.05 (wrist joint) and 0.88 ± 0.07 (metacarpal-phalangeal joint), and average latencies of 260 ± 74.8 ms and 293 ± 48.4 ms, respectively.",
+      "significance": "Demonstrates real-time, multi-movement volitional FES control on low-power embedded MCUs (< 300 ms latency) without requiring a PC host, while identifying late-trial fatigue/electrode-interface drift as the primary failure mode (97.5% of failures occurred in the second half of trials)."
+    },
+    "archetype": {
+      "id": "ccs",
+      "name": "Current-Controlled Stimulator (CCS)",
+      "badge": "Current-Mode",
+      "color": "#3b82f6",
+      "description": "Current-DAC or current-source output stages delivering programmable biphasic/monophasic rectangular current pulses with active or passive charge balancing."
+    },
+    "technology": "CMOS (Integrated Circuit)",
+    "voltage_compliance": "Not reported",
+    "supply_voltage": "Not reported",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "4",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "Bench Electrical",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Block diagram of the EMGB prototype system and photographs of the main processing module and the four-channel isolated current stimulator.",
+        "image": "papers/2017-electromyographic-bridge-a-multi-movement-volitional-control-method-for-functional-electrical-stimulation-prototype-system-design-and-experimental-val/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "The EMGB system flowchart of the training and bridging phases. The",
+        "image": "papers/2017-electromyographic-bridge-a-multi-movement-volitional-control-method-for-functional-electrical-stimulation-prototype-system-design-and-experimental-val/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Representative stimulation generation result in the real-time",
+        "image": "papers/2017-electromyographic-bridge-a-multi-movement-volitional-control-method-for-functional-electrical-stimulation-prototype-system-design-and-experimental-val/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Representative results of the joint tracing test. (a) and (b): Tracing",
+        "image": "papers/2017-electromyographic-bridge-a-multi-movement-volitional-control-method-for-functional-electrical-stimulation-prototype-system-design-and-experimental-val/figures/figure_04.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": "I",
+        "caption": "RESULTS OF THE RANDOMIZED MOVEMENTS CONTROL TRIALS Subject pairs",
+        "image": "papers/2017-electromyographic-bridge-a-multi-movement-volitional-control-method-for-functional-electrical-stimulation-prototype-system-design-and-experimental-val/tables/table_01.png",
+        "md_file": "papers/2017-electromyographic-bridge-a-multi-movement-volitional-control-method-for-functional-electrical-stimulation-prototype-system-design-and-experimental-val/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2017-electromyographic-bridge-a-multi-movement-volitional-control-method-for-functional-electrical-stimulation-prototype-system-design-and-experimental-val/analysis.md",
+    "paper_md_path": "papers/2017-electromyographic-bridge-a-multi-movement-volitional-control-method-for-functional-electrical-stimulation-prototype-system-design-and-experimental-val/paper.md",
+    "pdf_path": "papers/2017-electromyographic-bridge-a-multi-movement-volitional-control-method-for-functional-electrical-stimulation-prototype-system-design-and-experimental-val/paper.pdf"
   },
   {
     "slug": "2017-high-density-high-radiance-mu-led-matrix-for-optogenetic-retinal-prostheses-and-planar-neural-stimulation",
@@ -22924,6 +23166,185 @@
     "pdf_path": "papers/2017-high-density-high-radiance-mu-led-matrix-for-optogenetic-retinal-prostheses-and-planar-neural-stimulation/paper.pdf"
   },
   {
+    "slug": "2017-implantable-lc-passive-resonance-based-therapeutic-device-for-the-treatment-of-neural-disorder-of-renal-urinary-bladder-system-failure",
+    "title": "Implantable LC Passive Resonance Based Therapeutic Device for the Treatment of Neural Disorder of Renal (Urinary Bladder) System Failure",
+    "authors": "Md. Samiul Alam¹, Meher, Muhammad Muntasirul², and Md. Mohammad, S.S³",
+    "affiliations": "¹School of Engineering, Science & Technology, Dept. of EEE, East Delta University (EDU), East Nasirabad, Khulshi, Chittagong-4209, Bangladesh (`samiulz.alam@gmail.com`); ²˒³Faculty of Engineering, Dept. of EEE, American International University-Bangladesh (AIUB), Kemal Ataturk Avenue, Banani, Dhaka-1213, Bangladesh",
+    "publication": "Proceedings of the 2017 4th International Conference on Advances in Electrical Engineering (ICAEE), Dhaka, Bangladesh",
+    "year": 2017,
+    "doi": "",
+    "tldr": "- Problem: Neural disorders of the urinary bladder (e.g., overactive bladder, urine retention, urinary tract infection) are traditionally managed with medication (short-term relief, side effects) or catheterization (inconvenient, infection/kidney damage risk, loss of natural urination sensation).\n- Method: Proposes an implantable/wearable-coupled therapeutic system combining an external energizing coil, an LC series-resonant passive pressure/volume sensor, a bridge rectifier (`1BH62` diodes), an `LM555CM` timer-based Functional Electrical Stimulation (FES) pulse generator, a `BC807` intensity control stage, and a `1:37` step-up transformer.\n- Main results: Multisim simulations report microvolt/nanoampere stimulation outputs (`3.001 μV` / `60.02 nA` in Mode 1 and `5.189 μV` / `103.778 nA` in Mode 2) and waveform responses at `50 Hz` and `50 MHz`; a breadboard prototype measured on a GW Instek oscilloscope produces `772.9 Hz` pulses with `Vpp = 2.24 V`, `Vavg = 267 mV`, `1.50%` duty cycle, and `1.328 μs` rise time.\n- Why it matters: Demonstrates a low-cost, battery-less passive-resonance + 555-timer FES proof-of-concept for bladder stimulation, while highlighting the gap between breadboard discrete prototypes and miniaturized, biphasic, implantable bio-antenna systems.",
+    "structured_digest": {
+      "problem": "Neural disorders of the urinary bladder (e.g., overactive bladder, urine retention, urinary tract infection) are traditionally managed with medication (short-term relief, side effects) or catheterization (inconvenient, infection/kidney damage risk, loss of natural urination sensation).",
+      "method": "Proposes an implantable/wearable-coupled therapeutic system combining an external energizing coil, an LC series-resonant passive pressure/volume sensor, a bridge rectifier (`1BH62` diodes), an `LM555CM` timer-based Functional Electrical Stimulation (FES) pulse generator, a `BC807` intensity control stage, and a `1:37` step-up transformer.",
+      "result": "Multisim simulations report microvolt/nanoampere stimulation outputs (`3.001 μV` / `60.02 nA` in Mode 1 and `5.189 μV` / `103.778 nA` in Mode 2) and waveform responses at `50 Hz` and `50 MHz`; a breadboard prototype measured on a GW Instek oscilloscope produces `772.9 Hz` pulses with `Vpp = 2.24 V`, `Vavg = 267 mV`, `1.50%` duty cycle, and `1.328 μs` rise time.\n- Why it matters: Demonstrates a low-cost, battery-less passive-resonance + 555-timer FES proof-of-concept for bladder stimulation, while highlighting the gap between breadboard discrete prototypes and miniaturized, biphasic, implantable bio-antenna systems.",
+      "significance": "- Designed and demonstrated a portable, wireless-coupled Functional Electrical Stimulation (FES) therapeutic device based on an RLC series-resonance passive pressure sensor and an `LM555CM` timer IC for urinary bladder neural disorder treatment.\n- Integrated wireless energy transfer, passive pressure sensing, AC-to-DC rectification, pulse generation, intensity control, and step-up output stages into a unified circuit topology."
+    },
+    "archetype": {
+      "id": "ccs",
+      "name": "Current-Controlled Stimulator (CCS)",
+      "badge": "Current-Mode",
+      "color": "#3b82f6",
+      "description": "Current-DAC or current-source output stages delivering programmable biphasic/monophasic rectangular current pulses with active or passive charge balancing."
+    },
+    "technology": "Discrete / Board-Level PCB",
+    "voltage_compliance": "Not reported",
+    "supply_voltage": "Not reported",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "2",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "Bench Electrical (Dummy Load)",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Resonance Curve.",
+        "image": "papers/2017-implantable-lc-passive-resonance-based-therapeutic-device-for-the-treatment-of-neural-disorder-of-renal-urinary-bladder-system-failure/figures/figure_01.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Basic block diagram",
+        "image": "papers/2017-implantable-lc-passive-resonance-based-therapeutic-device-for-the-treatment-of-neural-disorder-of-renal-urinary-bladder-system-failure/figures/figure_03.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Series Resonant Circuit.",
+        "image": "papers/2017-implantable-lc-passive-resonance-based-therapeutic-device-for-the-treatment-of-neural-disorder-of-renal-urinary-bladder-system-failure/figures/figure_02.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Operation Mode 1",
+        "image": "papers/2017-implantable-lc-passive-resonance-based-therapeutic-device-for-the-treatment-of-neural-disorder-of-renal-urinary-bladder-system-failure/figures/figure_06.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Block diagram of the circuitry.",
+        "image": "papers/2017-implantable-lc-passive-resonance-based-therapeutic-device-for-the-treatment-of-neural-disorder-of-renal-urinary-bladder-system-failure/figures/figure_04.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Operation Mode 2",
+        "image": "papers/2017-implantable-lc-passive-resonance-based-therapeutic-device-for-the-treatment-of-neural-disorder-of-renal-urinary-bladder-system-failure/figures/figure_07.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Total circuitry a long with 555 timer ic as a pulse generator.",
+        "image": "papers/2017-implantable-lc-passive-resonance-based-therapeutic-device-for-the-treatment-of-neural-disorder-of-renal-urinary-bladder-system-failure/figures/figure_05.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "Simulated Output at 50Hz frequency energizing coil",
+        "image": "papers/2017-implantable-lc-passive-resonance-based-therapeutic-device-for-the-treatment-of-neural-disorder-of-renal-urinary-bladder-system-failure/figures/figure_08.png"
+      },
+      {
+        "figure_number": "9",
+        "caption": "Simulated Output at 50MHz frequency energizing the coil.",
+        "image": "papers/2017-implantable-lc-passive-resonance-based-therapeutic-device-for-the-treatment-of-neural-disorder-of-renal-urinary-bladder-system-failure/figures/figure_09.png"
+      },
+      {
+        "figure_number": "10",
+        "caption": "Picture of real time circuitry",
+        "image": "papers/2017-implantable-lc-passive-resonance-based-therapeutic-device-for-the-treatment-of-neural-disorder-of-renal-urinary-bladder-system-failure/figures/figure_10.png"
+      },
+      {
+        "figure_number": "11",
+        "caption": "wave shapes obtained from the Oscilloscope.",
+        "image": "papers/2017-implantable-lc-passive-resonance-based-therapeutic-device-for-the-treatment-of-neural-disorder-of-renal-urinary-bladder-system-failure/figures/figure_11.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2017-implantable-lc-passive-resonance-based-therapeutic-device-for-the-treatment-of-neural-disorder-of-renal-urinary-bladder-system-failure/analysis.md",
+    "paper_md_path": "papers/2017-implantable-lc-passive-resonance-based-therapeutic-device-for-the-treatment-of-neural-disorder-of-renal-urinary-bladder-system-failure/paper.md",
+    "pdf_path": "papers/2017-implantable-lc-passive-resonance-based-therapeutic-device-for-the-treatment-of-neural-disorder-of-renal-urinary-bladder-system-failure/paper.pdf"
+  },
+  {
+    "slug": "2017-in-vivo-tests-of-an-inductively-powered-miniaturized-neural-stimulator",
+    "title": "In-Vivo Tests of an Inductively Powered Miniaturized Neural Stimulator",
+    "authors": "Adam Khalifa^1, Yasha Karimi^2, Qihong Wang^3, Elliot Greenwald^3, Sherry Chiu^1, Milutin Stanaćević^2, Nitish Thakor^3, and Ralph Etienne-Cummings^1",
+    "affiliations": "^1 Department of Electrical and Computer Engineering, Johns Hopkins University, Baltimore, MD 21218; ^2 Department of Electrical and Computer Engineering, Stony Brook University, Stony Brook, NY 11794; ^3 Department of Biomedical Engineering, Johns Hopkins University, Baltimore, MD 21205",
+    "publication": "2017 IEEE International Symposium on Circuits and Systems (ISCAS)",
+    "year": 2017,
+    "doi": "10.1109/ISCAS.2017.8050557",
+    "tldr": "- **Problem:** Large-scale neural interfacing across distributed brain regions requires ultra-miniaturized, untethered implants, whereas existing wireless stimulators and ultrasonic \"neural dust\" prototypes remain bulky or suffer high bone attenuation.\n- **Method:** A fully analog, controller-free neural stimulator (\"microbead\") fabricated in 0.13 μm CMOS (180 μm × 180 μm) integrates an on-chip coil over the circuitry, a 3-stage ZVT charge-pump rectifier, a cascode beta-multiplier reference (BMR), an LDO (1.2 V), and a current/voltage-mode stimulator powered via a 1.7 GHz inductive link at 0.5 cm.\n- **Charge-balancing concept:** Proposes an autonomous, controller-free biphasic stimulation scheme using capacitive electrodes ($C_{dl}$-dominated) paired with a feedback transistor ($R_t$) in the linear/cutoff regions so that ON/OFF RF pulsing generates charge-balanced biphasic currents.\n- **Key result:** Bench measurements demonstrate 1.2 V regulated supply and 25 μA monophasic cathodic pulses at 1 Hz (50% duty cycle), 42% simulated rectifier PCE at 1.5 mA coil current / 30 kΩ load (10 μW quiescent power), and successful in-vivo sciatic nerve stimulation in an anesthetized rat (1 Hz and 3 Hz, 35 dBm external TX) verified via leg-twitch optical flow and tibialis anterior EMG.",
+    "structured_digest": {
+      "problem": "Large-scale neural interfacing across distributed brain regions requires ultra-miniaturized, untethered implants, whereas existing wireless stimulators and ultrasonic \"neural dust\" prototypes remain bulky or suffer high bone attenuation.",
+      "method": "A fully analog, controller-free neural stimulator (\"microbead\") fabricated in 0.13 μm CMOS (180 μm × 180 μm) integrates an on-chip coil over the circuitry, a 3-stage ZVT charge-pump rectifier, a cascode beta-multiplier reference (BMR), an LDO (1.2 V), and a current/voltage-mode stimulator powered via a 1.7 GHz inductive link at 0.5 cm.\n- **Charge-balancing concept:** Proposes an autonomous, controller-free biphasic stimulation scheme using capacitive electrodes ($C_{dl}$-dominated) paired with a feedback transistor ($R_t$) in the linear/cutoff regions so that ON/OFF RF pulsing generates charge-balanced biphasic currents.\n- **Key result:** Bench measurements demonstrate 1.2 V regulated supply and 25 μA monophasic cathodic pulses at 1 Hz (50% duty cycle), 42% simulated rectifier PCE at 1.5 mA coil current / 30 kΩ load (10 μW quiescent power), and successful in-vivo sciatic nerve stimulation in an anesthetized rat (1 Hz and 3 Hz, 35 dBm external TX) verified via leg-twitch optical flow and tibialis anterior EMG.",
+      "result": "- **Die area & quiescent power:** 180 μm × 180 μm (0.0324 mm²) in 0.13 μm CMOS; non-stimulation quiescent power consumption measured at 10 μW.\n- **Simulated rectifier & coil performance:** 42% PCE at 1.7 GHz (1.5 mA coil current, 30 kΩ load). HFSS simulations show on-chip coil $Q$ drops from ~10.6 (at 2.4 GHz, standalone) to ~2.45 (with underlying shields and capacitors).\n- **Bench stimulation waveforms (Fig. 2):** Clean 1.2 V regulated supply pulses and 25 μA monophasic cathodic current pulses at 1 Hz (50% duty cycle).",
+      "significance": "- Introduces the smallest wirelessly powered neural stimulator implant reported to date at the time of publication (180 μm × 180 μm in 0.13 μm CMOS).\n- Integrates the receiving on-chip coil directly above the active CMOS circuitry using 8 metal layers with intermediate grounded shields and MIM capacitors.\n- Proposes a controller-free, autonomous charge-balanced biphasic stimulation method combining capacitive electrodes with a feedback transistor ($R_t$)."
+    },
+    "archetype": {
+      "id": "vcs",
+      "name": "Voltage-Controlled Stimulator (VCS)",
+      "badge": "Voltage-Mode",
+      "color": "#8b5cf6",
+      "description": "Direct voltage-pulse stimulation, active pulse-clamp discharge, or H-bridge switched stimulus drivers."
+    },
+    "technology": "0.13 µm CMOS",
+    "voltage_compliance": "Not reported",
+    "supply_voltage": "Not reported",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "In-Vivo Biological",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "A 3D drawing of (a) the scattered beads in the cerebral cortex and,(b) the planned packaged wirelessly powered microbead.",
+        "image": "papers/2017-in-vivo-tests-of-an-inductively-powered-miniaturized-neural-stimulator/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Measured voltage and current stimulation waveforms.",
+        "image": "papers/2017-in-vivo-tests-of-an-inductively-powered-miniaturized-neural-stimulator/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Electrode-tissue interface model.",
+        "image": "papers/2017-in-vivo-tests-of-an-inductively-powered-miniaturized-neural-stimulator/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Detailed circuit diagram of the entire system with the external coil.",
+        "image": "papers/2017-in-vivo-tests-of-an-inductively-powered-miniaturized-neural-stimulator/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Micrograph of the microbead with its metal layer stacking.",
+        "image": "papers/2017-in-vivo-tests-of-an-inductively-powered-miniaturized-neural-stimulator/figures/figure_05.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "EMG response to voltage-mode stimulation.",
+        "image": "papers/2017-in-vivo-tests-of-an-inductively-powered-miniaturized-neural-stimulator/figures/figure_08.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "HFSS simulation showing the quality factor of the microbead on-chip coil (left) without and (right) with the capacitors and shields beneathit.",
+        "image": "papers/2017-in-vivo-tests-of-an-inductively-powered-miniaturized-neural-stimulator/figures/figure_06.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Picture of the anesthetized rat during stimulation. The picture onthe right shows the leg twitching.",
+        "image": "papers/2017-in-vivo-tests-of-an-inductively-powered-miniaturized-neural-stimulator/figures/figure_07.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2017-in-vivo-tests-of-an-inductively-powered-miniaturized-neural-stimulator/analysis.md",
+    "paper_md_path": "papers/2017-in-vivo-tests-of-an-inductively-powered-miniaturized-neural-stimulator/paper.md",
+    "pdf_path": "papers/2017-in-vivo-tests-of-an-inductively-powered-miniaturized-neural-stimulator/paper.pdf"
+  },
+  {
     "slug": "2017-intraneural-active-probe-for-bidirectional-peripheral-nerve-interface",
     "title": "Intraneural Active Probe for Bidirectional Peripheral Nerve Interface",
     "authors": "Marco Ballini, Joonsung Bae, Nicola Marrocco, Rik Verplancke, David Schaubroeck, Dieter Cuypers, Maarten Cauwe, John O’Callaghan, Ahmed Fahmy, Nima Maghari, Rizwan Bashirullah, Chris Van Hoof, Nick Van Helleputte, Maaike Op de Beeck, Dries Braeken, Srinjoy Mitra",
@@ -23001,6 +23422,256 @@
     "analysis_path": "papers/2017-intraneural-active-probe-for-bidirectional-peripheral-nerve-interface/analysis.md",
     "paper_md_path": "papers/2017-intraneural-active-probe-for-bidirectional-peripheral-nerve-interface/paper.md",
     "pdf_path": "papers/2017-intraneural-active-probe-for-bidirectional-peripheral-nerve-interface/paper.pdf"
+  },
+  {
+    "slug": "2017-live-demo-platform-for-closed-loop-neuromodulation-based-on-dual-mode-biosignals",
+    "title": "Live Demo: Platform for Closed Loop Neuromodulation Based on Dual Mode Biosignals",
+    "authors": "Khalid B. Mirza, Krzysztof Wildner, Nishanth Kulasekeram, Simon Cork, Stephen Bloom, Konstantin Nikolic, and Christofer Toumazou",
+    "affiliations": "1. Department of Electrical and Electronic Engineering, Imperial College London, SW7 2BT, UK (K. B. Mirza, K. Wildner, N. Kulasekeram, K. Nikolic, C. Toumazou); 2. Dep. of Investigative Medicine, Imperial College London, W12 0NN, UK (S. Cork, S. Bloom). Email: k.nikolic@imperial.ac.uk",
+    "publication": "2017 IEEE Biomedical Circuits and Systems Conference (BioCAS)",
+    "year": 2017,
+    "doi": "10.1109/BIOCAS.2017.8325100",
+    "tldr": "- Demonstrates a closed-loop peripheral nerve stimulation (PNS) prototyping platform that combines electrical (compound action potential, CAP) and chemical (extracellular pH) neural signal recording using the same iridium oxide (IrOx) electrode type.\n- Assigns distinct control roles to each modality: chemical signals (pH) determine when to initiate stimulation, while electrical CAPs determine how much to stimulate (dosage/fibre-type thresholds).\n- Built around an in-house custom multi-channel analogue amplifier IC and evaluation PCB, an in-house stimulator evaluation board, two NI-DAQ USB-6212 modules, and a MATLAB-based PCA decision algorithm running on a laptop with an interactive GUI.\n- Showcased in the context of Vagus Nerve Stimulation (VNS) for obesity therapy using a saline-bath nerve phantom driven by signals derived from in vivo gastric vagus nerve recordings following cholecystokinin (CCK) injection.",
+    "structured_digest": {
+      "problem": "Implantable closed-loop neuromodulation on the peripheral nervous system (PNS)—for conditions such as epilepsy, depression, and appetite regulation—improves therapeutic efficacy and patient compliance compared to open-loop stimulation [1]. However, any closed-loop stimulation therapy must reliably answer two fundamental control questions: when to initiate stimulation and how much stimulation (dosage) to deliver.",
+      "method": "- Dual-mode sensing (IrOx electrodes): Iridium oxide (`IrOx-1`, `IrOx-2`) and platinum (`Pt-1`, `Pt-2`) electrodes interface with a saline bath phantom that mimics the nerve's electrical CAP and chemical pH environment.\n- Custom analogue front-end (Amplifier EVAL Board): An in-house multi-channel analogue IC and evaluation PCB records both electrical CAP and chemical pH signals from the IrOx electrodes.\n- Data acquisition and dual-branch processing (NI-DAQ USB-6212 + Laptop/MATLAB):",
+      "result": "- End-to-end closed-loop operation in a saline-bath benchtop setup using in vivo-derived CCK vagus nerve pH and CAP recordings as well as live chemical perturbations (adding a drop of acid).\n- Real-time interactive GUI control over fibre-type selection (A, B, C), stimulation waveforms, and visualization of physiological biomarkers (heart rate, pH, CAP).",
+      "significance": "- Demonstration of a novel dual-mode closed-loop neuromodulation feedback mechanism combining electrical (CAP) and chemical (pH) neural signal recording using the same IrOx sensor type.\n- Functional separation of control roles: chemical signals initiate stimulation (when), while electrical CAP signals determine stimulation dosage (how much)."
+    },
+    "archetype": {
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
+    },
+    "technology": "Discrete / Board-Level PCB",
+    "voltage_compliance": "Not reported",
+    "supply_voltage": "Not reported",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "In-Vivo Biological",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Block Diagram and Demo Setup: recording of electrical and chemicalsignals from saline bath, processing platform to determine when and howmuch to stimulate (e.g. thresholds for different ﬁbre types) and stimulator.",
+        "image": "papers/2017-live-demo-platform-for-closed-loop-neuromodulation-based-on-dual-mode-biosignals/figures/figure_01.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2017-live-demo-platform-for-closed-loop-neuromodulation-based-on-dual-mode-biosignals/analysis.md",
+    "paper_md_path": "papers/2017-live-demo-platform-for-closed-loop-neuromodulation-based-on-dual-mode-biosignals/paper.md",
+    "pdf_path": "papers/2017-live-demo-platform-for-closed-loop-neuromodulation-based-on-dual-mode-biosignals/paper.pdf"
+  },
+  {
+    "slug": "2017-live-demonstration-a-wirelessly-powered-highly-miniaturized-neural-stimulator",
+    "title": "Live demonstration: A Wirelessly Powered Highly Miniaturized Neural Stimulator",
+    "authors": "Adam Khalifa¹, Sherry Chiu¹, Yasha Karimi², Milutin Stanaćević², and Ralph Etienne-Cummings¹",
+    "affiliations": "¹Department of Electrical and Computer Engineering, Johns Hopkins University, Baltimore, Maryland 21218; ²Department of Electrical and Computer Engineering, Stony Brook University, Stony Brook, New York 11794",
+    "publication": "IEEE International Symposium on Circuits and Systems (ISCAS)",
+    "year": 2017,
+    "doi": "",
+    "tldr": "- Problem: Large-scale neural recording and stimulation across distributed brain sites at varying depths requires ultra-miniaturized, free-floating wireless implants that avoid bulky wiring and packaging.\n- Method: The authors realize a single-chip neural stimulator (\"microbead\") in a 0.13 μm CMOS process integrating an on-chip receiving (Rx) coil, power harvesting circuitry, and current driver within a 180 μm × 180 μm footprint, powered via an 800 MHz–2 GHz near-field inductive link.\n- Tx & Beamforming: A 0.8 mm thinned FR4 single-turn Tx coil (2.4 GHz SRF) with a 2-capacitor L-match network (50 Ω) and directly soldered SMA cable is paired with a phased coil array to focus the RF energy beam and reduce transmitted power below FCC SAR limits.\n- Demonstration: Two microbead variants (external Rx coil vs. on-chip Rx coil) are wirebonded to PCBs and connected to a silicon integrate-and-fire neuron whose action-potential firing rate increases with higher Tx power or closer coil proximity.",
+    "structured_digest": {
+      "problem": "Large-scale neural recording and stimulation across distributed brain sites at varying depths requires ultra-miniaturized, free-floating wireless implants that avoid bulky wiring and packaging.",
+      "method": "The authors realize a single-chip neural stimulator (\"microbead\") in a 0.13 μm CMOS process integrating an on-chip receiving (Rx) coil, power harvesting circuitry, and current driver within a 180 μm × 180 μm footprint, powered via an 800 MHz–2 GHz near-field inductive link.\n- Tx & Beamforming: A 0.8 mm thinned FR4 single-turn Tx coil (2.4 GHz SRF) with a 2-capacitor L-match network (50 Ω) and directly soldered SMA cable is paired with a phased coil array to focus the RF energy beam and reduce transmitted power below FCC SAR limits.\n- Demonstration: Two microbead variants (external Rx coil vs. on-chip Rx coil) are wirebonded to PCBs and connected to a silicon integrate-and-fire neuron whose action-potential firing rate increases with higher Tx power or closer coil proximity.",
+      "result": "- Successfully realized a functional 180 μm × 180 μm wirelessly powered neural stimulator in 0.13 μm CMOS, described as the smallest wirelessly powered neural implant to date (as of 2017).\n- Demonstrated wireless power transfer across 800 MHz–2 GHz using a custom low-parasitic FR4 Tx coil (SRF = 2.4 GHz) and an L-match network.\n- Identified that a simple 2-coil link exceeds FCC SAR limits due to the ultra-small Rx coil size, motivating the inclusion of a phased coil array to focus energy and reduce transmitted power.",
+      "significance": "- Demonstration of the smallest wirelessly powered neural implant to date (180 μm × 180 μm in 0.13 μm CMOS), integrating an on-chip Rx coil, harvesting circuit, and current driver on a single ASIC.\n- Design and parasitic-minimization of a single-turn FR4 Tx coil (0.8 mm thick, substrate removed between traces, direct-soldered SMA cable, 2-capacitor L-match) achieving a 2.4 GHz SRF for 800 MHz–2 GHz operation."
+    },
+    "archetype": {
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
+    },
+    "technology": "0.13 µm CMOS",
+    "voltage_compliance": "Not reported",
+    "supply_voltage": "Not reported",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "In-Vivo Biological",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "(a) Two versions of the neural implant. Each die includes threemicrobeads. (b) The Tx coil. (c) The setup for the live demonstration of thesilicon neuron stimulation.",
+        "image": "papers/2017-live-demonstration-a-wirelessly-powered-highly-miniaturized-neural-stimulator/figures/figure_01.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2017-live-demonstration-a-wirelessly-powered-highly-miniaturized-neural-stimulator/analysis.md",
+    "paper_md_path": "papers/2017-live-demonstration-a-wirelessly-powered-highly-miniaturized-neural-stimulator/paper.md",
+    "pdf_path": "papers/2017-live-demonstration-a-wirelessly-powered-highly-miniaturized-neural-stimulator/paper.pdf"
+  },
+  {
+    "slug": "2017-low-frequency-intracortical-electrical-stimulation-decreases-sensorimotor-cortex-hyperexcitability-in-the-acute-phase-of-ischemic-stroke",
+    "title": "Low-Frequency Intracortical Electrical Stimulation Decreases Sensorimotor Cortex Hyperexcitability in the Acute Phase of Ischemic Stroke",
+    "authors": "Rasmus K. Nielsen, Winnie Jensen",
+    "affiliations": "Department of Health Science and Technology, Aalborg University, 9220 Aalborg, Denmark",
+    "publication": "IEEE Transactions on Neural Systems and Rehabilitation Engineering",
+    "year": 2017,
+    "doi": "10.1109/TNSRE.2016.2610762",
+    "tldr": "- Problem: Following acute ischemic stroke, penumbral tissue experiences progressive hyperexcitability, excitotoxicity, and peri-infarct depolarizations (PIDs) over the first hours, expanding the necrotic ischemic core; existing electrical stimulation neuroprotection studies only assessed subacute/chronic outcomes, leaving acute-phase electrophysiological dynamics unknown.\n- Method: In 20 male Sprague-Dawley rats (17 analyzed after 3 surgical exclusions), photothrombotic stroke was induced through the central guiding tube of a 28-channel intracortical microelectrode array (IC MEA) in the left sensorimotor cortex, and low-frequency intracortical electrical stimulation (lf-ICES: 2 Hz, 50 μA, 0.2 ms cathodic-first biphasic pulses, eight 23-min blocks over 4 h) was applied immediately post-stroke while tracking sciatic-nerve-evoked cortical responses and tibialis EMG reflexes over 7 h.\n- Main result: Uninterrupted stroke (Control) caused significant cortical hyperexcitability—expanding responding cortical `Area` to 155.6 ± 25.8% of baseline (mean ± SD at P11), shifting the response center of gravity (`COG_Distance`) closer to the ischemic core, and increasing `Volume_PNR` (207.1 ± 63.2%), `Volume_MNR` (202.4 ± 63.8%), `Volume_TNR` (360.8 ± 203.6%), `Volume_DNR` (243.3 ± 82.3%), and `Volume_ENR` (172.7 ± 42.7%)—whereas lf-ICES (Intervention) prevented all significant cortical increases and persisted for 3 h post-stimulation, while significantly reducing `Reflex_AMP` (P1–P14 vs. B1).\n- Why it matters: Immediate acute-phase lf-ICES suppresses cortical hyperexcitability and modulates descending spinal drive (consistent with an LTD-like mechanism), offering a potential neuroprotective bridge to extend the therapeutic window for thrombolytic agents like rtPA.",
+    "structured_digest": {
+      "problem": "Following acute ischemic stroke, penumbral tissue experiences progressive hyperexcitability, excitotoxicity, and peri-infarct depolarizations (PIDs) over the first hours, expanding the necrotic ischemic core; existing electrical stimulation neuroprotection studies only assessed subacute/chronic outcomes, leaving acute-phase electrophysiological dynamics unknown.",
+      "method": "In 20 male Sprague-Dawley rats (17 analyzed after 3 surgical exclusions), photothrombotic stroke was induced through the central guiding tube of a 28-channel intracortical microelectrode array (IC MEA) in the left sensorimotor cortex, and low-frequency intracortical electrical stimulation (lf-ICES: 2 Hz, 50 μA, 0.2 ms cathodic-first biphasic pulses, eight 23-min blocks over 4 h) was applied immediately post-stroke while tracking sciatic-nerve-evoked cortical responses and tibialis EMG reflexes over 7 h.",
+      "result": "Uninterrupted stroke (Control) caused significant cortical hyperexcitability—expanding responding cortical `Area` to 155.6 ± 25.8% of baseline (mean ± SD at P11), shifting the response center of gravity (`COG_Distance`) closer to the ischemic core, and increasing `Volume_PNR` (207.1 ± 63.2%), `Volume_MNR` (202.4 ± 63.8%), `Volume_TNR` (360.8 ± 203.6%), `Volume_DNR` (243.3 ± 82.3%), and `Volume_ENR` (172.7 ± 42.7%)—whereas lf-ICES (Intervention) prevented all significant cortical increases and persisted for 3 h post-stimulation, while significantly reducing `Reflex_AMP` (P1–P14 vs. B1).\n- Why it matters: Immediate acute-phase lf-ICES suppresses cortical hyperexcitability and modulates descending spinal drive (consistent with an LTD-like mechanism), offering a potential neuroprotective bridge to extend the therapeutic window for thrombolytic agents like rtPA.",
+      "significance": "- Demonstrated in vivo that immediate acute-phase low-frequency intracortical electrical stimulation (lf-ICES: 2 Hz, 50 μA, 0.2 ms) suppresses the spread and magnitude of sensorimotor cortex hyperexcitability following photothrombotic ischemic stroke.\n- Established a 7-hour acute electrophysiological tracking protocol using a 28-channel IC MEA with a central photothrombosis guiding tube and 2D spatial-temporal global feature mapping (`Area`, `COG_Distance`, `Volume_`)."
+    },
+    "archetype": {
+      "id": "ccs",
+      "name": "Current-Controlled Stimulator (CCS)",
+      "badge": "Current-Mode",
+      "color": "#3b82f6",
+      "description": "Current-DAC or current-source output stages delivering programmable biphasic/monophasic rectangular current pulses with active or passive charge balancing."
+    },
+    "technology": "CMOS (Integrated Circuit)",
+    "voltage_compliance": "Not reported",
+    "supply_voltage": "Not reported",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "28",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "In-Vivo Biological",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "(A) The rats were instrumented with a cuff electrode around the sciatic nerve and an EMG needle-electrode within the tibialis muscle ofthe right hindlimb. The IC MEA was implanted in the hindlimb area of the left sens...",
+        "image": "papers/2017-low-frequency-intracortical-electrical-stimulation-decreases-sensorimotor-cortex-hyperexcitability-in-the-acute-phase-of-ischemic-stroke/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Conceptual ﬁgure displaying how global features were obtained from the 2D neural response maps. (A) Maps depicting the PNR of thesensorimotor cortex to sciatic nerve stimulation. From left to right, examples of maps o...",
+        "image": "papers/2017-low-frequency-intracortical-electrical-stimulation-decreases-sensorimotor-cortex-hyperexcitability-in-the-acute-phase-of-ischemic-stroke/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Area was signiﬁcantly increased for Control group for recordingsession P7 - P14 compared to B1. Between-group analysis showedthat Area within the different phases was not signiﬁcantly differentbetween Control and Inte...",
+        "image": "papers/2017-low-frequency-intracortical-electrical-stimulation-decreases-sensorimotor-cortex-hyperexcitability-in-the-acute-phase-of-ischemic-stroke/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "The COG_Distance was signiﬁcantly decreased for Control groupfor recording session P4, P5, and P7 - P14 compared to B1. For ﬁgurelegends, see Fig. 3.",
+        "image": "papers/2017-low-frequency-intracortical-electrical-stimulation-decreases-sensorimotor-cortex-hyperexcitability-in-the-acute-phase-of-ischemic-stroke/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "(C) shows the Volume of TNR (Volume_ T N R) forControl and Intervention group. Recording session was a",
+        "image": "papers/2017-low-frequency-intracortical-electrical-stimulation-decreases-sensorimotor-cortex-hyperexcitability-in-the-acute-phase-of-ischemic-stroke/figures/figure_05.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "(A) shows the Reﬂex_AM P for Control and Inter-vention group. Recording session was a signiﬁcant maineffect for Reﬂex_AM P for Intervention group (F(2.581,20.651) =8.991, p = 0.001) but not for Control group (F(2.608,...",
+        "image": "papers/2017-low-frequency-intracortical-electrical-stimulation-decreases-sensorimotor-cortex-hyperexcitability-in-the-acute-phase-of-ischemic-stroke/figures/figure_06.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2017-low-frequency-intracortical-electrical-stimulation-decreases-sensorimotor-cortex-hyperexcitability-in-the-acute-phase-of-ischemic-stroke/analysis.md",
+    "paper_md_path": "papers/2017-low-frequency-intracortical-electrical-stimulation-decreases-sensorimotor-cortex-hyperexcitability-in-the-acute-phase-of-ischemic-stroke/paper.md",
+    "pdf_path": "papers/2017-low-frequency-intracortical-electrical-stimulation-decreases-sensorimotor-cortex-hyperexcitability-in-the-acute-phase-of-ischemic-stroke/paper.pdf"
+  },
+  {
+    "slug": "2017-neural-stimulation-interface-with-ultra-low-power-signal-conditioning-circuit-for-fully-implantable-cochlear-implants",
+    "title": "Neural Stimulation Interface with Ultra-Low Power Signal Conditioning Circuit for Fully-Implantable Cochlear Implants",
+    "authors": "Hasan Uluşan, Salar Chamanian, Özge Zorlu, Ali Muhtaroğlu, Haluk Külah",
+    "affiliations": "¹Department of Electrical and Electronics Engineering, METU, Ankara, Turkey; ²Mikro Biyosistemler AŞ, Ankara, Turkey; ³Department of Electrical and Electronics Engineering, METU-Northern Cyprus Campus, Güzelyurt, Mersin 10, Turkey",
+    "publication": "2017 IEEE Biomedical Circuits and Systems Conference (BioCAS)",
+    "year": 2017,
+    "doi": "10.1109/BIOCAS.2017.8325229",
+    "tldr": "- **Problem:** Fully-implantable cochlear implants (FICIs) require ultra-low-power front-end signal conditioning and biphasic neural stimulation to overcome limited implanted energy storage and eliminate external speech processors.\n- **Method:** Replaces power-hungry bandpass filter banks and separate compression stages with an 8-channel piezoelectric (PZT) cantilever sensor array, power-gated 5-stage subthreshold logarithmic amplifiers (LAs) with offset cancellation, 2-transistor full-wave envelope detectors, a 3.3 V voltage-controlled current source, and a 7–10 V HV switch matrix implementing Continuous Interleaved Sampling (CIS).\n- **Main result:** Fabricated in 180 nm HV CMOS (1.5 mm × 1.5 mm die), the front-end signal conditioning unit dissipates 51.2 μW (LA average power 2.8 μW) and the 8-channel stimulator dissipates 667.2 μW total when delivering 110 μA, 50 μs biphasic pulses at 1000 pulses/s into an artificial neural load ($R_s = 3\\text{ k}\\Omega$, $C_d = 10\\text{ nF}$).\n- **Significance:** Demonstrates simultaneous amplification and 40 dB-to-12 dB logarithmic compression up to 5 kHz in a single subthreshold LA stage, achieving one of the lowest reported front-end and total stimulator power budgets for biphasic cochlear stimulation.",
+    "structured_digest": {
+      "problem": "Fully-implantable cochlear implants (FICIs) require ultra-low-power front-end signal conditioning and biphasic neural stimulation to overcome limited implanted energy storage and eliminate external speech processors.",
+      "method": "Replaces power-hungry bandpass filter banks and separate compression stages with an 8-channel piezoelectric (PZT) cantilever sensor array, power-gated 5-stage subthreshold logarithmic amplifiers (LAs) with offset cancellation, 2-transistor full-wave envelope detectors, a 3.3 V voltage-controlled current source, and a 7–10 V HV switch matrix implementing Continuous Interleaved Sampling (CIS).",
+      "result": "Fabricated in 180 nm HV CMOS (1.5 mm × 1.5 mm die), the front-end signal conditioning unit dissipates 51.2 μW (LA average power 2.8 μW) and the 8-channel stimulator dissipates 667.2 μW total when delivering 110 μA, 50 μs biphasic pulses at 1000 pulses/s into an artificial neural load ($R_s = 3\\text{ k}\\Omega$, $C_d = 10\\text{ nF}$).",
+      "significance": "Demonstrates simultaneous amplification and 40 dB-to-12 dB logarithmic compression up to 5 kHz in a single subthreshold LA stage, achieving one of the lowest reported front-end and total stimulator power budgets for biphasic cochlear stimulation."
+    },
+    "archetype": {
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
+    },
+    "technology": "180 nm high-voltage CMOS",
+    "voltage_compliance": "Not reported",
+    "supply_voltage": "Not reported",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "8",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "Bench Electrical (Dummy Load)",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Fully-implantable cochlear implant system architecture.",
+        "image": "papers/2017-neural-stimulation-interface-with-ultra-low-power-signal-conditioning-circuit-for-fully-implantable-cochlear-implants/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "(a) Logarithmic amplifier circuit with offset cancellation feedback from the last stage to the 2nd stage, (b) Amplifier stage design, with the 2nd stage additions for enhanced offset cancellation highlighted in red co...",
+        "image": "papers/2017-neural-stimulation-interface-with-ultra-low-power-signal-conditioning-circuit-for-fully-implantable-cochlear-implants/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "2-Transistor full-wave rectifier circuit.",
+        "image": "papers/2017-neural-stimulation-interface-with-ultra-low-power-signal-conditioning-circuit-for-fully-implantable-cochlear-implants/figures/figure_03.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Die micrograph of the designed and implemented FICI interface circuit.",
+        "image": "papers/2017-neural-stimulation-interface-with-ultra-low-power-signal-conditioning-circuit-for-fully-implantable-cochlear-implants/figures/figure_05.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Output voltage variation of the logarithmic amplifier with respect to the input peak voltage at different frequencies.",
+        "image": "papers/2017-neural-stimulation-interface-with-ultra-low-power-signal-conditioning-circuit-for-fully-implantable-cochlear-implants/figures/figure_06.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "(a) Switch matrix utilized at Electrode 1, and (b) generated biphasic stimulation current.",
+        "image": "papers/2017-neural-stimulation-interface-with-ultra-low-power-signal-conditioning-circuit-for-fully-implantable-cochlear-implants/figures/figure_04.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Generated neural stimulation current with 50 μs of biphasic pulses for 1 mV of input sensor voltage.",
+        "image": "papers/2017-neural-stimulation-interface-with-ultra-low-power-signal-conditioning-circuit-for-fully-implantable-cochlear-implants/figures/figure_07.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": "1",
+        "caption": "Power consumption of the FICI interface circuit.",
+        "image": "papers/2017-neural-stimulation-interface-with-ultra-low-power-signal-conditioning-circuit-for-fully-implantable-cochlear-implants/tables/table_01.png",
+        "md_file": "papers/2017-neural-stimulation-interface-with-ultra-low-power-signal-conditioning-circuit-for-fully-implantable-cochlear-implants/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2017-neural-stimulation-interface-with-ultra-low-power-signal-conditioning-circuit-for-fully-implantable-cochlear-implants/analysis.md",
+    "paper_md_path": "papers/2017-neural-stimulation-interface-with-ultra-low-power-signal-conditioning-circuit-for-fully-implantable-cochlear-implants/paper.md",
+    "pdf_path": "papers/2017-neural-stimulation-interface-with-ultra-low-power-signal-conditioning-circuit-for-fully-implantable-cochlear-implants/paper.pdf"
   },
   {
     "slug": "2017-rail-to-rail-input-dual-radio-64-channel-closed-loop-neurostimulator",
@@ -23177,6 +23848,73 @@
     "analysis_path": "papers/2017-rail-to-rail-input-dual-radio-64-channel-closed-loop-neurostimulator/analysis.md",
     "paper_md_path": "papers/2017-rail-to-rail-input-dual-radio-64-channel-closed-loop-neurostimulator/paper.md",
     "pdf_path": "papers/2017-rail-to-rail-input-dual-radio-64-channel-closed-loop-neurostimulator/paper.pdf"
+  },
+  {
+    "slug": "2017-sliding-mode-control-for-functional-electrical-stimulation-of-a-musculoskeletal-model",
+    "title": "Sliding mode Control for Functional Electrical Stimulation of a musculoskeletal model",
+    "authors": "Houda Barbouch, José Gonzalez-Vargas, José Luis Pons, Nahla Khraief-Hadded, Safya Belghith",
+    "affiliations": "Université de Tunis El Manar, Ecole Nationale d'Ingénieurs de Tunis, Laboratoire RISC, 1002, Tunis, Tunisie (Barbouch, Khraief-Hadded, Belghith); Cajal Institute, Neural Rehabilitation Group, Consejo Superior de Investigaciones Científicas, Madrid, Espagne (Gonzalez-Vargas, Pons)",
+    "publication": "2017 International Conference on Advanced Systems and Electric Technologies (IC_ASET)",
+    "year": 2017,
+    "doi": "",
+    "tldr": "- **Problem:** Controlling human limb movements via Functional Electrical Stimulation (FES) is challenging due to time-varying musculoskeletal dynamics, muscle redundancy, strong nonlinearity, response latency, and muscle fatigue.\n- **Method:** The authors model a 1-DoF planar elbow joint actuated by two antagonistic Hill-type muscles (biceps long head and triceps lateral head) and compare a closed-loop Proportional-Derivative (PD) controller against a first-order Sliding Mode Controller (SMC) in MATLAB.\n- **Main result:** Across three sinusoidal elbow trajectory amplitudes ($\\pi/2$, $\\pi/3$, and $\\pi/4$ rad) at fixed 40 Hz frequency and 15 mA current (pulse width 0–400 $\\mu$s), SMC consistently achieves lower root-mean-square (RMS) tracking error than PD (e.g., 0.0268 rad vs. 0.0366 rad for $90^\\circ$–$0^\\circ$ flexion-extension).\n- **Significance:** Establishes a baseline simulation comparison showing first-order SMC outperforms Ziegler-Nichols-tuned PD for single-joint FES trajectory tracking, motivating future robustness studies under muscle fatigue.",
+    "structured_digest": {
+      "problem": "Controlling human limb movements via Functional Electrical Stimulation (FES) is challenging due to time-varying musculoskeletal dynamics, muscle redundancy, strong nonlinearity, response latency, and muscle fatigue.",
+      "method": "The authors model a 1-DoF planar elbow joint actuated by two antagonistic Hill-type muscles (biceps long head and triceps lateral head) and compare a closed-loop Proportional-Derivative (PD) controller against a first-order Sliding Mode Controller (SMC) in MATLAB.",
+      "result": "Across three sinusoidal elbow trajectory amplitudes ($\\pi/2$, $\\pi/3$, and $\\pi/4$ rad) at fixed 40 Hz frequency and 15 mA current (pulse width 0–400 $\\mu$s), SMC consistently achieves lower root-mean-square (RMS) tracking error than PD (e.g., 0.0268 rad vs. 0.0366 rad for $90^\\circ$–$0^\\circ$ flexion-extension).",
+      "significance": "Establishes a baseline simulation comparison showing first-order SMC outperforms Ziegler-Nichols-tuned PD for single-joint FES trajectory tracking, motivating future robustness studies under muscle fatigue."
+    },
+    "archetype": {
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
+    },
+    "technology": "CMOS (Integrated Circuit)",
+    "voltage_compliance": "Not reported",
+    "supply_voltage": "Not reported",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "Bench Electrical",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Schematic representation of the musculoskeletal model of the elbow joint.",
+        "image": "papers/2017-sliding-mode-control-for-functional-electrical-stimulation-of-a-musculoskeletal-model/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Themusculoskeletal model (a) comprises (b) an activation dynamics, and (c) contraction dynamics part",
+        "image": "papers/2017-sliding-mode-control-for-functional-electrical-stimulation-of-a-musculoskeletal-model/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Control strategies applied to the human arm",
+        "image": "papers/2017-sliding-mode-control-for-functional-electrical-stimulation-of-a-musculoskeletal-model/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "The simulation results of FES Controller: PD for the flexion extension of forearm from 90° to 0°.",
+        "image": "papers/2017-sliding-mode-control-for-functional-electrical-stimulation-of-a-musculoskeletal-model/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "The simulation results of FES Controller: SMC for the flexion extension of forearm joint from 90° to 0°",
+        "image": "papers/2017-sliding-mode-control-for-functional-electrical-stimulation-of-a-musculoskeletal-model/figures/figure_05.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2017-sliding-mode-control-for-functional-electrical-stimulation-of-a-musculoskeletal-model/analysis.md",
+    "paper_md_path": "papers/2017-sliding-mode-control-for-functional-electrical-stimulation-of-a-musculoskeletal-model/paper.md",
+    "pdf_path": "papers/2017-sliding-mode-control-for-functional-electrical-stimulation-of-a-musculoskeletal-model/paper.pdf"
   },
   {
     "slug": "2018-a-0-13-mu-text-m-cmos-soc-for-simultaneous-multichannel-optogenetics-and-neural-recording",
@@ -23417,6 +24155,120 @@
     "analysis_path": "papers/2018-a-13-m-cmos-soc-for-simultaneous-multichannel-optogenetics-and-electrophysiological-brain-recording/analysis.md",
     "paper_md_path": "papers/2018-a-13-m-cmos-soc-for-simultaneous-multichannel-optogenetics-and-electrophysiological-brain-recording/paper.md",
     "pdf_path": "papers/2018-a-13-m-cmos-soc-for-simultaneous-multichannel-optogenetics-and-electrophysiological-brain-recording/paper.pdf"
+  },
+  {
+    "slug": "2018-a-15-channel-30-v-neural-stimulator-for-spinal-cord-repair",
+    "title": "A 15-Channel 30-V Neural Stimulator for Spinal Cord Repair",
+    "authors": "Yonghong Tao and Andreas Hierlemann",
+    "affiliations": "Bio Engineering Laboratory, Department of Biosystems Science and Engineering, ETH Zurich, 4058 Basel, Switzerland",
+    "publication": "IEEE Transactions on Very Large Scale Integration (VLSI) Systems",
+    "year": 2018,
+    "doi": "10.1109/TVLSI.2018.2832051",
+    "tldr": "- Problem: Implantable neural stimulators for spinal cord injury repair require high voltage compliance (up to 30 V), high current precision, minimal channel-to-channel mismatch, fast settling without overshoot/undershoot, and rapid, flexible active charge balancing to prevent tissue and electrode damage.\n- Method: A 15-channel, 30-V current-mode neural stimulator in 0.18-μm HV CMOS uses LV transistors protected by DMOS devices, a high-voltage source-switching 6-bit IDAC (3.15-mA full-scale, 50-μA LSB), a single time-multiplexed trimming IDAC with per-channel dynamic current copiers, a digitally assisted edge-triggered level-shifting scheme to preserve pulsewidth, and an ADC-based active charge balancer driven by an off-chip digital PI controller controlling 8-bit auxiliary IDACs.\n- Results: The 3.8 mm × 2.8 mm chip achieves 28-V maximum voltage compliance (~1-V headroom per P-IDAC/N-IDAC), 10-bit linearity (INL within ±0.03 LSB for the 6-bit IDAC), 0.49% P/N full-scale current mismatch, 0.32-μs (1%) settling time with no overshoot/undershoot or HCI degradation, and fast active charge-balancing convergence (within ±100 mV safety limits from the first pulse) in rat in vivo tests.\n- Why it matters: Combines desktop-instrument-grade precision and 30-V compliance with low standby power (6 μA at 1.8 V, 5 μA at 30 V) and firmware-programmable PI charge balancing, enabling adaptable multi-channel spinal cord stimulation across diverse electrode geometries.",
+    "structured_digest": {
+      "problem": "Implantable neural stimulators for spinal cord injury repair require high voltage compliance (up to 30 V), high current precision, minimal channel-to-channel mismatch, fast settling without overshoot/undershoot, and rapid, flexible active charge balancing to prevent tissue and electrode damage.",
+      "method": "A 15-channel, 30-V current-mode neural stimulator in 0.18-μm HV CMOS uses LV transistors protected by DMOS devices, a high-voltage source-switching 6-bit IDAC (3.15-mA full-scale, 50-μA LSB), a single time-multiplexed trimming IDAC with per-channel dynamic current copiers, a digitally assisted edge-triggered level-shifting scheme to preserve pulsewidth, and an ADC-based active charge balancer driven by an off-chip digital PI controller controlling 8-bit auxiliary IDACs.",
+      "result": "The 3.8 mm × 2.8 mm chip achieves 28-V maximum voltage compliance (~1-V headroom per P-IDAC/N-IDAC), 10-bit linearity (INL within ±0.03 LSB for the 6-bit IDAC), 0.49% P/N full-scale current mismatch, 0.32-μs (1%) settling time with no overshoot/undershoot or HCI degradation, and fast active charge-balancing convergence (within ±100 mV safety limits from the first pulse) in rat in vivo tests.\n- Why it matters: Combines desktop-instrument-grade precision and 30-V compliance with low standby power (6 μA at 1.8 V, 5 μA at 30 V) and firmware-programmable PI charge balancing, enabling adaptable multi-channel spinal cord stimulation across diverse electrode geometries.",
+      "significance": "- Implemented a 15-channel, 30-V current-mode implantable neural stimulator in 0.18-μm HV CMOS with performance comparable to desktop instrumentation (10-bit linearity, 0.32-μs settling, 0.49% P/N mismatch).\n- Proposed a time-multiplexed single trimming IDAC with per-channel dynamic current copiers ($M_{\\text{cp}}, C_{\\text{cp}}$) to minimize channel-to-channel mismatch at low area/cost."
+    },
+    "archetype": {
+      "id": "hv_bcd",
+      "name": "High-Voltage BCD & Output Drivers",
+      "badge": "High-Voltage",
+      "color": "#f59e0b",
+      "description": "High-voltage BCD, DMOS, or stacked CMOS drivers providing >12V to 100V compliance for high-impedance microelectrodes and deep neural tissue."
+    },
+    "technology": "0.18 µm HV CMOS",
+    "voltage_compliance": "30 V",
+    "supply_voltage": "18 V",
+    "max_current": "3.15 mA",
+    "efficiency": "Not reported",
+    "num_channels": "15",
+    "charge_balancing": "Active (Active (ADC based))",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "3.8×2.8 mm²",
+    "standby_power": "Not reported",
+    "validation_model": "In-Vivo Biological",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Overall system architecture.",
+        "image": "papers/2018-a-15-channel-30-v-neural-stimulator-for-spinal-cord-repair/figures/figure_01.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Schematic of the dynamic level shifter (inside the P-IDAC).",
+        "image": "papers/2018-a-15-channel-30-v-neural-stimulator-for-spinal-cord-repair/figures/figure_03.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Schematic of the current stimulator.",
+        "image": "papers/2018-a-15-channel-30-v-neural-stimulator-for-spinal-cord-repair/figures/figure_02.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Schematic of the residual ampliﬁer.",
+        "image": "papers/2018-a-15-channel-30-v-neural-stimulator-for-spinal-cord-repair/figures/figure_06.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Pulsewidth reservation in level shifting (inside the P-IDAC).",
+        "image": "papers/2018-a-15-channel-30-v-neural-stimulator-for-spinal-cord-repair/figures/figure_04.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "PI controller for active charge balancing.",
+        "image": "papers/2018-a-15-channel-30-v-neural-stimulator-for-spinal-cord-repair/figures/figure_07.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Schematic of the HV regulator (inside the P-IDAC).",
+        "image": "papers/2018-a-15-channel-30-v-neural-stimulator-for-spinal-cord-repair/figures/figure_05.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "Closed-loop function of the PI controller.",
+        "image": "papers/2018-a-15-channel-30-v-neural-stimulator-for-spinal-cord-repair/figures/figure_08.png"
+      },
+      {
+        "figure_number": "10",
+        "caption": "IDAC INL plots for the neural stimulator.",
+        "image": "papers/2018-a-15-channel-30-v-neural-stimulator-for-spinal-cord-repair/figures/figure_10.png"
+      },
+      {
+        "figure_number": "11",
+        "caption": "Measured IDAC full-scale current versus output voltage.",
+        "image": "papers/2018-a-15-channel-30-v-neural-stimulator-for-spinal-cord-repair/figures/figure_11.png"
+      },
+      {
+        "figure_number": "9",
+        "caption": "Die photograph of the current stimulator.",
+        "image": "papers/2018-a-15-channel-30-v-neural-stimulator-for-spinal-cord-repair/figures/figure_09.png"
+      },
+      {
+        "figure_number": "12",
+        "caption": "Stimulator output waveform through a 3.6-k\u0002 resistor.",
+        "image": "papers/2018-a-15-channel-30-v-neural-stimulator-for-spinal-cord-repair/figures/figure_12.png"
+      },
+      {
+        "figure_number": "13",
+        "caption": "Waveform for active charge balancing during in vivo testing.",
+        "image": "papers/2018-a-15-channel-30-v-neural-stimulator-for-spinal-cord-repair/figures/figure_13.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": "I",
+        "caption": "Summary",
+        "image": "papers/2018-a-15-channel-30-v-neural-stimulator-for-spinal-cord-repair/tables/table_01.png",
+        "md_file": "papers/2018-a-15-channel-30-v-neural-stimulator-for-spinal-cord-repair/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2018-a-15-channel-30-v-neural-stimulator-for-spinal-cord-repair/analysis.md",
+    "paper_md_path": "papers/2018-a-15-channel-30-v-neural-stimulator-for-spinal-cord-repair/paper.md",
+    "pdf_path": "papers/2018-a-15-channel-30-v-neural-stimulator-for-spinal-cord-repair/paper.pdf"
   },
   {
     "slug": "2018-a-22-v-compliant-56-mu-w-twin-track-active-charge-balancing-enabling-100-charge-compensation-even-in-monophasic-and-36-amplitude-correction-in-bipha",
