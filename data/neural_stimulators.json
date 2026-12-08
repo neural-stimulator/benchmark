@@ -33289,6 +33289,339 @@
     "pdf_path": "papers/2021-active-charge-balancer-with-adaptive-3-3-v-to-38-v-supply-compliance-for-neural-stimulators/paper.pdf"
   },
   {
+    "slug": "2021-an-adaptive-converter-for-current-neural-stimulators-achieving-up-to-79-power-dissipation-reduction",
+    "title": "An Adaptive Converter for Current Neural Stimulators Achieving up to 79% Power Dissipation Reduction",
+    "authors": "Mert Koç¹, Salar Chamanian¹’, Halil Andaç Yiğit¹, Hasan Uluşan¹’, Haluk Külah¹’²",
+    "affiliations": "¹Department of Electrical and Electronics Engineering, METU, Ankara, Turkey; ²METU-MEMS Center, Ankara, Turkey; Currently with Department of Electrical and Computer Engineering, University of California San Diego, San Diego, CA, USA; Currently with Department of Biosystems Science and Engineering, ETH Zurich, Basel 4058, Switzerland",
+    "publication": "2021 IEEE International Symposium on Circuits and Systems (ISCAS)",
+    "year": 2021,
+    "doi": "10.1109/ISCAS51556.2021.9401284",
+    "tldr": "- Problem: Constant-current neural stimulators (CCS) require high voltage compliance (e.g., 12 V) for peak stimulation currents, causing large voltage headroom and power dissipation across the current-sink DAC at low and moderate stimulation currents.\n- Method: A 180 nm HV CMOS 3-stage bootstrapped cross-coupled charge pump (600 pF on-chip MIM flying capacitors, 1 mm² total area) dynamically adapts its output across 3.3 / 6 / 9 / 12 V from a single 3.3 V supply using stage-number selection (`Bit_1`, `Bit_2`) and pulse frequency modulation (PFM), driving a single-supply H-bridge + 7-bit DAC.\n- Main result: Measured converter efficiency is 93.8%–96.4% (3.3 V), 81.8%–83.9% (6 V), 76.5%–80.1% (9 V), and 71.0%–77.9% (12 V) over 100–900 µA; compared to constant 12 V operation on a 9.76 kΩ + 33 nF load, stimulator power dissipation drops by up to 4.1 mW (53% at 500 µA) and up to 79% (2.4 mW saved at 200 µA).\n- Why it matters: Replacing bulky off-chip flying capacitors with 600 pF on-chip MIM capacitors and adapting supply rails to stimulation current extends battery/storage lifetime for volume-constrained implants such as fully implantable cochlear implants.",
+    "structured_digest": {
+      "problem": "Constant-current neural stimulators (CCS) require high voltage compliance (e.g., 12 V) for peak stimulation currents, causing large voltage headroom and power dissipation across the current-sink DAC at low and moderate stimulation currents.",
+      "method": "A 180 nm HV CMOS 3-stage bootstrapped cross-coupled charge pump (600 pF on-chip MIM flying capacitors, 1 mm² total area) dynamically adapts its output across 3.3 / 6 / 9 / 12 V from a single 3.3 V supply using stage-number selection (`Bit_1`, `Bit_2`) and pulse frequency modulation (PFM), driving a single-supply H-bridge + 7-bit DAC.",
+      "result": "Measured converter efficiency is 93.8%–96.4% (3.3 V), 81.8%–83.9% (6 V), 76.5%–80.1% (9 V), and 71.0%–77.9% (12 V) over 100–900 µA; compared to constant 12 V operation on a 9.76 kΩ + 33 nF load, stimulator power dissipation drops by up to 4.1 mW (53% at 500 µA) and up to 79% (2.4 mW saved at 200 µA).\n- Why it matters: Replacing bulky off-chip flying capacitors with 600 pF on-chip MIM capacitors and adapting supply rails to stimulation current extends battery/storage lifetime for volume-constrained implants such as fully implantable cochlear implants.",
+      "significance": "- Implemented a 3-stage adaptive step-up charge pump in 180 nm HV CMOS with 600 pF on-chip 12 V-rated MIM flying capacitors (1 mm² total area), eliminating bulky off-chip flying capacitors.\n- Combined discrete stage-number reconfiguration (`Bit_1`, `Bit_2`) with PFM fine regulation to provide 3.3 / 6 / 9 / 12 V outputs from a 3.3 V supply while maintaining high efficiency across discrete conversion ratios."
+    },
+    "archetype": {
+      "id": "hv_bcd",
+      "name": "High-Voltage BCD & Output Drivers",
+      "badge": "High-Voltage",
+      "color": "#f59e0b",
+      "description": "High-voltage BCD, DMOS, or stacked CMOS drivers providing >12V to 100V compliance for high-impedance microelectrodes and deep neural tissue."
+    },
+    "technology": "180 nm high-voltage CMOS",
+    "voltage_compliance": "12 V",
+    "supply_voltage": "3.3 V",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "1 mm²",
+    "standby_power": "Not reported",
+    "validation_model": "In-Vitro Saline / MEA",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Waveforms showing the fundamental idea of the converter.",
+        "image": "papers/2021-an-adaptive-converter-for-current-neural-stimulators-achieving-up-to-79-power-dissipation-reduction/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Block diagram of the neural stimulation circuit.",
+        "image": "papers/2021-an-adaptive-converter-for-current-neural-stimulators-achieving-up-to-79-power-dissipation-reduction/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "(a) H-bridge and 7-bit DAC (b) control signals and resulting biphasic pulse and electrodes’ potential difference.",
+        "image": "papers/2021-an-adaptive-converter-for-current-neural-stimulators-achieving-up-to-79-power-dissipation-reduction/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Block diagram of the step-up converter.",
+        "image": "papers/2021-an-adaptive-converter-for-current-neural-stimulators-achieving-up-to-79-power-dissipation-reduction/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "One stage of the charge pump.",
+        "image": "papers/2021-an-adaptive-converter-for-current-neural-stimulators-achieving-up-to-79-power-dissipation-reduction/figures/figure_05.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Die micrograph of the adaptive converter.",
+        "image": "papers/2021-an-adaptive-converter-for-current-neural-stimulators-achieving-up-to-79-power-dissipation-reduction/figures/figure_06.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Adaptive converter output and electrode voltage for (a) 9.76 kΩ and 33 nF load (b) in vitro test.",
+        "image": "papers/2021-an-adaptive-converter-for-current-neural-stimulators-achieving-up-to-79-power-dissipation-reduction/figures/figure_07.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "Adaptive converter efficiency for specified load range.",
+        "image": "papers/2021-an-adaptive-converter-for-current-neural-stimulators-achieving-up-to-79-power-dissipation-reduction/figures/figure_08.png"
+      },
+      {
+        "figure_number": "9",
+        "caption": "Power dissipation for constant and adaptive converter and saved power in percentage for a load of 9.76 kΩ and 33 nF. corresponds to a 79% decrease in power dissipation. This is because at such low current levels, the...",
+        "image": "papers/2021-an-adaptive-converter-for-current-neural-stimulators-achieving-up-to-79-power-dissipation-reduction/figures/figure_09.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2021-an-adaptive-converter-for-current-neural-stimulators-achieving-up-to-79-power-dissipation-reduction/analysis.md",
+    "paper_md_path": "papers/2021-an-adaptive-converter-for-current-neural-stimulators-achieving-up-to-79-power-dissipation-reduction/paper.md",
+    "pdf_path": "papers/2021-an-adaptive-converter-for-current-neural-stimulators-achieving-up-to-79-power-dissipation-reduction/paper.pdf"
+  },
+  {
+    "slug": "2021-an-analog-low-power-highly-accurate-link-adaptive-energy-storage-efficiency-maximizer-for-resonant-cm-wireless-power-receivers",
+    "title": "An Analog Low-Power Highly-Accurate Link-Adaptive Energy Storage Efficiency Maximizer for Resonant CM Wireless Power Receivers",
+    "authors": "Mansour Taghadosi, Hossein Kassiri",
+    "affiliations": "EECS Department, York University, Toronto, Canada",
+    "publication": "2021 IEEE Custom Integrated Circuits Conference (CICC), Session 23: Emerging Power Converters, Paper 23-3",
+    "year": 2021,
+    "doi": "10.1109/CICC51472.2021.9431543",
+    "tldr": "- **Problem:** Weakly-coupled mm-scale implantable neural interfaces rely on storing excess wireless energy in a storage capacitor ($C_L$) between high-power intermittent events (e.g., stimulation, data transmission), but prior current-mode (CM) wireless power receivers either optimize only for resistive loads or use offline/pre-operation tuning that cannot adapt to link variations.\n- **Method:** The authors derive that maximum available stored energy over an overall charging interval $t_{ov}$ occurs when $V_{Rx(peak)}^2 / N$ is maximized, and implement an analog closed-loop IC in 0.18-µm CMOS that senses $V_{Rx(peak)}$, computes $V_{Rx(peak)}^2 / N$ using a square-law PMOS and switched capacitor banks, and detects the optimal resonance-to-charging switching cycle $N_{opt}$ in real time.\n- **Main Result:** Tested on two inductive links, the IC accurately identifies $N_{opt1} = 6$ and $N_{opt2} = 5$, improving delivered load energy $E_{Load}$ by 69.7% / 52.5% (Link 1) and 41.4% / 67.5% (Link 2) compared to early ($N=2$) and late ($N=13$) switching, while consuming only 1.7% (376 pJ) and 0.9% (315.16 pJ) of the energy savings, respectively.\n- **Why It Matters:** Enables calibration-free, link-adaptive energy storage optimization for resonant CM wireless power receivers in implantable neural interfaces without power-hungry ADCs or DSPs.",
+    "structured_digest": {
+      "problem": "Weakly-coupled mm-scale implantable neural interfaces rely on storing excess wireless energy in a storage capacitor ($C_L$) between high-power intermittent events (e.g., stimulation, data transmission), but prior current-mode (CM) wireless power receivers either optimize only for resistive loads or use offline/pre-operation tuning that cannot adapt to link variations.",
+      "method": "The authors derive that maximum available stored energy over an overall charging interval $t_{ov}$ occurs when $V_{Rx(peak)}^2 / N$ is maximized, and implement an analog closed-loop IC in 0.18-µm CMOS that senses $V_{Rx(peak)}$, computes $V_{Rx(peak)}^2 / N$ using a square-law PMOS and switched capacitor banks, and detects the optimal resonance-to-charging switching cycle $N_{opt}$ in real time.",
+      "result": "Tested on two inductive links, the IC accurately identifies $N_{opt1} = 6$ and $N_{opt2} = 5$, improving delivered load energy $E_{Load}$ by 69.7% / 52.5% (Link 1) and 41.4% / 67.5% (Link 2) compared to early ($N=2$) and late ($N=13$) switching, while consuming only 1.7% (376 pJ) and 0.9% (315.16 pJ) of the energy savings, respectively.\n- **Why It Matters:** Enables calibration-free, link-adaptive energy storage optimization for resonant CM wireless power receivers in implantable neural interfaces without power-hungry ADCs or DSPs.",
+      "significance": "- Derived an analytical formulation showing that maximizing available stored energy $E_{Available}$ over a finite interval $t_{ov}$ between intermittent high-power events reduces to maximizing $V_{Rx(peak)}^2 / N$."
+    },
+    "archetype": {
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
+    },
+    "technology": "0.18 µm CMOS",
+    "voltage_compliance": "Not reported",
+    "supply_voltage": "Not reported",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "Bench Electrical (Dummy Load)",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Optimal/Sub-optimal operation of a generic current mode receiver, its typical loading conditions, and the way it is interfaced with the presented energy storage efficiency maximizer IC.",
+        "image": "papers/2021-an-analog-low-power-highly-accurate-link-adaptive-energy-storage-efficiency-maximizer-for-resonant-cm-wireless-power-receivers/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Illustration of the involved parameters for energy storage maximization in resonant CM power receivers, comparing early, late, and optimal switching schemes.",
+        "image": "papers/2021-an-analog-low-power-highly-accurate-link-adaptive-energy-storage-efficiency-maximizer-for-resonant-cm-wireless-power-receivers/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "(a) Circuit diagram of the presented circuit for real-time peak sensing and analog low-power V2/N calculation and its (b) timing sequence operation.",
+        "image": "papers/2021-an-analog-low-power-highly-accurate-link-adaptive-energy-storage-efficiency-maximizer-for-resonant-cm-wireless-power-receivers/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Block diagram of the presented IC, associated timing diagram, Nopt calculator stage, and ZCD performance vs. power consumption.",
+        "image": "papers/2021-an-analog-low-power-highly-accurate-link-adaptive-energy-storage-efficiency-maximizer-for-resonant-cm-wireless-power-receivers/figures/figure_04.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Measurement results of two inductive links operated by the presented IC, showing (i) perfect agreement with simulation and analytical model’s prediction, (ii) precise automatic Nopt detection, and (iii) resulted energ...",
+        "image": "papers/2021-an-analog-low-power-highly-accurate-link-adaptive-energy-storage-efficiency-maximizer-for-resonant-cm-wireless-power-receivers/figures/figure_06.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Measured response of the presented IC when excited with arbitrary waveform generator with known ሺ𝑉ோ௫ሺ௣௘௔௞ሻଶ/𝑁ሻெ௔௫ values.",
+        "image": "papers/2021-an-analog-low-power-highly-accurate-link-adaptive-energy-storage-efficiency-maximizer-for-resonant-cm-wireless-power-receivers/figures/figure_05.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2021-an-analog-low-power-highly-accurate-link-adaptive-energy-storage-efficiency-maximizer-for-resonant-cm-wireless-power-receivers/analysis.md",
+    "paper_md_path": "papers/2021-an-analog-low-power-highly-accurate-link-adaptive-energy-storage-efficiency-maximizer-for-resonant-cm-wireless-power-receivers/paper.md",
+    "pdf_path": "papers/2021-an-analog-low-power-highly-accurate-link-adaptive-energy-storage-efficiency-maximizer-for-resonant-cm-wireless-power-receivers/paper.pdf"
+  },
+  {
+    "slug": "2021-an-implantable-8-contact-sense-and-stimulation-system-for-continuous-recording",
+    "title": "An Implantable 8-Contact Sense and Stimulation System for Continuous Recording",
+    "authors": "John Gahnz, Justin Doerr, Heather Orser",
+    "affiliations": "Electrical and Computer Engineering, University of St Thomas, St. Paul, MN, USA",
+    "publication": "2021 28th IEEE International Conference on Electronics, Circuits, and Systems (ICECS)",
+    "year": 2021,
+    "doi": "10.1109/ICECS53924.2021.9665529",
+    "tldr": "- Presents a custom implantable neuromodulation IC integrating a DCDC converter, constant-voltage stimulation engine, and multi-stage biological sense amplifier with minimal external components (3 capacitors and 1 inductor).\n- Targets human-scale platinum-iridium electrodes (~1 mm, 500–1000 Ω impedance), generating up to 10 V stimulation pulses (up to 300 µs) from a ~3.0 V battery using a 12 V DCDC converter and passive charge-balancing capacitor (`D_CAP`).\n- Implements a 3-stage sense amplifier with front-end blanking switch (`S1`), pseudo-resistor HPF (~0.3–0.5 Hz), 100 mV common-mode OTA regulation, and two bypassable chopper stages (10× each) for synchronous or asynchronous ECG and neural recording.\n- Experimental test-board measurements demonstrate charge-balanced 2 V / 1 V biphasic stimulation at 33 Hz into 1 kΩ, 1st-stage passband of 0.5–475 Hz (40 dB gain), and input-referred noise floor below 1 µV/√Hz (excluding a 60 Hz wall-power test artifact).",
+    "structured_digest": {
+      "problem": "Current clinical neuromodulation devices (for pain, epilepsy, and deep brain stimulation) primarily deliver open-loop electrical stimulation with little or no ongoing disease monitoring, unlike cardiac pacemakers that continuously sense electrical activity to adapt therapy. Existing academic neuromodulation ICs often target high-impedance microelectrodes or animal models where implant volume, battery longevity, and human-grade safety/reliability constraints are less stringent.",
+      "method": "- **Stimulation Engine (Fig. 3):**\n- A DCDC boost converter steps up a ~3.0 V implantable battery to up to 12 V to charge `C_CAP` for constant-voltage stimulation pulses up to 10 V and pulse widths up to 300 µs.\n- **Stimulation phase:** Switches `V2` and `S2` close (with `V1` open), discharging `C_CAP` through the tissue (modeled by double-layer capacitance $C_{dl}$, faradaic impedance $Z_{\\text{faradaic}}$, and spreading resistance $R_s$ [14]) into `D_CAP`. Opening `V2` ends the pulse.",
+      "result": "- Stimulation: Verified charge-balanced biphasic constant-voltage stimulation across 1 kΩ at 33 Hz, with a 2 V stimulation pulse followed by a 1 V recharge pulse of twice the duration (Fig. 5).\n- Sense Amplifier Bandwidth & Gain: First stage achieved ~42 dB midband gain with measured -3 dB corners at 0.5 Hz (HPF) and 475 Hz (LPF) (Fig. 6 caption), closely matching the 0.3 Hz–500 Hz design target.",
+      "significance": "- Design and prototyping of a human-implant-oriented 8-contact stimulation and sensing IC that minimizes external component count (3 capacitors, 1 inductor) to reduce implant volume.\n- Constant-voltage stimulation engine with a 12 V DCDC converter and `D_CAP`-based passive charge balancing supporting up to 10 V, 300 µs pulses into 500–1000 Ω electrodes."
+    },
+    "archetype": {
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
+    },
+    "technology": "Discrete / Board-Level PCB",
+    "voltage_compliance": "Not reported",
+    "supply_voltage": "Not reported",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "Bench Electrical (Dummy Load)",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Fig. 1. (a) An X-ray image of an implantable device showing the primary volumetric subsystem components. (b) A variety of leads used with implantable neuromodulation for DBS [11].",
+        "image": "papers/2021-an-implantable-8-contact-sense-and-stimulation-system-for-continuous-recording/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Fig. 2. Block diagram of custom IC.",
+        "image": "papers/2021-an-implantable-8-contact-sense-and-stimulation-system-for-continuous-recording/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Fig. 3. Diagram of constant voltage stimulation configuration.",
+        "image": "papers/2021-an-implantable-8-contact-sense-and-stimulation-system-for-continuous-recording/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Fig. 4. The sense amplifier used for acquiring signals from the body.",
+        "image": "papers/2021-an-implantable-8-contact-sense-and-stimulation-system-for-continuous-recording/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Fig. 5. Stimulation pulse output from the stimulation circuitry through a 1kOhm resistive load.",
+        "image": "papers/2021-an-implantable-8-contact-sense-and-stimulation-system-for-continuous-recording/figures/figure_05.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Fig. 6. The gain of the first amplifier stage falls within the expected range based on simulations.",
+        "image": "papers/2021-an-implantable-8-contact-sense-and-stimulation-system-for-continuous-recording/figures/figure_06.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Fig. 7. Internal short with wall power causing 60Hz peak.",
+        "image": "papers/2021-an-implantable-8-contact-sense-and-stimulation-system-for-continuous-recording/figures/figure_07.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2021-an-implantable-8-contact-sense-and-stimulation-system-for-continuous-recording/analysis.md",
+    "paper_md_path": "papers/2021-an-implantable-8-contact-sense-and-stimulation-system-for-continuous-recording/paper.md",
+    "pdf_path": "papers/2021-an-implantable-8-contact-sense-and-stimulation-system-for-continuous-recording/paper.pdf"
+  },
+  {
+    "slug": "2021-an-implantable-bipolar-active-charge-balancing-circuit-with-six-adjustment-current-levels-for-facial-paralysis-patients",
+    "title": "An Implantable Bipolar Active Charge Balancing Circuit with Six Adjustment Current levels for Facial Paralysis Patients",
+    "authors": "Ganesh Lakshmana Kumar Moganti, V N Siva Praneeth, Siva Rama Krishna Vanjari",
+    "affiliations": "1: Dept. of Electrical Engineering, Indian Institute of Technology Hyderabad (IITH), Kandi, India; 2: School of Electronics Engineering (SENSE), VIT-AP University, Amaravati, Andhra Pradesh, India",
+    "publication": "The 11th IEEE International Conference on Intelligent Data Acquisition and Advanced Computing Systems: Technology and Applications (IDAACS 2021), Cracow, Poland",
+    "year": 2021,
+    "doi": "10.1109/IDAACS53288.2021.9660895",
+    "tldr": "- **Problem:** Biphasic constant-current neural stimulators suffer 1%–5% cathodic/anodic charge mismatch from fabrication variations, causing residual charge accumulation at the electrode–tissue interface (ETI) and potential tissue damage; existing active charge-balancing circuits typically only correct monopolar residual charge using fixed adjustment currents.\n- **Method:** The authors propose an implantable H-bridge neural stimulator in UMC 180 nm CMOS (1.8 V supply) paired with a low-power bipolar active calibration unit that measures load residual voltage via an op-amp subtractor, quantizes it into 6 active levels (3 positive, 3 negative, plus a 2-code safe window) using a 3-bit counter ADC and R-2R DAC, and injects an opposite-polarity adjustment current through three binary/thermometer-weighted PMOS sources ($M_5$–$M_7$).\n- **Main result:** In simulation with a $1\\text{ k}\\Omega + 10\\ \\mu\\text{F}$ ETI load, the calibration unit consumes $\\approx 26\\ \\mu\\text{W}$ (1%–1.8% of the 1.44–2.52 mW stimulation power) and reduces an initial $-54.42\\ \\mu\\text{A}$ residual current to $-4.67\\ \\mu\\text{A}$, $-1.408\\ \\mu\\text{A}$, and $-847\\text{ nA}$ across successive cycles within safety limits.\n- **Why it matters:** Partitioning both positive and negative residual voltages into six discrete levels allows proportional bipolar charge correction after each biphasic pulse without large DC blocking capacitors or high-voltage compliance overhead.",
+    "structured_digest": {
+      "problem": "Biphasic constant-current neural stimulators suffer 1%–5% cathodic/anodic charge mismatch from fabrication variations, causing residual charge accumulation at the electrode–tissue interface (ETI) and potential tissue damage; existing active charge-balancing circuits typically only correct monopolar residual charge using fixed adjustment currents.",
+      "method": "The authors propose an implantable H-bridge neural stimulator in UMC 180 nm CMOS (1.8 V supply) paired with a low-power bipolar active calibration unit that measures load residual voltage via an op-amp subtractor, quantizes it into 6 active levels (3 positive, 3 negative, plus a 2-code safe window) using a 3-bit counter ADC and R-2R DAC, and injects an opposite-polarity adjustment current through three binary/thermometer-weighted PMOS sources ($M_5$–$M_7$).",
+      "result": "In simulation with a $1\\text{ k}\\Omega + 10\\ \\mu\\text{F}$ ETI load, the calibration unit consumes $\\approx 26\\ \\mu\\text{W}$ (1%–1.8% of the 1.44–2.52 mW stimulation power) and reduces an initial $-54.42\\ \\mu\\text{A}$ residual current to $-4.67\\ \\mu\\text{A}$, $-1.408\\ \\mu\\text{A}$, and $-847\\text{ nA}$ across successive cycles within safety limits.\n- **Why it matters:** Partitioning both positive and negative residual voltages into six discrete levels allows proportional bipolar charge correction after each biphasic pulse without large DC blocking capacitors or high-voltage compliance overhead.",
+      "significance": "- Proposed an implantable bipolar active charge-balancing architecture with 6 discrete adjustment current levels covering both positive and negative residual voltages.\n- Designed a low-power residual voltage measurement and classification unit (op-amp subtractor, comparator, counter ADC, R-2R DAC, and combinational control logic) in UMC 180 nm CMOS."
+    },
+    "archetype": {
+      "id": "hv_bcd",
+      "name": "High-Voltage BCD & Output Drivers",
+      "badge": "High-Voltage",
+      "color": "#f59e0b",
+      "description": "High-voltage BCD, DMOS, or stacked CMOS drivers providing >12V to 100V compliance for high-impedance microelectrodes and deep neural tissue."
+    },
+    "technology": "180 nm CMOS",
+    "voltage_compliance": "Bounded by supply (1.8 V)",
+    "supply_voltage": "1.8 V",
+    "max_current": "1 mA",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": "10 mV offset",
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "Bench Electrical (Dummy Load)",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "2",
+        "caption": "Circuit conﬁguration in stimulation mode",
+        "image": "papers/2021-an-implantable-bipolar-active-charge-balancing-circuit-with-six-adjustment-current-levels-for-facial-paralysis-patients/figures/figure_02.png"
+      },
+      {
+        "figure_number": "1",
+        "caption": "Proposed Neural Stimulator Architecture",
+        "image": "papers/2021-an-implantable-bipolar-active-charge-balancing-circuit-with-six-adjustment-current-levels-for-facial-paralysis-patients/figures/figure_01.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Bi-phasic waveform when residual voltage remain is(a) negative and (b) positive",
+        "image": "papers/2021-an-implantable-bipolar-active-charge-balancing-circuit-with-six-adjustment-current-levels-for-facial-paralysis-patients/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Circuit conﬁguration in calibration mode (a) Subtractor and low voltage ADC circuit (b) Adjustment control signalgenerator (c) Stimulation circuit conﬁguration",
+        "image": "papers/2021-an-implantable-bipolar-active-charge-balancing-circuit-with-six-adjustment-current-levels-for-facial-paralysis-patients/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Process ﬂow of calibration mode",
+        "image": "papers/2021-an-implantable-bipolar-active-charge-balancing-circuit-with-six-adjustment-current-levels-for-facial-paralysis-patients/figures/figure_05.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Mode Switching Circuit",
+        "image": "papers/2021-an-implantable-bipolar-active-charge-balancing-circuit-with-six-adjustment-current-levels-for-facial-paralysis-patients/figures/figure_06.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Op-AMP characteristics with respective to tempera-ture",
+        "image": "papers/2021-an-implantable-bipolar-active-charge-balancing-circuit-with-six-adjustment-current-levels-for-facial-paralysis-patients/figures/figure_07.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "Comparator characteristics with respective to temper-ature",
+        "image": "papers/2021-an-implantable-bipolar-active-charge-balancing-circuit-with-six-adjustment-current-levels-for-facial-paralysis-patients/figures/figure_08.png"
+      },
+      {
+        "figure_number": "10",
+        "caption": "Stimulation Current across load",
+        "image": "papers/2021-an-implantable-bipolar-active-charge-balancing-circuit-with-six-adjustment-current-levels-for-facial-paralysis-patients/figures/figure_10.png"
+      },
+      {
+        "figure_number": "11",
+        "caption": "Different stimulation current with respective pro-grammable bits",
+        "image": "papers/2021-an-implantable-bipolar-active-charge-balancing-circuit-with-six-adjustment-current-levels-for-facial-paralysis-patients/figures/figure_11.png"
+      },
+      {
+        "figure_number": "12",
+        "caption": "Power consumption of various components incalibration circuit",
+        "image": "papers/2021-an-implantable-bipolar-active-charge-balancing-circuit-with-six-adjustment-current-levels-for-facial-paralysis-patients/figures/figure_12.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2021-an-implantable-bipolar-active-charge-balancing-circuit-with-six-adjustment-current-levels-for-facial-paralysis-patients/analysis.md",
+    "paper_md_path": "papers/2021-an-implantable-bipolar-active-charge-balancing-circuit-with-six-adjustment-current-levels-for-facial-paralysis-patients/paper.md",
+    "pdf_path": "papers/2021-an-implantable-bipolar-active-charge-balancing-circuit-with-six-adjustment-current-levels-for-facial-paralysis-patients/paper.pdf"
+  },
+  {
     "slug": "2021-design-of-an-exponential-current-generator-for-neural-stimulation",
     "title": "Design of an Exponential Current Generator for Neural Stimulation",
     "authors": "Juzhe Li, Xu Liu, Peiyuan Wan, and Zhijie Chen",
