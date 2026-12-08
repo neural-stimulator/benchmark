@@ -37443,6 +37443,295 @@
     "pdf_path": "papers/2023-a-low-noise-neural-recording-frontend-ic-with-power-management-for-closed-loop-brain-machine-interface-application/paper.pdf"
   },
   {
+    "slug": "2023-a-neural-stimulator-ic-with-dynamic-voltage-scaling-supply-and-energy-recycling-for-cochlear-implant-in-standard-180nm-cmos-process",
+    "title": "A Neural Stimulator IC with Dynamic Voltage Scaling Supply and Energy Recycling for Cochlear Implant in Standard 180nm CMOS Process",
+    "authors": "Kim-Hoang Nguyen, Woojin Ahn, Minkyu Je, Quyet Nguyen, Quynh-Trang Nguyen, Thanh-Tung Vu, and Loan Pham-Nguyen",
+    "affiliations": "School of Electrical Engineering, Korea Advanced Institute of Science and Technology (KAIST), Daejeon, Korea (K.-H. Nguyen, W. Ahn, M. Je); School of Electrical and Electronic Engineering, Hanoi University of Science and Technology (HUST), Hanoi, Vietnam (Q. Nguyen, Q.-T. Nguyen, T.-T. Vu, L. Pham-Nguyen)",
+    "publication": "2023 20th International SoC Design Conference (ISOCC)",
+    "year": 2023,
+    "doi": "10.1109/ISOCC59558.2023.10396171",
+    "tldr": "- **Problem:** Cochlear implants require >10 V compliance voltage for wide stimulus currents across high electrode-tissue impedance, but fixed high-voltage (HV) supplies waste power, cause tissue heating, and shorten battery life, while prior dynamic voltage scaling supplies (DVSS) lack per-channel selective control or incur large per-channel area.\n- **Method:** A 4-channel stimulator IC in standard 180-nm CMOS (without HV devices) combines a shared 3-stage charge pump (generating VDD, 2VDD, 3VDD, 4VDD up to 12 V) with per-channel H-bridge-like HVMUX, high-voltage adapter (HVA), dynamic/static level shifters (DLS/SLS), bootstrap drivers, and two adaptive feedback loops (`FB_ISAT` and `FB_IREV`) that also recycle accumulated double-layer capacitance ($C_{\\text{DL}}$) charge during the reverse biphasic phase.\n- **Main result:** Measured silicon achieves 12 V at 1.5 mA load (0–2 mA dynamic range), 69% peak charge-pump efficiency, ~1 ns per-step voltage switching (4.8 μs GND-to-4VDD total transient), and 3.75 mm² total die area (0.4 mm²/ch in abstract; 0.42 mm²/ch in Table I) using nine 67-pF integrated capacitors.\n- **Why it matters:** Demonstrates per-channel adaptive supply scaling and passive charge recycling in a low-voltage standard 180-nm CMOS process without off-chip inductors or HV transistors, enabling compact, simultaneously operating multi-channel cochlear stimulators.",
+    "structured_digest": {
+      "problem": "Cochlear implants require >10 V compliance voltage for wide stimulus currents across high electrode-tissue impedance, but fixed high-voltage (HV) supplies waste power, cause tissue heating, and shorten battery life, while prior dynamic voltage scaling supplies (DVSS) lack per-channel selective control or incur large per-channel area.",
+      "method": "A 4-channel stimulator IC in standard 180-nm CMOS (without HV devices) combines a shared 3-stage charge pump (generating VDD, 2VDD, 3VDD, 4VDD up to 12 V) with per-channel H-bridge-like HVMUX, high-voltage adapter (HVA), dynamic/static level shifters (DLS/SLS), bootstrap drivers, and two adaptive feedback loops (`FB_ISAT` and `FB_IREV`) that also recycle accumulated double-layer capacitance ($C_{\\text{DL}}$) charge during the reverse biphasic phase.",
+      "result": "Measured silicon achieves 12 V at 1.5 mA load (0–2 mA dynamic range), 69% peak charge-pump efficiency, ~1 ns per-step voltage switching (4.8 μs GND-to-4VDD total transient), and 3.75 mm² total die area (0.4 mm²/ch in abstract; 0.42 mm²/ch in Table I) using nine 67-pF integrated capacitors.\n- **Why it matters:** Demonstrates per-channel adaptive supply scaling and passive charge recycling in a low-voltage standard 180-nm CMOS process without off-chip inductors or HV transistors, enabling compact, simultaneously operating multi-channel cochlear stimulators.",
+      "significance": "- A 4-channel HVMUX-based cochlear neural stimulator IC implemented entirely in a standard 180-nm CMOS process without high-voltage devices, generating up to 12 V ($4V_{\\text{DD}}$) at 1.5 mA via a 3-stage charge pump.\n- Per-channel dynamic voltage scaling supply (DVSS) using stacked dynamic biasing units (DBU), static/dynamic level shifters (SLS/DLS), and a bootstrap circuit that keeps all device terminal voltages within $1V_{\\text{DD}}$."
+    },
+    "archetype": {
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
+    },
+    "technology": "180nm",
+    "voltage_compliance": ">10 V",
+    "supply_voltage": "Not reported",
+    "max_current": "Not reported",
+    "efficiency": "69%",
+    "num_channels": "4",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "3.75 mm² (0.42 /Ch.)",
+    "standby_power": "Not reported",
+    "validation_model": "Bench Electrical (Dummy Load)",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "System architecture of the proposed stimulator",
+        "image": "papers/2023-a-neural-stimulator-ic-with-dynamic-voltage-scaling-supply-and-energy-recycling-for-cochlear-implant-in-standard-180nm-cmos-process/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "HVMUX and Bootstrap circuits",
+        "image": "papers/2023-a-neural-stimulator-ic-with-dynamic-voltage-scaling-supply-and-energy-recycling-for-cochlear-implant-in-standard-180nm-cmos-process/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "(a) Chip's die photo, and (b) efficiency diagram of CP and output voltage across load current varying from 0.5-5mA",
+        "image": "papers/2023-a-neural-stimulator-ic-with-dynamic-voltage-scaling-supply-and-energy-recycling-for-cochlear-implant-in-standard-180nm-cmos-process/figures/figure_03.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2023-a-neural-stimulator-ic-with-dynamic-voltage-scaling-supply-and-energy-recycling-for-cochlear-implant-in-standard-180nm-cmos-process/analysis.md",
+    "paper_md_path": "papers/2023-a-neural-stimulator-ic-with-dynamic-voltage-scaling-supply-and-energy-recycling-for-cochlear-implant-in-standard-180nm-cmos-process/paper.md",
+    "pdf_path": "papers/2023-a-neural-stimulator-ic-with-dynamic-voltage-scaling-supply-and-energy-recycling-for-cochlear-implant-in-standard-180nm-cmos-process/paper.pdf"
+  },
+  {
+    "slug": "2023-a-neural-stimulator-with-11-4-v-voltage-compliance-realized-in-a-0-18-mu-mathrm-m-3-3-v-cmos-technology",
+    "title": "A Neural Stimulator with 11.4 V Voltage-Compliance Realized in a 0.18-μm 3.3 V CMOS Technology",
+    "authors": "Liwei Cao and Xiao Liu",
+    "affiliations": "Micro-Nano System Centre, School of Information Science and Technology, Fudan University, Shanghai 200433, China",
+    "publication": "2023 IEEE International Symposium on Circuits and Systems (ISCAS)",
+    "year": 2023,
+    "doi": "10.1109/ISCAS46773.2023.10182112",
+    "tldr": "- **Problem:** High-density microelectrode arrays have small electrode areas (tens of μm²) and high impedances (tens of kΩ to MΩ), requiring >10 V stimulation compliance, while co-integrating high-voltage (HV) stimulators with low-voltage (LV) recording/DSP blocks in an HV CMOS process is costly and area-inefficient.\n- **Method:** The authors propose a stacked 3.3 V LV CMOS stimulator output stage operating across a 12 V rail-to-rail supply (-3 V to 9 V, counter electrode at +3 V) in a 0.18-μm triple-well CMOS process with deep N-well, using upper-half and lower-half adaptive bias generators that directly sense the working electrode voltage ($V_{\\text{ELD}}$) during cathodic, anodic, and neutral/standby phases.\n- **Main Result:** In Cadence simulation (X-FAB 0.18-μm 3.3 V CMOS, 0.08 mm² layout area), the stimulator delivers 100 μA biphasic currents into a 20 kΩ + 10 nF load and maintains high output impedance for $V_{\\text{ELD}}$ between -2.7 V and 8.7 V, achieving 11.4 V voltage compliance (95% of the 12 V supply) without exceeding the 3.6 V device stress limit.\n- **Why It Matters:** Direct $V_{\\text{ELD}}$ sensing protects stacked LV devices even during zero-current neutral/standby phases (fixing a key hazard in prior indirect-sensing adaptive-bias topologies) and enables single-chip co-integration of HV-compliant stimulation with LV recording and DSP.",
+    "structured_digest": {
+      "problem": "High-density microelectrode arrays have small electrode areas (tens of μm²) and high impedances (tens of kΩ to MΩ), requiring >10 V stimulation compliance, while co-integrating high-voltage (HV) stimulators with low-voltage (LV) recording/DSP blocks in an HV CMOS process is costly and area-inefficient.",
+      "method": "The authors propose a stacked 3.3 V LV CMOS stimulator output stage operating across a 12 V rail-to-rail supply (-3 V to 9 V, counter electrode at +3 V) in a 0.18-μm triple-well CMOS process with deep N-well, using upper-half and lower-half adaptive bias generators that directly sense the working electrode voltage ($V_{\\text{ELD}}$) during cathodic, anodic, and neutral/standby phases.",
+      "result": "In Cadence simulation (X-FAB 0.18-μm 3.3 V CMOS, 0.08 mm² layout area), the stimulator delivers 100 μA biphasic currents into a 20 kΩ + 10 nF load and maintains high output impedance for $V_{\\text{ELD}}$ between -2.7 V and 8.7 V, achieving 11.4 V voltage compliance (95% of the 12 V supply) without exceeding the 3.6 V device stress limit.\n- **Why It Matters:** Direct $V_{\\text{ELD}}$ sensing protects stacked LV devices even during zero-current neutral/standby phases (fixing a key hazard in prior indirect-sensing adaptive-bias topologies) and enables single-chip co-integration of HV-compliant stimulation with LV recording and DSP.",
+      "significance": "- Proposed a neural stimulator architecture using only 3.3 V LV transistors in a 0.18-μm triple-well CMOS process with deep N-well that achieves 11.4 V voltage compliance under a 12 V supply.\n- Introduced symmetrical upper-half and lower-half adaptive bias generators that directly and continuously sense the working electrode voltage ($V_{\\text{ELD}}$) across cathodic, anodic, and zero-current neutral/standby phases, eliminating standby overstress hazards present in indirect-sensing designs [12]."
+    },
+    "archetype": {
+      "id": "hv_bcd",
+      "name": "High-Voltage BCD & Output Drivers",
+      "badge": "High-Voltage",
+      "color": "#f59e0b",
+      "description": "High-voltage BCD, DMOS, or stacked CMOS drivers providing >12V to 100V compliance for high-impedance microelectrodes and deep neural tissue."
+    },
+    "technology": "0.18 µm LV",
+    "voltage_compliance": "11.4 V",
+    "supply_voltage": "-3 V ~ 9 V",
+    "max_current": "100 µA",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "0.08 mm²",
+    "standby_power": "Not reported",
+    "validation_model": "Bench Electrical (Dummy Load)",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [],
+    "tables": [
+      {
+        "table_number": "I",
+        "caption": "PERFORMANCE SUMMARY AND COMPARISON TO THE-STATE-OF-THE-ART",
+        "image": "papers/2023-a-neural-stimulator-with-11-4-v-voltage-compliance-realized-in-a-0-18-mu-mathrm-m-3-3-v-cmos-technology/tables/table_01.png",
+        "md_file": "papers/2023-a-neural-stimulator-with-11-4-v-voltage-compliance-realized-in-a-0-18-mu-mathrm-m-3-3-v-cmos-technology/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2023-a-neural-stimulator-with-11-4-v-voltage-compliance-realized-in-a-0-18-mu-mathrm-m-3-3-v-cmos-technology/analysis.md",
+    "paper_md_path": "papers/2023-a-neural-stimulator-with-11-4-v-voltage-compliance-realized-in-a-0-18-mu-mathrm-m-3-3-v-cmos-technology/paper.md",
+    "pdf_path": "papers/2023-a-neural-stimulator-with-11-4-v-voltage-compliance-realized-in-a-0-18-mu-mathrm-m-3-3-v-cmos-technology/paper.pdf"
+  },
+  {
+    "slug": "2023-a-review-of-non-invasive-methods-of-brain-activity-measurements-via-eeg-signals-analysis",
+    "title": "A Review of Non Invasive Methods of Brain Activity Measurements via EEG Signals Analysis",
+    "authors": "Turkia Dabbabi, Lamia Bouafif, Adnen Cherif",
+    "affiliations": "Turkia Dabbabi: ATSSEE, Science Faculty of Tunis, Campus universitaire Manar 1, 1092 Tunis, Tunisia (`debabi.turkia@gmail.com`); Lamia Bouafif: High Institute of Technologies Studies, ISTMT, Av. Zouheir Essafi, 1006 Tunis, Tunisia (`b2lamia@yahoo.fr`); Adnen Cherif: Science Faculty of Tunis, Campus universitaire Manar 1, 1092 Tunis, Tunisia (`adnane.cherif@fst.utm.tn`)",
+    "publication": "2023 IEEE International Conference on Advanced Systems and Emergent Technologies (IC_ASET)",
+    "year": 2023,
+    "doi": "10.1109/IC_ASET58101.2023.10150607",
+    "tldr": "- Surveys non-invasive EEG signal analysis methods for anesthesia depth monitoring, neurological disorder diagnosis, and brain-computer interfaces (BCIs), covering auditory evoked potentials (AEP), spectral entropy, AEP-Monitor/2 (AAI), bispectral index (BIS), and deep learning (CNN/RNN/MLPNN).\n- Compares clinical anesthesia monitors: Entropy Monitor (Datex-Ohmeda, State Entropy 0.8–30 Hz and Response Entropy 30–50 Hz with <2 s reactivity, adequate anesthesia SE 40–60), AEP-Monitor/2 (ARX model on 25–65 Hz AEP + 3–47 Hz EEG, optimal AAI 15–25), and BIS monitor (beta ratio + synchro-fast-slow + bi-coherence index BIC).\n- Demonstrates practical EEG/ERP processing on 29 scalp electrodes (international 10-20 system, 100 epochs at 500 Hz) using MATLAB and EEGLAB: extracts Delta (1.7 Hz), Theta (6.5 Hz), Alpha (9.2 Hz), and Beta (23.5 Hz) bands, rejects artifactual epochs via ICA, and measures POz (channel 29) maximal ERP latency around 430 ms (35 mV reported in text).\n- Highlights that BIS is more sensitive to hypnotic component administration during anesthesia (below BIS 40 risks over/under-dosing; painful stimulation spikes BIS if analgesia is insufficient), while AEP/ERP and ICA-assisted spectral analysis support rapid neurological and cognitive assessment.",
+    "structured_digest": {
+      "problem": "Non-invasive electroencephalography (EEG) signals recorded from scalp electrodes have very small amplitudes (typically 5 to 100 µV over 1–40 Hz) and are heavily contaminated by physiological and environmental artifacts (eye movements, facial electromyography [EMG], pacemakers, power-grid interference, and intra-abdominal irrigation).",
+      "method": "- **Auditory Evoked Potentials (AEP)**: Acoustic stimuli (periodic 100 µs square pulses or sinusoidal tone bursts above auditory threshold, or ~40 Hz steady-state ASSR) recorded primarily at vertex electrode `Cz`. Transient responses are categorized by latency: fast (6–10 ms), medium (10–50 ms), slow (50–250 ms), and late (>250 ms) [7]. Middle-latency `Na`, `Pa`, and `Nb` wave amplitudes and latencies index anesthesia depth.",
+      "result": "- **EEG Wave Discrimination (Section III.C, Fig. 10)**: Extracted four characteristic band frequencies corresponding to awakening from sedation to awareness: Delta ($F_1 = 1.7\\text{ Hz}$, deep sleep), Theta ($F_2 = 6.5\\text{ Hz}$, light sleep), Alpha ($F_3 = 9.2\\text{ Hz}$, brain resting/sleeping), and Beta ($F_4 = 23.5\\text{ Hz}$, first activity with opening eyes), alongside Gamma (mental activity).",
+      "significance": "- Presents an overview of non-invasive EEG analysis methods spanning spectral/Fourier analysis, auditory evoked potentials (AEP), spectral entropy, AEP2/AAI, bispectral analysis (BIS), independent component analysis (ICA), and deep learning/BCI classifiers.\n- Summarizes the signal-processing architectures and frequency bands of three clinical anesthesia monitors (Entropy Monitor, AEP-Monitor/2, and BIS monitor) alongside their clinical operating ranges."
+    },
+    "archetype": {
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
+    },
+    "technology": "System / Clinical Review",
+    "voltage_compliance": "Not reported",
+    "supply_voltage": "Not reported",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "Review / Analytical",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Latency auditory evoked potentials signals To detect AEP responses, we use stimuli with periodic square pulses of hundred microseconds or sinusoidal tone bursts that are delivered at intensities above the auditory thr...",
+        "image": "papers/2023-a-review-of-non-invasive-methods-of-brain-activity-measurements-via-eeg-signals-analysis/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "EEG signal and its spectral entropy [10]",
+        "image": "papers/2023-a-review-of-non-invasive-methods-of-brain-activity-measurements-via-eeg-signals-analysis/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Entropy algorithm The software calculates two indices called State Entropy (SE) and Response Entropy (RE). The SE is calculated from signals frequencies from 0.8 to 30 Hertz (Hz) and reflects EEG activity cortical. Th...",
+        "image": "papers/2023-a-review-of-non-invasive-methods-of-brain-activity-measurements-via-eeg-signals-analysis/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Algorithm of the AEP index [13]",
+        "image": "papers/2023-a-review-of-non-invasive-methods-of-brain-activity-measurements-via-eeg-signals-analysis/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "The data acquisition unit of the BIS monitor",
+        "image": "papers/2023-a-review-of-non-invasive-methods-of-brain-activity-measurements-via-eeg-signals-analysis/figures/figure_05.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Algorithm of the BIS index",
+        "image": "papers/2023-a-review-of-non-invasive-methods-of-brain-activity-measurements-via-eeg-signals-analysis/figures/figure_06.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "Famous structures of NN [1] : (a) CNN (b) encoder NN (c) RNN (d) DLN (e) RBM (f) MLPNN",
+        "image": "papers/2023-a-review-of-non-invasive-methods-of-brain-activity-measurements-via-eeg-signals-analysis/figures/figure_08.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "IA and DL methods principle Several DL studies used a multi‐scale CNN system that uses a space‐time‐ frequency combined features extraction strategy to extract raw EEG signals from an inception structure [18, 19]. For...",
+        "image": "papers/2023-a-review-of-non-invasive-methods-of-brain-activity-measurements-via-eeg-signals-analysis/figures/figure_07.png"
+      },
+      {
+        "figure_number": "9",
+        "caption": "Standard positions of EEG Electrodes on the scalp [10],[20]",
+        "image": "papers/2023-a-review-of-non-invasive-methods-of-brain-activity-measurements-via-eeg-signals-analysis/figures/figure_09.png"
+      },
+      {
+        "figure_number": "11",
+        "caption": "Real time acquisition with five sample epochs of EEG data Figure 12 illustrates the process of constructing ERP image plots. An ERP image represents instantaneous trial potentials, the average spectrum and a topograph...",
+        "image": "papers/2023-a-review-of-non-invasive-methods-of-brain-activity-measurements-via-eeg-signals-analysis/figures/figure_11.png"
+      },
+      {
+        "figure_number": "10",
+        "caption": "Real time acquisition: EEG with 3 from 16 channels",
+        "image": "papers/2023-a-review-of-non-invasive-methods-of-brain-activity-measurements-via-eeg-signals-analysis/figures/figure_10.png"
+      },
+      {
+        "figure_number": "12",
+        "caption": "ERP Channel activities for electrode 1 (scalp, spectrogram, spectrum for a sleep state)",
+        "image": "papers/2023-a-review-of-non-invasive-methods-of-brain-activity-measurements-via-eeg-signals-analysis/figures/figure_12.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2023-a-review-of-non-invasive-methods-of-brain-activity-measurements-via-eeg-signals-analysis/analysis.md",
+    "paper_md_path": "papers/2023-a-review-of-non-invasive-methods-of-brain-activity-measurements-via-eeg-signals-analysis/paper.md",
+    "pdf_path": "papers/2023-a-review-of-non-invasive-methods-of-brain-activity-measurements-via-eeg-signals-analysis/paper.pdf"
+  },
+  {
+    "slug": "2023-a-time-domain-charge-balancing-method-for-neuromodulators",
+    "title": "A Time-Domain Charge-Balancing Method for Neuromodulators",
+    "authors": "Stefan Reich, Markus Sporer, and Maurits Ortmanns",
+    "affiliations": "Institute of Microelectronics, University of Ulm, Germany (`stefan.reich@uni-ulm.de`)",
+    "publication": "2023 21st IEEE Interregional NEWCAS Conference (NEWCAS)",
+    "year": 2023,
+    "doi": "10.1109/NEWCAS57931.2023.10198109",
+    "tldr": "- **Problem:** Even nominally charge-neutral biphasic constant-current stimulation (CCS) leaves residual electrode charge due to anodic/cathodic current mismatches (e.g., 1.45%) and asymmetric electrode-tissue interface polarization, risking electrode damage and cytotoxic byproducts.\n- **Method:** Instead of adding dedicated electrode-voltage sensing hardware or post-stimulation charge-pack injection (CPI), the authors reuse the existing AC-coupled neural recording channel to detect the sign of the post-blanking stimulation artifact ($\\pm 0.2\\text{ V}$ threshold crossing) and iteratively adjust the anodic compensation pulse duration $t_{\\text{an|adapt}}$ with binary step-halving down to $1\\,\\mu\\text{s}$ resolution.\n- **Main Result:** Verified on a 32-channel 180 nm HV-CMOS neuromodulator ASIC both on the benchtop (Randles' cell model, reducing residual electrode offset from $95\\text{ mV}$ to $< 3\\text{ mV}$ in $< 10$ iterations) and in-vitro (2.7 mm PtIr electrode in PBS, converging in $< 10$ iterations).\n- **Significance:** Achieves model-free, online, fine-granularity ($\\mu\\text{s}$) charge balancing with zero additional analog sensing hardware overhead while simultaneously reducing post-stimulation recording artifact duration.",
+    "structured_digest": {
+      "problem": "Even nominally charge-neutral biphasic constant-current stimulation (CCS) leaves residual electrode charge due to anodic/cathodic current mismatches (e.g., 1.45%) and asymmetric electrode-tissue interface polarization, risking electrode damage and cytotoxic byproducts.",
+      "method": "Instead of adding dedicated electrode-voltage sensing hardware or post-stimulation charge-pack injection (CPI), the authors reuse the existing AC-coupled neural recording channel to detect the sign of the post-blanking stimulation artifact ($\\pm 0.2\\text{ V}$ threshold crossing) and iteratively adjust the anodic compensation pulse duration $t_{\\text{an|adapt}}$ with binary step-halving down to $1\\,\\mu\\text{s}$ resolution.",
+      "result": "Verified on a 32-channel 180 nm HV-CMOS neuromodulator ASIC both on the benchtop (Randles' cell model, reducing residual electrode offset from $95\\text{ mV}$ to $< 3\\text{ mV}$ in $< 10$ iterations) and in-vitro (2.7 mm PtIr electrode in PBS, converging in $< 10$ iterations).",
+      "significance": "Achieves model-free, online, fine-granularity ($\\mu\\text{s}$) charge balancing with zero additional analog sensing hardware overhead while simultaneously reducing post-stimulation recording artifact duration."
+    },
+    "archetype": {
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
+    },
+    "technology": "180 nm HV-CMOS",
+    "voltage_compliance": "Not reported",
+    "supply_voltage": "Not reported",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "32",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": "< 3 mV offset",
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "In-Vitro Saline / MEA",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Measured CCS and resulting voltage over an R-C electrode model. Anadjustment of compensation pulse duration allows to minimize excess chargeand consequently residual electrode polarization after stimulation.",
+        "image": "papers/2023-a-time-domain-charge-balancing-method-for-neuromodulators/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Photograph of the 32-channel neuromodulator [1].",
+        "image": "papers/2023-a-time-domain-charge-balancing-method-for-neuromodulators/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Recorded artifacts post-stimulation for 12 iterations.",
+        "image": "papers/2023-a-time-domain-charge-balancing-method-for-neuromodulators/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Left: Iterative adjustment of the compensation pulse duration, startingwith a step size of 4 % of the initial duration. Right: Detected initial intersectof the recorded artifact with the ˘0.2 V threshold limits. Each...",
+        "image": "papers/2023-a-time-domain-charge-balancing-method-for-neuromodulators/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Measured electrode voltage over 12 iterations.",
+        "image": "papers/2023-a-time-domain-charge-balancing-method-for-neuromodulators/figures/figure_05.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "In-vitro measurement: Left: Iterative adjustment of the compensationpulse duration, starting with a step size of 4 % of the initial duration. Right:Detected initial intersect of the recorded artifact with the ˘0.2 V t...",
+        "image": "papers/2023-a-time-domain-charge-balancing-method-for-neuromodulators/figures/figure_07.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "In-vitro measurement: Recorded artifacts post-stimulation for 12iterations.",
+        "image": "papers/2023-a-time-domain-charge-balancing-method-for-neuromodulators/figures/figure_06.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "In-vitro measurement: Measured electrode voltage over 12 iterations.",
+        "image": "papers/2023-a-time-domain-charge-balancing-method-for-neuromodulators/figures/figure_08.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2023-a-time-domain-charge-balancing-method-for-neuromodulators/analysis.md",
+    "paper_md_path": "papers/2023-a-time-domain-charge-balancing-method-for-neuromodulators/paper.md",
+    "pdf_path": "papers/2023-a-time-domain-charge-balancing-method-for-neuromodulators/paper.pdf"
+  },
+  {
     "slug": "2023-a-wireless-implantable-opto-electro-neural-interface-asic-for-simultaneous-neural-recording-and-stimulation",
     "title": "A Wireless Implantable Opto-Electro Neural Interface ASIC for Simultaneous Neural Recording and Stimulation",
     "authors": "Linran Zhao, Yan Gong, Wei Shi, Raymond Stephany, Wen Li, Yaoyao Jia",
