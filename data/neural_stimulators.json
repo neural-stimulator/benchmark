@@ -38340,6 +38340,73 @@
     "pdf_path": "papers/2023-an-energy-efficient-scalable-neural-stimulation-ic-with-adaptive-dynamic-voltage-switching-for-cochlear-implant-system/paper.pdf"
   },
   {
+    "slug": "2023-artificially-intelligent-fascicle-selective-bidirectional-peripheral-nerve-interfaces",
+    "title": "Artificially-Intelligent Fascicle-Selective Bidirectional Peripheral Nerve Interfaces",
+    "authors": "Jianxiong Xu, Jose De Sales Filho, Eugene Hwang, Sudip Nag, Liam Long, Mustafa Kanchwala, Mohammad Abdolrazzaghi, Yu Huang, Jose Zariffa, Roman Genov",
+    "affiliations": "University of Toronto, Toronto, ON, CA (`jianxiong.xu@mail.utoronto.ca`, `roman@eecg.utoronto.ca`)",
+    "publication": "2023 IEEE Biomedical Circuits and Systems Conference (BioCAS)",
+    "year": 2023,
+    "doi": "10.1109/BioCAS58349.2023.10388693",
+    "tldr": "- **Problem:** Conventional passive peripheral nervous system (PNS) nerve cuff interfaces suffer from bulky cables/batteries, poor electromagnetic interference (EMI) immunity, impedance-imbalance sensitivity, and lack of fascicle-level selectivity.\n- **Method:** Compares two wireless, battery-free, extraneural active SoC designs (Design 1 [2] and Design 2 [3]) that combine pseudo-differential oversampling neural ADCs (passive 2nd-order $\\Delta\\Sigma$ vs. 1st-order noise-shaping SAR), a wearable edge-CNN classifier for fascicle-selective recording, and non-penetrating fascicle-selective stimulation (intersectional short pulses vs. temporal interference stimulation), powered via inductive or ultrasonic links.\n- **Key Results:** Design 1 achieves 1.1% inductive power transfer efficiency through 4.5 mm muscle tissue (extracting 810 $\\mu$W from 74 mW TX); Design 2 achieves 70% power-shaping efficiency (rectifier + LDO) at 480 $\\mu$W load via ultrasound, 420$\\times$ CNN parameter reduction (86.7% accuracy, 85.6% F-1 score on a 3-fold single-animal dataset), and in vivo Wistar rat selective hind-paw movement across four states at a 2 V activity threshold.\n- **Significance:** Demonstrates that deep, fascicle-selective bidirectional PNS neuromodulation can be achieved extraneurally without risky intrafascicular or regenerative nerve-trunk penetration.",
+    "structured_digest": {
+      "problem": "Conventional passive peripheral nervous system (PNS) nerve cuff interfaces suffer from bulky cables/batteries, poor electromagnetic interference (EMI) immunity, impedance-imbalance sensitivity, and lack of fascicle-level selectivity.",
+      "method": "Compares two wireless, battery-free, extraneural active SoC designs (Design 1 [2] and Design 2 [3]) that combine pseudo-differential oversampling neural ADCs (passive 2nd-order $\\Delta\\Sigma$ vs. 1st-order noise-shaping SAR), a wearable edge-CNN classifier for fascicle-selective recording, and non-penetrating fascicle-selective stimulation (intersectional short pulses vs. temporal interference stimulation), powered via inductive or ultrasonic links.\n- **Key Results:** Design 1 achieves 1.1% inductive power transfer efficiency through 4.5 mm muscle tissue (extracting 810 $\\mu$W from 74 mW TX); Design 2 achieves 70% power-shaping efficiency (rectifier + LDO) at 480 $\\mu$W load via ultrasound, 420$\\times$ CNN parameter reduction (86.7% accuracy, 85.6% F-1 score on a 3-fold single-animal dataset), and in vivo Wistar rat selective hind-paw movement across four states at a 2 V activity threshold.",
+      "significance": "Demonstrates that deep, fascicle-selective bidirectional PNS neuromodulation can be achieved extraneurally without risky intrafascicular or regenerative nerve-trunk penetration.",
+      "result": "- **Wireless Powering:**\n- *Design 1 (Inductive):* 1.1% power transfer efficiency through 4.5 mm muscle tissue, extracting 810 $\\mu$W from 74 mW TX power within SAR safety limits [19].\n- *Design 2 (Ultrasonic):* 70% power conversion efficiency for the rectifier + LDO power-shaping circuits at 480 $\\mu$W load."
+    },
+    "archetype": {
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
+    },
+    "technology": "Discrete / Board-Level PCB",
+    "voltage_compliance": "Not reported",
+    "supply_voltage": "Not reported",
+    "max_current": "200 µA",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "480 µW",
+    "validation_model": "In-Vivo Biological",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Comparative illustrations of PNS neural interfaces. (a) Conventionaltripolar recording nerve cuff. (b) Conventional high-density electrodes onflexible nerve cuff. (c) Design 1: Die-on-cuff active interface [2]. (d) De...",
+        "image": "papers/2023-artificially-intelligent-fascicle-selective-bidirectional-peripheral-nerve-interfaces/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "(a) Top-to-bottom: bipolar differential recording, unipolar differential recording, and unipolar pseudo-differential recording configurations. (b-c) Twoimplementations of unipolar pseudo-differential PNS neural interf...",
+        "image": "papers/2023-artificially-intelligent-fascicle-selective-bidirectional-peripheral-nerve-interfaces/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Fascicle-selective neural recording strategy. (a) A method of reorga-nizing the digital neural data from an 8 × 8 electrode array to an 64 × 100spatiotemporal feature matrix. (b) Depiction of the 64 × 100 spatiotempor...",
+        "image": "papers/2023-artificially-intelligent-fascicle-selective-bidirectional-peripheral-nerve-interfaces/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Fascicle-selective neural stimulation strategies. (a) Selected fascicle recruitment by the intersectional short pulses method [2]. (b) FEM simulation oftargeted stimulation by the intersectional short pulses method. (...",
+        "image": "papers/2023-artificially-intelligent-fascicle-selective-bidirectional-peripheral-nerve-interfaces/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "In vivo validation in Wistar rats: (a) ENG signal amplitude response on the sciatic nerve to tibial nerve stimulation (the first design); (b) recordedcompound action potentials in response to mechanical stimulation of...",
+        "image": "papers/2023-artificially-intelligent-fascicle-selective-bidirectional-peripheral-nerve-interfaces/figures/figure_05.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2023-artificially-intelligent-fascicle-selective-bidirectional-peripheral-nerve-interfaces/analysis.md",
+    "paper_md_path": "papers/2023-artificially-intelligent-fascicle-selective-bidirectional-peripheral-nerve-interfaces/paper.md",
+    "pdf_path": "papers/2023-artificially-intelligent-fascicle-selective-bidirectional-peripheral-nerve-interfaces/paper.pdf"
+  },
+  {
     "slug": "2023-dense-11-v-tolerant-balanced-stimulator-ic-with-digital-time-domain-calibration-for-lt-100-na-error",
     "title": "Dense, 11 V-Tolerant, Balanced Stimulator IC with Digital Time-Domain Calibration for <100 nA Error",
     "authors": "Maxime Feyerick and Wim Dehaene",
@@ -38527,6 +38594,341 @@
     "analysis_path": "papers/2023-dense-11-v-tolerant-balanced-stimulator-ic-with-digital-time-domain-calibration-for-lt-100-na-error/analysis.md",
     "paper_md_path": "papers/2023-dense-11-v-tolerant-balanced-stimulator-ic-with-digital-time-domain-calibration-for-lt-100-na-error/paper.md",
     "pdf_path": "papers/2023-dense-11-v-tolerant-balanced-stimulator-ic-with-digital-time-domain-calibration-for-lt-100-na-error/paper.pdf"
+  },
+  {
+    "slug": "2023-design-of-bipolar-pulsed-neurostimulator-based-on-mos-transistors",
+    "title": "Design of bipolar pulsed neurostimulator based on MOS transistors",
+    "authors": "Yilin Gan",
+    "affiliations": "University of Central Lancashire, Lancashire, Preston, UK (\"British\" in paper)",
+    "publication": "2023 IEEE International Conference on Image Processing and Computer Applications (ICIPCA)",
+    "year": 2023,
+    "doi": "10.1109/ICIPCA59209.2023.10257898",
+    "tldr": "- Reviews the fundamental operating principles of MOS transistors (NMOS inversion channel formation and switching) and the clinical structure and modalities of implantable neural stimulators (DBS, SCS, VNS, SNS).\n- Designs a simple bipolar pulsed current stimulator in a 0.18-μm CMOS (`C018`) process using dual current mirrors (NMOS+PMOS sourcing branch and NMOS sinking branch) gated by two PMOS switches (`P1`, `P4`).\n- Drives a 5 kΩ resistive load biased at a 0.9 V mid-rail reference (`VS2`) from a 1.8 V supply (`VDD`), targeting 100 μA biphasic current pulses (`Pulse Width = 200 μs`, `Period = 1450 μs`, 200 μs phase delay).\n- Demonstrates simulated periodic biphasic current output pulses (`Fig. 9`), though without quantitative axis scales, charge-balance error metrics, or silicon measurements.",
+    "structured_digest": {
+      "problem": "With aging populations, neurological disorders such as Parkinson's disease, epilepsy, chronic pain, and urinary incontinence are increasingly prevalent. Implantable neural stimulators provide reversible electrical neuromodulation, yet accessible introductory explanations that connect semiconductor device physics (MOSFET switching and current mirrors) to clinical stimulation modalities and a concrete bipolar pulse-generator circuit remain useful for popularizing and teaching neural stimulator design.",
+      "method": "- **MOS transistor switching fundamentals:** Explains NMOS structure (P-type body, N+ source/drain, SiO2 gate dielectric, polysilicon gate) and channel inversion above threshold voltage $V_T$, enabling voltage-controlled switching.\n- **Neural stimulator system & clinical modalities:** Summarizes the three physical components (implantable pulse generator, extensible lead wire, and multi-contact electrode) and reviews DBS, SCS, VNS, and SNS.\n- **Current-mirror bipolar stimulator design (`Section IV`):**",
+      "result": "- Simulated output (`Fig. 9`): Transient simulation of `Imeter1` shows periodic, alternating-polarity current pulses with a brief switching overshoot/spike at phase transitions, confirming bidirectional current delivery to the 5 kΩ load.",
+      "significance": "- Explains the basic physical structure and switching principle of MOS (specifically NMOS) transistors.\n- Summarizes the system structure (stimulator, wire, electrodes) and clinical applications of neural stimulators across DBS, SCS, VNS, and SNS.\n- Designs and explains a bipolar pulsed neural stimulator circuit based on dual MOS current mirrors and MOS switches, and presents its simulated output current waveform."
+    },
+    "archetype": {
+      "id": "ccs",
+      "name": "Current-Controlled Stimulator (CCS)",
+      "badge": "Current-Mode",
+      "color": "#3b82f6",
+      "description": "Current-DAC or current-source output stages delivering programmable biphasic/monophasic rectangular current pulses with active or passive charge balancing."
+    },
+    "technology": "0.18 µm CMOS",
+    "voltage_compliance": "Bounded by supply (1.8 V)",
+    "supply_voltage": "1.8 V",
+    "max_current": "100 µA",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "Simulation Only",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Cross-section diagram of NMOS",
+        "image": "papers/2023-design-of-bipolar-pulsed-neurostimulator-based-on-mos-transistors/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Structure of neural stimulator",
+        "image": "papers/2023-design-of-bipolar-pulsed-neurostimulator-based-on-mos-transistors/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Schematic of DBS",
+        "image": "papers/2023-design-of-bipolar-pulsed-neurostimulator-based-on-mos-transistors/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Schematic of SCS",
+        "image": "papers/2023-design-of-bipolar-pulsed-neurostimulator-based-on-mos-transistors/figures/figure_04.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Schematic of SNS",
+        "image": "papers/2023-design-of-bipolar-pulsed-neurostimulator-based-on-mos-transistors/figures/figure_06.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Schematic of VNS",
+        "image": "papers/2023-design-of-bipolar-pulsed-neurostimulator-based-on-mos-transistors/figures/figure_05.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "NMOS current mirror",
+        "image": "papers/2023-design-of-bipolar-pulsed-neurostimulator-based-on-mos-transistors/figures/figure_07.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "Circuit of neural stimulator",
+        "image": "papers/2023-design-of-bipolar-pulsed-neurostimulator-based-on-mos-transistors/figures/figure_08.png"
+      },
+      {
+        "figure_number": "9",
+        "caption": "Waveform of the output",
+        "image": "papers/2023-design-of-bipolar-pulsed-neurostimulator-based-on-mos-transistors/figures/figure_09.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2023-design-of-bipolar-pulsed-neurostimulator-based-on-mos-transistors/analysis.md",
+    "paper_md_path": "papers/2023-design-of-bipolar-pulsed-neurostimulator-based-on-mos-transistors/paper.md",
+    "pdf_path": "papers/2023-design-of-bipolar-pulsed-neurostimulator-based-on-mos-transistors/paper.pdf"
+  },
+  {
+    "slug": "2023-design-of-electrical-stimulation-circuit-in-180-nm-1-8-v-standard-cmos-process",
+    "title": "Design of Electrical Stimulation Circuit in 180 nm/1.8 V Standard CMOS Process",
+    "authors": "Askandar Nikzad, Mohammad Yavari, and Amir Kashi",
+    "affiliations": "Integrated Circuits Design Laboratory, Department of Electrical Engineering, Amirkabir University of Technology (Tehran Polytechnic), P.O. 15875-4413, Tehran 15914, Iran",
+    "publication": "The 5th Iranian International Conference on Microelectronics (IICM 2023)",
+    "year": 2023,
+    "doi": "10.1109/IICM60532.2023.10443115",
+    "tldr": "- Proposes a fully integrated biphasic electrical stimulation circuit in a standard 180 nm / 1.8 V low-voltage CMOS process capable of delivering up to 2.5 mA stimulation current from a 12.6 V (`7×VDDL`) high-voltage supply.\n- Combines a 6-bit thermometer-coded current-steering DAC (with gain-boosted regulated cascode output stage) and a 14-transistor stacked H-bridge output switch matrix with dynamic gate biasing and a 6-stage voltage level shifter.\n- Achieves simulated DAC static/dynamic performance of `DNL = 0.203 LSB`, `INL = 0.260 LSB`, `SFDR = 50.74 dB`, `SNDR = 37.1 dB`, and `ENOB = 5.87 bits` at TT (27 °C), with total system power consumption of `1.23 mW`.\n- Demonstrates safe terminal-to-terminal voltage stress (`≤ 1.8 V` across all stacked switch and bias transistors in deep N-well NMOS / local N-well PMOS) across biphasic 250 µs anodic/cathodic pulses and passive electrode shorting.",
+    "structured_digest": {
+      "problem": "Implantable neural prostheses (such as cochlear implants) require high-voltage compliance (exceeding 10 V) and milliampere-range biphasic stimulation currents to drive high-impedance electrode–tissue interfaces. Implementing these drivers in dedicated high-voltage CMOS processes increases silicon area, fabrication cost, and complicates integration with low-voltage digital control and peripheral circuits.",
+      "method": "- **Architecture (Fig. 2):** Uses 64 unit current cells (`Current Cell 0`–`63`), each comprising a single NMOS current-source transistor `M_N,C` (`W/L = 0.369 µm / 0.18 µm`) biased by a reference mirror `M_N,Current` (`W/L = 0.22 µm / 15 µm`, carrying `0.01 × I_cell`) and switched via `M_N,S` (`0.22 µm / 0.18 µm`) and `M_P,S` (`0.8 µm / 0.18 µm`). Thermometer coding ensures monotonicity and glitch-free switching.\n- **Unit cell current:** For `N = 6` bits and `I_out,max = 2.5 mA`:",
+      "result": "- DAC static & mismatch performance: `1 LSB = 39 µA` up to `2.5 mA` full-scale; room-temperature `DNL = 0.203 LSB` and `INL = 0.260 LSB` (both `< 0.5 LSB`). Over 100 Monte Carlo mismatch runs, maximum output current has mean `µ = 2.54 mA` and standard deviation `σ = 271.44 µA`.",
+      "significance": "- Proposed an integrated biphasic electrical stimulation circuit in `180 nm / 1.8 V` standard CMOS capable of `12.6 V` (`7×VDDL`) supply compliance and `2.5 mA` maximum stimulation current.\n- Designed a 6-bit thermometer-coded current-steering DAC with a gain-boosted regulated cascode output stage (op-amp powered down after stimulation to reduce power), achieving `INL = 0.260 LSB`, `DNL = 0.203 LSB`, `SFDR = 50.74 dB`, `SNDR = 37.1 dB`, and `ENOB = 5.87 bits`."
+    },
+    "archetype": {
+      "id": "hv_bcd",
+      "name": "High-Voltage BCD & Output Drivers",
+      "badge": "High-Voltage",
+      "color": "#f59e0b",
+      "description": "High-voltage BCD, DMOS, or stacked CMOS drivers providing >12V to 100V compliance for high-impedance microelectrodes and deep neural tissue."
+    },
+    "technology": "0.18 µm Low Voltage 1.8 V",
+    "voltage_compliance": "Bounded by supply (12.6 V)",
+    "supply_voltage": "12.6 V",
+    "max_current": "2.5 mA",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "Bench Electrical (Dummy Load)",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Block diagram of the general structure of the electric drive circuit.",
+        "image": "papers/2023-design-of-electrical-stimulation-circuit-in-180-nm-1-8-v-standard-cmos-process/figures/figure_01.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Dynamic bias circuit structure of switches matrix.",
+        "image": "papers/2023-design-of-electrical-stimulation-circuit-in-180-nm-1-8-v-standard-cmos-process/figures/figure_03.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "SNDR and SFDR versus the input signal frequency.",
+        "image": "papers/2023-design-of-electrical-stimulation-circuit-in-180-nm-1-8-v-standard-cmos-process/figures/figure_05.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "(a) The anodic and cathodic currents versus DAC input code. (b) The histogram of the maximum amplitude of the output current in 100 different experiments with Monte Carlo analysis and considering mismatch.",
+        "image": "papers/2023-design-of-electrical-stimulation-circuit-in-180-nm-1-8-v-standard-cmos-process/figures/figure_04.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "(a) Drain-source voltage, (b) drain-gate voltage, and (c) gate-source voltage of transistors M7, M8, MB6, and MD3.",
+        "image": "papers/2023-design-of-electrical-stimulation-circuit-in-180-nm-1-8-v-standard-cmos-process/figures/figure_06.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "(a) Differential output voltage, and (b) differential output current of the electrode in the final stimulation circuit.",
+        "image": "papers/2023-design-of-electrical-stimulation-circuit-in-180-nm-1-8-v-standard-cmos-process/figures/figure_07.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": "I",
+        "caption": "I: PERFORMANCE SUMMARY AND COMPARISON WITH OTHER WORKS.",
+        "image": "papers/2023-design-of-electrical-stimulation-circuit-in-180-nm-1-8-v-standard-cmos-process/tables/table_01.png",
+        "md_file": "papers/2023-design-of-electrical-stimulation-circuit-in-180-nm-1-8-v-standard-cmos-process/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2023-design-of-electrical-stimulation-circuit-in-180-nm-1-8-v-standard-cmos-process/analysis.md",
+    "paper_md_path": "papers/2023-design-of-electrical-stimulation-circuit-in-180-nm-1-8-v-standard-cmos-process/paper.md",
+    "pdf_path": "papers/2023-design-of-electrical-stimulation-circuit-in-180-nm-1-8-v-standard-cmos-process/paper.pdf"
+  },
+  {
+    "slug": "2023-design-of-h-bridge-circuit-for-cmos-stimulator-and-its-application-analysis",
+    "title": "Design of H-bridge circuit for CMOS stimulator and its application analysis",
+    "authors": "Luchang Liu",
+    "affiliations": "School of Advanced Technology, Xi’an Jiaotong-Liverpool University, Suzhou, China",
+    "publication": "2023 IEEE International Conference on Image Processing and Computer Applications (ICIPCA)",
+    "year": 2023,
+    "doi": "10.1109/ICIPCA59209.2023.10257919",
+    "tldr": "- Compares two 0.18-μm CMOS biphasic current-mode neural stimulator output drivers in CoolSPICE: a 0.9 V middle-voltage topology (Circuit A) and an H-bridge topology (Circuit B) driving a 5 kΩ load with 1 μF DC-blocking capacitors.\n- Both topologies achieve the target 100 μA biphasic waveform (200 μs phase width, 50 μs interphase gap, 1 ms interstimulus delay) with <1 μA (<1%) amplitude error (99.01 μA / −99.51 μA for Circuit A; 98.92 μA / −99.16 μA for Circuit B).\n- During the off-state interstimulus interval, the H-bridge (Circuit B) exhibits ~6× lower leakage current through the load (~0.41–0.45 nA) than the middle-voltage topology (~2.58–2.64 nA) while eliminating the need for a dedicated 0.9 V mid-rail supply.\n- Reviews current-mirror DAC architectures, safety techniques (differential output, thermometer coding, ADC-based charge-balance calibration), and clinical applications (cochlear implants, sacral nerve stimulation for urinary dysfunction, and deep brain stimulation).",
+    "structured_digest": {
+      "problem": "Implantable neural stimulators require biphasic current-mode output drivers capable of reversing current direction through the electrode–tissue interface to achieve charge-balanced stimulation without tissue damage or electrode corrosion. Conventional single-branch push–pull output stages require a dedicated middle-amplitude voltage reference (e.g., 0.9 V for a 1.8 V supply) so current can flow bidirectionally from high potential to low potential, which adds supply complexity and can suffer from off-state leakage through the load.",
+      "method": "- **Circuit A (Middle-voltage topology, Fig. 5):** Uses a single PMOS/NMOS current-mirror output branch (`P3`, `N3`) connected to one side of $R_1$, while the other side is tied to a $0.9\\ \\text{V}$ middle-amplitude DC voltage source (`VS2`). Alternating `VPul2` (PMOS) and `VPul3` (NMOS) reverses current direction through $R_1$.",
+      "result": "- **Waveform accuracy:** Both Circuit A and Circuit B produce the programmed $100\\ \\mu\\text{A}$ biphasic current waveform with $<1\\ \\mu\\text{A}$ ($<1\\%$) amplitude error. Circuit A measures $+99.01\\ \\mu\\text{A}$ and $-99.51\\ \\mu\\text{A}$ (Fig. 7); Circuit B measures $+98.92\\ \\mu\\text{A}$ and $-99.16\\ \\mu\\text{A}$ (Fig. 8).",
+      "significance": "- Compares an H-bridge biphasic output driver (Circuit B) against a 0.9 V middle-voltage output driver (Circuit A) in CoolSPICE using 0.18-μm CMOS (`C018`) models.\n- Demonstrates that both topologies achieve $<1\\%$ current amplitude error on a $5\\ \\text{k}\\Omega$ load, while the H-bridge reduces off-state leakage current and removes the need for a mid-rail voltage source."
+    },
+    "archetype": {
+      "id": "vcs",
+      "name": "Voltage-Controlled Stimulator (VCS)",
+      "badge": "Voltage-Mode",
+      "color": "#8b5cf6",
+      "description": "Direct voltage-pulse stimulation, active pulse-clamp discharge, or H-bridge switched stimulus drivers."
+    },
+    "technology": "0.18 µm CMOS",
+    "voltage_compliance": "Not reported",
+    "supply_voltage": "Not reported",
+    "max_current": "100 µA",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": "0.45 nA",
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "Bench Electrical (Dummy Load)",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Basic structure of stimulator",
+        "image": "papers/2023-design-of-h-bridge-circuit-for-cmos-stimulator-and-its-application-analysis/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Stimulus current wave form",
+        "image": "papers/2023-design-of-h-bridge-circuit-for-cmos-stimulator-and-its-application-analysis/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Input for pmos Switch",
+        "image": "papers/2023-design-of-h-bridge-circuit-for-cmos-stimulator-and-its-application-analysis/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Input for nmos Switch",
+        "image": "papers/2023-design-of-h-bridge-circuit-for-cmos-stimulator-and-its-application-analysis/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Topology that requires 0.9 V middle-amplitude voltage (circuit A)",
+        "image": "papers/2023-design-of-h-bridge-circuit-for-cmos-stimulator-and-its-application-analysis/figures/figure_05.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "‘H’ bridge topology (circuit B)",
+        "image": "papers/2023-design-of-h-bridge-circuit-for-cmos-stimulator-and-its-application-analysis/figures/figure_06.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Stimulation result of circuit A",
+        "image": "papers/2023-design-of-h-bridge-circuit-for-cmos-stimulator-and-its-application-analysis/figures/figure_07.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "Simulation result of circuit B",
+        "image": "papers/2023-design-of-h-bridge-circuit-for-cmos-stimulator-and-its-application-analysis/figures/figure_08.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2023-design-of-h-bridge-circuit-for-cmos-stimulator-and-its-application-analysis/analysis.md",
+    "paper_md_path": "papers/2023-design-of-h-bridge-circuit-for-cmos-stimulator-and-its-application-analysis/paper.md",
+    "pdf_path": "papers/2023-design-of-h-bridge-circuit-for-cmos-stimulator-and-its-application-analysis/paper.pdf"
+  },
+  {
+    "slug": "2023-development-of-neuromorphic-locomotion-generator-with-switching-gait-by-light-stimulation-for-microrobots",
+    "title": "Development of Neuromorphic Locomotion Generator with Switching Gait by Light Stimulation for Microrobots",
+    "authors": "Kosei Sekiyama, Isuke Okuma, Wataru Nakayama, Lyu Shuxin, Katsuyuki Morishita, Ken Saito",
+    "affiliations": "Dept. of Precision Machinery Engineering, Graduate School of Science & Technology, Nihon University, Tokyo, Japan (Sekiyama, Okuma, Nakayama, Shuxin, Morishita); Dept. of Precision Machinery Engineering, College of Science & Technology, Nihon University, Chiba, Japan (Saito)",
+    "publication": "2023 International Conference on IC Design and Technology (ICICDT)",
+    "year": 2023,
+    "doi": "10.1109/ICICDT59917.2023.10332422",
+    "tldr": "- **Problem:** Prior analog neuromorphic locomotion generator ICs for millimeter-scale insect-type microrobots could switch between tripod and ripple gaits via an external control voltage $v_w$, but lacked sensory input to adapt gait autonomously to the external environment.\n- **Method:** The authors integrate an on-chip analog receptor cell model onto the 2.5 mm × 2.5 mm neuromorphic locomotion generator die (0.8 µm CMOS double-metal double-poly Si) and interface it with an off-chip discrete integrating circuit and a separate 2.5 mm × 2.5 mm CMOS photovoltaic cell.\n- **Main result:** Benchtop measurements confirm autonomous light-driven gait switching: without illumination the IC outputs a sequential 6-phase ripple gait ($C_1 \\rightarrow C_5 \\rightarrow C_3 \\rightarrow C_4 \\rightarrow C_2 \\rightarrow C_6$), whereas under light illumination ($v_w = 1.96\\text{ V}$) it switches to an alternating tripod gait ($\\{C_1, C_5, C_3\\}$ vs. $\\{C_4, C_2, C_6\\}$).\n- **Why it matters:** Demonstrates closed-loop optical sensory-to-CPG (central pattern generator) interfacing in pure analog CMOS without a microcontroller, advancing autonomous environmental adaptation for sub-200 mg microrobots.",
+    "structured_digest": {
+      "problem": "Prior analog neuromorphic locomotion generator ICs for millimeter-scale insect-type microrobots could switch between tripod and ripple gaits via an external control voltage $v_w$, but lacked sensory input to adapt gait autonomously to the external environment.",
+      "method": "The authors integrate an on-chip analog receptor cell model onto the 2.5 mm × 2.5 mm neuromorphic locomotion generator die (0.8 µm CMOS double-metal double-poly Si) and interface it with an off-chip discrete integrating circuit and a separate 2.5 mm × 2.5 mm CMOS photovoltaic cell.",
+      "result": "Benchtop measurements confirm autonomous light-driven gait switching: without illumination the IC outputs a sequential 6-phase ripple gait ($C_1 \\rightarrow C_5 \\rightarrow C_3 \\rightarrow C_4 \\rightarrow C_2 \\rightarrow C_6$), whereas under light illumination ($v_w = 1.96\\text{ V}$) it switches to an alternating tripod gait ($\\{C_1, C_5, C_3\\}$ vs. $\\{C_4, C_2, C_6\\}$).\n- **Why it matters:** Demonstrates closed-loop optical sensory-to-CPG (central pattern generator) interfacing in pure analog CMOS without a microcontroller, advancing autonomous environmental adaptation for sub-200 mg microrobots.",
+      "significance": "- Proposed and fabricated a new neuromorphic locomotion generator IC integrating an analog receptor cell model on the same 2.5 mm × 2.5 mm die (0.8 µm CMOS).\n- Interfaced the on-chip receptor cell with an external discrete integrating circuit and a fabricated CMOS photovoltaic cell to convert optical stimuli into the synaptic coupling voltage $v_w$.\n- Experimentally verified light-controlled gait switching between a ripple gait (dark) and a tripod gait (illuminated, $v_w = 1.96\\text{ V}$)."
+    },
+    "archetype": {
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
+    },
+    "technology": "0.8 µm CMOS",
+    "voltage_compliance": "Bounded by supply (4.0 V)",
+    "supply_voltage": "4.0 V",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "2.5 mm × 2.5 mm",
+    "standby_power": "Not reported",
+    "validation_model": "Bench Electrical (Dummy Load)",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "2",
+        "caption": "Connection diagram of the neuromorphic locomotion generator with receptor cell model.",
+        "image": "papers/2023-development-of-neuromorphic-locomotion-generator-with-switching-gait-by-light-stimulation-for-microrobots/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Components of the neuromorphic locomotion generator.",
+        "image": "papers/2023-development-of-neuromorphic-locomotion-generator-with-switching-gait-by-light-stimulation-for-microrobots/figures/figure_03.png"
+      },
+      {
+        "figure_number": "1",
+        "caption": "Insect-type microrobot.",
+        "image": "papers/2023-development-of-neuromorphic-locomotion-generator-with-switching-gait-by-light-stimulation-for-microrobots/figures/figure_01.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Receptor cell model and integrating circuit.",
+        "image": "papers/2023-development-of-neuromorphic-locomotion-generator-with-switching-gait-by-light-stimulation-for-microrobots/figures/figure_04.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Bare chip picture of fabricated neuromorphic locomotion generator with receptor cell model.",
+        "image": "papers/2023-development-of-neuromorphic-locomotion-generator-with-switching-gait-by-light-stimulation-for-microrobots/figures/figure_06.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Circuit diagram of the neuromorphic locomotion generator with receptor cell model (half side).",
+        "image": "papers/2023-development-of-neuromorphic-locomotion-generator-with-switching-gait-by-light-stimulation-for-microrobots/figures/figure_05.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Bare chip picture of fabricated photovoltaic cell.",
+        "image": "papers/2023-development-of-neuromorphic-locomotion-generator-with-switching-gait-by-light-stimulation-for-microrobots/figures/figure_07.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "Output waveform of ripple gait pattern.",
+        "image": "papers/2023-development-of-neuromorphic-locomotion-generator-with-switching-gait-by-light-stimulation-for-microrobots/figures/figure_08.png"
+      },
+      {
+        "figure_number": "9",
+        "caption": "Output waveform of tripod gait pattern.",
+        "image": "papers/2023-development-of-neuromorphic-locomotion-generator-with-switching-gait-by-light-stimulation-for-microrobots/figures/figure_09.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2023-development-of-neuromorphic-locomotion-generator-with-switching-gait-by-light-stimulation-for-microrobots/analysis.md",
+    "paper_md_path": "papers/2023-development-of-neuromorphic-locomotion-generator-with-switching-gait-by-light-stimulation-for-microrobots/paper.md",
+    "pdf_path": "papers/2023-development-of-neuromorphic-locomotion-generator-with-switching-gait-by-light-stimulation-for-microrobots/paper.pdf"
   },
   {
     "slug": "2023-fascicle-selective-bidirectional-peripheral-nerve-interface-ic-with-173db-fom-noise-shaping-sar-adcs-and-1-38pj-b-frequency-multiplying-c",
