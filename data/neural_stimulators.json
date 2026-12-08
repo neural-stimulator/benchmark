@@ -21520,6 +21520,93 @@
     "pdf_path": "papers/2017-a-cmos-current-steering-neurostimulation-array-with-integrated-dac-calibration-and-charge-balancing/paper.pdf"
   },
   {
+    "slug": "2017-a-front-end-integrated-circuit-for-a-2d-capacitive-micromachined-ultrasound-transducer-cmut-array-as-a-noninvasive-neural-stimulator",
+    "title": "A Front-End Integrated Circuit for a 2D Capacitive Micromachined Ultrasound Transducer (CMUT) Array as a Noninvasive Neural Stimulator",
+    "authors": "Chunkyun Seok, Xun Wu, F. Yalcin Yamaner, and Ömer Oralkan",
+    "affiliations": "Department of Electrical and Computer Engineering, North Carolina State University, Raleigh, NC 27606, USA",
+    "publication": "2017 IEEE International Ultrasonics Symposium (IUS)",
+    "year": 2017,
+    "doi": "10.1109/ULTSYM.2017.8092055",
+    "tldr": "- Presents a 5 mm x 5 mm front-end transmitter (TX) IC fabricated in a 0.35-um 13.5-V DDD CMOS process to drive a pitch-matched (250 um x 250 um) 16 x 16 2D CMUT array for noninvasive focused ultrasound (FUS) neurostimulation.\n- Each TX element integrates a 16-phase voltage-controlled delay line (VCDL) locked to a global DLL, an 8-bit configuration shift register, level shifters (3.3 V to 13.5 V), and a 3-level pulser (0 V, 6.75 V, 13.5 V) with an on-chip 2:1 step-down charge pump.\n- Supports both pulse-width modulation (PWM, < 10 MHz, 4 quantized amplitude levels) and pulse-level modulation (PLM, 10–40 MHz, 2 quantized amplitude levels) for ultrasound field pattern (USFP) synthesis.\n- Measured VCDL phase-delay non-linearity across 16 channels at 6.25 MHz (LSB = 10.3 +/- 0.7 ns, Offset = 9.0 +/- 0.9 ns, INL within roughly -0.6 to +0.4 LSB) does not significantly degrade simulated Field II projection of the character \"A\" on a 128 x 128 array.\n- Initial acoustic validation with a 16-element 1D CMUT array (30 V bias, 6 MHz, oil immersion, F# = 1.5 at 5.75 mm) demonstrates beamforming gain (~270 kPa_pp unfocused to ~420 kPa_pp focused, ~0.7 mm -6-dB beam width) and lateral beam steering to (+/-2, 0, 5.75) mm.",
+    "structured_digest": {
+      "problem": "Noninvasive focused ultrasound (FUS) neurostimulation—such as projecting complex ultrasound field patterns (USFPs) onto the retina, brain, or peripheral nervous system—requires a dense 2D array of individually addressable ultrasound transducers with programmable phase and amplitude control.",
+      "method": "- **8-bit shift register:** Stores per-element configuration: 1 bit enable, 1 bit mode selection (PWM vs. PLM), 4 bits phase delay (16 phases), and 2 bits amplitude level.\n- **Voltage-controlled delay line (VCDL):** Controlled by a global `VCTRL` from the DLL so that 16 phase delays lock to one period of `REF_CLK`.\n- **Pulse-shaping control & 3.3 V -> 13.5 V level shifters:** Generates four control signals (`shp`, `smp`, `smn`, `sgn`) from clock `P` and delayed clock `Pd` (with delay `td1`) and their complements (`Pb`, `Pdb`):",
+      "result": "- Dual-mode pulse generation: Measured 6.25-MHz waveforms confirm 2-level PLM (`X0` = 6.75 V, `X1` = 13.5 V) and 4-level 3-step PWM (`00`, `01`, `10`, `11`) operation.\n- Delay cell statistics (6.25 MHz): Measured LSB = 10.3 +/- 0.7 ns, Offset = 9.0 +/- 0.9 ns, and INL within approximately -0.6 to +0.4 LSB across codes 0–15.\n- USFP robustness: Field II simulation of a 128 x 128 array projecting \"A\" shows minimal visual degradation when measured non-ideal delay statistics are included compared to ideal delays.",
+      "significance": "- Design and fabrication of a 5 mm x 5 mm, 16 x 16 pitch-matched (250 um x 250 um) front-end TX IC in 0.35-um 13.5-V DDD CMOS for 2D CMUT neurostimulation.\n- Dual-mode 3-level pulser per element supporting 4-level PWM (< 10 MHz) and 2-level PLM (10–40 MHz) with an on-chip 2:1 step-down charge pump (6.75 V) and DLL-stabilized 16-phase VCDL.\n- Statistical characterization of per-channel VCDL INL, LSB, and clock-skew offset, and Field II validation showing negligible degradation on projected 2D USFP quality."
+    },
+    "archetype": {
+      "id": "vcs",
+      "name": "Voltage-Controlled Stimulator (VCS)",
+      "badge": "Voltage-Mode",
+      "color": "#8b5cf6",
+      "description": "Direct voltage-pulse stimulation, active pulse-clamp discharge, or H-bridge switched stimulus drivers."
+    },
+    "technology": "0.35 µm",
+    "voltage_compliance": "Bounded by supply (13.5 V)",
+    "supply_voltage": "13.5 V",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "16",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "5 mm × 5 mm",
+    "standby_power": "Not reported",
+    "validation_model": "Bench Electrical (Dummy Load)",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Schematic diagram of a conceptual neural stimulator system with a 2D CMUT array flip-chip bonded on a front-end IC.",
+        "image": "papers/2017-a-front-end-integrated-circuit-for-a-2d-capacitive-micromachined-ultrasound-transducer-cmut-array-as-a-noninvasive-neural-stimulator/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "(a) Schematic diagram of a 16×16 transmitter IC (b) Die photo of the IC.",
+        "image": "papers/2017-a-front-end-integrated-circuit-for-a-2d-capacitive-micromachined-ultrasound-transducer-cmut-array-as-a-noninvasive-neural-stimulator/figures/figure_02.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Measured pulse shapes in PLM (top) and PWM (bottom) modes.",
+        "image": "papers/2017-a-front-end-integrated-circuit-for-a-2d-capacitive-micromachined-ultrasound-transducer-cmut-array-as-a-noninvasive-neural-stimulator/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Measured INL of the delay cell at 10-ns LSB delay (top). (b) Statistical characteristic of the delay cell (bottom).",
+        "image": "papers/2017-a-front-end-integrated-circuit-for-a-2d-capacitive-micromachined-ultrasound-transducer-cmut-array-as-a-noninvasive-neural-stimulator/figures/figure_05.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "(a) Schematic diagram of a single TX element. (b) Timing diagram for generating a 3-level PWM pulse.",
+        "image": "papers/2017-a-front-end-integrated-circuit-for-a-2d-capacitive-micromachined-ultrasound-transducer-cmut-array-as-a-noninvasive-neural-stimulator/figures/figure_03.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Projected image of character “A” with ideal delays (a) and non-ideal delays (b) as simulated in Field II.",
+        "image": "papers/2017-a-front-end-integrated-circuit-for-a-2d-capacitive-micromachined-ultrasound-transducer-cmut-array-as-a-noninvasive-neural-stimulator/figures/figure_06.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Setup for beamforming measurement (left) and summary of the characteristics of the 1D CMUT array (right).",
+        "image": "papers/2017-a-front-end-integrated-circuit-for-a-2d-capacitive-micromachined-ultrasound-transducer-cmut-array-as-a-noninvasive-neural-stimulator/figures/figure_07.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "(a) Measured focused 2D beam pattern without beamforming (left) and with beamforming (right) (b) Beam pattern in X-axis.",
+        "image": "papers/2017-a-front-end-integrated-circuit-for-a-2d-capacitive-micromachined-ultrasound-transducer-cmut-array-as-a-noninvasive-neural-stimulator/figures/figure_08.png"
+      },
+      {
+        "figure_number": "9",
+        "caption": "(a) Demonstration of beam steering. (b) Beam pattern in X-axis.",
+        "image": "papers/2017-a-front-end-integrated-circuit-for-a-2d-capacitive-micromachined-ultrasound-transducer-cmut-array-as-a-noninvasive-neural-stimulator/figures/figure_09.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2017-a-front-end-integrated-circuit-for-a-2d-capacitive-micromachined-ultrasound-transducer-cmut-array-as-a-noninvasive-neural-stimulator/analysis.md",
+    "paper_md_path": "papers/2017-a-front-end-integrated-circuit-for-a-2d-capacitive-micromachined-ultrasound-transducer-cmut-array-as-a-noninvasive-neural-stimulator/paper.md",
+    "pdf_path": "papers/2017-a-front-end-integrated-circuit-for-a-2d-capacitive-micromachined-ultrasound-transducer-cmut-array-as-a-noninvasive-neural-stimulator/paper.pdf"
+  },
+  {
     "slug": "2017-a-fully-integrated-wireless-soc-for-motor-function-recovery-after-spinal-cord-injury",
     "title": "A Fully Integrated Wireless SoC for Motor Function Recovery After Spinal Cord Injury",
     "authors": "Yi-Kai Lo, Yen-Cheng Kuan, Stanislav Culaclii, Brian Kim, Po-Min Wang, Chih-Wei Chang, Jonathan A. Massachi, Minji Zhu, Kuanfu Chen, Parag Gad, V. Reggie Edgerton, and Wentai Liu",
@@ -21657,6 +21744,346 @@
     "analysis_path": "papers/2017-a-fully-integrated-wireless-soc-for-motor-function-recovery-after-spinal-cord-injury/analysis.md",
     "paper_md_path": "papers/2017-a-fully-integrated-wireless-soc-for-motor-function-recovery-after-spinal-cord-injury/paper.md",
     "pdf_path": "papers/2017-a-fully-integrated-wireless-soc-for-motor-function-recovery-after-spinal-cord-injury/paper.pdf"
+  },
+  {
+    "slug": "2017-a-miniature-headstage-for-high-resolution-closed-loop-optogenetics",
+    "title": "A Miniature Headstage for High Resolution Closed-Loop Optogenetics",
+    "authors": "Adam E. Mendrela\\, Kanghwan Kim\\, Daniel English, Sam McKenzie, John Seymour, György Buzsáki, and Euisik Yoon (\\equal contribution)",
+    "affiliations": "1. Department of Electrical Engineering and Computer Science, University of Michigan, Ann Arbor, MI, USA; 2. NYU Neuroscience Institute, New York University, New York City, NY, USA",
+    "publication": "2017 IEEE Conference Proceedings (ISBN 978-1-5090-5803-7)",
+    "year": 2017,
+    "doi": "",
+    "tldr": "- Problem: Prior optogenetic stimulation systems lacked a compact, lightweight, high-precision electronic back-end capable of independently driving high-channel-count monolithically integrated μLED optoelectrodes alongside multi-channel neural recording.\n- Method: Integrates a 12- or 32-μLED / 32-recording-site GaN-on-Si optoelectrode with a custom 48-channel 10-bit current-steering LED driver ASIC (0.18 μm CMOS) and an off-the-shelf Intan RHD2132 32-channel recording IC on a 1.9 g headstage PCB.\n- Results: Achieves 1 μA – 1.024 mA output current at an 11.72 kHz update rate (3% mean accuracy, 3.1% channel-to-channel std dev, 2.76 mW for 12 ch / 6.9 mW for 32 ch at 100 μA, 10% duty cycle) and demonstrates spatially selective single-unit activation in mouse hippocampal CA1 in vivo.\n- Significance: Delivers the highest published optogenetic stimulation/recording channel count on a 1.9 g headstage suitable for awake behaving rodent closed-loop experiments.",
+    "structured_digest": {
+      "problem": "Prior optogenetic stimulation systems lacked a compact, lightweight, high-precision electronic back-end capable of independently driving high-channel-count monolithically integrated μLED optoelectrodes alongside multi-channel neural recording.",
+      "method": "Integrates a 12- or 32-μLED / 32-recording-site GaN-on-Si optoelectrode with a custom 48-channel 10-bit current-steering LED driver ASIC (0.18 μm CMOS) and an off-the-shelf Intan RHD2132 32-channel recording IC on a 1.9 g headstage PCB.",
+      "result": "Achieves 1 μA – 1.024 mA output current at an 11.72 kHz update rate (3% mean accuracy, 3.1% channel-to-channel std dev, 2.76 mW for 12 ch / 6.9 mW for 32 ch at 100 μA, 10% duty cycle) and demonstrates spatially selective single-unit activation in mouse hippocampal CA1 in vivo.",
+      "significance": "Delivers the highest published optogenetic stimulation/recording channel count on a 1.9 g headstage suitable for awake behaving rodent closed-loop experiments."
+    },
+    "archetype": {
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
+    },
+    "technology": "0.18 µm CMOS",
+    "voltage_compliance": "6 V",
+    "supply_voltage": "6 V",
+    "max_current": "1 µA – 1024 µA",
+    "efficiency": "Not reported",
+    "num_channels": "32",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "1.3 mm² (0.272 mm²) per channel",
+    "standby_power": "(12 ch. @ 100 μA, 10% duty) = 2.76 mW<br>(32 ch. @ 100 μA, 10% duty) = 6.9 mW",
+    "validation_model": "In-Vivo Biological",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "(a) Functional diagram of the proposed headstage implanted in a mouse and (b) top-level schematic of the headstage electronics.",
+        "image": "papers/2017-a-miniature-headstage-for-high-resolution-closed-loop-optogenetics/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Pseudo-colored scanning electron microscope image and shank (12-LED) cross-section (inset), LED I-V curve, and optical power vs. currentplot.",
+        "image": "papers/2017-a-miniature-headstage-for-high-resolution-closed-loop-optogenetics/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "(a) LED driver chip circuit schematic and (b) die micrograph.",
+        "image": "papers/2017-a-miniature-headstage-for-high-resolution-closed-loop-optogenetics/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Top (center) and bottom of the assembled headstage PCB including the ASIC in a QFN package (right-center). Insets show (clockwise from top left) 12-LED optoelectrode, 32-LED optoelectrode, and interposer assembly.",
+        "image": "papers/2017-a-miniature-headstage-for-high-resolution-closed-loop-optogenetics/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "(a) DNL and INL measurements of output current. (b) LED anode voltage response to 4 short current pulses with enlarged rise time waveform for 10 μA pulse.",
+        "image": "papers/2017-a-miniature-headstage-for-high-resolution-closed-loop-optogenetics/figures/figure_05.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "In-vivo measurements of light-induced neural activity: (a) spiking neural recording waveform with stimulation timing and spike raster plot, (b) clustered single-unit action potentials, (c) enlarged artifact waveforms,...",
+        "image": "papers/2017-a-miniature-headstage-for-high-resolution-closed-loop-optogenetics/figures/figure_07.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "In-vivo measurement setup of the headstage implanted into an anesthetized animal.",
+        "image": "papers/2017-a-miniature-headstage-for-high-resolution-closed-loop-optogenetics/figures/figure_06.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "In vivo measurements showing local neural activation through selective LED driving: (a) spiking raster plot in response to single LED stimulation, (b) estimated probe and neuron mapping, (c) clustered single-unit acti...",
+        "image": "papers/2017-a-miniature-headstage-for-high-resolution-closed-loop-optogenetics/figures/figure_08.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": "I",
+        "caption": "SYSTEM SPECIFICATIONS AND PERFORMANCE SUMMARY",
+        "image": "papers/2017-a-miniature-headstage-for-high-resolution-closed-loop-optogenetics/tables/table_01.png",
+        "md_file": "papers/2017-a-miniature-headstage-for-high-resolution-closed-loop-optogenetics/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2017-a-miniature-headstage-for-high-resolution-closed-loop-optogenetics/analysis.md",
+    "paper_md_path": "papers/2017-a-miniature-headstage-for-high-resolution-closed-loop-optogenetics/paper.md",
+    "pdf_path": "papers/2017-a-miniature-headstage-for-high-resolution-closed-loop-optogenetics/paper.pdf"
+  },
+  {
+    "slug": "2017-a-novel-embedded-system-for-direct-programmable-stimulation-of-the-peripheral-neural-system",
+    "title": "A novel embedded system for direct, programmable stimulation of the peripheral neural system",
+    "authors": "Caterina Carboni, Lorenzo Bisoni, Roberto Puddu, Luigi Raffo, and Massimo Barbaro",
+    "affiliations": "Department of Electrical and Electronic Engineering, University of Cagliari, Italy (barbaro@diee.unica.it)",
+    "publication": "2017 First New Generation of CAS (NGCAS)",
+    "year": 2017,
+    "doi": "10.1109/NGCAS.2017.22",
+    "tldr": "- Problem: Restoring natural sensory feedback in upper-limb amputees requires highly reconfigurable, multi-channel peripheral nerve stimulators capable of delivering hundreds of microamperes into high-impedance electrode-tissue interfaces (hundreds of kΩ).\n- Method: A modular 4-board embedded system built around custom 0.35 μm HV-CMOS ICs: each board integrates two 12-stage Dickson charge-pump boosters (up to 19 V compliance at 2.5 MHz) and two 7-channel 5-bit thermometric current DAC stimulators with high-voltage output current mirrors, controlled via Bluetooth/PC GUI or SPI.\n- Main result: In-vivo sciatic nerve stimulation in anesthetized rats using a 16-channel TIME electrode (10–310 μA biphasic pulses, 10 μA steps) demonstrated fascicle- and site-selective recruitment of Plantar (PL), Gastrocnemius (GM), and Tibial Anterioris (TA) muscles, with CMAP plateaus at ~150 μA (GM) and ~200 μA (PL, TA).\n- Why it matters: Demonstrates a compact, modular, high-compliance-voltage stimulator platform that supports custom 16-point waveforms and dual-booster charge recovery, validated end-to-end in an in-vivo animal model.",
+    "structured_digest": {
+      "problem": "Restoring natural sensory feedback in upper-limb amputees requires highly reconfigurable, multi-channel peripheral nerve stimulators capable of delivering hundreds of microamperes into high-impedance electrode-tissue interfaces (hundreds of kΩ).",
+      "method": "A modular 4-board embedded system built around custom 0.35 μm HV-CMOS ICs: each board integrates two 12-stage Dickson charge-pump boosters (up to 19 V compliance at 2.5 MHz) and two 7-channel 5-bit thermometric current DAC stimulators with high-voltage output current mirrors, controlled via Bluetooth/PC GUI or SPI.",
+      "result": "In-vivo sciatic nerve stimulation in anesthetized rats using a 16-channel TIME electrode (10–310 μA biphasic pulses, 10 μA steps) demonstrated fascicle- and site-selective recruitment of Plantar (PL), Gastrocnemius (GM), and Tibial Anterioris (TA) muscles, with CMAP plateaus at ~150 μA (GM) and ~200 μA (PL, TA).\n- Why it matters: Demonstrates a compact, modular, high-compliance-voltage stimulator platform that supports custom 16-point waveforms and dual-booster charge recovery, validated end-to-end in an in-vivo animal model.",
+      "significance": "- Modular 4-board peripheral nerve stimulation system supporting up to 4 TIME electrodes (14 active sites each, 56 channels total) with Bluetooth/PC GUI and SPI control.\n- Custom 0.35 μm HV-CMOS IC architecture integrating 19 V Dickson charge-pump boosters (with shared off-chip accumulator capacitors and dual positive/negative booster charge recovery) and 7-channel 5-bit thermometric current DACs with HV output mirrors."
+    },
+    "archetype": {
+      "id": "hv_bcd",
+      "name": "High-Voltage BCD & Output Drivers",
+      "badge": "High-Voltage",
+      "color": "#f59e0b",
+      "description": "High-voltage BCD, DMOS, or stacked CMOS drivers providing >12V to 100V compliance for high-impedance microelectrodes and deep neural tissue."
+    },
+    "technology": "0.35 µm HV-CMOS",
+    "voltage_compliance": "19 V",
+    "supply_voltage": "Not reported",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "7",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "In-Vivo Biological",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "System Architecture.",
+        "image": "papers/2017-a-novel-embedded-system-for-direct-programmable-stimulation-of-the-peripheral-neural-system/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Stimulator diagram with cathodic and anodic active phases.",
+        "image": "papers/2017-a-novel-embedded-system-for-direct-programmable-stimulation-of-the-peripheral-neural-system/figures/figure_02.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Stimulator schematic.",
+        "image": "papers/2017-a-novel-embedded-system-for-direct-programmable-stimulation-of-the-peripheral-neural-system/figures/figure_04.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "12 stages Booster cell.",
+        "image": "papers/2017-a-novel-embedded-system-for-direct-programmable-stimulation-of-the-peripheral-neural-system/figures/figure_03.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Output stage schematic.",
+        "image": "papers/2017-a-novel-embedded-system-for-direct-programmable-stimulation-of-the-peripheral-neural-system/figures/figure_05.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Experimental setup.",
+        "image": "papers/2017-a-novel-embedded-system-for-direct-programmable-stimulation-of-the-peripheral-neural-system/figures/figure_06.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "Signal recorded on the PL, GM and TA muscles during neuralstimulation in active sites L1, L2 and L3.",
+        "image": "papers/2017-a-novel-embedded-system-for-direct-programmable-stimulation-of-the-peripheral-neural-system/figures/figure_08.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "TIME electrode inside the nerve: Active Sites through the differentfascicles.",
+        "image": "papers/2017-a-novel-embedded-system-for-direct-programmable-stimulation-of-the-peripheral-neural-system/figures/figure_07.png"
+      },
+      {
+        "figure_number": "9",
+        "caption": "Signal recorded on the PL, GM and TA muscles during neuralstimulation in active sites R1, R2 and R3.",
+        "image": "papers/2017-a-novel-embedded-system-for-direct-programmable-stimulation-of-the-peripheral-neural-system/figures/figure_09.png"
+      },
+      {
+        "figure_number": "10",
+        "caption": "Selectivity index for the muscles PL, GM and TA calculatedstimulating in different Active Sites (AS)",
+        "image": "papers/2017-a-novel-embedded-system-for-direct-programmable-stimulation-of-the-peripheral-neural-system/figures/figure_10.png"
+      },
+      {
+        "figure_number": "11",
+        "caption": "Normalized recruitment for muscles PL, GM and TA",
+        "image": "papers/2017-a-novel-embedded-system-for-direct-programmable-stimulation-of-the-peripheral-neural-system/figures/figure_11.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2017-a-novel-embedded-system-for-direct-programmable-stimulation-of-the-peripheral-neural-system/analysis.md",
+    "paper_md_path": "papers/2017-a-novel-embedded-system-for-direct-programmable-stimulation-of-the-peripheral-neural-system/paper.md",
+    "pdf_path": "papers/2017-a-novel-embedded-system-for-direct-programmable-stimulation-of-the-peripheral-neural-system/paper.pdf"
+  },
+  {
+    "slug": "2017-a-real-time-gait-event-detection-for-lower-limb-prosthesis-control-and-evaluation",
+    "title": "A Real-Time Gait Event Detection for Lower Limb Prosthesis Control and Evaluation",
+    "authors": "H. F. Maqbool, M. A. B. Husman, M. I. Awad, A. Abouhossein, Nadeem Iqbal, and A. A. Dehghani-Sanij",
+    "affiliations": "School of Mechanical Engineering / Institute of Design, Robotics, and Optimisation, University of Leeds, Leeds, LS2 9JT, U.K.; University of Engineering & Technology Lahore, Pakistan (H. F. Maqbool); Ain Shams University, Cairo, Egypt (M. I. Awad); Abdul Wali Khan University Mardan, Pakistan (N. Iqbal)",
+    "publication": "IEEE Transactions on Neural Systems and Rehabilitation Engineering (TNSRE)",
+    "year": 2017,
+    "doi": "10.1109/TNSRE.2016.2636367",
+    "tldr": "- Problem: Lower limb prostheses and clinical gait evaluation systems require accurate, low-latency, real-time detection of Initial Contact (IC) and Toe Off (TO) across both level-ground and inclined ambulation, yet prior gyroscope-based algorithms suffered from ~100–120 ms latencies and had not been validated on transfemoral amputees (TFAs) across multiple commercial prostheses.\n- Method: A heuristic rule-based Real-Time Gait Event Detection (R-GED) algorithm using a single wireless sagittal-plane gyroscope (MPU 6050, 100 Hz, 10 Hz 2nd-order Butterworth LPF) mounted on the shank or prosthetic pylon, detecting mid-swing (MSW) positive peaks (> 100 °/s) followed by IC negative minima (with an 80 ms jitter-rejection window) and TO negative minima (after a 300 ms lockout counter and < −20 °/s threshold).\n- Results: Evaluated against an insole footswitch reference (4 Tekscan FlexiForce FSRs) across 8 control subjects (CS), 1 transtibial amputee (TTA), and 1 TFA wearing 5 different commercial prosthetic knees/feet (9,573 total events across level ground walking, ramp ascending, and ramp descending at 5°), achieving a 100% detection rate with overall mean time-difference latency generally within ±50 ms.\n- Why it matters: Demonstrates prosthesis-agnostic, placement-insensitive real-time gait event detection from a single shank gyroscope for finite-state-machine prosthesis control, clinical rehabilitation assessment, and functional electrical stimulation (FES) triggering.",
+    "structured_digest": {
+      "problem": "Lower limb prostheses and clinical gait evaluation systems require accurate, low-latency, real-time detection of Initial Contact (IC) and Toe Off (TO) across both level-ground and inclined ambulation, yet prior gyroscope-based algorithms suffered from ~100–120 ms latencies and had not been validated on transfemoral amputees (TFAs) across multiple commercial prostheses.",
+      "method": "A heuristic rule-based Real-Time Gait Event Detection (R-GED) algorithm using a single wireless sagittal-plane gyroscope (MPU 6050, 100 Hz, 10 Hz 2nd-order Butterworth LPF) mounted on the shank or prosthetic pylon, detecting mid-swing (MSW) positive peaks (> 100 °/s) followed by IC negative minima (with an 80 ms jitter-rejection window) and TO negative minima (after a 300 ms lockout counter and < −20 °/s threshold).",
+      "result": "Evaluated against an insole footswitch reference (4 Tekscan FlexiForce FSRs) across 8 control subjects (CS), 1 transtibial amputee (TTA), and 1 TFA wearing 5 different commercial prosthetic knees/feet (9,573 total events across level ground walking, ramp ascending, and ramp descending at 5°), achieving a 100% detection rate with overall mean time-difference latency generally within ±50 ms.\n- Why it matters: Demonstrates prosthesis-agnostic, placement-insensitive real-time gait event detection from a single shank gyroscope for finite-state-machine prosthesis control, clinical rehabilitation assessment, and functional electrical stimulation (FES) triggering.",
+      "significance": "- Developed a simple, single-sensor, heuristic rule-based real-time gait event detection (R-GED) algorithm using a wireless sagittal-plane shank gyroscope at 100 Hz with a 10 Hz low-pass filter.\n- Evaluated the R-GED system on both healthy control subjects ($n=8$) and lower-limb amputees (1 TTA, 1 TFA) across level-ground walking (3 speeds) and $5^\\circ$ ramp ascent/descent.\n- Demonstrated 100% event detection reliability across five different commercial transfemoral prosthetic knee/foot combinations without retuning algorithm thresholds."
+    },
+    "archetype": {
+      "id": "ccs",
+      "name": "Current-Controlled Stimulator (CCS)",
+      "badge": "Current-Mode",
+      "color": "#3b82f6",
+      "description": "Current-DAC or current-source output stages delivering programmable biphasic/monophasic rectangular current pulses with active or passive charge balancing."
+    },
+    "technology": "CMOS (Integrated Circuit)",
+    "voltage_compliance": "Not reported",
+    "supply_voltage": "Not reported",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "Bench Electrical",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Experimental Setup: Placement of — A: IMU; B: Base unit;C: Insole with footswitches; 1: Toe; 2 & 3: 1st & 5th Metatarsal; 4: Heel",
+        "image": "papers/2017-a-real-time-gait-event-detection-for-lower-limb-prosthesis-control-and-evaluation/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Flowchart of the event detection algorithm based on gyroscopesignal on the shank",
+        "image": "papers/2017-a-real-time-gait-event-detection-for-lower-limb-prosthesis-control-and-evaluation/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Sample of R-GED using signals of (a) Gyroscope (b) heel andtoe footswitches of prosthetic side of an amputee during LGW; MSW:Mid-Swing; IC: Initial Contact; TO: Toe Off; Ft Sw: Footswitches",
+        "image": "papers/2017-a-real-time-gait-event-detection-for-lower-limb-prosthesis-control-and-evaluation/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Distribution of time differences based on box plot using normal distribution ﬁt for all subjects during (a) Level Ground Walking(b) Ramp Ascending (c) Ramp Descending, CS: Control Subjects, TTA: Transtibial Amputee, (...",
+        "image": "papers/2017-a-real-time-gait-event-detection-for-lower-limb-prosthesis-control-and-evaluation/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Sample of normalized gait cycle during ramp descending,CS-1: Control Subject 1",
+        "image": "papers/2017-a-real-time-gait-event-detection-for-lower-limb-prosthesis-control-and-evaluation/figures/figure_05.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": "I",
+        "caption": "DETAILS OF TRANSFEMORAL AMPUTEE (TFA)",
+        "image": "papers/2017-a-real-time-gait-event-detection-for-lower-limb-prosthesis-control-and-evaluation/tables/table_01.png",
+        "md_file": "papers/2017-a-real-time-gait-event-detection-for-lower-limb-prosthesis-control-and-evaluation/tables/table_01.md"
+      },
+      {
+        "table_number": "II",
+        "caption": "PARTICIPANTS WALKING SPEED MEAN ± STANDARD DEVIATION (m/s)",
+        "image": "papers/2017-a-real-time-gait-event-detection-for-lower-limb-prosthesis-control-and-evaluation/tables/table_01.png",
+        "md_file": "papers/2017-a-real-time-gait-event-detection-for-lower-limb-prosthesis-control-and-evaluation/tables/table_01.md"
+      },
+      {
+        "table_number": "V",
+        "caption": "SUMMARY OF DIFFERENT EVENT DETECTION STUDIES FOR CONTROL SUBJECTS (CS); PRESENT STUDY (PS); NA: NOT AVAILABLE",
+        "image": "papers/2017-a-real-time-gait-event-detection-for-lower-limb-prosthesis-control-and-evaluation/tables/table_01.png",
+        "md_file": "papers/2017-a-real-time-gait-event-detection-for-lower-limb-prosthesis-control-and-evaluation/tables/table_01.md"
+      },
+      {
+        "table_number": "VI",
+        "caption": "PERCENTAGE i/d OF AVERAGE MEAN DIFFERENCE BETWEENTHIS WORK AND PREVIOUS STUDY [9]",
+        "image": "papers/2017-a-real-time-gait-event-detection-for-lower-limb-prosthesis-control-and-evaluation/tables/table_01.png",
+        "md_file": "papers/2017-a-real-time-gait-event-detection-for-lower-limb-prosthesis-control-and-evaluation/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2017-a-real-time-gait-event-detection-for-lower-limb-prosthesis-control-and-evaluation/analysis.md",
+    "paper_md_path": "papers/2017-a-real-time-gait-event-detection-for-lower-limb-prosthesis-control-and-evaluation/paper.md",
+    "pdf_path": "papers/2017-a-real-time-gait-event-detection-for-lower-limb-prosthesis-control-and-evaluation/paper.pdf"
+  },
+  {
+    "slug": "2017-a-standard-cmos-neural-stimulator-ic-with-high-voltage-compliant-output-current-driver",
+    "title": "A Standard CMOS Neural Stimulator IC with High Voltage Compliant Output Current Driver",
+    "authors": "Vo Nhut Tuan, Hyouk-Kyu Cha",
+    "affiliations": "Department of Electrical and Information Engineering, Seoul National University of Science and Technology, Seoul, Korea",
+    "publication": "2017 International SoC Design Conference (ISOCC 2017)",
+    "year": 2017,
+    "doi": "",
+    "tldr": "- Problem: Implantable neural stimulators must deliver up to ~1 mA into high-impedance tissue (10 kΩ) with high output impedance and high voltage compliance, without relying on expensive high-voltage (HV) CMOS processes.\n- Method: A 180 nm standard CMOS biphasic stimulator using a 12.8 V supply, stacked thick-oxide (3.3 V nominal) transistors with dynamic gate biasing, an 8:1 cascoded current-mirror copying output driver, and selectable active charge balancing or electrode shorting.\n- Main result: Post-layout / schematic simulation demonstrates 32–992 μA stimulation current (5-bit DAC, INL/DNL = 0.66/0.2 LSB), <0.31% anodic/cathodic current matching, and 11.5 V voltage compliance (89% of 12.8 V supply) in a 0.3 mm² core area.\n- Why it matters: Shows that 12.8 V high-voltage compliance and <0.31% biphasic current matching can be achieved in standard 180 nm CMOS using stacked 3.3 V devices and dynamic gate biasing, avoiding 350 nm HV CMOS process overhead.",
+    "structured_digest": {
+      "problem": "Implantable neural stimulators must deliver up to ~1 mA into high-impedance tissue (10 kΩ) with high output impedance and high voltage compliance, without relying on expensive high-voltage (HV) CMOS processes.",
+      "method": "A 180 nm standard CMOS biphasic stimulator using a 12.8 V supply, stacked thick-oxide (3.3 V nominal) transistors with dynamic gate biasing, an 8:1 cascoded current-mirror copying output driver, and selectable active charge balancing or electrode shorting.",
+      "result": "Post-layout / schematic simulation demonstrates 32–992 μA stimulation current (5-bit DAC, INL/DNL = 0.66/0.2 LSB), <0.31% anodic/cathodic current matching, and 11.5 V voltage compliance (89% of 12.8 V supply) in a 0.3 mm² core area.\n- Why it matters: Shows that 12.8 V high-voltage compliance and <0.31% biphasic current matching can be achieved in standard 180 nm CMOS using stacked 3.3 V devices and dynamic gate biasing, avoiding 350 nm HV CMOS process overhead.",
+      "significance": "- A 180 nm standard CMOS biphasic neural stimulator IC delivering up to ~1 mA (32–992 μA) into a 10 kΩ load from a 12.8 V supply.\n- A cascoded current-mirror output driver with a copying branch and 8:1 mirroring that achieves <0.31% anodic/cathodic current matching and 11.5 V (89% of supply) voltage compliance.\n- Safe 12.8 V operation in standard 180 nm CMOS using stacked 3.3 V thick-oxide transistors with dynamic gate biasing."
+    },
+    "archetype": {
+      "id": "hv_bcd",
+      "name": "High-Voltage BCD & Output Drivers",
+      "badge": "High-Voltage",
+      "color": "#f59e0b",
+      "description": "High-voltage BCD, DMOS, or stacked CMOS drivers providing >12V to 100V compliance for high-impedance microelectrodes and deep neural tissue."
+    },
+    "technology": "180 nm CMOS",
+    "voltage_compliance": "11.5 V",
+    "supply_voltage": "12.8 V",
+    "max_current": "32 - 992 µA",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Active (Active/Shorting)",
+    "residual_charge_after_charge_balancing": "±50 mV offset",
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "0.3 mm²",
+    "standby_power": "Not reported",
+    "validation_model": "In-Vivo Biological",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Block diagram of designed stimulator architecture",
+        "image": "papers/2017-a-standard-cmos-neural-stimulator-ic-with-high-voltage-compliant-output-current-driver/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Circuit schematic of proposed output current driver",
+        "image": "papers/2017-a-standard-cmos-neural-stimulator-ic-with-high-voltage-compliant-output-current-driver/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Chip layout capture of the neural stimulator IC",
+        "image": "papers/2017-a-standard-cmos-neural-stimulator-ic-with-high-voltage-compliant-output-current-driver/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Simulated voltage compliance for 4 DAC input values:",
+        "image": "papers/2017-a-standard-cmos-neural-stimulator-ic-with-high-voltage-compliant-output-current-driver/figures/figure_04.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2017-a-standard-cmos-neural-stimulator-ic-with-high-voltage-compliant-output-current-driver/analysis.md",
+    "paper_md_path": "papers/2017-a-standard-cmos-neural-stimulator-ic-with-high-voltage-compliant-output-current-driver/paper.md",
+    "pdf_path": "papers/2017-a-standard-cmos-neural-stimulator-ic-with-high-voltage-compliant-output-current-driver/paper.pdf"
   },
   {
     "slug": "2017-an-implantable-700-w-64-channel-neuromodulation-ic-for-simultaneous-recording-and-stimulation-with-rapid-artifact-recovery",
