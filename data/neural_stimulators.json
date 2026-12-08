@@ -31291,6 +31291,157 @@
     "pdf_path": "papers/2021-a-46-channel-vector-stimulator-with-50mv-worst-case-common-mode-artifact-for-low-latency-adaptive-closed-loop-neuromodulation/paper.pdf"
   },
   {
+    "slug": "2021-a-77-db-dr-16-ch-2nd-order-neural-recording-chip-with-0-0077mm2-ch",
+    "title": "A 77-dB DR 16-Ch 2nd-order Δ-ΔΣ Neural Recording Chip with 0.0077mm²/Ch",
+    "authors": "Shiwei Wang¹,², Marco Ballini¹, Xiaolin Yang¹, Chutham Sawigun¹, Jan-Willem Weijers¹, Dwaipayan Biswas¹, Carolina Mora Lopez¹",
+    "affiliations": "¹Imec, Heverlee, Belgium; ²University of Southampton, Southampton, UK",
+    "publication": "2021 Symposium on VLSI Circuits Digest of Technical Papers (Paper C13-5)",
+    "year": 2021,
+    "doi": "",
+    "tldr": "- Problem: Scaling CMOS neural recording probes to thousands of channels requires sub-0.01 mm²/channel area while simultaneously preserving low noise, 10 kHz bandwidth for action potentials (APs) and local-field potentials (LFPs), high input impedance (>100 MΩ), and large electrode DC offset (EDO) / stimulation artifact (SA) tolerance.\n- Method: A 16-channel DC-coupled 2nd-order hybrid DT/CT Δ-ΔΣ front-end in 55-nm CMOS combining 5-bit DWA-shaped current-DAC (IDAC1) delta modulation, an independent resettable output accumulator (`OUT-ACC`) for offset removal without a digital subtractor, and an out-of-loop chopping + FVF-based source/drain/bulk bootstrapping scheme in `Gm1`.\n- Main result: Achieves 0.0077 mm²/channel (85.5 µm × 90 µm), 77 dB dynamic range (148 mVpp AC input range without SNR degradation), ±70 mV EDO tolerance (THD < 0.44%), 283 MΩ input impedance at 10 Hz, and 5.53 ± 0.36 µVrms AP-band / 2.88 ± 0.18 µVrms LFP-band input-referred noise at 61.2 µW/channel.\n- Why it matters: Demonstrates sub-0.01 mm²/channel area without sacrificing AP-band noise or input range, and validates extracellular recording of iCell Cardiomyocytes on small (20–121 µm²) high-impedance TiN microelectrodes.",
+    "structured_digest": {
+      "problem": "Scaling CMOS neural recording probes to thousands of channels requires sub-0.01 mm²/channel area while simultaneously preserving low noise, 10 kHz bandwidth for action potentials (APs) and local-field potentials (LFPs), high input impedance (>100 MΩ), and large electrode DC offset (EDO) / stimulation artifact (SA) tolerance.",
+      "method": "A 16-channel DC-coupled 2nd-order hybrid DT/CT Δ-ΔΣ front-end in 55-nm CMOS combining 5-bit DWA-shaped current-DAC (IDAC1) delta modulation, an independent resettable output accumulator (`OUT-ACC`) for offset removal without a digital subtractor, and an out-of-loop chopping + FVF-based source/drain/bulk bootstrapping scheme in `Gm1`.",
+      "result": "Achieves 0.0077 mm²/channel (85.5 µm × 90 µm), 77 dB dynamic range (148 mVpp AC input range without SNR degradation), ±70 mV EDO tolerance (THD < 0.44%), 283 MΩ input impedance at 10 Hz, and 5.53 ± 0.36 µVrms AP-band / 2.88 ± 0.18 µVrms LFP-band input-referred noise at 61.2 µW/channel.\n- Why it matters: Demonstrates sub-0.01 mm²/channel area without sacrificing AP-band noise or input range, and validates extracellular recording of iCell Cardiomyocytes on small (20–121 µm²) high-impedance TiN microelectrodes.",
+      "significance": "- Proposed a scalable 16-channel DC-coupled 2nd-order hybrid DT/CT Δ-ΔΣ neural recording architecture achieving 0.0077 mm²/channel in 55-nm CMOS.\n- Introduced an out-of-loop chopping and FVF-based source/drain/bulk bootstrapping scheme for `Gm1` that neutralizes input parasitic capacitances to achieve 283 MΩ input impedance at 10 Hz without noise aliasing through `IDAC1`.\n- Implemented an independently resettable output accumulator (`OUT-ACC`) before the CIC decimation filter to cancel DC offsets without a dedicated digital subtractor."
+    },
+    "archetype": {
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
+    },
+    "technology": "55nm",
+    "voltage_compliance": "Bounded by supply (1.2 V)",
+    "supply_voltage": "1.2 V",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "16",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "0.0077 mm²",
+    "standby_power": "61.2 µW",
+    "validation_model": "In-Vitro Saline / MEA",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Proposed 16-channel DC-coupled Δ-ΔΣ front-end architecture.",
+        "image": "papers/2021-a-77-db-dr-16-ch-2nd-order-neural-recording-chip-with-0-0077mm2-ch/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "The schematic of the Gm1-stage showing the chopping and the input impedance bootstrapping principles.",
+        "image": "papers/2021-a-77-db-dr-16-ch-2nd-order-neural-recording-chip-with-0-0077mm2-ch/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "(a) Measured PSD with 20mVpp, 1kHz sine input and 40mV DC offset. (b) Measured DR over different input amplitudes and 0mV DC offset. (c) Measured SNDR/SNR/THD with different DC offsets and 20mVpp sine wave. (d) Measured noise density over the 16 channels.",
+        "image": "papers/2021-a-77-db-dr-16-ch-2nd-order-neural-recording-chip-with-0-0077mm2-ch/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Die photo of the 16-channel fabricated IC, and channel area breakdown.",
+        "image": "papers/2021-a-77-db-dr-16-ch-2nd-order-neural-recording-chip-with-0-0077mm2-ch/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "In vitro test setup and measured extracellular cardiac cell signals from 16 channels.",
+        "image": "papers/2021-a-77-db-dr-16-ch-2nd-order-neural-recording-chip-with-0-0077mm2-ch/figures/figure_05.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": "I",
+        "caption": "Comparison with State-Of-The-Art Neural Recording (AP, LFP) ICs",
+        "image": "papers/2021-a-77-db-dr-16-ch-2nd-order-neural-recording-chip-with-0-0077mm2-ch/tables/table_01.png",
+        "md_file": "papers/2021-a-77-db-dr-16-ch-2nd-order-neural-recording-chip-with-0-0077mm2-ch/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2021-a-77-db-dr-16-ch-2nd-order-neural-recording-chip-with-0-0077mm2-ch/analysis.md",
+    "paper_md_path": "papers/2021-a-77-db-dr-16-ch-2nd-order-neural-recording-chip-with-0-0077mm2-ch/paper.md",
+    "pdf_path": "papers/2021-a-77-db-dr-16-ch-2nd-order-neural-recording-chip-with-0-0077mm2-ch/paper.pdf"
+  },
+  {
+    "slug": "2021-a-99-5db-dr-5khz-bw-closed-loop-neural-recording-ic-based-on-continuous-time-dynamic-zoom-adc-with-automatic-afe-gain-control",
+    "title": "A 99.5dB-DR 5kHz-BW Closed-Loop Neural-Recording IC based on Continuous-Time Dynamic-Zoom ΔΣADC with Automatic AFE-Gain Control",
+    "authors": "Yoontae Jung¹, Soon-Jae Kweon¹,², Hyuntak Jeon³, Taeju Lee¹, Injun Choi¹, Kyeongwon Jeong¹, Mi Kyung Kim¹, Hyunjoo Jenny Lee¹, Sohmyung Ha², and Minkyu Je¹",
+    "affiliations": "¹KAIST, Daejeon, Korea; ²New York University Abu Dhabi, Abu Dhabi, United Arab Emirates; ³Agency for Defense Development, Daejeon, Korea",
+    "publication": "2021 IEEE Asian Solid-State Circuits Conference (A-SSCC), Session 20 / Paper 20.2, Busan, Korea",
+    "year": 2021,
+    "doi": "10.1109/A-SSCC53895.2021.9634824",
+    "tldr": "- Problem: Conventional amplifier-based neural-recording front-ends suffer from saturation and slow/absent recovery under large stimulation artifacts, whereas direct-conversion ADCs struggle to simultaneously achieve 5 kHz bandwidth (BW) and <7 µVrms input-referred noise (IRN) at low power.\n- Method: Combines a current-reuse low-noise amplifier (LNA, gain = 8, with bypass mode), a 6-step capacitive automatic gain controller (AGC, gain = 1 to 32; overall AFE gain = 1, 8–256 in 7 steps), a continuous-time dynamic-zoom ΔΣ ADC (CT-Zoom-ADC: 7-bit asynchronous SAR + 2nd-order CIFF CT-ΔΣM), and a digital auto-ranging (DAR) block with adaptive OSR clock boosting (OSR = 64 to 192).\n- Main result: Fabricated in 180-nm CMOS (0.72 mm² core area), the IC achieves 99.5 dB dynamic range (1.6 Vpp differential input range), 70.1 dB peak SNDR (80.6 dB SFDR, 11.35-bit ENOB at G = 16, 76 mVpp @ 1.003 kHz), 6.1 µVrms IRN over 1 Hz–5 kHz (at G = 256), and 185.2 dB FoMS,DR while consuming 9.8 µW (OSR = 64) / 13.6 µW (OSR = 192) from 1.2 V (analog) / 0.8 V (digital) supplies.\n- Why it matters: Demonstrates rapid artifact recovery (reducing AFE gain by 2×–8× in one cycle via slope + accumulator detection) and in vivo mouse thalamus neural spike recording while spanning both LFP and action-potential bandwidths (1 Hz–5 kHz).",
+    "structured_digest": {
+      "problem": "Conventional amplifier-based neural-recording front-ends suffer from saturation and slow/absent recovery under large stimulation artifacts, whereas direct-conversion ADCs struggle to simultaneously achieve 5 kHz bandwidth (BW) and <7 µVrms input-referred noise (IRN) at low power.",
+      "method": "Combines a current-reuse low-noise amplifier (LNA, gain = 8, with bypass mode), a 6-step capacitive automatic gain controller (AGC, gain = 1 to 32; overall AFE gain = 1, 8–256 in 7 steps), a continuous-time dynamic-zoom ΔΣ ADC (CT-Zoom-ADC: 7-bit asynchronous SAR + 2nd-order CIFF CT-ΔΣM), and a digital auto-ranging (DAR) block with adaptive OSR clock boosting (OSR = 64 to 192).",
+      "result": "Fabricated in 180-nm CMOS (0.72 mm² core area), the IC achieves 99.5 dB dynamic range (1.6 Vpp differential input range), 70.1 dB peak SNDR (80.6 dB SFDR, 11.35-bit ENOB at G = 16, 76 mVpp @ 1.003 kHz), 6.1 µVrms IRN over 1 Hz–5 kHz (at G = 256), and 185.2 dB FoMS,DR while consuming 9.8 µW (OSR = 64) / 13.6 µW (OSR = 192) from 1.2 V (analog) / 0.8 V (digital) supplies.\n- Why it matters: Demonstrates rapid artifact recovery (reducing AFE gain by 2×–8× in one cycle via slope + accumulator detection) and in vivo mouse thalamus neural spike recording while spanning both LFP and action-potential bandwidths (1 Hz–5 kHz).",
+      "significance": "- Proposed a closed-loop neural-recording IC architecture combining an adaptive-gain AFE (LNA + 6-step AGC) with a CT dynamic-zoom ΔΣ ADC and digital auto-ranging (DAR) to simultaneously achieve low IRN (6.1 µVrms), 5 kHz BW, and 99.5 dB DR.\n- Designed a DAR controller combining a difference-based slope detector ($1 - z^{-1}$), difference accumulator, and peak detector to rapidly reduce gain (2×–8× in one cycle) during fast stimulation artifacts and slow motion/respiratory artifacts, then restore optimal gain."
+    },
+    "archetype": {
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
+    },
+    "technology": "180 nm",
+    "voltage_compliance": "Bounded by supply (1.2 V)",
+    "supply_voltage": "1.2 V (A) / 0.8 V (D)",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "9.8 µW",
+    "validation_model": "In-Vivo Biological",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Conventional vs. proposed neural-recording IC architectures.",
+        "image": "papers/2021-a-99-5db-dr-5khz-bw-closed-loop-neural-recording-ic-based-on-continuous-time-dynamic-zoom-adc-with-automatic-afe-gain-control/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "(a) Block diagram of the proposed neural-recording IC, (b) implementation of the digital auto-ranging block, (c) transient operation waveforms.",
+        "image": "papers/2021-a-99-5db-dr-5khz-bw-closed-loop-neural-recording-ic-based-on-continuous-time-dynamic-zoom-adc-with-automatic-afe-gain-control/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "(a) Proposed CT dynamic-zoom ΔΣ ADC combined with automatic gain control and (b) its timing diagram.",
+        "image": "papers/2021-a-99-5db-dr-5khz-bw-closed-loop-neural-recording-ic-based-on-continuous-time-dynamic-zoom-adc-with-automatic-afe-gain-control/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "(a) Measured output power spectral density and (b) dynamic range performance.",
+        "image": "papers/2021-a-99-5db-dr-5khz-bw-closed-loop-neural-recording-ic-based-on-continuous-time-dynamic-zoom-adc-with-automatic-afe-gain-control/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "(a) Measured input-referred noise performance, (b) in vivo neural spike recording results.",
+        "image": "papers/2021-a-99-5db-dr-5khz-bw-closed-loop-neural-recording-ic-based-on-continuous-time-dynamic-zoom-adc-with-automatic-afe-gain-control/figures/figure_05.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Performance summary and comparison with state-of-the-art neural-recording IC designs.",
+        "image": "papers/2021-a-99-5db-dr-5khz-bw-closed-loop-neural-recording-ic-based-on-continuous-time-dynamic-zoom-adc-with-automatic-afe-gain-control/figures/figure_06.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Die micrograph of the proposed neural-recording IC.",
+        "image": "papers/2021-a-99-5db-dr-5khz-bw-closed-loop-neural-recording-ic-based-on-continuous-time-dynamic-zoom-adc-with-automatic-afe-gain-control/figures/figure_07.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2021-a-99-5db-dr-5khz-bw-closed-loop-neural-recording-ic-based-on-continuous-time-dynamic-zoom-adc-with-automatic-afe-gain-control/analysis.md",
+    "paper_md_path": "papers/2021-a-99-5db-dr-5khz-bw-closed-loop-neural-recording-ic-based-on-continuous-time-dynamic-zoom-adc-with-automatic-afe-gain-control/paper.md",
+    "pdf_path": "papers/2021-a-99-5db-dr-5khz-bw-closed-loop-neural-recording-ic-based-on-continuous-time-dynamic-zoom-adc-with-automatic-afe-gain-control/paper.pdf"
+  },
+  {
     "slug": "2021-a-bidirectional-neural-interface-soc-with-adaptive-iir-stimulation-artifact-cancelers",
     "title": "A Bidirectional Neural Interface SoC With Adaptive IIR Stimulation Artifact Cancelers",
     "authors": "Aria Samiei, Hossein Hashemi",
@@ -31590,6 +31741,185 @@
     "pdf_path": "papers/2021-a-compact-chopper-stabilized-neural-readout-ic-with-input-impedance-boosting/paper.pdf"
   },
   {
+    "slug": "2021-a-compact-circuit-for-boosting-electric-field-intensity-in-repetitive-transcranial-magnetic-stimulation-rtms",
+    "title": "A Compact Circuit for Boosting Electric Field Intensity in Repetitive Transcranial Magnetic Stimulation (rTMS)",
+    "authors": "Peter Asbeck, Sravya Alluri, Vincent Leung, Mark Stambaugh, Shaghayegh Abbasi, and Milan Makale",
+    "affiliations": "P. Asbeck: Dept. of Electrical and Computer Engineering, UC San Diego, La Jolla, CA 92093, USA; S. Alluri, M. Stambaugh: Qualcomm Institute, UC San Diego, La Jolla, CA 92093, USA; V. Leung: Dept. of Electrical and Computer Engineering, Baylor University, Waco, TX, USA; S. Abbasi: Dept. of Electrical Engineering, University of Portland, Portland, OR 97203, USA; M. Makale: Dept. of Radiation Medicine and Applied Sciences, UC San Diego, La Jolla, CA 92093, USA",
+    "publication": "2021 43rd Annual International Conference of the IEEE Engineering in Medicine & Biology Society (EMBC)",
+    "year": 2021,
+    "doi": "10.1109/EMBC46164.2021.9631054",
+    "tldr": "- Proposes a \"boost rTMS\" (`rbTMS`) circuit topology that charges an rTMS coil from a storage capacitor and abruptly interrupts the coil current with an IGBT switch, forcing rapid inductive discharge through a flyback resistor (`Rflyback`) and diode (`D1`).\n- Achieves a 5×–6× voltage/electric-field boost factor (`Vswpeak / Vcap(0)` = 5.3× for figure-8 coil, 6× for circular coil) from an 80 V capacitor supply, generating an essentially monophasic, shortened electric-field pulse.\n- Measures 147 V/m at 1 cm depth and 94 V/m at 2 cm depth (7 µs decay time constant, 500 A peak coil current) in air with a circular coil—comparable in peak field amplitude to commercial systems operating at up to 7 kA, though with shorter pulse width and smaller stimulated volume.\n- Derives and validates that per-pulse energy scales as $(E_p t_p)^2$, showing that `Rflyback` provides continuous control over the electric-field vs. pulse-duration tradeoff at constant energy per pulse.",
+    "structured_digest": {
+      "problem": "Conventional repetitive transcranial magnetic stimulation (rTMS) systems are bulky, expensive, and high-power, confining clinical use to hospitals and specialized clinics. Scaling rTMS down into portable, battery-powered, or wearable/ambulatory systems faces severe engineering constraints on battery capacity, power dissipation, component voltage/current ratings, size, weight, and safety, while still needing to induce cortical electric fields above the neuronal excitation threshold (typically ~100 V/m at 1.5–2 cm depth).",
+      "method": "As shown in Fig. 1, a storage capacitor $C_s$ (380 µF polypropylene) is charged by a pulsed boost charging unit (from a 20 V battery or primary supply to 100–300 V, or 80 V in reported tests) and discharged into the stimulation coil $L_c$ by closing switch `SW` (a >600 V silicon IGBT with commercial gate driver achieving sub-microsecond turn-on/turn-off).",
+      "result": "- **Figure-8 coil (`L1`, 6 µH, $R_{\\text{flyback}} = 1\\text{ }\\Omega$, $V_{\\text{cap}}(0) = 80\\text{ V}$):** Peak current $I_c = 560\\text{ A}$ after 70 µs charging; turn-off duration 10 µs; peak switch voltage $V_{\\text{sw}} = 424\\text{ V}$ (boost factor $F_b = 5.3\\times$); measured lateral magnetic field $B = 32.8\\text{ mT}$ at 2 cm depth (vs. 31 mT MATLAB prediction).",
+      "significance": "- Proposed and implemented the `rbTMS` boost flyback circuit topology to achieve a 5×–6× electric-field boost over conventional resonant operation at the same capacitor voltage and coil current.\n- Demonstrated a compact, battery-compatible prototype (25 cm × 23 cm, 0.75 kg PCB) producing 94 V/m at 2 cm and 147 V/m at 1 cm depth from an 80 V supply and 500 A peak current."
+    },
+    "archetype": {
+      "id": "ccs",
+      "name": "Current-Controlled Stimulator (CCS)",
+      "badge": "Current-Mode",
+      "color": "#3b82f6",
+      "description": "Current-DAC or current-source output stages delivering programmable biphasic/monophasic rectangular current pulses with active or passive charge balancing."
+    },
+    "technology": "Discrete / Board-Level PCB",
+    "voltage_compliance": "Bounded by supply (80 V)",
+    "supply_voltage": "80 V",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Active pulse",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "Bench Electrical (Dummy Load)",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Circuit schematic for boost rTMS.",
+        "image": "papers/2021-a-compact-circuit-for-boosting-electric-field-intensity-in-repetitive-transcranial-magnetic-stimulation-rtms/figures/figure_01.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "(a) Testbed for rTMS measurement and (b) photo of electronic board and measurement instruments.",
+        "image": "papers/2021-a-compact-circuit-for-boosting-electric-field-intensity-in-repetitive-transcranial-magnetic-stimulation-rtms/figures/figure_03.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Representative simulated waveforms within rbTMS circuit. The waveform shape for magnetic field is the same as that for inductor current, and that for electric field is the same as that for coil voltage.",
+        "image": "papers/2021-a-compact-circuit-for-boosting-electric-field-intensity-in-repetitive-transcranial-magnetic-stimulation-rtms/figures/figure_02.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Coils used for rbTMS testing.",
+        "image": "papers/2021-a-compact-circuit-for-boosting-electric-field-intensity-in-repetitive-transcranial-magnetic-stimulation-rtms/figures/figure_04.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Measured waveforms of capacitor voltage, coil current, magnetic field (2 cm depth) and switch voltage using figure 8 coil (horizontal scale: 20 usec/div).",
+        "image": "papers/2021-a-compact-circuit-for-boosting-electric-field-intensity-in-repetitive-transcranial-magnetic-stimulation-rtms/figures/figure_06.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Schematic arrangement to allow measurement of electric field (in air) for circular coils.",
+        "image": "papers/2021-a-compact-circuit-for-boosting-electric-field-intensity-in-repetitive-transcranial-magnetic-stimulation-rtms/figures/figure_05.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Measured waveforms of capacitor voltage, coil current, switch voltage and pickup probe voltage at 1cm (circular coil).",
+        "image": "papers/2021-a-compact-circuit-for-boosting-electric-field-intensity-in-repetitive-transcranial-magnetic-stimulation-rtms/figures/figure_07.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "Measured waveforms of coil current, switch voltage and pickup probe at 2cm (circular coil).",
+        "image": "papers/2021-a-compact-circuit-for-boosting-electric-field-intensity-in-repetitive-transcranial-magnetic-stimulation-rtms/figures/figure_08.png"
+      },
+      {
+        "figure_number": "11",
+        "caption": "Measured peak electric field vs pulse duration (defined here as full width between values at 10% peak E field).",
+        "image": "papers/2021-a-compact-circuit-for-boosting-electric-field-intensity-in-repetitive-transcranial-magnetic-stimulation-rtms/figures/figure_11.png"
+      },
+      {
+        "figure_number": "9",
+        "caption": "Measured peak electric field as a function of distance from coil bottom and simulated curve.",
+        "image": "papers/2021-a-compact-circuit-for-boosting-electric-field-intensity-in-repetitive-transcranial-magnetic-stimulation-rtms/figures/figure_09.png"
+      },
+      {
+        "figure_number": "12",
+        "caption": "Measured coil voltage waveform obtained placing a 1uF capacitor across the Rflyback terminals (vertical scale: 100V/div; horizontal: 5 usec/div).",
+        "image": "papers/2021-a-compact-circuit-for-boosting-electric-field-intensity-in-repetitive-transcranial-magnetic-stimulation-rtms/figures/figure_12.png"
+      },
+      {
+        "figure_number": "10",
+        "caption": "Waveforms measured with Rflyback=0.5 ohms and 2 ohms.",
+        "image": "papers/2021-a-compact-circuit-for-boosting-electric-field-intensity-in-repetitive-transcranial-magnetic-stimulation-rtms/figures/figure_10.png"
+      },
+      {
+        "figure_number": "14",
+        "caption": "Data from Peterchev et al. [6] showing % of maximum amplitude needed to reach MEP threshold for several rhesus monkeys, vs pulse duration. A corresponding line for constant E field amplitude * pulse duration product v...",
+        "image": "papers/2021-a-compact-circuit-for-boosting-electric-field-intensity-in-repetitive-transcranial-magnetic-stimulation-rtms/figures/figure_14.png"
+      },
+      {
+        "figure_number": "13",
+        "caption": "Comparison of schematic coil current and electric field waveforms of (a) conventional (biphasic) rTMS, (b) boost system, and cTMS system [6,7].",
+        "image": "papers/2021-a-compact-circuit-for-boosting-electric-field-intensity-in-repetitive-transcranial-magnetic-stimulation-rtms/figures/figure_13.png"
+      },
+      {
+        "figure_number": "15",
+        "caption": "Simulated electric field distribution in homogeneous media for circular coils a) cutline in plane of coil, next to bottom of coil and at depth of 2cm; b) distribution in plane at 2cm depth.",
+        "image": "papers/2021-a-compact-circuit-for-boosting-electric-field-intensity-in-repetitive-transcranial-magnetic-stimulation-rtms/figures/figure_15.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2021-a-compact-circuit-for-boosting-electric-field-intensity-in-repetitive-transcranial-magnetic-stimulation-rtms/analysis.md",
+    "paper_md_path": "papers/2021-a-compact-circuit-for-boosting-electric-field-intensity-in-repetitive-transcranial-magnetic-stimulation-rtms/paper.md",
+    "pdf_path": "papers/2021-a-compact-circuit-for-boosting-electric-field-intensity-in-repetitive-transcranial-magnetic-stimulation-rtms/paper.pdf"
+  },
+  {
+    "slug": "2021-a-distributed-ensemble-of-wireless-intracortical-microdevices-for-charge-balanced-photovoltaic-current-stimulation",
+    "title": "A Distributed Ensemble of Wireless Intracortical Microdevices for Charge-balanced Photovoltaic Current Stimulation",
+    "authors": "Ah-Hyoung Lee, Jihun Lee, Kent D. Choquette, Yoon-Kyu Song, and Arto Nurmikko",
+    "affiliations": "Seoul National University (Seoul, South Korea); Brown University (Providence, RI, USA); University of Illinois at Urbana-Champaign (Champaign, IL, USA)",
+    "publication": "2021 10th International IEEE/EMBS Conference on Neural Engineering (NER)",
+    "year": 2021,
+    "doi": "10.1109/NER49283.2021.9441202",
+    "tldr": "- **Problem:** Monolithic multielectrode arrays (MEAs) and existing RF/ultrasound wireless microstimulators face trade-offs among implant volume, tissue trauma/immune response, multichannel addressability, and charge-balancing circuitry overhead.\n- **Method:** The authors fabricate \"circuit-free\" $260\\ \\mu\\text{m} \\times 260\\ \\mu\\text{m} \\times 50\\ \\mu\\text{m}$ ($0.0034\\ \\text{mm}^3$) triple-junction $\\text{GaAs}/(\\text{Al,Ga})\\text{As}$ photovoltaic (PV) microstimulators with a top PEDOT:PSS cathode and bottom Au anode, powered at $850\\ \\text{nm}$ by an 80-channel hexagonal VCSEL array driven by Arduino-controlled MAX7219 ASICs.\n- **Main Result:** Single-device PV conversion efficiency reaches up to $38\\%$ at $1.615\\ \\text{mW}$ ($V_{\\text{OC}} = 2.4\\text{--}2.8\\ \\text{V}$), generating intrinsically charge-balanced biphasic pulses in saline with $<10\\%$ crosstalk at $300\\ \\mu\\text{m}$ separation and programmable 4-channel spatiotemporal stimulation; Monte-Carlo cortical simulations at $1\\ \\text{mm}$ depth under $5\\ \\text{mW}$ illumination show $36\\%$ peak power on adjacent devices at $600\\ \\mu\\text{m}$ pitch.\n- **Significance:** Demonstrates a sub-mm, circuit-free optical power-and-stimulation platform capable of space-time patterned multichannel neuromodulation for future intracortical or retinal prostheses.",
+    "structured_digest": {
+      "problem": "Monolithic multielectrode arrays (MEAs) and existing RF/ultrasound wireless microstimulators face trade-offs among implant volume, tissue trauma/immune response, multichannel addressability, and charge-balancing circuitry overhead.",
+      "method": "The authors fabricate \"circuit-free\" $260\\ \\mu\\text{m} \\times 260\\ \\mu\\text{m} \\times 50\\ \\mu\\text{m}$ ($0.0034\\ \\text{mm}^3$) triple-junction $\\text{GaAs}/(\\text{Al,Ga})\\text{As}$ photovoltaic (PV) microstimulators with a top PEDOT:PSS cathode and bottom Au anode, powered at $850\\ \\text{nm}$ by an 80-channel hexagonal VCSEL array driven by Arduino-controlled MAX7219 ASICs.",
+      "result": "Single-device PV conversion efficiency reaches up to $38\\%$ at $1.615\\ \\text{mW}$ ($V_{\\text{OC}} = 2.4\\text{--}2.8\\ \\text{V}$), generating intrinsically charge-balanced biphasic pulses in saline with $<10\\%$ crosstalk at $300\\ \\mu\\text{m}$ separation and programmable 4-channel spatiotemporal stimulation; Monte-Carlo cortical simulations at $1\\ \\text{mm}$ depth under $5\\ \\text{mW}$ illumination show $36\\%$ peak power on adjacent devices at $600\\ \\mu\\text{m}$ pitch.",
+      "significance": "Demonstrates a sub-mm, circuit-free optical power-and-stimulation platform capable of space-time patterned multichannel neuromodulation for future intracortical or retinal prostheses."
+    },
+    "archetype": {
+      "id": "modular",
+      "name": "High-Density & Distributed Modular",
+      "badge": "High-Density",
+      "color": "#ec4899",
+      "description": "Pad-pitch matched output stages (<0.05 mm²/ch), wireless micro-implants (ultrasound/RF/optical), and scalable 64-1024+ channel stimulators."
+    },
+    "technology": "Discrete / Board-Level PCB",
+    "voltage_compliance": "Not reported",
+    "supply_voltage": "Not reported",
+    "max_current": "Not reported",
+    "efficiency": "36% peak",
+    "num_channels": "80",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "In-Vivo Biological",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "(a) Concept of spatially-distributed intracortical photovoltaic (PV) microstimulator network with near-infrared light powered by a vertical-cavity surface-emitting laser (VCSEL) array. Subset shows the PV stimulator w...",
+        "image": "papers/2021-a-distributed-ensemble-of-wireless-intracortical-microdevices-for-charge-balanced-photovoltaic-current-stimulation/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Process steps for the fabrication of microscale PV stimulators. (a) PEDOT: PSS deposition on Au through spin-casting and photoresist lift-off process. (b) SU-8 layer for top encapsulation (c) The etched scribe lanes o...",
+        "image": "papers/2021-a-distributed-ensemble-of-wireless-intracortical-microdevices-for-charge-balanced-photovoltaic-current-stimulation/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Photovoltaic performance of the micro PV stimulator. (a) I-V characteristics under variable light power. (b) Current as a function of light power for three load impedances. (c) Charge-balanced current waveforms inject...",
+        "image": "papers/2021-a-distributed-ensemble-of-wireless-intracortical-microdevices-for-charge-balanced-photovoltaic-current-stimulation/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "(a) Photograph of a hexagonal VCSEL array with 8 μm diameter oxide apertures and a center-to-center pitch of 340 μm. (b) The external VCSEL driver with Arduino controlled MAX7219 chips (c) Wire-bonded VCSELs on a flex...",
+        "image": "papers/2021-a-distributed-ensemble-of-wireless-intracortical-microdevices-for-charge-balanced-photovoltaic-current-stimulation/figures/figure_04.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2021-a-distributed-ensemble-of-wireless-intracortical-microdevices-for-charge-balanced-photovoltaic-current-stimulation/analysis.md",
+    "paper_md_path": "papers/2021-a-distributed-ensemble-of-wireless-intracortical-microdevices-for-charge-balanced-photovoltaic-current-stimulation/paper.md",
+    "pdf_path": "papers/2021-a-distributed-ensemble-of-wireless-intracortical-microdevices-for-charge-balanced-photovoltaic-current-stimulation/paper.pdf"
+  },
+  {
     "slug": "2021-a-dual-mode-multifunctional-pulsed-radio-frequency-stimulator-for-trigeminal-neuralgia-relief-and-its-animal-model",
     "title": "A Dual-Mode Multifunctional Pulsed Radio-Frequency Stimulator for Trigeminal Neuralgia Relief and its Animal Model",
     "authors": "Kun-Ying Yeh, Hung-Wei Chiu, Wan-Ting Tseng, Hsiao-Chin Chen, Chen-Tung Yen, Shey-Shi Lu, and Mu-Lien Lin",
@@ -31847,6 +32177,172 @@
     "analysis_path": "papers/2021-a-multi-channel-stimulator-with-high-resolution-time-to-current-conversion-for-vagal-cardiac-neuromodulation/analysis.md",
     "paper_md_path": "papers/2021-a-multi-channel-stimulator-with-high-resolution-time-to-current-conversion-for-vagal-cardiac-neuromodulation/paper.md",
     "pdf_path": "papers/2021-a-multi-channel-stimulator-with-high-resolution-time-to-current-conversion-for-vagal-cardiac-neuromodulation/paper.pdf"
+  },
+  {
+    "slug": "2021-a-neural-stimulation-ic-based-on-a-reconfigurable-current-dac-with-in-situ-neural-recording-function-for-cochlear-implant-systems",
+    "title": "A Neural Stimulation IC Based on a Reconfigurable Current DAC with In-Situ Neural Recording Function for Cochlear Implant Systems",
+    "authors": "Woojin Ahn¹,², Doohee Kim¹,⁴, Jonghyeok Park¹, Jeong Hoan Park³, Taeju Lee², Kyeongwon Jeong², Kyou Sik Min¹, Hoseung Lee¹, and Minkyu Je²",
+    "affiliations": "¹TODOC Co. Ltd., Seoul, Korea; ²KAIST, Daejeon, Korea; ³Samsung Electronics, Hwaseong, Korea; ⁴Seoul National University Hospital, Seoul, Korea",
+    "publication": "2021 IEEE Asian Solid-State Circuits Conference (A-SSCC)",
+    "year": 2021,
+    "doi": "10.1109/A-SSCC53895.2021.9634834",
+    "tldr": "- Problem: Conventional cochlear implant (CI) current DACs (I-DACs) span the entire 0–2 mA range with a fixed curve, wasting most of the 255 current levels (CLs) outside a patient's narrow per-electrode threshold-to-comfort (`[T, C]`) window.\n- Method: A 32-channel neural stimulation IC in 180 nm BCD integrates a reconfigurable piecewise-linear (PWL) Zoom I-DAC (8-bit offset DAC + 8-bit increment DAC + 4-step slope-controlled output stage), an H-bridge current driver, and a 32-channel in-situ neural/impedance recording front-end.\n- Key Result: For a representative `[150 µA, 930 µA]` T–C interval, all 255 CLs fall inside the valid range, achieving 1.1 µA best-case and 5 µA worst-case resolution (vs. 2.8–80 µA best and 10–80 µA worst in prior art) up to 2 mA across 32 channels.\n- Validation: Fabricated in 180 nm BCD (3560 µm × 2800 µm active area) and verified both on the bench and in vivo in a rat cochleostomy model via electrically evoked compound action potential (ECAP) recordings across 0–1900 µA.",
+    "structured_digest": {
+      "problem": "Conventional cochlear implant (CI) current DACs (I-DACs) span the entire 0–2 mA range with a fixed curve, wasting most of the 255 current levels (CLs) outside a patient's narrow per-electrode threshold-to-comfort (`[T, C]`) window.",
+      "method": "A 32-channel neural stimulation IC in 180 nm BCD integrates a reconfigurable piecewise-linear (PWL) Zoom I-DAC (8-bit offset DAC + 8-bit increment DAC + 4-step slope-controlled output stage), an H-bridge current driver, and a 32-channel in-situ neural/impedance recording front-end.\n- Key Result: For a representative `[150 µA, 930 µA]` T–C interval, all 255 CLs fall inside the valid range, achieving 1.1 µA best-case and 5 µA worst-case resolution (vs. 2.8–80 µA best and 10–80 µA worst in prior art) up to 2 mA across 32 channels.\n- Validation: Fabricated in 180 nm BCD (3560 µm × 2800 µm active area) and verified both on the bench and in vivo in a rat cochleostomy model via electrically evoked compound action potential (ECAP) recordings across 0–1900 µA.",
+      "result": "- Zoom I-DAC Bench Performance: Across CL codes 0–255, `slope#1`–`slope#4` span ~250 µA to ~1330 µA full-scale increment, and offset steps shift the curve up to ~1950 µA (2 mA maximum rated current). In PWL mode over the benchmark `[150 µA, 930 µA]` interval (`780 µA` span), the IC utilizes all 255 effective CLs with 1.1 µA best resolution (near T level) and 5 µA worst resolution (near C level).",
+      "significance": "- Proposed and implemented a reconfigurable PWL Zoom I-DAC that fits all 255 CLs into a patient- and electrode-specific `[T, C]` window via 8-bit offset and 4-step slope control, achieving 1.1 µA–5 µA resolution without increasing total CL count.\n- Integrated a 32-channel H-bridge neural stimulator (up to 2 mA) and a 32-channel in-situ neural/impedance recording front-end (LNA, VGA, IM, MUX, and two 16:1-shared 10-bit SAR ADCs) with POR, CDR, LSK back telemetry, and digital control on a single 180 nm BCD IC."
+    },
+    "archetype": {
+      "id": "vcs",
+      "name": "Voltage-Controlled Stimulator (VCS)",
+      "badge": "Voltage-Mode",
+      "color": "#8b5cf6",
+      "description": "Direct voltage-pulse stimulation, active pulse-clamp discharge, or H-bridge switched stimulus drivers."
+    },
+    "technology": "180nm BCD",
+    "voltage_compliance": "Not reported",
+    "supply_voltage": "Not reported",
+    "max_current": "2 mA",
+    "efficiency": "Not reported",
+    "num_channels": "32",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "In-Vivo Biological",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "2",
+        "caption": "Hearing profile represented by varying T and C levels for different users and electrodes; Concept of the proposed Zoom I-DAC with piecewise linear current control",
+        "image": "papers/2021-a-neural-stimulation-ic-based-on-a-reconfigurable-current-dac-with-in-situ-neural-recording-function-for-cochlear-implant-systems/figures/figure_02.png"
+      },
+      {
+        "figure_number": "1",
+        "caption": "Block diagram of the implant unit of the commercial cochlear implant system under development.",
+        "image": "papers/2021-a-neural-stimulation-ic-based-on-a-reconfigurable-current-dac-with-in-situ-neural-recording-function-for-cochlear-implant-systems/figures/figure_01.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Circuit schematic and timing diagram of the 32-channel neural recording circuits (only one channel shown for simplicity).",
+        "image": "papers/2021-a-neural-stimulation-ic-based-on-a-reconfigurable-current-dac-with-in-situ-neural-recording-function-for-cochlear-implant-systems/figures/figure_04.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Circuit schematic of the 32-channel reconfigurable neural stimulation circuits.",
+        "image": "papers/2021-a-neural-stimulation-ic-based-on-a-reconfigurable-current-dac-with-in-situ-neural-recording-function-for-cochlear-implant-systems/figures/figure_03.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Measurement results of the implemented reconfigurable neural stimulation circuits.",
+        "image": "papers/2021-a-neural-stimulation-ic-based-on-a-reconfigurable-current-dac-with-in-situ-neural-recording-function-for-cochlear-implant-systems/figures/figure_05.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Die micrograph of the stimulation IC for the cochlear implant unit; In vivo animal experiment setup and results.",
+        "image": "papers/2021-a-neural-stimulation-ic-based-on-a-reconfigurable-current-dac-with-in-situ-neural-recording-function-for-cochlear-implant-systems/figures/figure_07.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Performance summary and comparison.",
+        "image": "papers/2021-a-neural-stimulation-ic-based-on-a-reconfigurable-current-dac-with-in-situ-neural-recording-function-for-cochlear-implant-systems/figures/figure_06.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2021-a-neural-stimulation-ic-based-on-a-reconfigurable-current-dac-with-in-situ-neural-recording-function-for-cochlear-implant-systems/analysis.md",
+    "paper_md_path": "papers/2021-a-neural-stimulation-ic-based-on-a-reconfigurable-current-dac-with-in-situ-neural-recording-function-for-cochlear-implant-systems/paper.md",
+    "pdf_path": "papers/2021-a-neural-stimulation-ic-based-on-a-reconfigurable-current-dac-with-in-situ-neural-recording-function-for-cochlear-implant-systems/paper.pdf"
+  },
+  {
+    "slug": "2021-a-power-efficient-time-to-current-stimulator-for-vagal-cardiac-connection-after-heart-transplantation",
+    "title": "A Power Efficient Time-to-Current Stimulator for Vagal-Cardiac Connection after Heart Transplantation",
+    "authors": "Yu Wu, Dai Jiang, Nazanin Neshatvar, and Andreas Demosthenous",
+    "affiliations": "Department of Electronic and Electrical Engineering, University College London, Torrington Place, London WC1E 7JE, UK",
+    "publication": "2021 IEEE International Symposium on Circuits and Systems (ISCAS)",
+    "year": 2021,
+    "doi": "10.1109/ISCAS51556.2021.9401680",
+    "tldr": "- **Problem:** Heart transplantation causes unavoidable cardiac denervation and loss of parasympathetic vagal control, requiring an implantable, power-efficient, high-voltage-compliant multi-channel stimulator for regenerative vagus nerve electrodes.\n- **Method:** Replaces power-hungry current-mode DACs (I-DACs) with a capacitor-charging DAC (C-DAC, $25\\ \\text{nA}$ charging a $25\\ \\text{pF}$ capacitor over up to $512\\ \\mu\\text{s}$) driving a linear voltage-to-current converter ($R_f = 100\\ \\Omega$, non-inverting gain $G = 10$, $g_m = 1\\ \\text{mA/V}$) and a $10\\ \\text{V}$ HV H-bridge output stage.\n- **Key result:** Achieves $1\\ \\mu\\text{A}/\\mu\\text{s}$ linear time-to-current conversion up to $512\\ \\mu\\text{A}$ (8-bit equivalent resolution) in HV $0.18\\ \\mu\\text{m}$ CMOS ($0.16\\ \\text{mm}^2$) with $18.4\\ \\mu\\text{W}$ operation power ($13.4\\ \\mu\\text{W}$ quiescent) and $I_{stim} \\times 10\\ \\text{V} + 18.4\\ \\mu\\text{W}$ total power during biphasic output.\n- **Safety & significance:** Provides inherent current limiting ($1.8\\ \\text{V}$ LV gate drive), real-time current monitoring/overcurrent fuse via opamp `A2` output ($V_{o,A2}$), and simple adaptability to multi-channel vagal nerve stimulation.",
+    "structured_digest": {
+      "problem": "Heart transplantation causes unavoidable cardiac denervation and loss of parasympathetic vagal control, requiring an implantable, power-efficient, high-voltage-compliant multi-channel stimulator for regenerative vagus nerve electrodes.",
+      "method": "Replaces power-hungry current-mode DACs (I-DACs) with a capacitor-charging DAC (C-DAC, $25\\ \\text{nA}$ charging a $25\\ \\text{pF}$ capacitor over up to $512\\ \\mu\\text{s}$) driving a linear voltage-to-current converter ($R_f = 100\\ \\Omega$, non-inverting gain $G = 10$, $g_m = 1\\ \\text{mA/V}$) and a $10\\ \\text{V}$ HV H-bridge output stage.\n- **Key result:** Achieves $1\\ \\mu\\text{A}/\\mu\\text{s}$ linear time-to-current conversion up to $512\\ \\mu\\text{A}$ (8-bit equivalent resolution) in HV $0.18\\ \\mu\\text{m}$ CMOS ($0.16\\ \\text{mm}^2$) with $18.4\\ \\mu\\text{W}$ operation power ($13.4\\ \\mu\\text{W}$ quiescent) and $I_{stim} \\times 10\\ \\text{V} + 18.4\\ \\mu\\text{W}$ total power during biphasic output.\n- **Safety & significance:** Provides inherent current limiting ($1.8\\ \\text{V}$ LV gate drive), real-time current monitoring/overcurrent fuse via opamp `A2` output ($V_{o,A2}$), and simple adaptability to multi-channel vagal nerve stimulation.",
+      "result": "- **Post-layout performance:** The V-to-I converter achieves a flat $1.0\\ \\text{mA/V}$ transconductance up to $\\sim 100\\ \\text{kHz}$ (Fig. 6).",
+      "significance": "- Proposed a power-efficient time-to-current neural stimulator architecture using a capacitor-charging DAC (C-DAC) and a linear voltage-to-current converter in HV $0.18\\ \\mu\\text{m}$ CMOS.\n- Achieved linear $1\\ \\mu\\text{A}/\\mu\\text{s}$ time-to-current conversion with 8-bit equivalent resolution ($512\\ \\mu\\text{A}$ max) using only $25\\ \\text{nA}$ DAC biasing current and $18.4\\ \\mu\\text{W}$ operation power."
+    },
+    "archetype": {
+      "id": "hv_bcd",
+      "name": "High-Voltage BCD & Output Drivers",
+      "badge": "High-Voltage",
+      "color": "#f59e0b",
+      "description": "High-voltage BCD, DMOS, or stacked CMOS drivers providing >12V to 100V compliance for high-impedance microelectrodes and deep neural tissue."
+    },
+    "technology": "0.18 µm",
+    "voltage_compliance": "10 V",
+    "supply_voltage": "Not reported",
+    "max_current": "512 µA",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "0.16 mm²",
+    "standby_power": "Not reported",
+    "validation_model": "Simulation Only",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Concept of cardiac neuroprosthesis with regenerative electrodes for vagal-cardiac re-connection.",
+        "image": "papers/2021-a-power-efficient-time-to-current-stimulator-for-vagal-cardiac-connection-after-heart-transplantation/figures/figure_01.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "(a) Stimulator based on voltage-to-current converter with MOS resistor. (b) Proposed time-to-current converter stimulator topology using C-DAC.",
+        "image": "papers/2021-a-power-efficient-time-to-current-stimulator-for-vagal-cardiac-connection-after-heart-transplantation/figures/figure_03.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "(a) Top-level stimulator design topologies. (b) Commonly adapted current driver topology for stimulator (the green lines show a possible variant).",
+        "image": "papers/2021-a-power-efficient-time-to-current-stimulator-for-vagal-cardiac-connection-after-heart-transplantation/figures/figure_02.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "(a) The circuit implementation of C-DAC. (b) The switch timing diagram of the C-DAC and H-bridge.",
+        "image": "papers/2021-a-power-efficient-time-to-current-stimulator-for-vagal-cardiac-connection-after-heart-transplantation/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "The stimulator layout view.",
+        "image": "papers/2021-a-power-efficient-time-to-current-stimulator-for-vagal-cardiac-connection-after-heart-transplantation/figures/figure_05.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Transconductance of the proposed voltage-to-current converter.",
+        "image": "papers/2021-a-power-efficient-time-to-current-stimulator-for-vagal-cardiac-connection-after-heart-transplantation/figures/figure_06.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "The stimulator output of 500 μA; >BC is the voltage on the charged capacitor A1, and 1D& is the output of A2.",
+        "image": "papers/2021-a-power-efficient-time-to-current-stimulator-for-vagal-cardiac-connection-after-heart-transplantation/figures/figure_07.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "Simulation results of the stimulator output of 350 μA with a RC load in series (R = 20 kΩ and C = 100 nF). The top plot is the voltage measured across the load and the bottom plot is the current through the 20 kΩ.",
+        "image": "papers/2021-a-power-efficient-time-to-current-stimulator-for-vagal-cardiac-connection-after-heart-transplantation/figures/figure_08.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": "I",
+        "caption": "Comparison with other stimulator designs.",
+        "image": "papers/2021-a-power-efficient-time-to-current-stimulator-for-vagal-cardiac-connection-after-heart-transplantation/tables/table_01.png",
+        "md_file": "papers/2021-a-power-efficient-time-to-current-stimulator-for-vagal-cardiac-connection-after-heart-transplantation/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2021-a-power-efficient-time-to-current-stimulator-for-vagal-cardiac-connection-after-heart-transplantation/analysis.md",
+    "paper_md_path": "papers/2021-a-power-efficient-time-to-current-stimulator-for-vagal-cardiac-connection-after-heart-transplantation/paper.md",
+    "pdf_path": "papers/2021-a-power-efficient-time-to-current-stimulator-for-vagal-cardiac-connection-after-heart-transplantation/paper.pdf"
   },
   {
     "slug": "2021-a-somatosensory-feedback-system-in-180nm-cmos",
