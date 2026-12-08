@@ -28783,6 +28783,465 @@
     "pdf_path": "papers/2019-bioinspired-electric-stimulation-comparison-of-ecog-spectrum-in-the-main-auditory-structures/paper.pdf"
   },
   {
+    "slug": "2019-charge-balance-circuit-for-constant-current-neural-stimulation-with-less-than-8-nc-residual-charge",
+    "title": "Charge Balance Circuit for Constant Current Neural Stimulation with Less than 8 nC Residual Charge",
+    "authors": "Halil Andaç Yiğit¹, Hasan Uluşan¹, Salar Chamanian¹, Haluk Külah¹,²",
+    "affiliations": "¹Electrical and Electrical Electronics Engineering Department, METU, Ankara, Turkey; ²METU-MEMS Center, Ankara, Turkey",
+    "publication": "2019 IEEE International Symposium on Circuits and Systems (ISCAS) (inferred from IEEE ISBN 978-1-7281-0397-6)",
+    "year": 2019,
+    "doi": "",
+    "tldr": "- Problem: Biphasic constant-current neural stimulators (CCS) suffer 1–2% sink/source current mismatch, accumulating residual charge above safety limits (e.g., 15 nC/phase for cochlear implants) and risking electrolysis and tissue damage.\n- Method: A single-positive-supply (10 V / 3.3 V) active synchronous charge balance (SCB) circuit samples the residual electrode voltage difference before stimulation via folded-cascode buffers and resistive level shifters, computes a proportional balancing current with a wide-common-mode voltage subtractor, and injects it simultaneously during the next stimulation cycle.\n- Key results: Fabricated in 180 nm high-voltage CMOS (540 µm × 160 µm active area), the circuit supports stimulation currents from 500 µA to 1.4 mA while holding residual charge below 8 nC (vs. up to 80 nC without CB) and consuming 6.36 µW total power via 5% duty-cycle clock gating.\n- Significance: Eliminates bulky off-chip blocking capacitors and negative power supplies while maintaining synchronous, non-interfering operation suitable for multi-channel implantable stimulators.",
+    "structured_digest": {
+      "problem": "Biphasic constant-current neural stimulators (CCS) suffer 1–2% sink/source current mismatch, accumulating residual charge above safety limits (e.g., 15 nC/phase for cochlear implants) and risking electrolysis and tissue damage.",
+      "method": "A single-positive-supply (10 V / 3.3 V) active synchronous charge balance (SCB) circuit samples the residual electrode voltage difference before stimulation via folded-cascode buffers and resistive level shifters, computes a proportional balancing current with a wide-common-mode voltage subtractor, and injects it simultaneously during the next stimulation cycle.\n- Key results: Fabricated in 180 nm high-voltage CMOS (540 µm × 160 µm active area), the circuit supports stimulation currents from 500 µA to 1.4 mA while holding residual charge below 8 nC (vs. up to 80 nC without CB) and consuming 6.36 µW total power via 5% duty-cycle clock gating.",
+      "significance": "Eliminates bulky off-chip blocking capacitors and negative power supplies while maintaining synchronous, non-interfering operation suitable for multi-channel implantable stimulators.",
+      "result": "- **DC Output Characteristic (Fig. 5):** The charge balance current exhibits a linear slope of $\\approx 2\\ \\mu\\text{A/mV}$ for $|\\Delta V|$ between 1 mV and 15 mV across $V_{\\text{HIGH}} = 3\\text{ V}, 5\\text{ V}, 7\\text{ V}$, saturating at $\\sim 29\\ \\mu\\text{A}$ for larger voltage differences to prevent loop instability."
+    },
+    "archetype": {
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
+    },
+    "technology": "0.18 µm",
+    "voltage_compliance": "10 V",
+    "supply_voltage": "10 V",
+    "max_current": "1.4 mA",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": "8 nC",
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "540 µm × 160 µm (0",
+    "standby_power": "6.36 µW",
+    "validation_model": "Bench Electrical (Dummy Load)",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Charge balance system architecture and die micrograph.",
+        "image": "papers/2019-charge-balance-circuit-for-constant-current-neural-stimulation-with-less-than-8-nc-residual-charge/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "(a) Single supply CCS circuit (b) control signals and generated biphasic stimulation current.",
+        "image": "papers/2019-charge-balance-circuit-for-constant-current-neural-stimulation-with-less-than-8-nc-residual-charge/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "The voltage subtractor circuit.",
+        "image": "papers/2019-charge-balance-circuit-for-constant-current-neural-stimulation-with-less-than-8-nc-residual-charge/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Die micrograph of the charge balance circuit",
+        "image": "papers/2019-charge-balance-circuit-for-constant-current-neural-stimulation-with-less-than-8-nc-residual-charge/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Measured DC output characteristic of charge balance circuit.",
+        "image": "papers/2019-charge-balance-circuit-for-constant-current-neural-stimulation-with-less-than-8-nc-residual-charge/figures/figure_05.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Variation of the electrode residual charge with respect to time for different constant stimulation current values, left column is without charge balance circuit where right column is with the charge balance circuit.",
+        "image": "papers/2019-charge-balance-circuit-for-constant-current-neural-stimulation-with-less-than-8-nc-residual-charge/figures/figure_06.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Variation of the residual charge with the stimulation current.",
+        "image": "papers/2019-charge-balance-circuit-for-constant-current-neural-stimulation-with-less-than-8-nc-residual-charge/figures/figure_07.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": "I",
+        "caption": "COMPARISION WITH OTHER CHARGE BALANCE CIRCUITS",
+        "image": "papers/2019-charge-balance-circuit-for-constant-current-neural-stimulation-with-less-than-8-nc-residual-charge/tables/table_01.png",
+        "md_file": "papers/2019-charge-balance-circuit-for-constant-current-neural-stimulation-with-less-than-8-nc-residual-charge/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2019-charge-balance-circuit-for-constant-current-neural-stimulation-with-less-than-8-nc-residual-charge/analysis.md",
+    "paper_md_path": "papers/2019-charge-balance-circuit-for-constant-current-neural-stimulation-with-less-than-8-nc-residual-charge/paper.md",
+    "pdf_path": "papers/2019-charge-balance-circuit-for-constant-current-neural-stimulation-with-less-than-8-nc-residual-charge/paper.pdf"
+  },
+  {
+    "slug": "2019-chopped-anodic-phase-charge-balancing-method-for-electrical-stimulation",
+    "title": "Chopped-Anodic-Phase Charge Balancing Method for Electrical Stimulation",
+    "authors": "Reza Ranjandish, Alexandre Schmid",
+    "affiliations": "Microelectronic Systems Laboratory, Swiss Federal Institute of Technology (EPFL), Switzerland",
+    "publication": "26th IEEE International Conference on Electronics, Circuits and Systems (ICECS)",
+    "year": 2019,
+    "doi": "",
+    "tldr": "- **Problem:** Biphasic electrical stimulators require active charge balancing to keep residual electrode–electrolyte interface voltage within the safe water window (e.g., ±50 mV or ±100 mV) without requiring bulky high-frequency clock generators in free-floating wireless implants.\n- **Method:** Implements two chopped-anodic-phase (CAP) charge-balancing ASICs in 0.18 μm CMOS: an *ordinary CAP* using a clocked dynamic comparator (100 kHz, 5 μs pulses) and a *self-oscillating CAP* that exploits comparator propagation delay and switches $S_3$/$S_4$ in negative feedback to eliminate the high-frequency clock.\n- **Main result:** Under a 10% cathodic/anodic current mismatch ($I_{cat} = 50\\ \\mu\\text{A}$, $I_{an} = 45\\ \\mu\\text{A}$) on an $R_s = 10\\text{ k}\\Omega$, $C_{dl} = 100\\text{ nF}$ tissue model, the ordinary CAP consumes 2.24 μW (0.68 μA) with 2.12 ms anodic duration, while the self-oscillating CAP consumes 6.4 μW (1.94 μA) with faster 1.68 ms anodic balancing and ≤12 mV residual voltage.\n- **Why it matters:** Demonstrates silicon-verified trade-offs between clocked dynamic-comparator CAP (lowest power, supply-insensitive) and clockless self-oscillating CAP (faster settling, no HF clock, suited to LDO-regulated free-floating neural implants).",
+    "structured_digest": {
+      "problem": "Biphasic electrical stimulators require active charge balancing to keep residual electrode–electrolyte interface voltage within the safe water window (e.g., ±50 mV or ±100 mV) without requiring bulky high-frequency clock generators in free-floating wireless implants.",
+      "method": "Implements two chopped-anodic-phase (CAP) charge-balancing ASICs in 0.18 μm CMOS: an *ordinary CAP* using a clocked dynamic comparator (100 kHz, 5 μs pulses) and a *self-oscillating CAP* that exploits comparator propagation delay and switches $S_3$/$S_4$ in negative feedback to eliminate the high-frequency clock.",
+      "result": "Under a 10% cathodic/anodic current mismatch ($I_{cat} = 50\\ \\mu\\text{A}$, $I_{an} = 45\\ \\mu\\text{A}$) on an $R_s = 10\\text{ k}\\Omega$, $C_{dl} = 100\\text{ nF}$ tissue model, the ordinary CAP consumes 2.24 μW (0.68 μA) with 2.12 ms anodic duration, while the self-oscillating CAP consumes 6.4 μW (1.94 μA) with faster 1.68 ms anodic balancing and ≤12 mV residual voltage.\n- **Why it matters:** Demonstrates silicon-verified trade-offs between clocked dynamic-comparator CAP (lowest power, supply-insensitive) and clockless self-oscillating CAP (faster settling, no HF clock, suited to LDO-regulated free-floating neural implants).",
+      "significance": "- Silicon ASIC implementation in 0.18 μm CMOS of both the ordinary CAP (with dynamic comparator) and self-oscillating CAP charge-balancing circuits.\n- Replacement of the static comparator in [6] with a clocked dynamic comparator and shifted threshold $V_{CM} - V_W$ to reduce ordinary CAP power consumption to 2.24 μW.\n- Experimental verification of the improved self-oscillating CAP architecture from [9] on an $R_s$–$C_{dl}$ tissue model under 10% current mismatch, achieving ≤12 mV residual voltage without a high-frequency clock."
+    },
+    "archetype": {
+      "id": "ccs",
+      "name": "Current-Controlled Stimulator (CCS)",
+      "badge": "Current-Mode",
+      "color": "#3b82f6",
+      "description": "Current-DAC or current-source output stages delivering programmable biphasic/monophasic rectangular current pulses with active or passive charge balancing."
+    },
+    "technology": "0.18 µm CMOS",
+    "voltage_compliance": "Not reported",
+    "supply_voltage": "Not reported",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Active charge balancing",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": "0.68 µA",
+    "area_per_channel": "Not reported",
+    "standby_power": "2.24 µW",
+    "validation_model": "Bench Electrical",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "2",
+        "caption": "Simpliﬁed schematic of the architecture of the self-oscillating CAPcharge balancer presented in [9].",
+        "image": "papers/2019-chopped-anodic-phase-charge-balancing-method-for-electrical-stimulation/figures/figure_02.png"
+      },
+      {
+        "figure_number": "1",
+        "caption": "Simpliﬁed schematic of the ASIC implementation of the self-oscillating CAP charge balancer.",
+        "image": "papers/2019-chopped-anodic-phase-charge-balancing-method-for-electrical-stimulation/figures/figure_01.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Chip photograph of the implemented self-oscillating CAP chargebalancer (block B), ordinary CAP charge balancer (block C) using a currentDAC (block A).",
+        "image": "papers/2019-chopped-anodic-phase-charge-balancing-method-for-electrical-stimulation/figures/figure_05.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Simpliﬁed structure of the proposed charge balancer shown in Fig.2 during its operation. (a) Phis is HIGH and (b) Phis is LOW.",
+        "image": "papers/2019-chopped-anodic-phase-charge-balancing-method-for-electrical-stimulation/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Transistor-level architecture of the static comparator employed in thecharge balancing circuit.",
+        "image": "papers/2019-chopped-anodic-phase-charge-balancing-method-for-electrical-stimulation/figures/figure_04.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Load voltage across the electrical model due to the electricalstimulation. A 10% mismatch is considered for testing the proposed system.(a) A train of four consecutive stimulation cycles and (b) the magniﬁcationof a s...",
+        "image": "papers/2019-chopped-anodic-phase-charge-balancing-method-for-electrical-stimulation/figures/figure_06.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": "I",
+        "caption": "COMPARISON BETWEEN DIFFERENTCHOPPED-ANODIC-PHASE CHARGE BALANCING METHODS.",
+        "image": "papers/2019-chopped-anodic-phase-charge-balancing-method-for-electrical-stimulation/tables/table_01.png",
+        "md_file": "papers/2019-chopped-anodic-phase-charge-balancing-method-for-electrical-stimulation/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2019-chopped-anodic-phase-charge-balancing-method-for-electrical-stimulation/analysis.md",
+    "paper_md_path": "papers/2019-chopped-anodic-phase-charge-balancing-method-for-electrical-stimulation/paper.md",
+    "pdf_path": "papers/2019-chopped-anodic-phase-charge-balancing-method-for-electrical-stimulation/paper.pdf"
+  },
+  {
+    "slug": "2019-design-of-a-biphasic-current-matching-neural-stimulator",
+    "title": "Design of a Biphasic Current-Matching Neural Stimulator",
+    "authors": "Kaishan Zheng<sup>1</sup>, Xu Liu<sup>1</sup>, Zhengyi Qiu<sup>1</sup>, Juzhe Li<sup>1</sup>, Wensi Wang<sup>1</sup>, Milin Zhang<sup>2</sup>",
+    "affiliations": "<sup>1</sup>College of microelectronics, Bejing Beijing University of Technology, Beijing, China; <sup>2</sup>Department of Electronic Engineering, Tsinghua University, Beijing, China (`liuxu16@bjut.edu.cn`)",
+    "publication": "2019 IEEE 13th International Conference on Anti-counterfeiting, Security, and Identification (ASID)",
+    "year": 2019,
+    "doi": "",
+    "tldr": "- **Problem:** Biphasic neural stimulators suffer from anodic/cathodic current mismatch (causing residual charge, tissue damage, and electrode deterioration) and typically require dual high-voltage supplies ($+V_{\\mathrm{DD}}, -V_{\\mathrm{DD}}$) generated by low-efficiency, area-consuming negative charge pumps.\n- **Method:** A single-supply ($3.3\\text{ V}$ analog / $1.8\\text{ V}$ digital) $0.18\\ \\mu\\text{m}$ CMOS stimulator uses a bandgap reference and high-drive class-AB unity-gain voltage buffer to generate a $\\frac{1}{2}V_{\\mathrm{DD}}$ ($1.65\\text{ V}$) mid-level reference, paired with two 6-bit cascode current-steering DACs whose output voltages are locked by op-amp feedback loops ($V_{\\mathrm{ref1}}, V_{\\mathrm{ref2}}$) and timed by three cascaded programmable digital counters.\n- **Main result:** Post-layout / circuit simulation demonstrates programmable biphasic currents from $5\\ \\mu\\text{A}$ to $160\\ \\mu\\text{A}$, adjustable pulse widths from $17\\ \\mu\\text{s}$ to $250\\ \\mu\\text{s}$ (demonstrated at $50\\ \\mu\\text{s}$, $117\\ \\mu\\text{s}$, $250\\ \\mu\\text{s}$) and interphase delays ($50\\ \\mu\\text{s}$, $117\\ \\mu\\text{s}$), with $<1.76\\%$ cathodic/anodic current mismatch in a $0.051\\text{ mm}^2$ core area ($335.07\\ \\mu\\text{m} \\times 152.635\\ \\mu\\text{m}$).\n- **Why it matters:** Eliminating the negative charge pump while maintaining $<1.76\\%$ open-loop current matching via regulated cascode current drivers reduces silicon area and complexity for implantable biomedical stimulators.",
+    "structured_digest": {
+      "problem": "Biphasic neural stimulators suffer from anodic/cathodic current mismatch (causing residual charge, tissue damage, and electrode deterioration) and typically require dual high-voltage supplies ($+V_{\\mathrm{DD}}, -V_{\\mathrm{DD}}$) generated by low-efficiency, area-consuming negative charge pumps.",
+      "method": "A single-supply ($3.3\\text{ V}$ analog / $1.8\\text{ V}$ digital) $0.18\\ \\mu\\text{m}$ CMOS stimulator uses a bandgap reference and high-drive class-AB unity-gain voltage buffer to generate a $\\frac{1}{2}V_{\\mathrm{DD}}$ ($1.65\\text{ V}$) mid-level reference, paired with two 6-bit cascode current-steering DACs whose output voltages are locked by op-amp feedback loops ($V_{\\mathrm{ref1}}, V_{\\mathrm{ref2}}$) and timed by three cascaded programmable digital counters.",
+      "result": "Post-layout / circuit simulation demonstrates programmable biphasic currents from $5\\ \\mu\\text{A}$ to $160\\ \\mu\\text{A}$, adjustable pulse widths from $17\\ \\mu\\text{s}$ to $250\\ \\mu\\text{s}$ (demonstrated at $50\\ \\mu\\text{s}$, $117\\ \\mu\\text{s}$, $250\\ \\mu\\text{s}$) and interphase delays ($50\\ \\mu\\text{s}$, $117\\ \\mu\\text{s}$), with $<1.76\\%$ cathodic/anodic current mismatch in a $0.051\\text{ mm}^2$ core area ($335.07\\ \\mu\\text{m} \\times 152.635\\ \\mu\\text{m}$).\n- **Why it matters:** Eliminating the negative charge pump while maintaining $<1.76\\%$ open-loop current matching via regulated cascode current drivers reduces silicon area and complexity for implantable biomedical stimulators.",
+      "significance": "- Designed and laid out a single-supply ($3.3\\text{ V}$ analog / $1.8\\text{ V}$ digital) biphasic current-matching neural stimulator in $0.18\\ \\mu\\text{m}$ CMOS with $0.051\\text{ mm}^2$ core area.\n- Eliminated dual high-voltage supplies ($\\pm V_{\\mathrm{DD}}$) and area-/power-costly negative charge pumps by using an on-chip bandgap reference and high-drive class-AB unity-gain voltage buffer to provide a $\\frac{1}{2}V_{\\mathrm{DD}}$ ($1.65\\text{ V}$) mid-supply reference."
+    },
+    "archetype": {
+      "id": "hv_bcd",
+      "name": "High-Voltage BCD & Output Drivers",
+      "badge": "High-Voltage",
+      "color": "#f59e0b",
+      "description": "High-voltage BCD, DMOS, or stacked CMOS drivers providing >12V to 100V compliance for high-impedance microelectrodes and deep neural tissue."
+    },
+    "technology": "0.18 µm",
+    "voltage_compliance": "3.3 V",
+    "supply_voltage": "1.8 V, 3.3 V",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": "<1.76% mismatch",
+    "area_per_channel": "0.051 mm²",
+    "standby_power": "Not reported",
+    "validation_model": "Bench Electrical (Dummy Load)",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Biphasic stimulation pulses.",
+        "image": "papers/2019-design-of-a-biphasic-current-matching-neural-stimulator/figures/figure_01.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Block diagram of the counter design.",
+        "image": "papers/2019-design-of-a-biphasic-current-matching-neural-stimulator/figures/figure_04.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "A simple structure of biphasic current stimulator with equivalent circuit model of electrode-tissue impendence load.",
+        "image": "papers/2019-design-of-a-biphasic-current-matching-neural-stimulator/figures/figure_02.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Structure diagram of Counter1.",
+        "image": "papers/2019-design-of-a-biphasic-current-matching-neural-stimulator/figures/figure_05.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Block diagram of the digital controller.",
+        "image": "papers/2019-design-of-a-biphasic-current-matching-neural-stimulator/figures/figure_03.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Circuits of biphasic current drivers of the stimulator.",
+        "image": "papers/2019-design-of-a-biphasic-current-matching-neural-stimulator/figures/figure_06.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Block diagram of bandgap reference and the voltage buffer.",
+        "image": "papers/2019-design-of-a-biphasic-current-matching-neural-stimulator/figures/figure_07.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "Schematic of bandgap reference.",
+        "image": "papers/2019-design-of-a-biphasic-current-matching-neural-stimulator/figures/figure_08.png"
+      },
+      {
+        "figure_number": "10",
+        "caption": "Layout of the implemented biphasic current stimulator.",
+        "image": "papers/2019-design-of-a-biphasic-current-matching-neural-stimulator/figures/figure_10.png"
+      },
+      {
+        "figure_number": "11",
+        "caption": "Output performance of the implemented stimulator.",
+        "image": "papers/2019-design-of-a-biphasic-current-matching-neural-stimulator/figures/figure_11.png"
+      },
+      {
+        "figure_number": "9",
+        "caption": "Circuit of the on-chip voltage buffer.",
+        "image": "papers/2019-design-of-a-biphasic-current-matching-neural-stimulator/figures/figure_09.png"
+      },
+      {
+        "figure_number": "12",
+        "caption": "Adjustment of cathodic/anodic pulse and interphase delay.",
+        "image": "papers/2019-design-of-a-biphasic-current-matching-neural-stimulator/figures/figure_12.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2019-design-of-a-biphasic-current-matching-neural-stimulator/analysis.md",
+    "paper_md_path": "papers/2019-design-of-a-biphasic-current-matching-neural-stimulator/paper.md",
+    "pdf_path": "papers/2019-design-of-a-biphasic-current-matching-neural-stimulator/paper.pdf"
+  },
+  {
+    "slug": "2019-fully-implantable-cochlear-implant-interface-electronics-with-51-2-mu-w-front-end-circuit",
+    "title": "Fully Implantable Cochlear Implant Interface Electronics With 51.2-μW Front-End Circuit",
+    "authors": "Hasan Uluşan, Salar Chamanian, Bedirhan İlik, Ali Muhtaroğlu, and Haluk Külah",
+    "affiliations": "Department of Electrical and Electronics Engineering, Middle East Technical University (METU), Ankara 06800, Turkey; METU Northern Cyprus Campus (NCC) & Center for Sustainability, Mersin 99738, Turkey; METU-MEMS Research and Applications Center, Ankara 06800, Turkey",
+    "publication": "IEEE Transactions on Very Large Scale Integration (VLSI) Systems",
+    "year": 2019,
+    "doi": "10.1109/TVLSI.2019.2898873",
+    "tldr": "- Problem: Conventional cochlear implants (CIs) rely on external processors and RF links that increase power consumption and raise esthetic/ergonomic concerns, while prior fully implantable CI (FICI) front ends still dissipate 93–211 μW due to separate amplification, bandpass filtering, AGC/compression, and ADC/DAC blocks.\n- Method: An all-analog 180-nm high-voltage CMOS interface IC senses an 8-channel multifrequency piezoelectric (PZT) cantilever array (eliminating electrical bandpass filters) and combines amplification and logarithmic compression into a single power-gated 5-stage subthreshold logarithmic amplifier (LA), followed by a 2-transistor bulk-regulated passive full-wave envelope detector, a voltage-controlled resistor (VCR) stimulation current generator, and a 7–10 V CIS switch matrix.\n- Main Result: The front-end signal conditioning circuit dissipates 25.43 μW (1-ch measured) and 51.2 μW (8-ch extrapolated)—the lowest reported in the literature at publication—while generating linear 110–430 μA biphasic stimulation currents across 60–100 dB SPL (40 dB input dynamic range compressed to 12 dB), with total system power of 105.43 μW (1-ch) and 691.2 μW (8-ch).\n- Why It Matters: Eliminating ADCs, DACs, and electrical bandpass filters via mechanical PZT frequency selectivity and combined subthreshold log-amplification/compression keeps total FICI power below 1 mW (even with 70% DC-DC conversion efficiency), enabling ~37 days of operation on a 1-g LiMnO₂ battery.",
+    "structured_digest": {
+      "problem": "Conventional cochlear implants (CIs) rely on external processors and RF links that increase power consumption and raise esthetic/ergonomic concerns, while prior fully implantable CI (FICI) front ends still dissipate 93–211 μW due to separate amplification, bandpass filtering, AGC/compression, and ADC/DAC blocks.",
+      "method": "An all-analog 180-nm high-voltage CMOS interface IC senses an 8-channel multifrequency piezoelectric (PZT) cantilever array (eliminating electrical bandpass filters) and combines amplification and logarithmic compression into a single power-gated 5-stage subthreshold logarithmic amplifier (LA), followed by a 2-transistor bulk-regulated passive full-wave envelope detector, a voltage-controlled resistor (VCR) stimulation current generator, and a 7–10 V CIS switch matrix.",
+      "result": "The front-end signal conditioning circuit dissipates 25.43 μW (1-ch measured) and 51.2 μW (8-ch extrapolated)—the lowest reported in the literature at publication—while generating linear 110–430 μA biphasic stimulation currents across 60–100 dB SPL (40 dB input dynamic range compressed to 12 dB), with total system power of 105.43 μW (1-ch) and 691.2 μW (8-ch).\n- Why It Matters: Eliminating ADCs, DACs, and electrical bandpass filters via mechanical PZT frequency selectivity and combined subthreshold log-amplification/compression keeps total FICI power below 1 mW (even with 70% DC-DC conversion efficiency), enabling ~37 days of operation on a 1-g LiMnO₂ battery.",
+      "significance": "- Proposed and implemented an all-analog, ultralow-power FICI interface circuit in 180-nm HV CMOS that eliminates ADCs, DACs, and electrical bandpass filters by interfacing directly with multifrequency PZT sensors.\n- Combined front-end amplification and logarithmic compression into a single 5-stage subthreshold LA with second-stage offset cancellation and dynamic power gating, achieving 25.43 μW (1-ch) and 51.2 μW (8-ch) front-end power."
+    },
+    "archetype": {
+      "id": "hv_bcd",
+      "name": "High-Voltage BCD & Output Drivers",
+      "badge": "High-Voltage",
+      "color": "#f59e0b",
+      "description": "High-voltage BCD, DMOS, or stacked CMOS drivers providing >12V to 100V compliance for high-impedance microelectrodes and deep neural tissue."
+    },
+    "technology": "180 nm",
+    "voltage_compliance": "Not reported",
+    "supply_voltage": "Not reported",
+    "max_current": "430 µA",
+    "efficiency": "Not reported",
+    "num_channels": "8",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "0.35 µW/ch",
+    "validation_model": "Bench Electrical (Dummy Load)",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "FICI system architecture.",
+        "image": "papers/2019-fully-implantable-cochlear-implant-interface-electronics-with-51-2-mu-w-front-end-circuit/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "(a) LA circuit with offset cancelation feedback from the last stage tothe second stage. (b) Ampliﬁer stage design with the second stage additionsfor enhanced offset cancelation highlighted in red.",
+        "image": "papers/2019-fully-implantable-cochlear-implant-interface-electronics-with-51-2-mu-w-front-end-circuit/figures/figure_02.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Two-transistor full-wave rectiﬁer circuit.",
+        "image": "papers/2019-fully-implantable-cochlear-implant-interface-electronics-with-51-2-mu-w-front-end-circuit/figures/figure_04.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Measured input-referred noise density variation of LA with frequency.",
+        "image": "papers/2019-fully-implantable-cochlear-implant-interface-electronics-with-51-2-mu-w-front-end-circuit/figures/figure_03.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Schematic of the stimulation current generator with VCR.",
+        "image": "papers/2019-fully-implantable-cochlear-implant-interface-electronics-with-51-2-mu-w-front-end-circuit/figures/figure_05.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "(a) Switch matrix utilized at electrode 1. (b) Generated biphasicstimulation current.",
+        "image": "papers/2019-fully-implantable-cochlear-implant-interface-electronics-with-51-2-mu-w-front-end-circuit/figures/figure_06.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Schematic of the resettable one-hot state machine of the control unit.",
+        "image": "papers/2019-fully-implantable-cochlear-implant-interface-electronics-with-51-2-mu-w-front-end-circuit/figures/figure_07.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "Die micrograph of the designed and implemented FICI interfacecircuit.",
+        "image": "papers/2019-fully-implantable-cochlear-implant-interface-electronics-with-51-2-mu-w-front-end-circuit/figures/figure_08.png"
+      },
+      {
+        "figure_number": "9",
+        "caption": "(a) Output voltage variation of the LA with respect to the inputpeak voltage at different frequencies. (b) Gain response of the LA for1- and 10-mV input peak voltages.",
+        "image": "papers/2019-fully-implantable-cochlear-implant-interface-electronics-with-51-2-mu-w-front-end-circuit/figures/figure_09.png"
+      },
+      {
+        "figure_number": "10",
+        "caption": "Schematic of the stimulation current generator with VCR.",
+        "image": "papers/2019-fully-implantable-cochlear-implant-interface-electronics-with-51-2-mu-w-front-end-circuit/figures/figure_10.png"
+      },
+      {
+        "figure_number": "11",
+        "caption": "Test setup of the single channel FICI interface circuit with a thinﬁlm PZT sensor.",
+        "image": "papers/2019-fully-implantable-cochlear-implant-interface-electronics-with-51-2-mu-w-front-end-circuit/figures/figure_11.png"
+      },
+      {
+        "figure_number": "13",
+        "caption": "Stimulation current generated by the FICI interface electronics whenfed with a thin ﬁlm PLD-PZT ﬁlm PLD PZT sensor attached on the parylenemembrane.",
+        "image": "papers/2019-fully-implantable-cochlear-implant-interface-electronics-with-51-2-mu-w-front-end-circuit/figures/figure_13.png"
+      },
+      {
+        "figure_number": "12",
+        "caption": "Frequency response of the thin ﬁlm PLD PZT sensor attached onthe parylene membrane.",
+        "image": "papers/2019-fully-implantable-cochlear-implant-interface-electronics-with-51-2-mu-w-front-end-circuit/figures/figure_12.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": "I",
+        "caption": "Summary",
+        "image": "papers/2019-fully-implantable-cochlear-implant-interface-electronics-with-51-2-mu-w-front-end-circuit/tables/table_01.png",
+        "md_file": "papers/2019-fully-implantable-cochlear-implant-interface-electronics-with-51-2-mu-w-front-end-circuit/tables/table_01.md"
+      },
+      {
+        "table_number": "II",
+        "caption": "Summary",
+        "image": "papers/2019-fully-implantable-cochlear-implant-interface-electronics-with-51-2-mu-w-front-end-circuit/tables/table_01.png",
+        "md_file": "papers/2019-fully-implantable-cochlear-implant-interface-electronics-with-51-2-mu-w-front-end-circuit/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2019-fully-implantable-cochlear-implant-interface-electronics-with-51-2-mu-w-front-end-circuit/analysis.md",
+    "paper_md_path": "papers/2019-fully-implantable-cochlear-implant-interface-electronics-with-51-2-mu-w-front-end-circuit/paper.md",
+    "pdf_path": "papers/2019-fully-implantable-cochlear-implant-interface-electronics-with-51-2-mu-w-front-end-circuit/paper.pdf"
+  },
+  {
+    "slug": "2019-on-chip-high-voltage-buffer-design-for-implantable-neural-muscular-stimulators",
+    "title": "On-Chip High-Voltage Buffer Design for Implantable Neural/Muscular Stimulators",
+    "authors": "Zhuangguang Chen, Xu Liu, Zhijie Chen",
+    "affiliations": "Faculty of Information Technology, Beijing University of Technology, China",
+    "publication": "2019 IEEE International Conference on Integrated Circuits, Technologies and Applications",
+    "year": 2019,
+    "doi": "",
+    "tldr": "- **Problem:** Two-current-source neural/muscular stimulators require a mid-rail reference voltage ($V_{\\text{mid}} \\approx V_{\\text{dd}}/2$) on the reference electrode, which is conventionally implemented with bulky off-chip PCB components unsuitable for small implantable devices.\n- **Method:** Designs an on-chip high-voltage class-AB voltage buffer in 0.18-μm CMOS with 24-V LDMOS, combining a 3.3-V ($V_{\\text{ddl}}$) differential-input amplifier with a 20-V ($V_{\\text{ddh}}$) stacked P-type LDMOS diode-chain output stage and resistive feedback ($R_1 = 2.37\\text{ M}\\Omega$, $R_2 = 7.63\\text{ M}\\Omega$).\n- **Results:** Achieves 10-V output from a 20-V supply with 92-dB DC gain, 81-μW static power (9.5 μA from 3.3 V, 2.5 μA from 20 V), 0.07% / 0.09% load regulation for 0–700 μA sinking/sourcing, 0.06% zero-load line regulation (19.5–20.5 V), and <30 mV peak-to-peak output ripple during 425-μA biphasic stimulation.\n- **Significance:** Enables system-on-chip (SoC) integration of the $V_{\\text{mid}}$ reference buffer alongside high-voltage implantable neural/muscular stimulators while staying within the 50-mV tissue safety window.",
+    "structured_digest": {
+      "problem": "Two-current-source neural/muscular stimulators require a mid-rail reference voltage ($V_{\\text{mid}} \\approx V_{\\text{dd}}/2$) on the reference electrode, which is conventionally implemented with bulky off-chip PCB components unsuitable for small implantable devices.",
+      "method": "Designs an on-chip high-voltage class-AB voltage buffer in 0.18-μm CMOS with 24-V LDMOS, combining a 3.3-V ($V_{\\text{ddl}}$) differential-input amplifier with a 20-V ($V_{\\text{ddh}}$) stacked P-type LDMOS diode-chain output stage and resistive feedback ($R_1 = 2.37\\text{ M}\\Omega$, $R_2 = 7.63\\text{ M}\\Omega$).",
+      "result": "Achieves 10-V output from a 20-V supply with 92-dB DC gain, 81-μW static power (9.5 μA from 3.3 V, 2.5 μA from 20 V), 0.07% / 0.09% load regulation for 0–700 μA sinking/sourcing, 0.06% zero-load line regulation (19.5–20.5 V), and <30 mV peak-to-peak output ripple during 425-μA biphasic stimulation.",
+      "significance": "Enables system-on-chip (SoC) integration of the $V_{\\text{mid}}$ reference buffer alongside high-voltage implantable neural/muscular stimulators while staying within the 50-mV tissue safety window."
+    },
+    "archetype": {
+      "id": "hv_bcd",
+      "name": "High-Voltage BCD & Output Drivers",
+      "badge": "High-Voltage",
+      "color": "#f59e0b",
+      "description": "High-voltage BCD, DMOS, or stacked CMOS drivers providing >12V to 100V compliance for high-impedance microelectrodes and deep neural tissue."
+    },
+    "technology": "0.18 µm CMOS with 24V LDMOS",
+    "voltage_compliance": "Bounded by supply (3.3 V)",
+    "supply_voltage": "3.3 V/ 20 V",
+    "max_current": "700 µA",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "81 µW",
+    "validation_model": "Bench Electrical (Dummy Load)",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Two basic stimulators: (a) stimulator with one currentsource, (b) stimulator with two current sources and one voltagesource.",
+        "image": "papers/2019-on-chip-high-voltage-buffer-design-for-implantable-neural-muscular-stimulators/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Schematic of the high-voltage buffer.",
+        "image": "papers/2019-on-chip-high-voltage-buffer-design-for-implantable-neural-muscular-stimulators/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Simulation results: buffer output voltage (blue line) andstimulation current (red line) during biphasic stimulation.",
+        "image": "papers/2019-on-chip-high-voltage-buffer-design-for-implantable-neural-muscular-stimulators/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Load regulation: output voltage of the buffer v.s. loadcurrent (both sinking current in blue curve and sourcing currentin red curve).",
+        "image": "papers/2019-on-chip-high-voltage-buffer-design-for-implantable-neural-muscular-stimulators/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Line regulation: output voltage of the buffer v.s. powersupply voltage (at zero load).",
+        "image": "papers/2019-on-chip-high-voltage-buffer-design-for-implantable-neural-muscular-stimulators/figures/figure_05.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": "I",
+        "caption": "PERFORMANCES OF THE BUFFER",
+        "image": "papers/2019-on-chip-high-voltage-buffer-design-for-implantable-neural-muscular-stimulators/tables/table_01.png",
+        "md_file": "papers/2019-on-chip-high-voltage-buffer-design-for-implantable-neural-muscular-stimulators/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2019-on-chip-high-voltage-buffer-design-for-implantable-neural-muscular-stimulators/analysis.md",
+    "paper_md_path": "papers/2019-on-chip-high-voltage-buffer-design-for-implantable-neural-muscular-stimulators/paper.md",
+    "pdf_path": "papers/2019-on-chip-high-voltage-buffer-design-for-implantable-neural-muscular-stimulators/paper.pdf"
+  },
+  {
     "slug": "2019-the-microbead-a-0-009-mm3-implantable-wireless-neural-stimulator",
     "title": "The Microbead: A 0.009 mm³ Implantable Wireless Neural Stimulator",
     "authors": "Adam Khalifa, Yuxuan Liu, Yasha Karimi, Qi Wang, Arthur Eisencraft, Milutin Stanaćević, Nitish Thakor, and Ralph Etienne-Cummings",
@@ -28893,6 +29352,123 @@
     "analysis_path": "papers/2019-the-microbead-a-0-009-mm3-implantable-wireless-neural-stimulator/analysis.md",
     "paper_md_path": "papers/2019-the-microbead-a-0-009-mm3-implantable-wireless-neural-stimulator/paper.md",
     "pdf_path": "papers/2019-the-microbead-a-0-009-mm3-implantable-wireless-neural-stimulator/paper.pdf"
+  },
+  {
+    "slug": "2020-a-data-driven-volitional-emg-extraction-algorithm-during-functional-electrical-stimulation-with-time-variant-parameters",
+    "title": "A Data-Driven Volitional EMG Extraction Algorithm During Functional Electrical Stimulation With Time Variant Parameters",
+    "authors": "Yuxuan Zhou, Zhengyang Bi, Minjie Ji, Shisheng Chen, Wei Wang, Keping Wang, Benhui Hu, Xiaoying Lü, and Zhigong Wang",
+    "affiliations": "School of Biomedical Engineering and Informatics, Nanjing Medical University, Nanjing 210029, China (Y. Zhou, M. Ji, S. Chen, W. Wang, B. Hu); Lab of Implantable Materials and Intelligent Devices, Nanjing Medical University, Nanjing 210029, China (Y. Zhou, B. Hu); State Key Laboratory of Bioelectronics, Southeast University, Nanjing 210096, China (Z. Bi, X. Lü); Institute of RF- & OE-ICs, Southeast University, Nanjing 210096, China (K. Wang, Z. Wang); Co-Innovation Center of Neuroregeneration, Nantong University, Nantong 226001, China (X. Lü, Z. Wang)",
+    "publication": "IEEE Transactions on Neural Systems and Rehabilitation Engineering",
+    "year": 2020,
+    "doi": "10.1109/TNSRE.2020.2980294",
+    "tldr": "- **Problem:** Extracting weak volitional electromyography (vEMG) from the same muscle during functional electrical stimulation (FES) when stimulation amplitude and frequency vary over time, causing nonstationary artifacts (initial spike + exponential decay) and M-waves that overlap vEMG in both time and frequency.\n- **Method:** SICEEMDAN-LR combines (1) selective linear interpolation (SI) to remove the large initial stimulation spike, (2) improved complete ensemble empirical mode decomposition with adaptive noise (CEEMDAN) to decompose the signal into intrinsic mode functions (IMFs) without severe mode mixing, and (3) windowed logistic regression (LR) classification using permutation entropy (PE) and number of zero-crossings (NZC) with a 3-window majority vote to discard artifact-dominated IMF windows.\n- **Main result:** On semi-simulated data (FES-to-vEMG ratios 4–20 with time-varying pulse parameters), SICEEMDAN-LR achieved SNR of 2.12 to -2.13 dB, NRMSE of 0.78 to 1.29, and RMS correlation of $0.88 \\pm 0.08$, significantly outperforming comb filtering and EMD-Notch ($p < 0.001$). On 6 able-bodied subjects, extracted vEMG-to-torque correlation was $0.75 \\pm 0.07$ (monopolar) and $0.77 \\pm 0.12$ (bipolar), close to the FES-free control ($0.79 \\pm 0.09$), and reached 0.78 on one stroke patient.\n- **Why it matters:** Enables vEMG interpretation under simultaneous amplitude- and frequency-modulated FES without requiring specialized artifact-blanking hardware or stationary stimulation assumptions.",
+    "structured_digest": {
+      "problem": "Extracting weak volitional electromyography (vEMG) from the same muscle during functional electrical stimulation (FES) when stimulation amplitude and frequency vary over time, causing nonstationary artifacts (initial spike + exponential decay) and M-waves that overlap vEMG in both time and frequency.",
+      "method": "SICEEMDAN-LR combines (1) selective linear interpolation (SI) to remove the large initial stimulation spike, (2) improved complete ensemble empirical mode decomposition with adaptive noise (CEEMDAN) to decompose the signal into intrinsic mode functions (IMFs) without severe mode mixing, and (3) windowed logistic regression (LR) classification using permutation entropy (PE) and number of zero-crossings (NZC) with a 3-window majority vote to discard artifact-dominated IMF windows.",
+      "result": "On semi-simulated data (FES-to-vEMG ratios 4–20 with time-varying pulse parameters), SICEEMDAN-LR achieved SNR of 2.12 to -2.13 dB, NRMSE of 0.78 to 1.29, and RMS correlation of $0.88 \\pm 0.08$, significantly outperforming comb filtering and EMD-Notch ($p < 0.001$). On 6 able-bodied subjects, extracted vEMG-to-torque correlation was $0.75 \\pm 0.07$ (monopolar) and $0.77 \\pm 0.12$ (bipolar), close to the FES-free control ($0.79 \\pm 0.09$), and reached 0.78 on one stroke patient.\n- **Why it matters:** Enables vEMG interpretation under simultaneous amplitude- and frequency-modulated FES without requiring specialized artifact-blanking hardware or stationary stimulation assumptions.",
+      "significance": "- Proposed SICEEMDAN-LR, a data-driven vEMG extraction algorithm tailored for FES with simultaneously time-varying stimulation amplitude and frequency.\n- Introduced selective linear interpolation (SI) prior to CEEMDAN to eliminate the large transient initial spike while preserving the exponential decay and M-wave complex, thereby alleviating mode mixing."
+    },
+    "archetype": {
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
+    },
+    "technology": "CMOS (Integrated Circuit)",
+    "voltage_compliance": "Not reported",
+    "supply_voltage": "Not reported",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "Bench Electrical (Dummy Load)",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "2",
+        "caption": "Structure of semi-simulated data, (a) two pure FES responsescollected under stimulation with different pulse amplitudes and frequen-cies, (b) two vEMG waveforms multiplied by scales αn calculated forconstructing type...",
+        "image": "papers/2020-a-data-driven-volitional-emg-extraction-algorithm-during-functional-electrical-stimulation-with-time-variant-parameters/figures/figure_02.png"
+      },
+      {
+        "figure_number": "1",
+        "caption": "Experimental setup showing the electrode/EMG sensor place-ment for wrist ﬂexor stimulation/recording and isometric ﬂexion torquemeasurement.",
+        "image": "papers/2020-a-data-driven-volitional-emg-extraction-algorithm-during-functional-electrical-stimulation-with-time-variant-parameters/figures/figure_01.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Procedures of SICEEMDAN-LR to extract vEMG from FEScontaminated raw data. IMF: intrinsic mode function.",
+        "image": "papers/2020-a-data-driven-volitional-emg-extraction-algorithm-during-functional-electrical-stimulation-with-time-variant-parameters/figures/figure_04.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Stimulation schedule of real application on AB subjects.(a) Monopolar stimulation, (b) bipolar stimulation and (c) sinusoidal visualclue for torque tracking.",
+        "image": "papers/2020-a-data-driven-volitional-emg-extraction-algorithm-during-functional-electrical-stimulation-with-time-variant-parameters/figures/figure_03.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "An example of simulated signal type I with FES to EMGratio of 12 with changing stimulation parameters (Sfes1: 30Hz, 8mV;Sfes2: 40Hz, 7mV). (a) volitional EMG signal (b) pure FES responsewith changing stimulation param...",
+        "image": "papers/2020-a-data-driven-volitional-emg-extraction-algorithm-during-functional-electrical-stimulation-with-time-variant-parameters/figures/figure_05.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "An example of the output of selective interpolation. (∗) and(o) represents the starting point and end point, respectively, of theinterpolation; The length of the interpolation is 5 ms.",
+        "image": "papers/2020-a-data-driven-volitional-emg-extraction-algorithm-during-functional-electrical-stimulation-with-time-variant-parameters/figures/figure_06.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Decomposition of semi-simulated signal (a) directly using CEEMDAN and (b) after selective interpolated using CEEMDAN. The red framesindicate the time period contains vEMG.",
+        "image": "papers/2020-a-data-driven-volitional-emg-extraction-algorithm-during-functional-electrical-stimulation-with-time-variant-parameters/figures/figure_07.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "LR classiﬁcation boundary of the ﬁrst ﬁve IMFs using NZC and PE as input features. PE: Permutation entropy, NZC: number of zero crossing.",
+        "image": "papers/2020-a-data-driven-volitional-emg-extraction-algorithm-during-functional-electrical-stimulation-with-time-variant-parameters/figures/figure_08.png"
+      },
+      {
+        "figure_number": "10",
+        "caption": "Performance evaluation of SICEEMDAN-LR, comb ﬁlter andEMD-Notch using simulated data type I. (a) SNR and (b) NRMSEbetween pure vEMG and extracted EMG using ﬁve different FES-to-vEMG ratios. The results are shown as me...",
+        "image": "papers/2020-a-data-driven-volitional-emg-extraction-algorithm-during-functional-electrical-stimulation-with-time-variant-parameters/figures/figure_10.png"
+      },
+      {
+        "figure_number": "9",
+        "caption": "An example of vEMG extracted from the simulated datain Fig. 5(c) using SICEEMDAN-LR,comb ﬁlter and EMD-Notch.(a) extracted EMG and pure vEMG (b) Fourier transforms of the signalbefore denoising, pure vEMG and extracte...",
+        "image": "papers/2020-a-data-driven-volitional-emg-extraction-algorithm-during-functional-electrical-stimulation-with-time-variant-parameters/figures/figure_09.png"
+      },
+      {
+        "figure_number": "11",
+        "caption": "(a) SNR, (b) NRMSE and (c) Cross correlation coefﬁcient (Corr) between the pure vEMG and extracted EMG of simulated data type IIusing SICEEMDAN-LR, Comb ﬁlter and EMD-Notch. ∗∗∗P≤0.001 as determined by one-way ANOVA.",
+        "image": "papers/2020-a-data-driven-volitional-emg-extraction-algorithm-during-functional-electrical-stimulation-with-time-variant-parameters/figures/figure_11.png"
+      },
+      {
+        "figure_number": "13",
+        "caption": "The representative time frequency plot of (a) recorded raw EMGand (b) SICEEMDAN-LR denoised EMG using HHT during sinusoidaltorque tracking during time-variant FES. (c) The corresponding wristﬂexion torque during the e...",
+        "image": "papers/2020-a-data-driven-volitional-emg-extraction-algorithm-during-functional-electrical-stimulation-with-time-variant-parameters/figures/figure_13.png"
+      },
+      {
+        "figure_number": "12",
+        "caption": "An example of extracting vEMG from EMG recorded during(a) monopolar stimulation and (b) symmetrical bipolar stimulation withthree voluntary wrist ﬂexion. The original contaminated signal, the signalafter selective int...",
+        "image": "papers/2020-a-data-driven-volitional-emg-extraction-algorithm-during-functional-electrical-stimulation-with-time-variant-parameters/figures/figure_12.png"
+      },
+      {
+        "figure_number": "14",
+        "caption": "The correlation coefﬁcients (Corr) between the wrist torqueand extracted EMG using SIEEMDAN-LR during three repetitions.(a) Monopolar stimulation (b) bipolar stimulation. The dotted line indi-cates the average Corr be...",
+        "image": "papers/2020-a-data-driven-volitional-emg-extraction-algorithm-during-functional-electrical-stimulation-with-time-variant-parameters/figures/figure_14.png"
+      },
+      {
+        "figure_number": "15",
+        "caption": "(a) Original contaminated signal, the signal after selective inter-polation and the output of SICEEMDAN-LR (b) output of SICEEMDAN-LR (c) wrist torque during a force track task of a hemorrhagic strokepatient.",
+        "image": "papers/2020-a-data-driven-volitional-emg-extraction-algorithm-during-functional-electrical-stimulation-with-time-variant-parameters/figures/figure_15.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2020-a-data-driven-volitional-emg-extraction-algorithm-during-functional-electrical-stimulation-with-time-variant-parameters/analysis.md",
+    "paper_md_path": "papers/2020-a-data-driven-volitional-emg-extraction-algorithm-during-functional-electrical-stimulation-with-time-variant-parameters/paper.md",
+    "pdf_path": "papers/2020-a-data-driven-volitional-emg-extraction-algorithm-during-functional-electrical-stimulation-with-time-variant-parameters/paper.pdf"
   },
   {
     "slug": "2020-a-single-chip-bidirectional-neural-interface-with-high-voltage-stimulation-and-adaptive-artifact-cancellation-in-standard-cmos",
@@ -29184,6 +29760,130 @@
     "analysis_path": "papers/2020-an-energy-efficient-optically-enhanced-highly-linear-implantable-wirelessly-powered-bidirectional-optogenetic-neuro-stimulator/analysis.md",
     "paper_md_path": "papers/2020-an-energy-efficient-optically-enhanced-highly-linear-implantable-wirelessly-powered-bidirectional-optogenetic-neuro-stimulator/paper.md",
     "pdf_path": "papers/2020-an-energy-efficient-optically-enhanced-highly-linear-implantable-wirelessly-powered-bidirectional-optogenetic-neuro-stimulator/paper.pdf"
+  },
+  {
+    "slug": "2020-an-implantable-neural-stimulator-ic-with-anodic-current-pulse-modulation-based-active-charge-balancing",
+    "title": "An Implantable Neural Stimulator IC With Anodic Current Pulse Modulation Based Active Charge Balancing",
+    "authors": "Jin-Young Son, Hyouk-Kyu Cha",
+    "affiliations": "Department of Electrical and Information Engineering, Seoul National University of Science and Technology, Seoul 01811, South Korea",
+    "publication": "IEEE Access",
+    "year": 2020,
+    "doi": "10.1109/ACCESS.2020.3012028",
+    "tldr": "- Problem: Implantable current-mode neural stimulators require high-voltage (HV) compliance (~12 V) to drive high-impedance electrode-tissue loads without expensive HV CMOS processes, and require precise charge balancing to keep residual electrode voltage within a safe window (±50 mV to ±100 mV) without inducing unwanted neural excitation.\n- Method: The authors implement a bipolar output current driver and level shifter in a standard 0.18-µm CMOS process using 4-high stacked 3.3-V thick-oxide transistors with dynamic gate biasing (12.8 V supply), paired with an anodic current pulse modulation active charge balancer that adjusts the next anodic pulse amplitude (+2% or −6% via current-mirror branches) and optionally combines with passive electrode shorting.\n- Main result: Fabricated in 0.18-µm standard CMOS with 0.11 mm² core area, the IC delivers up to 1 mA with 5-bit DAC resolution (DNL −0.185/+0.137 LSB, INL −0.224/+0.492 LSB), achieves 12.3 V voltage compliance from a 12.8 V supply, settles an initial −2.3 V residual offset into the safe window within 24 ms (from 36 ms to 60 ms), and achieves 44.8% reported power efficiency at 1 mA into a 10 kΩ load.\n- Why it matters: Demonstrates a compact (0.11 mm²), external-component-free, HV-compliant bipolar neural stimulator in low-cost standard CMOS whose active charge balancing avoids extra inter-pulse current injection and works seamlessly with passive electrode shorting.",
+    "structured_digest": {
+      "problem": "Implantable current-mode neural stimulators require high-voltage (HV) compliance (~12 V) to drive high-impedance electrode-tissue loads without expensive HV CMOS processes, and require precise charge balancing to keep residual electrode voltage within a safe window (±50 mV to ±100 mV) without inducing unwanted neural excitation.",
+      "method": "The authors implement a bipolar output current driver and level shifter in a standard 0.18-µm CMOS process using 4-high stacked 3.3-V thick-oxide transistors with dynamic gate biasing (12.8 V supply), paired with an anodic current pulse modulation active charge balancer that adjusts the next anodic pulse amplitude (+2% or −6% via current-mirror branches) and optionally combines with passive electrode shorting.",
+      "result": "Fabricated in 0.18-µm standard CMOS with 0.11 mm² core area, the IC delivers up to 1 mA with 5-bit DAC resolution (DNL −0.185/+0.137 LSB, INL −0.224/+0.492 LSB), achieves 12.3 V voltage compliance from a 12.8 V supply, settles an initial −2.3 V residual offset into the safe window within 24 ms (from 36 ms to 60 ms), and achieves 44.8% reported power efficiency at 1 mA into a 10 kΩ load.\n- Why it matters: Demonstrates a compact (0.11 mm²), external-component-free, HV-compliant bipolar neural stimulator in low-cost standard CMOS whose active charge balancing avoids extra inter-pulse current injection and works seamlessly with passive electrode shorting.",
+      "significance": "- Proposed and fabricated an implantable current-mode neural stimulator IC in a standard 0.18-µm CMOS process achieving 12.3 V voltage compliance from a 12.8 V supply using 4-high transistor stacking and dynamic gate biasing, avoiding expensive HV CMOS processes."
+    },
+    "archetype": {
+      "id": "hv_bcd",
+      "name": "High-Voltage BCD & Output Drivers",
+      "badge": "High-Voltage",
+      "color": "#f59e0b",
+      "description": "High-voltage BCD, DMOS, or stacked CMOS drivers providing >12V to 100V compliance for high-impedance microelectrodes and deep neural tissue."
+    },
+    "technology": "0.18 µm Standard CMOS",
+    "voltage_compliance": "12.3 V",
+    "supply_voltage": "12.8 V",
+    "max_current": "1 mA",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Anodic Current Modulation & Electrode Shorting",
+    "residual_charge_after_charge_balancing": "8.21 mV offset",
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "0.11 mm²",
+    "standby_power": "12.8 mW",
+    "validation_model": "Bench Electrical (Dummy Load)",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Concept of passive charge balancing techniques (a) DCblocking capacitor. (b) Electrode shorting.",
+        "image": "papers/2020-an-implantable-neural-stimulator-ic-with-anodic-current-pulse-modulation-based-active-charge-balancing/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Concept of active charge balancing techniques (a) Pulseinsertion. (b) Offset regulation.",
+        "image": "papers/2020-an-implantable-neural-stimulator-ic-with-anodic-current-pulse-modulation-based-active-charge-balancing/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Equivalent model of electrode-electrolyte interface.",
+        "image": "papers/2020-an-implantable-neural-stimulator-ic-with-anodic-current-pulse-modulation-based-active-charge-balancing/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Block diagram of proposed stimulator IC.",
+        "image": "papers/2020-an-implantable-neural-stimulator-ic-with-anodic-current-pulse-modulation-based-active-charge-balancing/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Transistor stacking output current driver.",
+        "image": "papers/2020-an-implantable-neural-stimulator-ic-with-anodic-current-pulse-modulation-based-active-charge-balancing/figures/figure_05.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Schematic of level shifter circuit.",
+        "image": "papers/2020-an-implantable-neural-stimulator-ic-with-anodic-current-pulse-modulation-based-active-charge-balancing/figures/figure_07.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Drain terminal voltage of NMOS stacked transistors.",
+        "image": "papers/2020-an-implantable-neural-stimulator-ic-with-anodic-current-pulse-modulation-based-active-charge-balancing/figures/figure_06.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "Schematic of regulated cascode current mirror circuit.",
+        "image": "papers/2020-an-implantable-neural-stimulator-ic-with-anodic-current-pulse-modulation-based-active-charge-balancing/figures/figure_08.png"
+      },
+      {
+        "figure_number": "9",
+        "caption": "(a) Overall system schematic. (b) Timing diagram of control signals. (c) Proposed active charge balancing circuit. (d) Concept of proposed activecharge balancing.",
+        "image": "papers/2020-an-implantable-neural-stimulator-ic-with-anodic-current-pulse-modulation-based-active-charge-balancing/figures/figure_09.png"
+      },
+      {
+        "figure_number": "10",
+        "caption": "Post-layout simulated voltage across electrode-tissueequivalent model (a) with active charge balancing. (b) with active chargebalancing and passive electrode shorting.",
+        "image": "papers/2020-an-implantable-neural-stimulator-ic-with-anodic-current-pulse-modulation-based-active-charge-balancing/figures/figure_10.png"
+      },
+      {
+        "figure_number": "11",
+        "caption": "Chip micrograph of fabricated stimulator IC.",
+        "image": "papers/2020-an-implantable-neural-stimulator-ic-with-anodic-current-pulse-modulation-based-active-charge-balancing/figures/figure_11.png"
+      },
+      {
+        "figure_number": "13",
+        "caption": "Measured residual voltage behavior with proposed activecharge balancing technique.",
+        "image": "papers/2020-an-implantable-neural-stimulator-ic-with-anodic-current-pulse-modulation-based-active-charge-balancing/figures/figure_13.png"
+      },
+      {
+        "figure_number": "12",
+        "caption": "Measured voltage across electrode-tissue equivalent model(a) with active charge balancing. (b) with active charge balancing andpassive electrode shorting.",
+        "image": "papers/2020-an-implantable-neural-stimulator-ic-with-anodic-current-pulse-modulation-based-active-charge-balancing/figures/figure_12.png"
+      },
+      {
+        "figure_number": "14",
+        "caption": "Measured DAC control stimulation current.",
+        "image": "papers/2020-an-implantable-neural-stimulator-ic-with-anodic-current-pulse-modulation-based-active-charge-balancing/figures/figure_14.png"
+      },
+      {
+        "figure_number": "15",
+        "caption": "Measured voltage compliance of stimulator circuit.",
+        "image": "papers/2020-an-implantable-neural-stimulator-ic-with-anodic-current-pulse-modulation-based-active-charge-balancing/figures/figure_15.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": "1",
+        "caption": "Comparison with other similar works.",
+        "image": "papers/2020-an-implantable-neural-stimulator-ic-with-anodic-current-pulse-modulation-based-active-charge-balancing/tables/table_01.png",
+        "md_file": "papers/2020-an-implantable-neural-stimulator-ic-with-anodic-current-pulse-modulation-based-active-charge-balancing/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2020-an-implantable-neural-stimulator-ic-with-anodic-current-pulse-modulation-based-active-charge-balancing/analysis.md",
+    "paper_md_path": "papers/2020-an-implantable-neural-stimulator-ic-with-anodic-current-pulse-modulation-based-active-charge-balancing/paper.md",
+    "pdf_path": "papers/2020-an-implantable-neural-stimulator-ic-with-anodic-current-pulse-modulation-based-active-charge-balancing/paper.pdf"
   },
   {
     "slug": "2020-magni-a-magnetoelectrically-powered-and-controlled-wireless-neurostimulating-implant",
