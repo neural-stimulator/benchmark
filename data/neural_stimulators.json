@@ -34739,6 +34739,80 @@
     "pdf_path": "papers/2022-a-64-channel-back-gate-adapted-ultra-low-voltage-spike-aware-neural-recording-front-end-with-on-chip-lossless-near-lossless-compression-engine-and-3-3v-sti/paper.pdf"
   },
   {
+    "slug": "2022-a-biopotential-amplifier-ic-with-active-common-mode-cancellation-for-closed-loop-neural-interfaces",
+    "title": "A Biopotential Amplifier IC with Active Common-Mode Cancellation for Closed-Loop Neural Interfaces",
+    "authors": "Hyojun Yoo, Hyouk-Kyu Cha",
+    "affiliations": "Department of Electrical and Information Engineering, Seoul National University of Science and Technology, Seoul, Korea",
+    "publication": "2022 19th International SoC Design Conference (ISOCC)",
+    "year": 2022,
+    "doi": "10.1109/ISOCC56007.2022.10031542",
+    "tldr": "- **Problem:** Simultaneous stimulation and recording in closed-loop neural interfaces couples large common-mode (CM) stimulation artifacts into the recording front-end, saturating conventional biopotential amplifiers.\n- **Method:** An AC-coupled, capacitive-feedback biopotential amplifier in 180-nm CMOS using a two-stage main path ($g_{m1}$, $g_{m2}$ at 1 V) paired with an auxiliary feedforward active common-mode cancellation loop (CMCL) ($g_{m3}$ current-mirror OTA at 1.8 V) that senses, amplifies, and subtracts the CM artifact at the $g_{m1}$ input.\n- **Main result:** Post-layout simulation demonstrates tolerance up to 1 Vpp CM artifact with 20 dB closed-loop gain, 2.25 µW/channel power, 3.13 µVrms input-referred noise (3.09 µVrms stated in Abstract), NEF of 1.87 (1 Hz–10 kHz), and -85.1 dB THD for an 80-mVpp 1-kHz differential input with a 1-Vpp 900-Hz CM artifact.\n- **Why it matters:** Avoids chopper stabilization complexity and blanking data loss while exceeding prior chopper-based designs in CM artifact tolerance (1 Vpp vs. 650 mVpp) at lower power (2.25 µW vs. 2.8 µW).",
+    "structured_digest": {
+      "problem": "Simultaneous stimulation and recording in closed-loop neural interfaces couples large common-mode (CM) stimulation artifacts into the recording front-end, saturating conventional biopotential amplifiers.",
+      "method": "An AC-coupled, capacitive-feedback biopotential amplifier in 180-nm CMOS using a two-stage main path ($g_{m1}$, $g_{m2}$ at 1 V) paired with an auxiliary feedforward active common-mode cancellation loop (CMCL) ($g_{m3}$ current-mirror OTA at 1.8 V) that senses, amplifies, and subtracts the CM artifact at the $g_{m1}$ input.",
+      "result": "Post-layout simulation demonstrates tolerance up to 1 Vpp CM artifact with 20 dB closed-loop gain, 2.25 µW/channel power, 3.13 µVrms input-referred noise (3.09 µVrms stated in Abstract), NEF of 1.87 (1 Hz–10 kHz), and -85.1 dB THD for an 80-mVpp 1-kHz differential input with a 1-Vpp 900-Hz CM artifact.\n- **Why it matters:** Avoids chopper stabilization complexity and blanking data loss while exceeding prior chopper-based designs in CM artifact tolerance (1 Vpp vs. 650 mVpp) at lower power (2.25 µW vs. 2.8 µW).",
+      "significance": "- Proposed a chopper-less, AC-coupled biopotential recording amplifier with a feedforward active common-mode cancellation loop (CMCL) for closed-loop neural interfaces.\n- Demonstrated a dual-supply partitioning (1 V main path, 1.8 V current-mirror OTA in the auxiliary CMCL path) to expand CM cancellation range up to 1 Vpp.\n- Achieved 2.25 µW/channel power, 3.13 µVrms (3.09 µVrms in Abstract) input-referred noise, 1.87 NEF (1 Hz–10 kHz), and -85.1 dB THD in 180-nm CMOS post-layout simulation."
+    },
+    "archetype": {
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
+    },
+    "technology": "180 nm",
+    "voltage_compliance": "Bounded by supply (1 V)",
+    "supply_voltage": "1 V, 1.8 V",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "2.25 µW",
+    "validation_model": "Bench Electrical (Dummy Load)",
+    "artifact_tolerance": "up to 1 Vpp",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Schematic of the proposed biopotential amplifier",
+        "image": "papers/2022-a-biopotential-amplifier-ic-with-active-common-mode-cancellation-for-closed-loop-neural-interfaces/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Schematic of the proposed OTA in the feedforward cancellation path",
+        "image": "papers/2022-a-biopotential-amplifier-ic-with-active-common-mode-cancellation-for-closed-loop-neural-interfaces/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Simulated AC response of the proposed amplifier",
+        "image": "papers/2022-a-biopotential-amplifier-ic-with-active-common-mode-cancellation-for-closed-loop-neural-interfaces/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Simulated input referred noise of the proposed amplifier",
+        "image": "papers/2022-a-biopotential-amplifier-ic-with-active-common-mode-cancellation-for-closed-loop-neural-interfaces/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Simulated total harmonic distortion for 80-mVpp differential",
+        "image": "papers/2022-a-biopotential-amplifier-ic-with-active-common-mode-cancellation-for-closed-loop-neural-interfaces/figures/figure_05.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": "I",
+        "caption": "PERFORMANCE SUMMARY",
+        "image": "papers/2022-a-biopotential-amplifier-ic-with-active-common-mode-cancellation-for-closed-loop-neural-interfaces/tables/table_01.png",
+        "md_file": "papers/2022-a-biopotential-amplifier-ic-with-active-common-mode-cancellation-for-closed-loop-neural-interfaces/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2022-a-biopotential-amplifier-ic-with-active-common-mode-cancellation-for-closed-loop-neural-interfaces/analysis.md",
+    "paper_md_path": "papers/2022-a-biopotential-amplifier-ic-with-active-common-mode-cancellation-for-closed-loop-neural-interfaces/paper.md",
+    "pdf_path": "papers/2022-a-biopotential-amplifier-ic-with-active-common-mode-cancellation-for-closed-loop-neural-interfaces/paper.pdf"
+  },
+  {
     "slug": "2022-a-cmos-dual-mode-brain-computer-interface-chipset-with-2-mv-precision-time-based-charge-balancing-and-stimulation-side-artifact-suppression",
     "title": "A CMOS Dual-Mode Brain–Computer Interface Chipset With 2-mV Precision Time-Based Charge Balancing and Stimulation-Side Artifact Suppression",
     "authors": "Haoran Pu, Omid Malekzadeh-Arasteh, Ahmad Reza Danesh, Zoran Nenadic, An H. Do, Payam Heydari",
@@ -34904,6 +34978,105 @@
     "pdf_path": "papers/2022-a-cmos-dual-mode-brain-computer-interface-chipset-with-2-mv-precision-time-based-charge-balancing-and-stimulation-side-artifact-suppression/paper.pdf"
   },
   {
+    "slug": "2022-a-dual-mode-neural-stimulator-with-two-step-charge-balancing-scheme-for-fast-residual-voltage-compensation",
+    "title": "A Dual-Mode Neural Stimulator with Two-Step Charge Balancing Scheme for Fast Residual Voltage Compensation",
+    "authors": "Zhi Chi¹, Lulu Wang¹, Lei Qian¹, Yongwei Lou², Yan Liu¹",
+    "affiliations": "¹Department of Micro-Nano Electronics, Shanghai Jiao Tong University, Shanghai, China; ²Jiaxing Shangjia Intelligence Technology Co., Ltd., Jiaxing, Zhejiang, China",
+    "publication": "2022 IEEE Asia Pacific Conference on Postgraduate Research in Microelectronics and Electronics (PrimeAsia)",
+    "year": 2022,
+    "doi": "10.1109/PRIMEASIA56064.2022.10104011",
+    "tldr": "- **Problem:** Conventional discrete current pulse injection (CPI) charge balancing must pause compensation current to measure residual electrode voltage without $IR$ drop, causing long balancing times and high-frequency switching artifacts, whereas continuous analog compensation requires a high-bandwidth, high-precision amplifier to drive large capacitive electrode loads.\n- **Method:** A two-step charge balancing scheme combines continuous charge balancing (CCB) using a 5-phase switched-capacitor auto-zeroing comparator—which samples and cancels both comparator offset and the $I_{CB} \\times R_S$ solution-resistor $IR$ drop—with fine discrete CPI pulses once the residual voltage approaches zero, integrated into a 4-channel dual-mode (CCM/CVM) stimulator in 0.18 µm HV CMOS.\n- **Results:** Post-layout simulations with an electrode model ($R_S = 1\\text{ k}\\Omega$, $C_{DL} = 880\\text{ nF}$, $R_F = 2\\text{ M}\\Omega$) demonstrate 14.4 V voltage compliance, up to 3 mA stimulation current, 47.8% stimulator efficiency, 50% compensation time reduction compared to conventional CPI, $<18\\ \\mu\\text{W}$ charge-balancing power consumption, and $\\pm 7\\text{ mV}$ ($<7\\text{ mV}$) final residual voltage.\n- **Significance:** Eliminating the need for a high-bandwidth continuous-time error amplifier driving $C_{DL}$ while avoiding long CPI pulse trains enables fast, low-power, area-efficient ($930\\ \\mu\\text{m} \\times 430\\ \\mu\\text{m}$) multi-channel charge balancing.",
+    "structured_digest": {
+      "problem": "Conventional discrete current pulse injection (CPI) charge balancing must pause compensation current to measure residual electrode voltage without $IR$ drop, causing long balancing times and high-frequency switching artifacts, whereas continuous analog compensation requires a high-bandwidth, high-precision amplifier to drive large capacitive electrode loads.",
+      "method": "A two-step charge balancing scheme combines continuous charge balancing (CCB) using a 5-phase switched-capacitor auto-zeroing comparator—which samples and cancels both comparator offset and the $I_{CB} \\times R_S$ solution-resistor $IR$ drop—with fine discrete CPI pulses once the residual voltage approaches zero, integrated into a 4-channel dual-mode (CCM/CVM) stimulator in 0.18 µm HV CMOS.",
+      "result": "Post-layout simulations with an electrode model ($R_S = 1\\text{ k}\\Omega$, $C_{DL} = 880\\text{ nF}$, $R_F = 2\\text{ M}\\Omega$) demonstrate 14.4 V voltage compliance, up to 3 mA stimulation current, 47.8% stimulator efficiency, 50% compensation time reduction compared to conventional CPI, $<18\\ \\mu\\text{W}$ charge-balancing power consumption, and $\\pm 7\\text{ mV}$ ($<7\\text{ mV}$) final residual voltage.",
+      "significance": "Eliminating the need for a high-bandwidth continuous-time error amplifier driving $C_{DL}$ while avoiding long CPI pulse trains enables fast, low-power, area-efficient ($930\\ \\mu\\text{m} \\times 430\\ \\mu\\text{m}$) multi-channel charge balancing."
+    },
+    "archetype": {
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
+    },
+    "technology": "0.18 µm HV",
+    "voltage_compliance": "14.4 V",
+    "supply_voltage": "Not reported",
+    "max_current": "3 mA",
+    "efficiency": "47.8%",
+    "num_channels": "4",
+    "charge_balancing": "9-bit R2R<br>Current<br>DAC<br>_VDD,5V_<br>_VSS_<br>_VDD,HV_<br>_VSS,HV_<br>_D<8:0>_<br>Voltage<br>Attenuator<br>_VE1 VE2 VE3 VE4_<br>_CLK_<br>_High Voltage Generator_<br>High-Side<br>Level Shifter<br>Low-Side<br>Level Shifter<br>HV Channel Selector<br>_VDET_<br>_Dual Mode HV Output Stage_<br>_VE1 VE2_<br>_VE3 VE4_<br>Switched-Capacitor<br>Based Comparator<br>_Continuous_<br>_Charge Balancing_<br>Current Mode &<br>Voltage Mode<br>Output Stage<br>2 Stag~~e ~~<br>Charge P~~ump~~<br>Channel<br>Controller<br>_CLK_<br>_RST_N_<br>_VALID_<br>_DATA_<br>_Digital Core_<br>Stimulator<br>Controller<br>Charge<br>Balancing<br>Controller<br>_MODECTRL_<br>_CHANNELCTRL_<br>_Stim. or_<br>_CB Current_<br>_CHANNELCTRL_<br>_CBCTRL_<br>_CMP_<br>Mode<br>Controller<br>_Dual Mode Stimulation Chip_<br>_VE_",
+    "residual_charge_after_charge_balancing": "3.5 mV offset",
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "930 µm × 430 µm",
+    "standby_power": "Not reported",
+    "validation_model": "Simulation Only",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "The waveform of electrode voltage and current compensated by CPI(a) and the proposed method (b).",
+        "image": "papers/2022-a-dual-mode-neural-stimulator-with-two-step-charge-balancing-scheme-for-fast-residual-voltage-compensation/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "(a) The proposed switched-capacitor based charge balancing loop. (b)Circuit schematic of the voltage attenuator with 5-bit resistor calibration andcharge balancing offset calibration. (c) Circuit schematic of amplifie...",
+        "image": "papers/2022-a-dual-mode-neural-stimulator-with-two-step-charge-balancing-scheme-for-fast-residual-voltage-compensation/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Simplified structure of the switched-capacitor circuit at all phase,waveforms of the charge balancing control signals and typical waveform ofVE under VE < VCOM condition. ϕ1: auto-zeroing. ϕ2: first comparison.ϕ3: sam...",
+        "image": "papers/2022-a-dual-mode-neural-stimulator-with-two-step-charge-balancing-scheme-for-fast-residual-voltage-compensation/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Overview of the dual-mode stimulation system with the proposedcharge balancing method.",
+        "image": "papers/2022-a-dual-mode-neural-stimulator-with-two-step-charge-balancing-scheme-for-fast-residual-voltage-compensation/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "(a) Reconfigurable high voltage output stage in current mode. (b)Reconfigurable high voltage output stage in voltage mode.",
+        "image": "papers/2022-a-dual-mode-neural-stimulator-with-two-step-charge-balancing-scheme-for-fast-residual-voltage-compensation/figures/figure_05.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Layout of the dual-mode stimulator system.",
+        "image": "papers/2022-a-dual-mode-neural-stimulator-with-two-step-charge-balancing-scheme-for-fast-residual-voltage-compensation/figures/figure_06.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Post simulation results of CCM and CVM.",
+        "image": "papers/2022-a-dual-mode-neural-stimulator-with-two-step-charge-balancing-scheme-for-fast-residual-voltage-compensation/figures/figure_07.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "The post simulation waveform of VE when implementing differentcharge balancing methods.",
+        "image": "papers/2022-a-dual-mode-neural-stimulator-with-two-step-charge-balancing-scheme-for-fast-residual-voltage-compensation/figures/figure_08.png"
+      },
+      {
+        "figure_number": "9",
+        "caption": "Total charge balancing time and the number of pulse for CPI and theproposed 2-step scheme.",
+        "image": "papers/2022-a-dual-mode-neural-stimulator-with-two-step-charge-balancing-scheme-for-fast-residual-voltage-compensation/figures/figure_09.png"
+      },
+      {
+        "figure_number": "10",
+        "caption": "The post simulation input-referred offset voltage of the switchedcapacitor comparator.",
+        "image": "papers/2022-a-dual-mode-neural-stimulator-with-two-step-charge-balancing-scheme-for-fast-residual-voltage-compensation/figures/figure_10.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": "I",
+        "caption": "COMPARISON OF STATE-OF-THE-ART STIMULATORS",
+        "image": "papers/2022-a-dual-mode-neural-stimulator-with-two-step-charge-balancing-scheme-for-fast-residual-voltage-compensation/tables/table_01.png",
+        "md_file": "papers/2022-a-dual-mode-neural-stimulator-with-two-step-charge-balancing-scheme-for-fast-residual-voltage-compensation/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2022-a-dual-mode-neural-stimulator-with-two-step-charge-balancing-scheme-for-fast-residual-voltage-compensation/analysis.md",
+    "paper_md_path": "papers/2022-a-dual-mode-neural-stimulator-with-two-step-charge-balancing-scheme-for-fast-residual-voltage-compensation/paper.md",
+    "pdf_path": "papers/2022-a-dual-mode-neural-stimulator-with-two-step-charge-balancing-scheme-for-fast-residual-voltage-compensation/paper.pdf"
+  },
+  {
     "slug": "2022-a-fully-implantable-opto-electro-closed-loop-neural-interface-for-motor-neuron-disease-studies",
     "title": "A Fully Implantable Opto-Electro Closed-Loop Neural Interface for Motor Neuron Disease Studies",
     "authors": "Fangqi Liu, Yu Wu, Noora Almarri, Maryam Habibollahi, Henry Thomas Lancashire, Barney Bryson, Linda Greensmith, Dai Jiang, and Andreas Demosthenous",
@@ -35019,6 +35192,157 @@
     "analysis_path": "papers/2022-a-fully-implantable-opto-electro-closed-loop-neural-interface-for-motor-neuron-disease-studies/analysis.md",
     "paper_md_path": "papers/2022-a-fully-implantable-opto-electro-closed-loop-neural-interface-for-motor-neuron-disease-studies/paper.md",
     "pdf_path": "papers/2022-a-fully-implantable-opto-electro-closed-loop-neural-interface-for-motor-neuron-disease-studies/paper.pdf"
+  },
+  {
+    "slug": "2022-a-highly-linear-current-steering-dac-for-neural-stimulation-of-an-artificial-retinal-prostheses",
+    "title": "A Highly Linear Current Steering DAC for Neural Stimulation of an Artificial Retinal Prostheses",
+    "authors": "Mohamed Taha, Khaled M.Morsi, and Ahmed Naguib",
+    "affiliations": "Electronic Engineering Department, Military Technical College, Cairo, Egypt",
+    "publication": "2022 IEEE Sensors",
+    "year": 2022,
+    "doi": "10.1109/SENSORS52175.2022.9967047",
+    "tldr": "- **Problem:** Retinal prostheses for AMD and RP patients require precise current-mode stimulation across multiple channels, where a shared 8-bit current-steering DAC (CSDAC) must achieve high static linearity (DNL/INL) without excessive area or routing overhead.\n- **Method:** The authors design an 8-bit segmented CSDAC in 130 nm CMOS partitioned into a 5-bit MSB thermometer (unary) sub-DAC and a 3-bit LSB binary-weighted sub-DAC, using cascode unit current cells to maintain high output impedance across frequency.\n- **Main result:** Cadence Virtuoso simulations achieve a nominal INL of $-0.004$ to $+0.006\\text{ LSB}$, and $3\\sigma$ Monte Carlo simulations yield a maximum DNL of $+0.083 / -0.084\\text{ LSB}$ and maximum INL of $+0.2 / -0.183\\text{ LSB}$.\n- **Why it matters:** The high-linearity 8-bit CSDAC serves as the shared core for a 16-channel neural stimulator using per-pixel sample-and-hold (S&H) circuits, enabling compact area-efficient implantable retinal stimulation.",
+    "structured_digest": {
+      "problem": "Retinal prostheses for AMD and RP patients require precise current-mode stimulation across multiple channels, where a shared 8-bit current-steering DAC (CSDAC) must achieve high static linearity (DNL/INL) without excessive area or routing overhead.",
+      "method": "The authors design an 8-bit segmented CSDAC in 130 nm CMOS partitioned into a 5-bit MSB thermometer (unary) sub-DAC and a 3-bit LSB binary-weighted sub-DAC, using cascode unit current cells to maintain high output impedance across frequency.",
+      "result": "Cadence Virtuoso simulations achieve a nominal INL of $-0.004$ to $+0.006\\text{ LSB}$, and $3\\sigma$ Monte Carlo simulations yield a maximum DNL of $+0.083 / -0.084\\text{ LSB}$ and maximum INL of $+0.2 / -0.183\\text{ LSB}$.\n- **Why it matters:** The high-linearity 8-bit CSDAC serves as the shared core for a 16-channel neural stimulator using per-pixel sample-and-hold (S&H) circuits, enabling compact area-efficient implantable retinal stimulation.",
+      "significance": "- Design of a highly linear 8-bit 5-bit-MSB-unary / 3-bit-LSB-binary segmented CSDAC in 130 nm CMOS as the core of a 16-channel neural stimulator for artificial retinal prostheses.\n- Analysis and application of a cascode unit current cell to mitigate code-dependent output-impedance modulation and parasitic-capacitance degradation across frequency.\n- Verification via Cadence Virtuoso slow-ramp and $3\\sigma$ Monte Carlo mismatch simulations, demonstrating $+0.083 / -0.084\\text{ LSB}$ DNL and $+0.2 / -0.183\\text{ LSB}$ INL."
+    },
+    "archetype": {
+      "id": "ccs",
+      "name": "Current-Controlled Stimulator (CCS)",
+      "badge": "Current-Mode",
+      "color": "#3b82f6",
+      "description": "Current-DAC or current-source output stages delivering programmable biphasic/monophasic rectangular current pulses with active or passive charge balancing."
+    },
+    "technology": "130 nm CMOS",
+    "voltage_compliance": "Not reported",
+    "supply_voltage": "Not reported",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "16",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "Simulation Only",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Image capturing and stimulation system for retinal prostheses with adetailed stimulator block diagram.",
+        "image": "papers/2022-a-highly-linear-current-steering-dac-for-neural-stimulation-of-an-artificial-retinal-prostheses/figures/figure_01.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Unit current cell with a simple current source",
+        "image": "papers/2022-a-highly-linear-current-steering-dac-for-neural-stimulation-of-an-artificial-retinal-prostheses/figures/figure_03.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "8-bit segmented CSDAC.",
+        "image": "papers/2022-a-highly-linear-current-steering-dac-for-neural-stimulation-of-an-artificial-retinal-prostheses/figures/figure_02.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Unit Current cell of cascode current source and its output impedanceacross frequency",
+        "image": "papers/2022-a-highly-linear-current-steering-dac-for-neural-stimulation-of-an-artificial-retinal-prostheses/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Simulation of Integral Non-Linearity",
+        "image": "papers/2022-a-highly-linear-current-steering-dac-for-neural-stimulation-of-an-artificial-retinal-prostheses/figures/figure_05.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Simulation of DNL across 3σ Monte-Carlo variation",
+        "image": "papers/2022-a-highly-linear-current-steering-dac-for-neural-stimulation-of-an-artificial-retinal-prostheses/figures/figure_06.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Simulation of INL across 3σ Monte-Carlo variation",
+        "image": "papers/2022-a-highly-linear-current-steering-dac-for-neural-stimulation-of-an-artificial-retinal-prostheses/figures/figure_07.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2022-a-highly-linear-current-steering-dac-for-neural-stimulation-of-an-artificial-retinal-prostheses/analysis.md",
+    "paper_md_path": "papers/2022-a-highly-linear-current-steering-dac-for-neural-stimulation-of-an-artificial-retinal-prostheses/paper.md",
+    "pdf_path": "papers/2022-a-highly-linear-current-steering-dac-for-neural-stimulation-of-an-artificial-retinal-prostheses/paper.pdf"
+  },
+  {
+    "slug": "2022-a-power-efficient-low-noise-neural-recording-amplifier-ic-with-high-tolerance-to-stimulation-artifacts",
+    "title": "A Power-Efficient Low-Noise Neural Recording Amplifier IC with High Tolerance to Stimulation Artifacts",
+    "authors": "Soonseong Hong, Hyouk-Kyu Cha",
+    "affiliations": "Department of Electrical and Information Engineering, Seoul National University of Science and Technology, Seoul, Korea",
+    "publication": "2022 19th International SoC Design Conference (ISOCC)",
+    "year": 2022,
+    "doi": "10.1109/ISOCC56007.2022.10031576",
+    "tldr": "- **Problem:** Concurrent neural stimulation and recording in bidirectional brain-computer interfaces couples large common-mode (CM) stimulation artifacts (tens to hundreds of times larger than neural signals) into the recording front-end, risking amplifier saturation.\n- **Method:** A two-stage AC-coupled capacitive-feedback neural recording amplifier in 180 nm CMOS featuring an inverter-based first stage ($G_{m1}$), a 5-transistor second stage ($G_{m2}$), and a feedback-based common-mode cancellation loop (CMCL) using a current-mirror OTA ($A_{CM}$) and feedback capacitors ($C_{Acm}$).\n- **Main result:** Simulation at a 1 V supply demonstrates a 40 dB midband gain over 1 Hz–10 kHz, 3.26 µVrms input-referred noise, 1.72 NEF, 1.9 µW power consumption, and rejection of up to 1 Vpp CM artifacts at 50 Hz with −50 dB THD.\n- **Why it matters:** Achieves full-supply (1 Vpp) CM artifact tolerance at sub-2 µW power and low NEF without requiring high-voltage supplies or complex digital/chopper front-ends.",
+    "structured_digest": {
+      "problem": "Concurrent neural stimulation and recording in bidirectional brain-computer interfaces couples large common-mode (CM) stimulation artifacts (tens to hundreds of times larger than neural signals) into the recording front-end, risking amplifier saturation.",
+      "method": "A two-stage AC-coupled capacitive-feedback neural recording amplifier in 180 nm CMOS featuring an inverter-based first stage ($G_{m1}$), a 5-transistor second stage ($G_{m2}$), and a feedback-based common-mode cancellation loop (CMCL) using a current-mirror OTA ($A_{CM}$) and feedback capacitors ($C_{Acm}$).",
+      "result": "Simulation at a 1 V supply demonstrates a 40 dB midband gain over 1 Hz–10 kHz, 3.26 µVrms input-referred noise, 1.72 NEF, 1.9 µW power consumption, and rejection of up to 1 Vpp CM artifacts at 50 Hz with −50 dB THD.\n- **Why it matters:** Achieves full-supply (1 Vpp) CM artifact tolerance at sub-2 µW power and low NEF without requiring high-voltage supplies or complex digital/chopper front-ends.",
+      "significance": "- Proposed a 1 V, 1.9 µW/channel neural recording amplifier IC in 180 nm CMOS capable of rejecting up to 1 Vpp (full-rail) common-mode stimulation artifacts.\n- Applied a feedback-based common-mode cancellation loop (CMCL) sensing the tail node of an inverter-based first stage ($G_{m1}$) and feeding back through $C_{Acm}$ to cancel CM artifacts without saturating the front-end."
+    },
+    "archetype": {
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
+    },
+    "technology": "180 nm CMOS",
+    "voltage_compliance": "Bounded by supply (1 V)",
+    "supply_voltage": "1 V",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "1.9 µW",
+    "validation_model": "Bench Electrical (Dummy Load)",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Schematic of the proposed biopotential amplifier",
+        "image": "papers/2022-a-power-efficient-low-noise-neural-recording-amplifier-ic-with-high-tolerance-to-stimulation-artifacts/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Schematic of the proposed Acm",
+        "image": "papers/2022-a-power-efficient-low-noise-neural-recording-amplifier-ic-with-high-tolerance-to-stimulation-artifacts/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Schematic of the proposed common-mode cancellation loop",
+        "image": "papers/2022-a-power-efficient-low-noise-neural-recording-amplifier-ic-with-high-tolerance-to-stimulation-artifacts/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Simulated AC response of the proposed amplifier",
+        "image": "papers/2022-a-power-efficient-low-noise-neural-recording-amplifier-ic-with-high-tolerance-to-stimulation-artifacts/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Simulated harmonic distortion with and without CMCL of 4 mVpp differential input signal at 1 kHz and 1 Vpp common mode interferer at 50 Hz",
+        "image": "papers/2022-a-power-efficient-low-noise-neural-recording-amplifier-ic-with-high-tolerance-to-stimulation-artifacts/figures/figure_05.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": "I",
+        "caption": "PERFORMANCE SUMMARY",
+        "image": "papers/2022-a-power-efficient-low-noise-neural-recording-amplifier-ic-with-high-tolerance-to-stimulation-artifacts/tables/table_01.png",
+        "md_file": "papers/2022-a-power-efficient-low-noise-neural-recording-amplifier-ic-with-high-tolerance-to-stimulation-artifacts/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2022-a-power-efficient-low-noise-neural-recording-amplifier-ic-with-high-tolerance-to-stimulation-artifacts/analysis.md",
+    "paper_md_path": "papers/2022-a-power-efficient-low-noise-neural-recording-amplifier-ic-with-high-tolerance-to-stimulation-artifacts/paper.md",
+    "pdf_path": "papers/2022-a-power-efficient-low-noise-neural-recording-amplifier-ic-with-high-tolerance-to-stimulation-artifacts/paper.pdf"
   },
   {
     "slug": "2022-a-reconfigurable-neural-stimulation-ic-with-a-high-resolution-strength-control-and-in-situ-neural-recording-function-for-cochlear-implant-systems",
