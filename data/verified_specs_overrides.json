@@ -547,5 +547,8 @@
   },
   "2026-an-artifact-suppressing-neural-stimulator-using-differential-push-pull-architecture": {
     "standby_power": "25 µW (static)"
+  },
+  "2019-a-sub-500-mu-w-interface-electronics-for-bionic-ears": {
+    "supply_voltage": "1.8 V"
   }
 }

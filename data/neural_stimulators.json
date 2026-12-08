@@ -27928,6 +27928,161 @@
     "pdf_path": "papers/2019-a-regulated-multiple-output-high-voltage-charge-pump-ic-for-implantable-neural-stimulators/paper.pdf"
   },
   {
+    "slug": "2019-a-sub-500-mu-w-interface-electronics-for-bionic-ears",
+    "title": "A Sub-500 µW Interface Electronics for Bionic Ears",
+    "authors": "Hasan Uluşan, Ali Muhtaroğlu, and Haluk Külah",
+    "affiliations": "1: Dept. of Electrical and Electronics Engineering, Middle East Technical University (METU), Ankara, Turkey; 2: Dept. of Electrical and Electronics Engineering, METU–Northern Cyprus Campus (NCC), Mersin, Turkey; 3: Center for Sustainability, METU NCC, Mersin, Turkey; 4: METU-MEMS Research and Applications Center, METU, Ankara, Turkey",
+    "publication": "IEEE Access",
+    "year": 2019,
+    "doi": "10.1109/ACCESS.2019.2940744",
+    "tldr": "- Problem: Fully-implantable cochlear implants (FICIs) require sub-500 µW total interface power (for >30-year rechargeable battery lifetime) while compressing a 60 dB acoustic input range into a 20 dB neural dynamic range and driving high-voltage biphasic stimulation up to 1 mA.\n- Method: An 8-channel current-mode interface IC in 180 nm high-voltage CMOS combines subthreshold 5-stage logarithmic amplifiers (LAs) with 2nd-stage offset cancellation, cascode current rectifiers/amplifiers with 400 Hz LPFs, S/H multiplexing, a 7-bit patient-fitting DAC, and an energy-optimized 10-step exponentially decaying biphasic stimulator.\n- Results: Measured 60 dB input dynamic range (0.1–100 mV_peak compressed to 17 dB electrical range), 2.7 µV_rms input-referred noise, 19.7 µW front-end power, and 471.7 µW (~472 µW) total system power during 3-second speech validation (a ~20% total power reduction over rectangular pulses via 1.5 V HV supply scaling from 7 V to 5.5 V).\n- Significance: Achieves the lowest reported total power dissipation (<500 µW) and smallest active die area (1.4 × 1.4 mm²) among 8-channel FICI interfaces with integrated HV neural stimulation and 7-bit per-channel patient fitting.",
+    "structured_digest": {
+      "problem": "Fully-implantable cochlear implants (FICIs) require sub-500 µW total interface power (for >30-year rechargeable battery lifetime) while compressing a 60 dB acoustic input range into a 20 dB neural dynamic range and driving high-voltage biphasic stimulation up to 1 mA.",
+      "method": "An 8-channel current-mode interface IC in 180 nm high-voltage CMOS combines subthreshold 5-stage logarithmic amplifiers (LAs) with 2nd-stage offset cancellation, cascode current rectifiers/amplifiers with 400 Hz LPFs, S/H multiplexing, a 7-bit patient-fitting DAC, and an energy-optimized 10-step exponentially decaying biphasic stimulator.",
+      "result": "Measured 60 dB input dynamic range (0.1–100 mV_peak compressed to 17 dB electrical range), 2.7 µV_rms input-referred noise, 19.7 µW front-end power, and 471.7 µW (~472 µW) total system power during 3-second speech validation (a ~20% total power reduction over rectangular pulses via 1.5 V HV supply scaling from 7 V to 5.5 V).",
+      "significance": "Achieves the lowest reported total power dissipation (<500 µW) and smallest active die area (1.4 × 1.4 mm²) among 8-channel FICI interfaces with integrated HV neural stimulation and 7-bit per-channel patient fitting."
+    },
+    "archetype": {
+      "id": "hv_bcd",
+      "name": "High-Voltage BCD & Output Drivers",
+      "badge": "High-Voltage",
+      "color": "#f59e0b",
+      "description": "High-voltage BCD, DMOS, or stacked CMOS drivers providing >12V to 100V compliance for high-impedance microelectrodes and deep neural tissue."
+    },
+    "technology": "180 nm",
+    "voltage_compliance": "Bounded by supply (1.8 V)",
+    "supply_voltage": "1.8 V",
+    "max_current": "1 mA",
+    "efficiency": "20% reduction",
+    "num_channels": "8",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "1.4 × 1.4 mm²",
+    "standby_power": "126 µW",
+    "validation_model": "Bench Electrical (Dummy Load)",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "FICI system proposed at FLAMENCO Project.",
+        "image": "papers/2019-a-sub-500-mu-w-interface-electronics-for-bionic-ears/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Fully-implantable cochlear implant (bionic ear) interface circuit block diagram.",
+        "image": "papers/2019-a-sub-500-mu-w-interface-electronics-for-bionic-ears/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "(a) Logarithmic amplifier circuit with offset cancellationfeedback from the last stage to the 2nd stage, (b) amplifier stage design,with the 2nd stage additions for enhanced offset cancellation highlightedin red color.",
+        "image": "papers/2019-a-sub-500-mu-w-interface-electronics-for-bionic-ears/figures/figure_03.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "(a) Schematic of pseudo-resistor MOS structure, and(b) variation of resistance with voltage across the resistor.",
+        "image": "papers/2019-a-sub-500-mu-w-interface-electronics-for-bionic-ears/figures/figure_05.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Measurement result of the input refer noise of LA.",
+        "image": "papers/2019-a-sub-500-mu-w-interface-electronics-for-bionic-ears/figures/figure_04.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Measured (a) output current of the LA versus input voltage,(b) offset cancellation performance, and (c) gain response of the LA.",
+        "image": "papers/2019-a-sub-500-mu-w-interface-electronics-for-bionic-ears/figures/figure_06.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "(a) Current rectifier and current amplifier with low-pass filter,(b) sample and hold circuit.",
+        "image": "papers/2019-a-sub-500-mu-w-interface-electronics-for-bionic-ears/figures/figure_07.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "Process corner simulations of the (a) LA and the (b) rectifiercircuits with 1 mV input amplitude and 1 kHz frequency.",
+        "image": "papers/2019-a-sub-500-mu-w-interface-electronics-for-bionic-ears/figures/figure_08.png"
+      },
+      {
+        "figure_number": "10",
+        "caption": "(a) Switch matrix utilized at Electrode 1, and (b) generatedbiphasic stimulation current.",
+        "image": "papers/2019-a-sub-500-mu-w-interface-electronics-for-bionic-ears/figures/figure_10.png"
+      },
+      {
+        "figure_number": "9",
+        "caption": "Measurement result of variation of the stimulation currentlevel with respect to the 7-bit DAC setting.",
+        "image": "papers/2019-a-sub-500-mu-w-interface-electronics-for-bionic-ears/figures/figure_09.png"
+      },
+      {
+        "figure_number": "11",
+        "caption": "(a) Schematic diagram of the resettable one-hot state machine implementation for the control unit, (b) ring counter for generating CLKLO fromCLKHI, (c) designed combinational circuit that generates switch matrix contr...",
+        "image": "papers/2019-a-sub-500-mu-w-interface-electronics-for-bionic-ears/figures/figure_11.png"
+      },
+      {
+        "figure_number": "12",
+        "caption": "(a) Three-element model of the electrode tissue interface,and (b) the electrode current and voltage waveforms.",
+        "image": "papers/2019-a-sub-500-mu-w-interface-electronics-for-bionic-ears/figures/figure_12.png"
+      },
+      {
+        "figure_number": "13",
+        "caption": "Stimulation current and corresponding electrode voltages for(a) rectangular, (b) Gaussian, (c) linear and (d) exponential pulse shapes.",
+        "image": "papers/2019-a-sub-500-mu-w-interface-electronics-for-bionic-ears/figures/figure_13.png"
+      },
+      {
+        "figure_number": "14",
+        "caption": "Variation of the normalized VMax with the slopeparameter (α).",
+        "image": "papers/2019-a-sub-500-mu-w-interface-electronics-for-bionic-ears/figures/figure_14.png"
+      },
+      {
+        "figure_number": "17",
+        "caption": "Stimulation current and electrode voltage for (a) rectangularand (b) optimized exponential current waveforms.",
+        "image": "papers/2019-a-sub-500-mu-w-interface-electronics-for-bionic-ears/figures/figure_17.png"
+      },
+      {
+        "figure_number": "15",
+        "caption": "Die micrograph of the implemented FICI interface electronics.",
+        "image": "papers/2019-a-sub-500-mu-w-interface-electronics-for-bionic-ears/figures/figure_15.png"
+      },
+      {
+        "figure_number": "18",
+        "caption": "Test setup of the FICI Interface electronics with speech signal.",
+        "image": "papers/2019-a-sub-500-mu-w-interface-electronics-for-bionic-ears/figures/figure_18.png"
+      },
+      {
+        "figure_number": "16",
+        "caption": "Generated 8-channel stimulation (CIS) currents where inputpeak voltage increases linearly from 0.5 mV (1st channel) to 64 mV(8th channel).",
+        "image": "papers/2019-a-sub-500-mu-w-interface-electronics-for-bionic-ears/figures/figure_16.png"
+      },
+      {
+        "figure_number": "19",
+        "caption": "(a) Histogram of the speech signal recorded by themicrophone, and (b) electrodogram from the stimulation electrodes of8-channel FICI interface.",
+        "image": "papers/2019-a-sub-500-mu-w-interface-electronics-for-bionic-ears/figures/figure_19.png"
+      },
+      {
+        "figure_number": "20",
+        "caption": "Time-domain waveform for (a) the speech signal recorded bythe microphone, and (b) the reconstructed speech signal from stimulationelectrodes of the FICI interface electronics.",
+        "image": "papers/2019-a-sub-500-mu-w-interface-electronics-for-bionic-ears/figures/figure_20.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": "1",
+        "caption": "Power consumption of the 8-channel FICI interface circuit.",
+        "image": "papers/2019-a-sub-500-mu-w-interface-electronics-for-bionic-ears/tables/table_01.png",
+        "md_file": "papers/2019-a-sub-500-mu-w-interface-electronics-for-bionic-ears/tables/table_01.md"
+      },
+      {
+        "table_number": "2",
+        "caption": "Comparison of FICI interface circuit with state-of-the-art.",
+        "image": "papers/2019-a-sub-500-mu-w-interface-electronics-for-bionic-ears/tables/table_01.png",
+        "md_file": "papers/2019-a-sub-500-mu-w-interface-electronics-for-bionic-ears/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2019-a-sub-500-mu-w-interface-electronics-for-bionic-ears/analysis.md",
+    "paper_md_path": "papers/2019-a-sub-500-mu-w-interface-electronics-for-bionic-ears/paper.md",
+    "pdf_path": "papers/2019-a-sub-500-mu-w-interface-electronics-for-bionic-ears/paper.pdf"
+  },
+  {
     "slug": "2019-a-wireless-electro-optic-headstage-with-a-0-13-mu-m-cmos-custom-integrated-dwt-neural-signal-decoder-for-closed-loop-optogenetics",
     "title": "A Wireless Electro-Optic Headstage With a 0.13-µm CMOS Custom Integrated DWT Neural Signal Decoder for Closed-Loop Optogenetics",
     "authors": "Gabriel Gagnon-Turcotte, Iason Keramidis, Christian Ethier, Yves De Koninck, and Benoit Gosselin",
@@ -28077,6 +28232,80 @@
     "analysis_path": "papers/2019-a-wireless-electro-optic-headstage-with-a-0-13-mu-m-cmos-custom-integrated-dwt-neural-signal-decoder-for-closed-loop-optogenetics/analysis.md",
     "paper_md_path": "papers/2019-a-wireless-electro-optic-headstage-with-a-0-13-mu-m-cmos-custom-integrated-dwt-neural-signal-decoder-for-closed-loop-optogenetics/paper.md",
     "pdf_path": "papers/2019-a-wireless-electro-optic-headstage-with-a-0-13-mu-m-cmos-custom-integrated-dwt-neural-signal-decoder-for-closed-loop-optogenetics/paper.pdf"
+  },
+  {
+    "slug": "2019-an-anodic-current-pulse-modulation-active-charge-balancer-for-implantable-electrical-stimulator",
+    "title": "An Anodic Current Pulse Modulation Active Charge Balancer for Implantable Electrical Stimulator",
+    "authors": "Jin-Young Son and Hyouk-Kyu Cha",
+    "affiliations": "Department of Electrical and Information Engineering, Seoul National University of Science and Technology, Seoul, Korea (`jyson@seoultech.ac.kr`)",
+    "publication": "IEEE conference proceedings (downloaded from IEEE Xplore; exact conference name not printed in PDF)",
+    "year": 2019,
+    "doi": "",
+    "tldr": "- **Problem:** Passive electrode shorting in bipolar stimulators fails under high electrode impedance or high stimulation frequency, while prior anodic-current-modulation active charge balancers require complex digital logic and only work with monopolar drivers.\n- **Method:** An anodic phase current-pulse modulation active charge balancer for a biphasic bipolar current-mode stimulator using a simple digital control block (three subtractors, two comparators, two D-latches, and logic gates) that switches auxiliary current branches ($I_{CB-}$, $I_{CB+}$) proportional to the 5-bit $I_{DAC}$.\n- **Main result:** Simulated in Cadence Spectre using a 0.18-µm LV CMOS process with a 12.8 V supply (stacked 3.3-V transistors) and 10 kΩ tissue load; delivers 32–992 µA with ±1.2% anodic current modulation and keeps residual electrode voltage within a ±3 mV target window (well below the standard ±50 mV safety limit).\n- **Why it matters:** Enables safe, low-complexity active charge balancing in high-voltage bipolar stimulators without inserting extra post-stimulation pulses that could trigger unwanted action potentials.",
+    "structured_digest": {
+      "problem": "Passive electrode shorting in bipolar stimulators fails under high electrode impedance or high stimulation frequency, while prior anodic-current-modulation active charge balancers require complex digital logic and only work with monopolar drivers.",
+      "method": "An anodic phase current-pulse modulation active charge balancer for a biphasic bipolar current-mode stimulator using a simple digital control block (three subtractors, two comparators, two D-latches, and logic gates) that switches auxiliary current branches ($I_{CB-}$, $I_{CB+}$) proportional to the 5-bit $I_{DAC}$.",
+      "result": "Simulated in Cadence Spectre using a 0.18-µm LV CMOS process with a 12.8 V supply (stacked 3.3-V transistors) and 10 kΩ tissue load; delivers 32–992 µA with ±1.2% anodic current modulation and keeps residual electrode voltage within a ±3 mV target window (well below the standard ±50 mV safety limit).\n- **Why it matters:** Enables safe, low-complexity active charge balancing in high-voltage bipolar stimulators without inserting extra post-stimulation pulses that could trigger unwanted action potentials.",
+      "significance": "- Proposed an active charge balancing method for **bipolar** current-mode electrical stimulators that modulates the anodic current pulse magnitude rather than inserting post-stimulation pulses.\n- Designed a minimal digital control circuit (three subtractors, two comparators, two D-latches, and basic gates) avoiding complex digital state machines or ADCs.\n- Maintained proportional charge-balancing current steps ($I_{CB+}$, $I_{CB-}$) relative to the 5-bit $I_{DAC}$ output across the full stimulation current range (32–992 µA)."
+    },
+    "archetype": {
+      "id": "hv_bcd",
+      "name": "High-Voltage BCD & Output Drivers",
+      "badge": "High-Voltage",
+      "color": "#f59e0b",
+      "description": "High-voltage BCD, DMOS, or stacked CMOS drivers providing >12V to 100V compliance for high-impedance microelectrodes and deep neural tissue."
+    },
+    "technology": "LV 0.18 µm CMOS",
+    "voltage_compliance": "Bounded by supply (12.8 V)",
+    "supply_voltage": "12.8 V",
+    "max_current": "32-992 µA (±1.2% for anodic phase)",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Active (Active Charge Balancing)",
+    "residual_charge_after_charge_balancing": "6.24 mV offset",
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "Bench Electrical (Dummy Load)",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "3",
+        "caption": "Concept of proposed Active charge balancing switches so that reliable operation is possible at high voltage using 3.3-V standard transistors.",
+        "image": "papers/2019-an-anodic-current-pulse-modulation-active-charge-balancer-for-implantable-electrical-stimulator/figures/figure_03.png"
+      },
+      {
+        "figure_number": "1",
+        "caption": "Circuit schematic of proposed Active charge balancer",
+        "image": "papers/2019-an-anodic-current-pulse-modulation-active-charge-balancer-for-implantable-electrical-stimulator/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Block diagram of Digital logic circuit for charge balancing",
+        "image": "papers/2019-an-anodic-current-pulse-modulation-active-charge-balancer-for-implantable-electrical-stimulator/figures/figure_02.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Simulation waveform of proposed Active charge balancing stimulator",
+        "image": "papers/2019-an-anodic-current-pulse-modulation-active-charge-balancer-for-implantable-electrical-stimulator/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Waveform of charge balancing switch control signal (a) Φ- (b) Φ+",
+        "image": "papers/2019-an-anodic-current-pulse-modulation-active-charge-balancer-for-implantable-electrical-stimulator/figures/figure_05.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": "1",
+        "caption": "Performance summary of proposed neural stimulator",
+        "image": "papers/2019-an-anodic-current-pulse-modulation-active-charge-balancer-for-implantable-electrical-stimulator/tables/table_01.png",
+        "md_file": "papers/2019-an-anodic-current-pulse-modulation-active-charge-balancer-for-implantable-electrical-stimulator/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2019-an-anodic-current-pulse-modulation-active-charge-balancer-for-implantable-electrical-stimulator/analysis.md",
+    "paper_md_path": "papers/2019-an-anodic-current-pulse-modulation-active-charge-balancer-for-implantable-electrical-stimulator/paper.md",
+    "pdf_path": "papers/2019-an-anodic-current-pulse-modulation-active-charge-balancer-for-implantable-electrical-stimulator/paper.pdf"
   },
   {
     "slug": "2019-an-inductively-powered-wireless-neural-recording-and-stimulation-system-for-freely-behaving-animals",
@@ -28335,6 +28564,223 @@
     "analysis_path": "papers/2019-an-ultra-high-frequency-8-channel-neurostimulator-circuit-with-text-68-peak-power-efficiency/analysis.md",
     "paper_md_path": "papers/2019-an-ultra-high-frequency-8-channel-neurostimulator-circuit-with-text-68-peak-power-efficiency/paper.md",
     "pdf_path": "papers/2019-an-ultra-high-frequency-8-channel-neurostimulator-circuit-with-text-68-peak-power-efficiency/paper.pdf"
+  },
+  {
+    "slug": "2019-arbitrary-waveform-electro-optical-intracranial-neurostimulator-with-load-adaptive-high-voltage-compliance",
+    "title": "Arbitrary-Waveform Electro-Optical Intracranial Neurostimulator With Load-Adaptive High-Voltage Compliance",
+    "authors": "Hossein Kassiri, Fu Der Chen, M. Tariqus Salam, Michael Chang, Behraz Vatankhahghadim, Peter Carlen, Taufik A. Valiante, and Roman Genov",
+    "affiliations": "Department of Electrical Engineering and Computer Science, York University, Toronto, ON M3J 1P3, Canada (H. Kassiri); Department of Electrical and Computer Engineering, University of Toronto, Toronto, ON M5S 3G4, Canada (F. D. Chen, B. Vatankhahghadim, R. Genov); Department of Physiology, Toronto Western Research Institute, University of Toronto, Toronto, ON M5S 3G4, Canada (M. T. Salam, M. Chang, P. Carlen, T. A. Valiante)",
+    "publication": "IEEE Transactions on Neural Systems and Rehabilitation Engineering (TNSRE)",
+    "year": 2019,
+    "doi": "10.1109/TNSRE.2019.2900455",
+    "tldr": "- **Problem:** Existing current-controlled electrical neurostimulators waste substantial power when operating from a fixed high-voltage supply sized for worst-case electrode impedance, and most prior devices lack combined multi-channel electrical and optogenetic stimulation for simultaneous seizure induction and suppression studies.\n- **Method:** A wireless, inductively powered COTS-based hybrid neurostimulator (16 electrical channels, 8 optical channels) controlled by a low-power Actel IGLOO FPGA, using an 8-bit ADC impedance-monitoring feedback loop to dynamically scale the boost-converter supply up to 24 V ($1.5\\text{ V}$ above the sampled electrode voltage) alongside a custom dual-layer polyimide/gold $4 \\times 4$ ECoG + 8-LED \"opcog\" array.\n- **Main Results:** Achieves arbitrary-waveform electrical stimulation from $50\\,\\mu\\text{A}$ to $10\\text{ mA}$ (10-bit resolution, $10\\,\\mu\\text{s}$ pre-programmed pulse-width resolution, up to $24\\text{ V}$ compliance), up to $70\\%$ system power savings at $2\\text{ k}\\Omega$ load ($E_{ECS} \\in [0.83, 0.92]$, $\\text{SENOB} = 8.4$, $\\text{FoM} = 2.5 \\times 10^{-3}$), and $25\\text{ mA}$ optical LED drive; validated in vivo in chronic rat hippocampal electrical stimulation and acute VGAT-ChR2 mouse optogenetic seizure induction.\n- **Why It Matters:** Demonstrates a compact ($3 \\times 2.5 \\times 1\\text{ cm}^3$, $7\\text{ g}$), battery-less dual-mode platform that bridges high-compliance electrical neuromodulation and artifact-free cell-type-specific optogenetics in intact animal models.",
+    "structured_digest": {
+      "problem": "Existing current-controlled electrical neurostimulators waste substantial power when operating from a fixed high-voltage supply sized for worst-case electrode impedance, and most prior devices lack combined multi-channel electrical and optogenetic stimulation for simultaneous seizure induction and suppression studies.",
+      "method": "A wireless, inductively powered COTS-based hybrid neurostimulator (16 electrical channels, 8 optical channels) controlled by a low-power Actel IGLOO FPGA, using an 8-bit ADC impedance-monitoring feedback loop to dynamically scale the boost-converter supply up to 24 V ($1.5\\text{ V}$ above the sampled electrode voltage) alongside a custom dual-layer polyimide/gold $4 \\times 4$ ECoG + 8-LED \"opcog\" array.",
+      "result": "Achieves arbitrary-waveform electrical stimulation from $50\\,\\mu\\text{A}$ to $10\\text{ mA}$ (10-bit resolution, $10\\,\\mu\\text{s}$ pre-programmed pulse-width resolution, up to $24\\text{ V}$ compliance), up to $70\\%$ system power savings at $2\\text{ k}\\Omega$ load ($E_{ECS} \\in [0.83, 0.92]$, $\\text{SENOB} = 8.4$, $\\text{FoM} = 2.5 \\times 10^{-3}$), and $25\\text{ mA}$ optical LED drive; validated in vivo in chronic rat hippocampal electrical stimulation and acute VGAT-ChR2 mouse optogenetic seizure induction.\n- **Why It Matters:** Demonstrates a compact ($3 \\times 2.5 \\times 1\\text{ cm}^3$, $7\\text{ g}$), battery-less dual-mode platform that bridges high-compliance electrical neuromodulation and artifact-free cell-type-specific optogenetics in intact animal models.",
+      "significance": "- A compact ($3 \\times 2.5 \\times 1\\text{ cm}^3$, $7\\text{ g}$), inductively powered ($1.5\\text{ MHz}$, up to $15\\text{ cm}$ range) dual-mode neurostimulator combining 16 current-mode electrical channels ($50\\,\\mu\\text{A}\\text{–}10\\text{ mA}$, up to $24\\text{ V}$ compliance) and 8 optical channels (up to $25\\text{ mA}$).\n- A digital FPGA-based load-adaptive supply controller using an 8-bit ADC and programmable boost converter to continuously track electrode impedance and reduce system power dissipation by up to $70\\%$."
+    },
+    "archetype": {
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
+    },
+    "technology": "Discrete / Board-Level PCB",
+    "voltage_compliance": "24 V",
+    "supply_voltage": "Not reported",
+    "max_current": "0.05 mA-10",
+    "efficiency": "Not reported",
+    "num_channels": "16",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "In-Vivo Biological",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Envisioned implantation conﬁguration of a wireless electro-optical neurostimulator and mounting conﬁguration of its three maincomponents.",
+        "image": "papers/2019-arbitrary-waveform-electro-optical-intracranial-neurostimulator-with-load-adaptive-high-voltage-compliance/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Simpliﬁed block diagram and physical view of the inductively-powered electro-optical stimulating system.",
+        "image": "papers/2019-arbitrary-waveform-electro-optical-intracranial-neurostimulator-with-load-adaptive-high-voltage-compliance/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Simpliﬁed block diagram of the power-adaptive high-voltage electro-optical stimulator board.",
+        "image": "papers/2019-arbitrary-waveform-electro-optical-intracranial-neurostimulator-with-load-adaptive-high-voltage-compliance/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "System architecture of the digital controller implemented onthe FPGA.",
+        "image": "papers/2019-arbitrary-waveform-electro-optical-intracranial-neurostimulator-with-load-adaptive-high-voltage-compliance/figures/figure_04.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Four experimentally-measured independent arbitrary wave-forms generated simultaneously by the neurostimulator for an nominal1k\u0002 load.",
+        "image": "papers/2019-arbitrary-waveform-electro-optical-intracranial-neurostimulator-with-load-adaptive-high-voltage-compliance/figures/figure_06.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Flexible ECoG grid: (a) Layers of ECoG (not to scale), (b) fabri-cated ﬂexible ECoG electrode array (top view), and (c) LEDs assembledwithin the dual-layer ﬂexible ECoG electrode array (opcog) and blue lightpassing th...",
+        "image": "papers/2019-arbitrary-waveform-electro-optical-intracranial-neurostimulator-with-load-adaptive-high-voltage-compliance/figures/figure_05.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Experimentally-measured voltage waveforms of the adaptivesupply and reference voltage. The system keeps the supply voltage atthe optimum value for a 2mA stimulation current while load impedancevaries.",
+        "image": "papers/2019-arbitrary-waveform-electro-optical-intracranial-neurostimulator-with-load-adaptive-high-voltage-compliance/figures/figure_07.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "System power consumption with adaptive (red) and ﬁxed (black)power supply, for different load impedance values.",
+        "image": "papers/2019-arbitrary-waveform-electro-optical-intracranial-neurostimulator-with-load-adaptive-high-voltage-compliance/figures/figure_08.png"
+      },
+      {
+        "figure_number": "9",
+        "caption": "Experimentally-measured (a) stimulation current, and (b) anodicand cathodic current amplitudes, for different values of the digitally-controlled potentiometer.",
+        "image": "papers/2019-arbitrary-waveform-electro-optical-intracranial-neurostimulator-with-load-adaptive-high-voltage-compliance/figures/figure_09.png"
+      },
+      {
+        "figure_number": "10",
+        "caption": "(a) Microelectrode chronic implantation and (b) placement ofLEDs assembled within a ﬂexible Optical/ECoG electrode array (opcog)through a craniotomy on the cortex.",
+        "image": "papers/2019-arbitrary-waveform-electro-optical-intracranial-neurostimulator-with-load-adaptive-high-voltage-compliance/figures/figure_10.png"
+      },
+      {
+        "figure_number": "12",
+        "caption": "A brief (30 ms) optical stimulation using LED1 and spatiotem-poral propagation of neuronal excitation in a ChR2-expressing mouse.",
+        "image": "papers/2019-arbitrary-waveform-electro-optical-intracranial-neurostimulator-with-load-adaptive-high-voltage-compliance/figures/figure_12.png"
+      },
+      {
+        "figure_number": "11",
+        "caption": "Electrical stimulation of the hippocampus and icEEG recordingsin the hippocampus, cortex and brainstem.",
+        "image": "papers/2019-arbitrary-waveform-electro-optical-intracranial-neurostimulator-with-load-adaptive-high-voltage-compliance/figures/figure_11.png"
+      },
+      {
+        "figure_number": "13",
+        "caption": "Four channel recordings of brain neural activity before, duringand after (a) 5s and (b) 20 s optical stimulation in an epileptic animal,illustrating post-stimulation LVF ictal brain activity. (c) Four channelrecording...",
+        "image": "papers/2019-arbitrary-waveform-electro-optical-intracranial-neurostimulator-with-load-adaptive-high-voltage-compliance/figures/figure_13.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": "I",
+        "caption": "STATE-OF-THE-ART IMPLANTABLE/WEARABLE SYSTEMS FOR OPTICAL/ELECTRICAL STIMULATION OF THE BRAIN",
+        "image": "papers/2019-arbitrary-waveform-electro-optical-intracranial-neurostimulator-with-load-adaptive-high-voltage-compliance/tables/table_01.png",
+        "md_file": "papers/2019-arbitrary-waveform-electro-optical-intracranial-neurostimulator-with-load-adaptive-high-voltage-compliance/tables/table_01.md"
+      },
+      {
+        "table_number": "II",
+        "caption": "POWER BREAKDOWN OF THE OFF-THE-SHELF COMPONENTS USED",
+        "image": "papers/2019-arbitrary-waveform-electro-optical-intracranial-neurostimulator-with-load-adaptive-high-voltage-compliance/tables/table_01.png",
+        "md_file": "papers/2019-arbitrary-waveform-electro-optical-intracranial-neurostimulator-with-load-adaptive-high-voltage-compliance/tables/table_01.md"
+      },
+      {
+        "table_number": "III",
+        "caption": "FPGA RESOURCE UTILIZATION",
+        "image": "papers/2019-arbitrary-waveform-electro-optical-intracranial-neurostimulator-with-load-adaptive-high-voltage-compliance/tables/table_01.png",
+        "md_file": "papers/2019-arbitrary-waveform-electro-optical-intracranial-neurostimulator-with-load-adaptive-high-voltage-compliance/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2019-arbitrary-waveform-electro-optical-intracranial-neurostimulator-with-load-adaptive-high-voltage-compliance/analysis.md",
+    "paper_md_path": "papers/2019-arbitrary-waveform-electro-optical-intracranial-neurostimulator-with-load-adaptive-high-voltage-compliance/paper.md",
+    "pdf_path": "papers/2019-arbitrary-waveform-electro-optical-intracranial-neurostimulator-with-load-adaptive-high-voltage-compliance/paper.pdf"
+  },
+  {
+    "slug": "2019-bioinspired-electric-stimulation-comparison-of-ecog-spectrum-in-the-main-auditory-structures",
+    "title": "Bioinspired Electric Stimulation: Comparison of ECoG Spectrum in the Main Auditory Structures",
+    "authors": "M.G. Bianco, S.A. Pullano, D. Menniti, C.D. Critello, R. Citraro, E. Russo, G. De Sarro, A.S. Fiorillo",
+    "affiliations": "Department of Health Sciences, University Magna Graecia of Catanzaro, Catanzaro, Italy (`mg.bianco@unicz.it`)",
+    "publication": "IEEE Instrumentation and Measurement Society (2019 IEEE Conference Proceedings, ISBN 978-1-5386-8428-3/19)",
+    "year": 2019,
+    "doi": "",
+    "tldr": "- Problem: Determine whether the primary auditory cortex (A1) or the inferior colliculus (IC) is a more effective stimulation target for a bat-inspired ultrasonic neuroprosthesis that delivers environmental obstacle information via electrical microstimulation.\n- Method: Two unimodal curved Polyvinylidene-Fluoride (PVDF) ultrasonic transducers (50 kHz Tx/Rx) convert ultrasonic echoes into unipolar voltage pulses (baseline 80 mV, up to 10× amplitude, varying ISI and pulse width) delivered via Pt-Ir electrodes to A1 and IC in 5 anesthetized male Wistar rats while recording fronto-parietal ECoG.\n- Main result: Electrical stimulation of A1 elicited strong, stimulus-locked increases in beta (14–29 Hz) and gamma (30–100 Hz) power spectral density (PSD) (up to ~970% in gamma for ISI/PW protocols and ~9000% at 10× amplitude) and scaled monotonically with pulse width and amplitude, whereas IC stimulation produced much weaker beta/gamma responses, no significant amplitude modulation, and inhibited alpha (8–13 Hz) PSD.\n- Why it matters: Demonstrates that A1's dynamic corticofugal and cortical plasticity makes it a superior implantation site over the midbrain IC for encoding environmental echo cues into high-frequency cortical oscillations.",
+    "structured_digest": {
+      "problem": "Determine whether the primary auditory cortex (A1) or the inferior colliculus (IC) is a more effective stimulation target for a bat-inspired ultrasonic neuroprosthesis that delivers environmental obstacle information via electrical microstimulation.",
+      "method": "Two unimodal curved Polyvinylidene-Fluoride (PVDF) ultrasonic transducers (50 kHz Tx/Rx) convert ultrasonic echoes into unipolar voltage pulses (baseline 80 mV, up to 10× amplitude, varying ISI and pulse width) delivered via Pt-Ir electrodes to A1 and IC in 5 anesthetized male Wistar rats while recording fronto-parietal ECoG.",
+      "result": "Electrical stimulation of A1 elicited strong, stimulus-locked increases in beta (14–29 Hz) and gamma (30–100 Hz) power spectral density (PSD) (up to ~970% in gamma for ISI/PW protocols and ~9000% at 10× amplitude) and scaled monotonically with pulse width and amplitude, whereas IC stimulation produced much weaker beta/gamma responses, no significant amplitude modulation, and inhibited alpha (8–13 Hz) PSD.\n- Why it matters: Demonstrates that A1's dynamic corticofugal and cortical plasticity makes it a superior implantation site over the midbrain IC for encoding environmental echo cues into high-frequency cortical oscillations.",
+      "significance": "- Experimental comparison of fronto-parietal ECoG spectral responses to bat-inspired ultrasonic-to-electrical stimulation delivered to two main auditory structures: primary auditory cortex (A1) and inferior colliculus (IC).\n- Demonstration that A1 stimulation produces significantly higher beta and gamma PSD modulation and responds sensitively to ISI, pulse width, and amplitude variations, whereas IC stimulation induces alpha-band inhibition and fails to track amplitude changes."
+    },
+    "archetype": {
+      "id": "ccs",
+      "name": "Current-Controlled Stimulator (CCS)",
+      "badge": "Current-Mode",
+      "color": "#3b82f6",
+      "description": "Current-DAC or current-source output stages delivering programmable biphasic/monophasic rectangular current pulses with active or passive charge balancing."
+    },
+    "technology": "CMOS (Integrated Circuit)",
+    "voltage_compliance": "Not reported",
+    "supply_voltage": "Not reported",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "In-Vivo Biological",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Schematic representation of the transducer working in 3-1 mode.Following the application of an alternating electric field, it begins to vibrate generating ultrasonic waves in radial direction.",
+        "image": "papers/2019-bioinspired-electric-stimulation-comparison-of-ecog-spectrum-in-the-main-auditory-structures/figures/figure_01.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Scheme of stimulation pulses.",
+        "image": "papers/2019-bioinspired-electric-stimulation-comparison-of-ecog-spectrum-in-the-main-auditory-structures/figures/figure_03.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "The neuroprothetics device implanted in A1 and IC with ECoG recorded into the fronto-parietal cortex",
+        "image": "papers/2019-bioinspired-electric-stimulation-comparison-of-ecog-spectrum-in-the-main-auditory-structures/figures/figure_02.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Comparision of pulse width variation beetween A1 and IC stimulation in frontal electrode",
+        "image": "papers/2019-bioinspired-electric-stimulation-comparison-of-ecog-spectrum-in-the-main-auditory-structures/figures/figure_05.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Amplitude variations of protocol stimulation in A1 ( Table III)",
+        "image": "papers/2019-bioinspired-electric-stimulation-comparison-of-ecog-spectrum-in-the-main-auditory-structures/figures/figure_06.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Comparision of ISI variations beetween A1 and IC stimulation in frontal electrode",
+        "image": "papers/2019-bioinspired-electric-stimulation-comparison-of-ecog-spectrum-in-the-main-auditory-structures/figures/figure_04.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": "I",
+        "caption": "SUBSET OF ELECTRICAL STIMULATION PROTOCOL FOR ISI VARIATIONS",
+        "image": "papers/2019-bioinspired-electric-stimulation-comparison-of-ecog-spectrum-in-the-main-auditory-structures/tables/table_01.png",
+        "md_file": "papers/2019-bioinspired-electric-stimulation-comparison-of-ecog-spectrum-in-the-main-auditory-structures/tables/table_01.md"
+      },
+      {
+        "table_number": "II",
+        "caption": "SUBSET OF ELECTRICAL STIMULATION PROTOCOL FOR PULSE WIDTH VARIATIONS",
+        "image": "papers/2019-bioinspired-electric-stimulation-comparison-of-ecog-spectrum-in-the-main-auditory-structures/tables/table_01.png",
+        "md_file": "papers/2019-bioinspired-electric-stimulation-comparison-of-ecog-spectrum-in-the-main-auditory-structures/tables/table_01.md"
+      },
+      {
+        "table_number": "III",
+        "caption": "SUBSET OF ELECTRICAL STIMULATION PROTOCOL FOR AMPLITUDE VARIATIONS",
+        "image": "papers/2019-bioinspired-electric-stimulation-comparison-of-ecog-spectrum-in-the-main-auditory-structures/tables/table_01.png",
+        "md_file": "papers/2019-bioinspired-electric-stimulation-comparison-of-ecog-spectrum-in-the-main-auditory-structures/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2019-bioinspired-electric-stimulation-comparison-of-ecog-spectrum-in-the-main-auditory-structures/analysis.md",
+    "paper_md_path": "papers/2019-bioinspired-electric-stimulation-comparison-of-ecog-spectrum-in-the-main-auditory-structures/paper.md",
+    "pdf_path": "papers/2019-bioinspired-electric-stimulation-comparison-of-ecog-spectrum-in-the-main-auditory-structures/paper.pdf"
   },
   {
     "slug": "2019-the-microbead-a-0-009-mm3-implantable-wireless-neural-stimulator",
