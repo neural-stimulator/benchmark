@@ -18366,6 +18366,270 @@
     "pdf_path": "papers/2016-22-6-a-22v-compliant-56-w-active-charge-balancer-enabling-100-charge-compensation-even-in-monophasic-and-36-amplitude-correction-in-biphasic-neural-stimu/paper.pdf"
   },
   {
+    "slug": "2016-8-channel-neural-stimulation-asic-for-epidural-visual-cortex-stimulation-with-on-board-90-ppm-c-current-reference",
+    "title": "8 Channel Neural Stimulation ASIC for Epidural Visual Cortex Stimulation with on Board 90 ppm/°C Current Reference",
+    "authors": "Dmitry Osipov, Steffen Paul",
+    "affiliations": "The Institute of Electrodynamics and Microelectronics (ITEM), The University of Bremen, Otto-Hahn Allee 1, Bremen, 28359, Germany",
+    "publication": "2016 IEEE 19th International Symposium on Design and Diagnostics of Electronic Circuits & Systems (DDECS)",
+    "year": 2016,
+    "doi": "10.1109/DDECS.2016.7482455",
+    "tldr": "- Problem: Epidural visual cortex stimulation requires high-current (±10.24 mA) biphasic pulses with high voltage compliance (90–120 V) across multi-kΩ electrode-tissue interfaces, plus independent per-channel arbitrary waveform generation to explore optimal phosphene-evoking waveforms.\n- Method: An 8-channel neural stimulation ASIC in 0.35 μm AMS HV CMOS, integrating a shared 5-bit digitally trimmed 16 μA current reference (90 ppm/°C), an Analog Devices-compatible SPI interface, a compact 8-bit M2M current DAC per channel (40 μA/LSB), and a 120 V compliant HV output stage with non-overlapping LV switches.\n- Main result: Post-layout simulations of the 8-channel ASIC (7.055 mm² total, 0.28 mm²/channel) achieve 0.19 LSB max DNL, 0.16 LSB max INL, and 0.1 LSB anodic/cathodic mismatch; a previously fabricated 2-channel HV output prototype demonstrated ≤60 pA inter-pulse leakage and 4 nC residual charge.\n- Why it matters: Combines 120 V compliance and ±10.24 mA output range with per-channel 8-bit arbitrary waveform DACs in a compact 0.28 mm²/channel footprint, enabling independent multi-site epidural cortical stimulation.",
+    "structured_digest": {
+      "problem": "Epidural visual cortex stimulation requires high-current (±10.24 mA) biphasic pulses with high voltage compliance (90–120 V) across multi-kΩ electrode-tissue interfaces, plus independent per-channel arbitrary waveform generation to explore optimal phosphene-evoking waveforms.",
+      "method": "An 8-channel neural stimulation ASIC in 0.35 μm AMS HV CMOS, integrating a shared 5-bit digitally trimmed 16 μA current reference (90 ppm/°C), an Analog Devices-compatible SPI interface, a compact 8-bit M2M current DAC per channel (40 μA/LSB), and a 120 V compliant HV output stage with non-overlapping LV switches.",
+      "result": "Post-layout simulations of the 8-channel ASIC (7.055 mm² total, 0.28 mm²/channel) achieve 0.19 LSB max DNL, 0.16 LSB max INL, and 0.1 LSB anodic/cathodic mismatch; a previously fabricated 2-channel HV output prototype demonstrated ≤60 pA inter-pulse leakage and 4 nC residual charge.\n- Why it matters: Combines 120 V compliance and ±10.24 mA output range with per-channel 8-bit arbitrary waveform DACs in a compact 0.28 mm²/channel footprint, enabling independent multi-site epidural cortical stimulation.",
+      "significance": "- Presentation of an 8-channel biphasic neural stimulation ASIC in 0.35 μm AMS HV CMOS achieving 120 V output compliance and ±10.24 mA output current with 40 μA (8-bit) resolution.\n- Integration of a per-channel 8-bit M2M current DAC ($\\le 0.07\\,\\text{mm}^2$) and Analog Devices-compatible SPI interface, enabling simultaneous arbitrary current waveforms across all 8 electrodes."
+    },
+    "archetype": {
+      "id": "hv_bcd",
+      "name": "High-Voltage BCD & Output Drivers",
+      "badge": "High-Voltage",
+      "color": "#f59e0b",
+      "description": "High-voltage BCD, DMOS, or stacked CMOS drivers providing >12V to 100V compliance for high-impedance microelectrodes and deep neural tissue."
+    },
+    "technology": "0.35 µm",
+    "voltage_compliance": "120 V",
+    "supply_voltage": "Not reported",
+    "max_current": "200 µA",
+    "efficiency": "Not reported",
+    "num_channels": "8",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": "4 nC",
+    "residual_dc_current_error_after_charge_balancing": "≤60 pA",
+    "area_per_channel": "0.28 mm²",
+    "standby_power": "1.8 mW/ch",
+    "validation_model": "In-Vivo Biological",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Standard stimulator architecture for cortex stimulation and thestimulation sequence. The charge injected during anodic phase should becompletely removed during cathodic phase.",
+        "image": "papers/2016-8-channel-neural-stimulation-asic-for-epidural-visual-cortex-stimulation-with-on-board-90-ppm-c-current-reference/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Architecture of the proposed ASIC",
+        "image": "papers/2016-8-channel-neural-stimulation-asic-for-epidural-visual-cortex-stimulation-with-on-board-90-ppm-c-current-reference/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Proposed Current Reference",
+        "image": "papers/2016-8-channel-neural-stimulation-asic-for-epidural-visual-cortex-stimulation-with-on-board-90-ppm-c-current-reference/figures/figure_03.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Single M2M Slice of the proposed current DAC",
+        "image": "papers/2016-8-channel-neural-stimulation-asic-for-epidural-visual-cortex-stimulation-with-on-board-90-ppm-c-current-reference/figures/figure_05.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Proposed Current Reference Layout",
+        "image": "papers/2016-8-channel-neural-stimulation-asic-for-epidural-visual-cortex-stimulation-with-on-board-90-ppm-c-current-reference/figures/figure_04.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Proposed DAC",
+        "image": "papers/2016-8-channel-neural-stimulation-asic-for-epidural-visual-cortex-stimulation-with-on-board-90-ppm-c-current-reference/figures/figure_06.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "Test ASIC with two channel HV output interface",
+        "image": "papers/2016-8-channel-neural-stimulation-asic-for-epidural-visual-cortex-stimulation-with-on-board-90-ppm-c-current-reference/figures/figure_08.png"
+      },
+      {
+        "figure_number": "9",
+        "caption": "The measured output current pulses for the HV output interfaceprototype",
+        "image": "papers/2016-8-channel-neural-stimulation-asic-for-epidural-visual-cortex-stimulation-with-on-board-90-ppm-c-current-reference/figures/figure_09.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Proposed HV output interface",
+        "image": "papers/2016-8-channel-neural-stimulation-asic-for-epidural-visual-cortex-stimulation-with-on-board-90-ppm-c-current-reference/figures/figure_07.png"
+      },
+      {
+        "figure_number": "10",
+        "caption": "Layout of the proposed 8 channel cortex stimulator",
+        "image": "papers/2016-8-channel-neural-stimulation-asic-for-epidural-visual-cortex-stimulation-with-on-board-90-ppm-c-current-reference/figures/figure_10.png"
+      },
+      {
+        "figure_number": "11",
+        "caption": "Differential- and integral nonlinearities (DNL and INL) and themismatch of the anodic and cathodic current outputs",
+        "image": "papers/2016-8-channel-neural-stimulation-asic-for-epidural-visual-cortex-stimulation-with-on-board-90-ppm-c-current-reference/figures/figure_11.png"
+      },
+      {
+        "figure_number": "12",
+        "caption": "Monte-Carlo simulation of the proposed current reference",
+        "image": "papers/2016-8-channel-neural-stimulation-asic-for-epidural-visual-cortex-stimulation-with-on-board-90-ppm-c-current-reference/figures/figure_12.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": "I",
+        "caption": "COMPARISON TO STATE OF THE ART (CURRENT STIMULATORS)",
+        "image": "papers/2016-8-channel-neural-stimulation-asic-for-epidural-visual-cortex-stimulation-with-on-board-90-ppm-c-current-reference/tables/table_01.png",
+        "md_file": "papers/2016-8-channel-neural-stimulation-asic-for-epidural-visual-cortex-stimulation-with-on-board-90-ppm-c-current-reference/tables/table_01.md"
+      },
+      {
+        "table_number": "II",
+        "caption": "COMPARISON TO STATE OF THE ART (CURRENT REFERENCES)",
+        "image": "papers/2016-8-channel-neural-stimulation-asic-for-epidural-visual-cortex-stimulation-with-on-board-90-ppm-c-current-reference/tables/table_01.png",
+        "md_file": "papers/2016-8-channel-neural-stimulation-asic-for-epidural-visual-cortex-stimulation-with-on-board-90-ppm-c-current-reference/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2016-8-channel-neural-stimulation-asic-for-epidural-visual-cortex-stimulation-with-on-board-90-ppm-c-current-reference/analysis.md",
+    "paper_md_path": "papers/2016-8-channel-neural-stimulation-asic-for-epidural-visual-cortex-stimulation-with-on-board-90-ppm-c-current-reference/paper.md",
+    "pdf_path": "papers/2016-8-channel-neural-stimulation-asic-for-epidural-visual-cortex-stimulation-with-on-board-90-ppm-c-current-reference/paper.pdf"
+  },
+  {
+    "slug": "2016-a-1-3ma-biphasic-current-stimulator-ic-with-active-charge-balancing-for-nerve-interfacing-applications",
+    "title": "A 1.3mA Biphasic Current Stimulator IC with Active Charge Balancing for Nerve Interfacing Applications",
+    "authors": "Reza Erfani, Fatemeh Marefat, Soumyajit Mandal, and Pedram Mohseni",
+    "affiliations": "Electrical Engineering and Computer Science Department, Case Western Reserve University, Cleveland, OH 44106 USA (`pedram.mohseni@case.edu`)",
+    "publication": "2016 IEEE International Symposium on Circuits and Systems (ISCAS)",
+    "year": 2016,
+    "doi": "",
+    "tldr": "- Presents a 0.5 µm 2P/3M CMOS biphasic constant-current stimulator IC targeting peripheral and autonomic nerve interfacing with up to 1.3 mA cathodic-leading current.\n- Combines a coarse (2-bit programmable LSB: 12, 23, 32, 42 µA) and fine (5-bit binary-weighted pDAC/nDAC) current-steering architecture to cover four ranges (`12–341 µA`, `23–682 µA`, `32–992 µA`, `42–1,300 µA`) in both symmetric and 1:3 asymmetric modes.\n- Uses a regulated-cascode output stage with folded-cascode OTAs (`OTA1`, `OTA2`) on a 5 V supply (`VDDH`) around a 3.3 V stimulus site common-mode (`VCM`), achieving `>100 MΩ` output impedance and `250 mV` to `4.75 V` compliance.\n- Integrates a `~10 µW` closed-loop active charge balancer using two preamplifier-assisted modified double-tailed dynamic comparators and two 3-bit non-binary auxiliary DACs (`<25%` of main DAC amplitude) to return site voltage within a user-set `VCM ± VREF` safety window via pulse insertion.",
+    "structured_digest": {
+      "problem": "Peripheral and autonomic nerve interfacing requires biphasic stimulus current pulses with milliampere-range amplitudes (up to `1.3 mA`), where even small mismatches between cathodic and anodic current amplitudes or pulse durations accumulate residual charge on the electrode-tissue interface over repeated cycles. Uncorrected DC charge buildup can damage both the stimulation electrode and surrounding neural tissue.",
+      "method": "- **Digital Control & SPI Interface:** A 17-bit SPI unit (`SS`, `SCLK`, `SDI`) configures stimulation parameters, while a Central Control Unit (`Stop`, `CLK`, `D0–D4`) generates `CLK`, `Balance`, `Pull`, and `Push` phase signals. A 4-bit counter tracks up to 16 stimulus pulses (`~20 Hz` to `~1,000 Hz` symmetric; up to `~660 Hz` asymmetric), with `Stop` acting as both an asynchronous stop and an edge-sensitive synchronous counter reset.\n- **Current-Provider Stage (`VDDL = 3.3 V`):**",
+      "result": "- DAC linearity: Measured INL and DNL are within `±0.05 LSB` for the cathodic `nDAC` and within `±0.15 LSB` for the anodic `pDAC` across codes `1–31` (Fig. 5).\n- Voltage compliance & output impedance: At maximum output current (`1.3 mA` cathodic, `427 µA` anodic), the output voltage reaches `250 mV` (sinking toward `0 V`) and `4.75 V` (sourcing toward `5 V`), with measured output impedance `>100 MΩ` (limited by measurement setup precision) (Fig. 6).",
+      "significance": "- A `0.5 µm` CMOS biphasic constant-current nerve-stimulator IC capable of delivering up to `1.3 mA` cathodic-leading pulses in four programmable 5-bit ranges (`12–341 µA`, `23–682 µA`, `32–992 µA`, `42–1,300 µA`) in both symmetric and 1:3 asymmetric modes.\n- A coarse (2-bit LSB) + fine (5-bit binary-weighted DAC) current-provider architecture with shared current mirrors for high cathodic/anodic matching and linearity (`±0.05 LSB` nDAC, `±0.15 LSB` pDAC)."
+    },
+    "archetype": {
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
+    },
+    "technology": "`0.5 µm` 2P/3M CMOS",
+    "voltage_compliance": "`250 mV` to `4.75 V`",
+    "supply_voltage": "`3.3 V` (`VDDL`), `5 V` (`VDDH`)",
+    "max_current": "`12–341 µA`, `23–682 µA`, `32–992 µA`, `42–1,300 µA`",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Active charge balancing",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "`1.5 mm × 1.5 mm` (incl. pads)",
+    "standby_power": "Not reported",
+    "validation_model": "Bench Electrical (Dummy Load)",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "System architecture of the nerve-stimulator IC. For additional safety, two on-chip comparators sample the stimulus site voltage after each stimulation cycle and, if necessary, enable two 3b auxiliary DACs to inject po...",
+        "image": "papers/2016-a-1-3ma-biphasic-current-stimulator-ic-with-active-charge-balancing-for-nerve-interfacing-applications/figures/figure_01.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Circuit architecture of a modified double-tailed dynamic comparator and its preamplifier stage used in active charge balancing.",
+        "image": "papers/2016-a-1-3ma-biphasic-current-stimulator-ic-with-active-charge-balancing-for-nerve-interfacing-applications/figures/figure_03.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Circuit architecture of the current-provider stage. In the charge-balancing phase of IC operation (i.e., when Balance is high), a train of pulses with the same frequency as that of the CLK signal is generated at the c...",
+        "image": "papers/2016-a-1-3ma-biphasic-current-stimulator-ic-with-active-charge-balancing-for-nerve-interfacing-applications/figures/figure_02.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Die micrograph of the nerve-stimulator IC fabricated in 0.5µm 2P/3M CMOS. V. CONCLUSION",
+        "image": "papers/2016-a-1-3ma-biphasic-current-stimulator-ic-with-active-charge-balancing-for-nerve-interfacing-applications/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Measured DAC INL and DNL.",
+        "image": "papers/2016-a-1-3ma-biphasic-current-stimulator-ic-with-active-charge-balancing-for-nerve-interfacing-applications/figures/figure_05.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Measured stimulator output current vs. output voltage for cathodic and anodic stimulus phases.",
+        "image": "papers/2016-a-1-3ma-biphasic-current-stimulator-ic-with-active-charge-balancing-for-nerve-interfacing-applications/figures/figure_06.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Measured performance of the active charge balancer.",
+        "image": "papers/2016-a-1-3ma-biphasic-current-stimulator-ic-with-active-charge-balancing-for-nerve-interfacing-applications/figures/figure_07.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2016-a-1-3ma-biphasic-current-stimulator-ic-with-active-charge-balancing-for-nerve-interfacing-applications/analysis.md",
+    "paper_md_path": "papers/2016-a-1-3ma-biphasic-current-stimulator-ic-with-active-charge-balancing-for-nerve-interfacing-applications/paper.md",
+    "pdf_path": "papers/2016-a-1-3ma-biphasic-current-stimulator-ic-with-active-charge-balancing-for-nerve-interfacing-applications/paper.pdf"
+  },
+  {
+    "slug": "2016-a-2-048-mb-s-full-duplex-free-space-optical-transceiver-ic-for-a-real-time-in-vivo-neurofeedback-mouse-experiment-under-social-interaction",
+    "title": "A 2.048 Mb/s Full-Duplex Free-Space Optical Transceiver IC for a Real-Time In Vivo Neurofeedback Mouse Experiment Under Social Interaction",
+    "authors": "Gunpil Hwang¹, Jong-Kwan Choi¹, Jaehyeok Yang¹, Sungmin Lim¹, Jae-Myoung Kim¹, Min-Gyu Choi¹, Dae-Shik Kim¹, Kiuk Gwak¹, Jinwoo Jeon¹, Hee Sup Shin², Il-Hwan Choi², Sol Park², Hyeon-Min Bae¹",
+    "affiliations": "¹KAIST, Daejeon, Korea; ²Institute for Basic Science (printed as \"Institue for Basic Science\"), Daejeon, Korea",
+    "publication": "2016 IEEE Symposium on VLSI Circuits Digest of Technical Papers",
+    "year": 2016,
+    "doi": "",
+    "tldr": "- Problem: Existing wireless brain-monitoring devices for animal studies either support only a single mouse or consume excessive power by allocating separate RF data transmission and visible-light behavior-tracking channels.\n- Method: A full-duplex free-space optical transceiver (TRX) IC in 0.18 µm 1P6M HV BCDMOS is mounted on a head-mounted module (HMM) powered by a 3 V CR2016 Li battery; it receives 16 kb/s 940 nm IR broadcast control/clock packets via a referenceless dual-loop CDR and reuses the mandatory 615 nm (690 nm in Fig. 1/6) visible behavior-tracking LED to transmit 2.048 Mb/s 2-bit Walsh-CDMA neural recording data from up to two mice simultaneously.\n- System integration: Includes an 8-channel neural recorder (tunable AC-coupled PGA with PMOS pseudo-resistors, 16 kS/s 8-bit single-slope ADC) and a 1-channel monophasic intracranial stimulator (charge-pump DC-DC boost from 3 V to 7 V, 20–90 µA MISC).\n- Main result: Achieves 2.048 Mb/s optical TX while consuming <90 µW for the optical TX circuitry (beyond the 1.8 mW intrinsic BT LED power, 1.89 mW total), error-free transmission (BER < 10⁻⁷) in the chamber center (0°–45° tilt) and corner (<30° tilt), and 0.7–1.3 dBm optical power reduction at BER = 10⁻⁶ using an aspheric lens at >30° corner tilt.",
+    "structured_digest": {
+      "problem": "Existing wireless brain-monitoring devices for animal studies either support only a single mouse or consume excessive power by allocating separate RF data transmission and visible-light behavior-tracking channels.",
+      "method": "A full-duplex free-space optical transceiver (TRX) IC in 0.18 µm 1P6M HV BCDMOS is mounted on a head-mounted module (HMM) powered by a 3 V CR2016 Li battery; it receives 16 kb/s 940 nm IR broadcast control/clock packets via a referenceless dual-loop CDR and reuses the mandatory 615 nm (690 nm in Fig. 1/6) visible behavior-tracking LED to transmit 2.048 Mb/s 2-bit Walsh-CDMA neural recording data from up to two mice simultaneously.\n- System integration: Includes an 8-channel neural recorder (tunable AC-coupled PGA with PMOS pseudo-resistors, 16 kS/s 8-bit single-slope ADC) and a 1-channel monophasic intracranial stimulator (charge-pump DC-DC boost from 3 V to 7 V, 20–90 µA MISC).",
+      "result": "Achieves 2.048 Mb/s optical TX while consuming <90 µW for the optical TX circuitry (beyond the 1.8 mW intrinsic BT LED power, 1.89 mW total), error-free transmission (BER < 10⁻⁷) in the chamber center (0°–45° tilt) and corner (<30° tilt), and 0.7–1.3 dBm optical power reduction at BER = 10⁻⁶ using an aspheric lens at >30° corner tilt.",
+      "significance": "- First free-space optical transceiver IC for real-time in vivo neurofeedback experiments with multiple mice under social interaction.\n- Reuse of a mandatory visible behavior-tracking LED for 2.048 Mb/s CDMA-modulated neural data transmission, achieving <90 µW optical TX circuit power.\n- Full-duplex optical architecture combining a 940 nm IR broadcast downlink (with referenceless dual-loop CDR for multi-mouse clock synchronization) and a visible-light CDMA uplink."
+    },
+    "archetype": {
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
+    },
+    "technology": "0.18 µm HV BCDMOS",
+    "voltage_compliance": "Bounded by supply (3 V)",
+    "supply_voltage": "3 V Battery",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "8",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "2.6 mm × 1.7 mm (4",
+    "standby_power": "90 µW",
+    "validation_model": "In-Vivo Biological",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "2",
+        "caption": "Operational block diagram of a free-space optical TRX. Neural Recorder",
+        "image": "papers/2016-a-2-048-mb-s-full-duplex-free-space-optical-transceiver-ic-for-a-real-time-in-vivo-neurofeedback-mouse-experiment-under-social-interaction/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Operational block diagram of a neural recorder and stimulator.",
+        "image": "papers/2016-a-2-048-mb-s-full-duplex-free-space-optical-transceiver-ic-for-a-real-time-in-vivo-neurofeedback-mouse-experiment-under-social-interaction/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Measurement results of free-space optical communication.",
+        "image": "papers/2016-a-2-048-mb-s-full-duplex-free-space-optical-transceiver-ic-for-a-real-time-in-vivo-neurofeedback-mouse-experiment-under-social-interaction/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Measurement results of the proposed IC.",
+        "image": "papers/2016-a-2-048-mb-s-full-duplex-free-space-optical-transceiver-ic-for-a-real-time-in-vivo-neurofeedback-mouse-experiment-under-social-interaction/figures/figure_05.png"
+      },
+      {
+        "figure_number": "1",
+        "caption": "Architecture of in vivo NFB system under social behavior using free-space optical communication.",
+        "image": "papers/2016-a-2-048-mb-s-full-duplex-free-space-optical-transceiver-ic-for-a-real-time-in-vivo-neurofeedback-mouse-experiment-under-social-interaction/figures/figure_01.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Chip microphotograph and performance comparison table.",
+        "image": "papers/2016-a-2-048-mb-s-full-duplex-free-space-optical-transceiver-ic-for-a-real-time-in-vivo-neurofeedback-mouse-experiment-under-social-interaction/figures/figure_06.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2016-a-2-048-mb-s-full-duplex-free-space-optical-transceiver-ic-for-a-real-time-in-vivo-neurofeedback-mouse-experiment-under-social-interaction/analysis.md",
+    "paper_md_path": "papers/2016-a-2-048-mb-s-full-duplex-free-space-optical-transceiver-ic-for-a-real-time-in-vivo-neurofeedback-mouse-experiment-under-social-interaction/paper.md",
+    "pdf_path": "papers/2016-a-2-048-mb-s-full-duplex-free-space-optical-transceiver-ic-for-a-real-time-in-vivo-neurofeedback-mouse-experiment-under-social-interaction/paper.pdf"
+  },
+  {
     "slug": "2016-a-bidirectional-neural-interface-cmos-analog-front-end-ic-with-embedded-isolation-switch-for-implantable-devices",
     "title": "A Bidirectional Neural Interface CMOS Analog Front-End IC with Embedded Isolation Switch for Implantable Devices",
     "authors": "Alfian Abdi and Hyouk-Kyu Cha",
@@ -18468,6 +18732,98 @@
     "analysis_path": "papers/2016-a-bidirectional-neural-interface-cmos-analog-front-end-ic-with-embedded-isolation-switch-for-implantable-devices/analysis.md",
     "paper_md_path": "papers/2016-a-bidirectional-neural-interface-cmos-analog-front-end-ic-with-embedded-isolation-switch-for-implantable-devices/paper.md",
     "pdf_path": "papers/2016-a-bidirectional-neural-interface-cmos-analog-front-end-ic-with-embedded-isolation-switch-for-implantable-devices/paper.pdf"
+  },
+  {
+    "slug": "2016-a-bidirectional-neural-interface-featuring-a-tunable-recorder-and-electrode-impedance-estimation",
+    "title": "A bidirectional neural interface featuring a tunable recorder and electrode impedance estimation",
+    "authors": "Michael Haas, Jens Anders, Maurits Ortmanns",
+    "affiliations": "Institute of Microelectronics, University of Ulm, Ulm, Germany",
+    "publication": "IEEE Biomedical Circuits and Systems Conference (BioCAS)",
+    "year": 2016,
+    "doi": "10.1109/BioCAS.2016.7833809",
+    "tldr": "- Presents a single-channel bidirectional neural interface in 180 nm HV CMOS combining a high-voltage ($\\pm 8\\ \\text{V}$ compliance) current-controlled stimulator [3] with a tunable low-noise neural recorder and online electrode impedance estimation.\n- Uses a 3-bit switched-capacitor (SC) serial DAC ($0$–$300\\ \\text{mV}$, $4.3\\ \\mu\\text{W}$ at $1\\ \\text{MHz}$) and unity-gain buffers to bias MOS-bipolar pseudo-resistors, achieving logarithmic tuning of the lower cut-off frequency $f_c$ from $15\\ \\text{mHz}$ to $70\\ \\text{Hz}$ without in-band switching artifacts ($>80\\ \\text{dB}$ SFDR).\n- Adds a $0\\ \\text{dB}$ low-gain mode in the LNA (disconnecting $15\\ \\text{pF}$ input capacitors, leaving $C_{low} = C_f = 150\\ \\text{fF}$) and an on-chip $300\\ \\text{mV}$ pulse generator to characterize the channel transfer function $H_{LNA}(s)$ and estimate electrode parameters ($C_{DL}$, $R_S$) online using the stimulator's $32\\ \\mu\\text{A}$ anodic pulse.\n- Simulated total channel power is $58\\ \\mu\\text{W}$ ($11\\ \\mu\\text{W}$ in the tunable LNA), input-referred noise is $3.2\\ \\mu\\text{V}_{\\text{rms}}$ ($70\\ \\text{Hz}$–$7.5\\ \\text{kHz}$) to $4.5\\ \\mu\\text{V}_{\\text{rms}}$ ($0.1\\ \\text{Hz}$–$7.5\\ \\text{kHz}$), and electrode impedance estimation achieves $\\pm 15\\%$ simulated accuracy up to $30\\ \\text{k}\\Omega$.",
+    "structured_digest": {
+      "problem": "Implantable closed-loop bidirectional neural interfaces must record neural activity (both low-frequency Local Field Potentials, LFPs, and high-frequency Action Potentials, APs) and deliver functional electrical stimulation (FES) at the same electrode site. AC-coupled neural amplifiers rely on MOS-bipolar pseudo-resistors to achieve sub-Hertz lower cut-off frequencies $f_c$ while blocking large electrode-tissue DC offsets, but pseudo-resistor values vary strongly with process variations.",
+      "method": "- **3-bit SC Serial DAC (Fig. 2):** Generates four equal, reference-free floating output voltages $V_{DAC1}$–$V_{DAC4}$ between $0\\ \\text{V}$ and $300\\ \\text{mV}$ using a $1\\ \\text{MHz}$ clock ($200\\ \\text{kHz}$ update rate). It consumes $4.3\\ \\mu\\text{W}$ dynamic power and can be switched off (reducing power to leakage) when tuning is not required.",
+      "result": "- **Tuning range & noise:** $f_c$ tunes logarithmically from $15\\ \\text{mHz}$ (DAC off) to $70\\ \\text{Hz}$ ($\\text{DAC}_{in} = 111_2$) with $40\\ \\text{dB}$ high-gain-mode passband gain (Fig. 5). Input-referred noise is $3.2\\ \\mu\\text{V}_{\\text{rms}}$ ($70\\ \\text{Hz}$–$7.5\\ \\text{kHz}$) to $4.5\\ \\mu\\text{V}_{\\text{rms}}$ ($0.1\\ \\text{Hz}$–$7.5\\ \\text{kHz}$).",
+      "significance": "- A 3-bit serial SC DAC generating four floating, reference-free output voltages ($0$–$300\\ \\text{mV}$) with $4.3\\ \\mu\\text{W}$ dynamic power (zero static power when off) to bias MOS-bipolar pseudo-resistors for logarithmic $f_c$ tuning ($15\\ \\text{mHz}$–$70\\ \\text{Hz}$).\n- Unity-gain buffering of the pseudo-resistor midpoint to decouple its high impedance from the DAC output capacitors, avoiding slow transient settling."
+    },
+    "archetype": {
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
+    },
+    "technology": "180 nm HV CMOS",
+    "voltage_compliance": "± 8 V",
+    "supply_voltage": "Not reported",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "58 µW per channel",
+    "validation_model": "Bench Electrical (Dummy Load)",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Bidirectional, neural interface, featuring an independent CurrentControlled Stimulator and a low noise recorder for each channel",
+        "image": "papers/2016-a-bidirectional-neural-interface-featuring-a-tunable-recorder-and-electrode-impedance-estimation/figures/figure_01.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Tuneable, neural recorder utilizing theSC DAC output voltage",
+        "image": "papers/2016-a-bidirectional-neural-interface-featuring-a-tunable-recorder-and-electrode-impedance-estimation/figures/figure_03.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "SC serial DAC with four equal, ﬂoating output voltages and the associated timing diagram",
+        "image": "papers/2016-a-bidirectional-neural-interface-featuring-a-tunable-recorder-and-electrode-impedance-estimation/figures/figure_02.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Block level diagram of the tunable, neural recorder",
+        "image": "papers/2016-a-bidirectional-neural-interface-featuring-a-tunable-recorder-and-electrode-impedance-estimation/figures/figure_04.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "TF of the LNA and AAF in low gain and high gain mode",
+        "image": "papers/2016-a-bidirectional-neural-interface-featuring-a-tunable-recorder-and-electrode-impedance-estimation/figures/figure_07.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Gain of the LNA followed by the AAF for different DAC values",
+        "image": "papers/2016-a-bidirectional-neural-interface-featuring-a-tunable-recorder-and-electrode-impedance-estimation/figures/figure_05.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "LNA with low gain mode and impulse source for channel character-ization",
+        "image": "papers/2016-a-bidirectional-neural-interface-featuring-a-tunable-recorder-and-electrode-impedance-estimation/figures/figure_06.png"
+      },
+      {
+        "figure_number": "10",
+        "caption": "Estimated and ideal TF of the simpliﬁed electrode modelto eq. (4) and eq. (5) should be chosen in the frequency rangeof 10 Hz to 10 kHz. Evaluating |Hel(f)| at f1 = 50 Hz andf2 = 5 kHz results in CDL,est = 284 nF and...",
+        "image": "papers/2016-a-bidirectional-neural-interface-featuring-a-tunable-recorder-and-electrode-impedance-estimation/figures/figure_10.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "Layout of the tunable LNAThe design and layout of the single channel prototype hasbeen done in a 180 nm HV-CMOS process and is currentlymanufactured. One recorder channel occupies an area of715 µm x 340 µm and the sti...",
+        "image": "papers/2016-a-bidirectional-neural-interface-featuring-a-tunable-recorder-and-electrode-impedance-estimation/figures/figure_08.png"
+      },
+      {
+        "figure_number": "9",
+        "caption": "Output spectrum of the tunable recorder channel, with fc = 2 HzThe shown spectrum shows no artifacts from the tuning ofthe ﬁrst stage and the harmonics are more than 80 dB belowthe signal. This coincides with previous...",
+        "image": "papers/2016-a-bidirectional-neural-interface-featuring-a-tunable-recorder-and-electrode-impedance-estimation/figures/figure_09.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2016-a-bidirectional-neural-interface-featuring-a-tunable-recorder-and-electrode-impedance-estimation/analysis.md",
+    "paper_md_path": "papers/2016-a-bidirectional-neural-interface-featuring-a-tunable-recorder-and-electrode-impedance-estimation/paper.md",
+    "pdf_path": "papers/2016-a-bidirectional-neural-interface-featuring-a-tunable-recorder-and-electrode-impedance-estimation/paper.pdf"
   },
   {
     "slug": "2016-a-bidirectional-neural-interface-ic-with-chopper-stabilized-bioadc-array-and-charge-balanced-stimulator",
@@ -18608,6 +18964,90 @@
     "analysis_path": "papers/2016-a-bidirectional-neural-interface-ic-with-chopper-stabilized-bioadc-array-and-charge-balanced-stimulator/analysis.md",
     "paper_md_path": "papers/2016-a-bidirectional-neural-interface-ic-with-chopper-stabilized-bioadc-array-and-charge-balanced-stimulator/paper.md",
     "pdf_path": "papers/2016-a-bidirectional-neural-interface-ic-with-chopper-stabilized-bioadc-array-and-charge-balanced-stimulator/paper.pdf"
+  },
+  {
+    "slug": "2016-a-bidirectional-neural-interface-ic-with-high-voltage-compliance-and-spectral-separation",
+    "title": "A Bidirectional Neural Interface IC with High Voltage Compliance and Spectral Separation",
+    "authors": "Michael Haas, Ulrich Bihr, Jens Anders, Maurits Ortmanns",
+    "affiliations": "Institute of Microelectronics, University of Ulm, Ulm, Germany",
+    "publication": "2016 IEEE International Symposium on Circuits and Systems (ISCAS)",
+    "year": 2016,
+    "doi": "10.1109/ISCAS.2016.7539160",
+    "tldr": "- Presents a time-multiplexed bidirectional neural interface analog front-end (AFE) channel in standard 0.18 µm HV CMOS combining a ±9 V high-voltage (HV) current stimulator and a 3 V low-voltage (LV) neural recorder on the same electrode.\n- Uses an isolated deep n-well for all LV recorder and stimulator control/DAC circuitry (0 V to 3 V domain referenced at 9 V above the -9 V substrate) to eliminate bulky level shifters for digital setup, control, and recorded data.\n- Achieves ±10 mA maximum stimulation current (50 dB dynamic range via 5-bit IDAC + 1/2/5/10x variable-gain mirror) with ±8.2 V (16.4 Vpp) voltage compliance using gain-boosted, deep-triode regulated output mirrors.\n- Separates local field potentials (LFPs) and action potentials (APs) actively in the LV recorder via a capacitive-feedback LNA followed by a two-path switched-capacitor (SC) low-pass/band-pass filter, consuming 51.4 µW (52 µW nominal) per channel with 2.5 µVrms (LFP) and 3.1 µVrms (AP) simulated input-referred noise.\n- Fabricated 4-channel prototype occupies 0.378 mm² per channel (700 µm × 540 µm); all reported electrical results are post-layout/circuit simulations.",
+    "structured_digest": {
+      "problem": "Closed-loop neural prostheses and neurophysiological studies require time-multiplexed electrical stimulation and low-noise neural recording on the same electrode. However, electrical stimulation demands high voltage compliance (up to ±8–9 V) and large currents (milliampere range) to overcome high electrode-tissue impedances, whereas neural recording requires low-noise, power-efficient amplification of microvolt-level signals (LFPs and APs) using low-voltage (LV) CMOS devices.",
+      "method": "- Each channel integrates an independent HV current stimulator (`V_DDH = +9 V`, `V_sub = -9 V`) and an LV neural recorder (`+3 V` / `0 V`) sharing a single electrode.\n- A HV PMOS transistor (`MP5`, `Φ_rec,HV`) acts as a blanking/protection switch: open during stimulation to isolate the LV recorder from ±9 V excursions, and closed during recording while the stimulator output stages are shut off (high output impedance).",
+      "result": "- Stimulator Performance (Simulated):\n- Maximum current: `±10 mA` with `50 dB` dynamic range (5-bit IDAC + 1/2/5/10× gain).\n- Voltage compliance: `±8.2 V` (`16.4 V` total) from `±9 V` supply at full `10 mA` load (<10% supply headroom loss).\n- Power: `< 1 µW` standby, `67 µW` active (0 mA output).",
+      "significance": "- Fully integrated, 4-channel bidirectional neural interface AFE in `0.18 µm` HV CMOS combining a `±10 mA`, `±8.2 V`-compliant HV current stimulator and an LV spectral-separating neural recorder on the same electrode.\n- Isolated deep n-well (`0 V / +3 V`) partitioning centered within a symmetrical `±9 V` HV supply, eliminating bulky level shifters for digital control and recorded data."
+    },
+    "archetype": {
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
+    },
+    "technology": "0.18µm CMOS",
+    "voltage_compliance": "16.4 V",
+    "supply_voltage": "3.3 V/18 V",
+    "max_current": "±10 mA",
+    "efficiency": "Not reported",
+    "num_channels": "4",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "0.378 mm²` per channel",
+    "standby_power": "52 µW",
+    "validation_model": "In-Vivo Biological",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Concept of a 32-channel, bidirectional neural interface.",
+        "image": "papers/2016-a-bidirectional-neural-interface-ic-with-high-voltage-compliance-and-spectral-separation/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Block diagram of a single recorder/stimulator channel",
+        "image": "papers/2016-a-bidirectional-neural-interface-ic-with-high-voltage-compliance-and-spectral-separation/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Schematic of the high voltage stimulator with the working electrode model",
+        "image": "papers/2016-a-bidirectional-neural-interface-ic-with-high-voltage-compliance-and-spectral-separation/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "LV recorder with HV protection and passive discharging switch",
+        "image": "papers/2016-a-bidirectional-neural-interface-ic-with-high-voltage-compliance-and-spectral-separation/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Layout of the prototype",
+        "image": "papers/2016-a-bidirectional-neural-interface-ic-with-high-voltage-compliance-and-spectral-separation/figures/figure_05.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Relative mismatch of anodic and cathodic stimulation current",
+        "image": "papers/2016-a-bidirectional-neural-interface-ic-with-high-voltage-compliance-and-spectral-separation/figures/figure_06.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Biphasic current stimulation followed by recording phase. a) Currentinto the electrode model b) Electrode voltage c) LFP and AP signalC. Combined Recorder and Stimulator",
+        "image": "papers/2016-a-bidirectional-neural-interface-ic-with-high-voltage-compliance-and-spectral-separation/figures/figure_07.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": "I",
+        "caption": "PERFORMANCE COMPARED TO THE STATE OF THE ART",
+        "image": "papers/2016-a-bidirectional-neural-interface-ic-with-high-voltage-compliance-and-spectral-separation/tables/table_01.png",
+        "md_file": "papers/2016-a-bidirectional-neural-interface-ic-with-high-voltage-compliance-and-spectral-separation/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2016-a-bidirectional-neural-interface-ic-with-high-voltage-compliance-and-spectral-separation/analysis.md",
+    "paper_md_path": "papers/2016-a-bidirectional-neural-interface-ic-with-high-voltage-compliance-and-spectral-separation/paper.md",
+    "pdf_path": "papers/2016-a-bidirectional-neural-interface-ic-with-high-voltage-compliance-and-spectral-separation/paper.pdf"
   },
   {
     "slug": "2016-a-mixed-signal-vlsi-system-for-producing-temporally-adapting-intraspinal-microstimulation-patterns-for-locomotion",
