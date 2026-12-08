@@ -33622,6 +33622,95 @@
     "pdf_path": "papers/2021-an-implantable-bipolar-active-charge-balancing-circuit-with-six-adjustment-current-levels-for-facial-paralysis-patients/paper.pdf"
   },
   {
+    "slug": "2021-comparing-the-differences-in-brain-activities-and-neural-comodulations-associated-with-motion-sickness-between-drivers-and-passengers",
+    "title": "Comparing the Differences in Brain Activities and Neural Comodulations Associated With Motion Sickness Between Drivers and Passengers",
+    "authors": "Kuan-Chih Huang, Alka Rachel John, Tzyy-Ping Jung (Fellow, IEEE), Wen-Feng Tsai, Yi-Hsin Yu, and Chin-Teng Lin (Fellow, IEEE)",
+    "affiliations": "Kuan-Chih Huang, Wen-Feng Tsai, Yi-Hsin Yu: Brain Research Center, Dept. of Electrical and Computer Engineering, National Yang Ming Chiao Tung University, Hsinchu 30010, Taiwan; Alka Rachel John: Faculty of Engineering and IT, Australian Artificial Intelligence Institute, University of Technology Sydney, Ultimo, NSW 2007, Australia; Tzyy-Ping Jung: Swartz Center for Computational Neuroscience, Institute for Neural Computation, University of California San Diego, La Jolla, CA 92093, USA; Chin-Teng Lin: Faculty of Engineering and IT, Australian Artificial Intelligence Institute, University of Technology Sydney, Ultimo, NSW 2007, Australia & Brain Research Center, Dept. of Electrical and Computer Engineering, National Yang Ming Chiao Tung University, Hsinchu 30010, Taiwan",
+    "publication": "IEEE Transactions on Neural Systems and Rehabilitation Engineering (TNSRE)",
+    "year": 2021,
+    "doi": "10.1109/TNSRE.2021.3092876",
+    "tldr": "- **Problem:** While passengers are well known to suffer more severe motion sickness (MS) than drivers, prior driver-vs-passenger studies relied on subjective questionnaires (e.g., SSQ) without comparing underlying brain dynamics or multi-region neural comodulations.\n- **Method:** Eighteen yoked pairs of participants completed a 50-min VR + 6-DOF motion-platform driving task (5-min straight baseline, 40-min winding road, 5-min straight recovery) twice (once as driver, once as passenger) with synchronous 64-channel EEG and continuous 0–9 MS ratings, analyzed via ICA, time-frequency PSD, and Independent Modulator Analysis (IMA).\n- **Main results:** Passengers reported significantly higher MS levels than drivers after ~2150 s; alpha-band (8–12 Hz) power increased with MS level in both roles, but passengers exhibited significantly greater alpha augmentation in left motor, right motor, parietal, frontal, and occipital midline components, and significantly stronger alpha independent modulator (IM) activation at high MS ($p < 0.05$).\n- **Significance:** Alpha-band IM activation covaries with MS across distributed cortical regions ($r = 0.52 \\pm 0.22$ in passengers, $r = 0.50 \\pm 0.20$ in drivers in Table I) and peaks prior to maximal MS, offering a neurophysiological marker of sensory conflict demand and postural instability.",
+    "structured_digest": {
+      "problem": "While passengers are well known to suffer more severe motion sickness (MS) than drivers, prior driver-vs-passenger studies relied on subjective questionnaires (e.g., SSQ) without comparing underlying brain dynamics or multi-region neural comodulations.",
+      "method": "Eighteen yoked pairs of participants completed a 50-min VR + 6-DOF motion-platform driving task (5-min straight baseline, 40-min winding road, 5-min straight recovery) twice (once as driver, once as passenger) with synchronous 64-channel EEG and continuous 0–9 MS ratings, analyzed via ICA, time-frequency PSD, and Independent Modulator Analysis (IMA).",
+      "result": "Passengers reported significantly higher MS levels than drivers after ~2150 s; alpha-band (8–12 Hz) power increased with MS level in both roles, but passengers exhibited significantly greater alpha augmentation in left motor, right motor, parietal, frontal, and occipital midline components, and significantly stronger alpha independent modulator (IM) activation at high MS ($p < 0.05$).",
+      "significance": "Alpha-band IM activation covaries with MS across distributed cortical regions ($r = 0.52 \\pm 0.22$ in passengers, $r = 0.50 \\pm 0.20$ in drivers in Table I) and peaks prior to maximal MS, offering a neurophysiological marker of sensory conflict demand and postural instability."
+    },
+    "archetype": {
+      "id": "ccs",
+      "name": "Current-Controlled Stimulator (CCS)",
+      "badge": "Current-Mode",
+      "color": "#3b82f6",
+      "description": "Current-DAC or current-source output stages delivering programmable biphasic/monophasic rectangular current pulses with active or passive charge balancing."
+    },
+    "technology": "CMOS (Integrated Circuit)",
+    "voltage_compliance": "Not reported",
+    "supply_voltage": "Not reported",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "64",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "In-Vivo Biological",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Experimental scene. (a) a straight road and (b) a winding road and(c) the experimental paradigm. The experiment initially has ﬁve minuteson the initial straight road, which will be considered as the baseline. Then,mot...",
+        "image": "papers/2021-comparing-the-differences-in-brain-activities-and-neural-comodulations-associated-with-motion-sickness-between-drivers-and-passengers/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "The average trend and the distribution in subjective motionsickness level during the experiment. The red and green curves indicatethe mean subjective motion sickness felt by passengers and drivers,respectively. The re...",
+        "image": "papers/2021-comparing-the-differences-in-brain-activities-and-neural-comodulations-associated-with-motion-sickness-between-drivers-and-passengers/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Time course of the level of reported motion sickness and spectralpower variations. A subject’s reported level of motion sickness is shownin the top panel. The time-frequency responses relative to the baselinecondition...",
+        "image": "papers/2021-comparing-the-differences-in-brain-activities-and-neural-comodulations-associated-with-motion-sickness-between-drivers-and-passengers/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Averaged alpha power and standard deviation with changes inMS levels (0 to 9) in the passenger and driver for the ﬁve components.(a) The averaged changes in MS levels in the passengers (red curve) andthe drivers (gree...",
+        "image": "papers/2021-comparing-the-differences-in-brain-activities-and-neural-comodulations-associated-with-motion-sickness-between-drivers-and-passengers/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Comparison of IC’s power spectra of the passengers and the drivers under different levels of motion sickness. The mean power spectra oflow, medium, and high sickness levels are shown in green, blue, and red curves, re...",
+        "image": "papers/2021-comparing-the-differences-in-brain-activities-and-neural-comodulations-associated-with-motion-sickness-between-drivers-and-passengers/figures/figure_05.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "Activations in the alpha IMs in passengers and drivers. Theblue bars represent the driver group, and the orange bars represent thepassenger group (Wilcoxon rank-sum test, p <.05).",
+        "image": "papers/2021-comparing-the-differences-in-brain-activities-and-neural-comodulations-associated-with-motion-sickness-between-drivers-and-passengers/figures/figure_08.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "A representative subject’s estimated independent modulatorprocesses as (a) the driver and (b) the passenger during the motionsickness study. The relative weight of projection from each independentmodulator to differen...",
+        "image": "papers/2021-comparing-the-differences-in-brain-activities-and-neural-comodulations-associated-with-motion-sickness-between-drivers-and-passengers/figures/figure_06.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Dynamics of MS and IM in drivers and passengers (Subjects 12and 17). The top panel shows the time series of reported MS levels.The bottom panel shows the time course alpha modulator activationassociated with MS.",
+        "image": "papers/2021-comparing-the-differences-in-brain-activities-and-neural-comodulations-associated-with-motion-sickness-between-drivers-and-passengers/figures/figure_07.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": "I",
+        "caption": "CORRELATION COEFFICIENTS BETWEEN THE TIME COURSES OF SPECTRA OF IM AND THE MOTION SICKNESS LEVELS",
+        "image": "papers/2021-comparing-the-differences-in-brain-activities-and-neural-comodulations-associated-with-motion-sickness-between-drivers-and-passengers/tables/table_01.png",
+        "md_file": "papers/2021-comparing-the-differences-in-brain-activities-and-neural-comodulations-associated-with-motion-sickness-between-drivers-and-passengers/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2021-comparing-the-differences-in-brain-activities-and-neural-comodulations-associated-with-motion-sickness-between-drivers-and-passengers/analysis.md",
+    "paper_md_path": "papers/2021-comparing-the-differences-in-brain-activities-and-neural-comodulations-associated-with-motion-sickness-between-drivers-and-passengers/paper.md",
+    "pdf_path": "papers/2021-comparing-the-differences-in-brain-activities-and-neural-comodulations-associated-with-motion-sickness-between-drivers-and-passengers/paper.pdf"
+  },
+  {
     "slug": "2021-design-of-an-exponential-current-generator-for-neural-stimulation",
     "title": "Design of an Exponential Current Generator for Neural Stimulation",
     "authors": "Juzhe Li, Xu Liu, Peiyuan Wan, and Zhijie Chen",
@@ -33682,6 +33771,400 @@
     "analysis_path": "papers/2021-design-of-an-exponential-current-generator-for-neural-stimulation/analysis.md",
     "paper_md_path": "papers/2021-design-of-an-exponential-current-generator-for-neural-stimulation/paper.md",
     "pdf_path": "papers/2021-design-of-an-exponential-current-generator-for-neural-stimulation/paper.pdf"
+  },
+  {
+    "slug": "2021-dual-output-regulating-rectifier-for-an-implantable-neural-interface",
+    "title": "Dual Output Regulating Rectifier for an Implantable Neural Interface",
+    "authors": "Noora Almarri, Dai Jiang, Andreas Demosthenous",
+    "affiliations": "Department of Electronic and Electrical Engineering, University College London, Torrington Place, WC1E 7JE, UK",
+    "publication": "2021 28th IEEE International Conference on Electronics, Circuits, and Systems (ICECS)",
+    "year": 2021,
+    "doi": "10.1109/ICECS53924.2021.9665613",
+    "tldr": "- **Problem:** Multi-functional implantable neural interfaces require multiple regulated DC supply rails (low-voltage logic/recording and high-voltage stimulation) from a single inductive wireless power transfer (WPT) link without bulky batteries, off-chip inductors, or power-hungry cascaded LDOs.\n- **Method:** A single-stage dual-output active regulating rectifier in 180-nm CMOS combining pulse-width modulation (PWM) and pulse-frequency modulation (PFM) with adaptive pMOS sizing (`2x`, `4x`, `6x`) and adaptive body biasing (ABB) generates regulated 1.8 V and 3.3 V rails from a 13.56 MHz, 3.5 $\\text{V}_\\text{p}$ AC input, feeding a 3-stage adiabatic latch charge pump (CP) with virtual-ground charge recycling and a 20 MHz two-phase non-overlapping clock generator to produce 12 V for stimulation.\n- **Main Results:** Simulations in 180-nm CMOS demonstrate 94.3% peak voltage conversion efficiency (VCE) and 82.3% peak power conversion efficiency (PCE) at 40.5 mW total output power for the dual-output regulating rectifier, and 92.9% peak PCE at 102 $\\mu\\text{A}$ output current for the adiabatic CP with 60 pF total on-chip capacitance.\n- **Why It Matters:** Eliminates intermediate off-chip capacitors and cascaded LDOs while halving capacitive charging energy in the high-voltage stimulator supply via adiabatic charge recycling.",
+    "structured_digest": {
+      "problem": "Multi-functional implantable neural interfaces require multiple regulated DC supply rails (low-voltage logic/recording and high-voltage stimulation) from a single inductive wireless power transfer (WPT) link without bulky batteries, off-chip inductors, or power-hungry cascaded LDOs.",
+      "method": "A single-stage dual-output active regulating rectifier in 180-nm CMOS combining pulse-width modulation (PWM) and pulse-frequency modulation (PFM) with adaptive pMOS sizing (`2x`, `4x`, `6x`) and adaptive body biasing (ABB) generates regulated 1.8 V and 3.3 V rails from a 13.56 MHz, 3.5 $\\text{V}_\\text{p}$ AC input, feeding a 3-stage adiabatic latch charge pump (CP) with virtual-ground charge recycling and a 20 MHz two-phase non-overlapping clock generator to produce 12 V for stimulation.",
+      "result": "Simulations in 180-nm CMOS demonstrate 94.3% peak voltage conversion efficiency (VCE) and 82.3% peak power conversion efficiency (PCE) at 40.5 mW total output power for the dual-output regulating rectifier, and 92.9% peak PCE at 102 $\\mu\\text{A}$ output current for the adiabatic CP with 60 pF total on-chip capacitance.\n- **Why It Matters:** Eliminates intermediate off-chip capacitors and cascaded LDOs while halving capacitive charging energy in the high-voltage stimulator supply via adiabatic charge recycling.",
+      "significance": "- Design of an integrated single-stage dual-output active regulating rectifier in 180-nm CMOS using combined PWM and PFM feedback loops, adaptive pMOS sizing (`2x`, `4x`, `6x`), and adaptive body biasing (ABB) to generate regulated 1.8 V and 3.3 V rails from a 13.56 MHz, 3.5 $\\text{V}_\\text{p}$ AC input."
+    },
+    "archetype": {
+      "id": "dvs",
+      "name": "Dynamic Voltage Supply & Adiabatic (DVS)",
+      "badge": "Adiabatic / DVS",
+      "color": "#10b981",
+      "description": "Dynamic voltage scaling, inductive boost/buck tracking, or resonant switched-capacitor supplies tracking electrode polarization to minimize transistor dropout."
+    },
+    "technology": "0.18 µm CMOS",
+    "voltage_compliance": "Not reported",
+    "supply_voltage": "Not reported",
+    "max_current": "102 µA",
+    "efficiency": "82.3 %",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "Bench Electrical (Dummy Load)",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Proposed power system design of a neural interface.",
+        "image": "papers/2021-dual-output-regulating-rectifier-for-an-implantable-neural-interface/figures/figure_01.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "The design principal topology with the regulation principle. Resistors implemented with diode connected nMOS transistors.",
+        "image": "papers/2021-dual-output-regulating-rectifier-for-an-implantable-neural-interface/figures/figure_03.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Design of the proposed dual output regulating rectifier with controller topology for generating 1.8 V and 3.3 V outputs. The ‘2x, 4x, 6x’ refer to transistor sizes.",
+        "image": "papers/2021-dual-output-regulating-rectifier-for-an-implantable-neural-interface/figures/figure_02.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Proposed three stage adiabatic charge pump with dynamic body biasing.",
+        "image": "papers/2021-dual-output-regulating-rectifier-for-an-implantable-neural-interface/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Clock generator operating at 20 MHz for the adiabatic charge.",
+        "image": "papers/2021-dual-output-regulating-rectifier-for-an-implantable-neural-interface/figures/figure_05.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Simulated performance of the regulating rectifier showing the rectified 3.5 Vp sinusoidal voltage input and the two voltage outputs of 1.8 V nominal (load 200 W) and 3.3 V nominal (load 1 kW).",
+        "image": "papers/2021-dual-output-regulating-rectifier-for-an-implantable-neural-interface/figures/figure_06.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Simulated startup performances of the VCE of the 3.3 V regulating rectifier for a range of inputs.",
+        "image": "papers/2021-dual-output-regulating-rectifier-for-an-implantable-neural-interface/figures/figure_07.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "Simulated output voltage response of the proposed adiabatic charge pump, Vin = 3.3 V and Rload = 50 𝑘𝛺 at 90 us.",
+        "image": "papers/2021-dual-output-regulating-rectifier-for-an-implantable-neural-interface/figures/figure_08.png"
+      },
+      {
+        "figure_number": "9",
+        "caption": "The output characteristics of the charge pumps as a function of the output current comparing proposed charge pump with conventional latch.",
+        "image": "papers/2021-dual-output-regulating-rectifier-for-an-implantable-neural-interface/figures/figure_09.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": "I",
+        "caption": "Comparison with Other Work.",
+        "image": "papers/2021-dual-output-regulating-rectifier-for-an-implantable-neural-interface/tables/table_01.png",
+        "md_file": "papers/2021-dual-output-regulating-rectifier-for-an-implantable-neural-interface/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2021-dual-output-regulating-rectifier-for-an-implantable-neural-interface/analysis.md",
+    "paper_md_path": "papers/2021-dual-output-regulating-rectifier-for-an-implantable-neural-interface/paper.md",
+    "pdf_path": "papers/2021-dual-output-regulating-rectifier-for-an-implantable-neural-interface/paper.pdf"
+  },
+  {
+    "slug": "2021-electrical-characterization-of-the-tongue-and-the-soft-palate-using-lumped-element-model-for-intraoral-neuromodulation",
+    "title": "Electrical Characterization of the Tongue and the Soft Palate Using Lumped-Element Model for Intraoral Neuromodulation",
+    "authors": "Beomhee Park, Saurabh Biswas, and Hangue Park",
+    "affiliations": "Department of Electrical and Computer Engineering, Texas A&M University, College Station, TX 77843, USA (B. Park, H. Park); Department of Biomedical Engineering, Texas A&M University, USA (S. Biswas)",
+    "publication": "IEEE Transactions on Biomedical Engineering (TBME)",
+    "year": 2021,
+    "doi": "10.1109/TBME.2021.3070867",
+    "tldr": "- **Problem:** Intraoral neuromodulation via electrical stimulation of the tongue and soft palate has strong therapeutic potential (swallowing, OSA, speech, migraine), but the electrode–oral-mucosa interface lacks a validated lumped-element circuit model for stimulator design and parameter selection.\n- **Method:** Fabricated customized Essix-type palatal retainers with three pairs of stainless-steel bipolar electrodes targeting the tongue tip (TT), lateral-inferior side of the tongue (TS), and anterolateral side of the soft palate (SP) in 4 healthy subjects; measured perception/discomfort thresholds (PT/DT at 25 and 100 Hz) and performed 1-ms current step-response impedance characterization fitted to R-C, R-C-R, and symmetric R-C-R-R-C models.\n- **Main Result:** Average PT/DT values were 0.18/1.31 mA (TT), 0.37/3.99 mA (TS), and 1.19/7.55 mA (SP); the symmetric R-C-R-R-C model achieved the highest curve-fitting accuracy ($R^2 = 0.993 \\pm 0.001$, $p < 0.001$) with overall average component values $R_P = 2.72\\text{ k}\\Omega$, $C_P = 45.25\\text{ nF}$, $R_S = 1.27\\text{ k}\\Omega$, $R_N = 22.09\\text{ G}\\Omega$, and $C_N = 53.00\\text{ nF}$.\n- **Why It Matters:** Provides circuit-level load models and safe/effective current-threshold bounds (0.1–3 mA) for designing miniaturized intraoral neural stimulators, demonstrating why constant-current stimulation is essential for consistent neuromodulation despite saliva-stabilized intra-subject contact impedance.",
+    "structured_digest": {
+      "problem": "Intraoral neuromodulation via electrical stimulation of the tongue and soft palate has strong therapeutic potential (swallowing, OSA, speech, migraine), but the electrode–oral-mucosa interface lacks a validated lumped-element circuit model for stimulator design and parameter selection.",
+      "method": "Fabricated customized Essix-type palatal retainers with three pairs of stainless-steel bipolar electrodes targeting the tongue tip (TT), lateral-inferior side of the tongue (TS), and anterolateral side of the soft palate (SP) in 4 healthy subjects; measured perception/discomfort thresholds (PT/DT at 25 and 100 Hz) and performed 1-ms current step-response impedance characterization fitted to R-C, R-C-R, and symmetric R-C-R-R-C models.",
+      "result": "Average PT/DT values were 0.18/1.31 mA (TT), 0.37/3.99 mA (TS), and 1.19/7.55 mA (SP); the symmetric R-C-R-R-C model achieved the highest curve-fitting accuracy ($R^2 = 0.993 \\pm 0.001$, $p < 0.001$) with overall average component values $R_P = 2.72\\text{ k}\\Omega$, $C_P = 45.25\\text{ nF}$, $R_S = 1.27\\text{ k}\\Omega$, $R_N = 22.09\\text{ G}\\Omega$, and $C_N = 53.00\\text{ nF}$.\n- **Why It Matters:** Provides circuit-level load models and safe/effective current-threshold bounds (0.1–3 mA) for designing miniaturized intraoral neural stimulators, demonstrating why constant-current stimulation is essential for consistent neuromodulation despite saliva-stabilized intra-subject contact impedance.",
+      "significance": "- Implemented a customized Essix-type palatal dental retainer with integrated bipolar stainless-steel electrodes and desktop VCCS electronics for intraoral stimulation and recording.\n- Measured perception and discomfort current thresholds (PT and DT) at 25 Hz and 100 Hz across three functionally important intraoral sites (TT, TS, SP)."
+    },
+    "archetype": {
+      "id": "ccs",
+      "name": "Current-Controlled Stimulator (CCS)",
+      "badge": "Current-Mode",
+      "color": "#3b82f6",
+      "description": "Current-DAC or current-source output stages delivering programmable biphasic/monophasic rectangular current pulses with active or passive charge balancing."
+    },
+    "technology": "Discrete / Board-Level PCB",
+    "voltage_compliance": "Not reported",
+    "supply_voltage": "Not reported",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "Bench Electrical (Dummy Load)",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "The four representative intraoral sensorimotor loop operation, where the tongue and the soft palate play an important role. Block diagramin the center shows the process of electrical characterization, and applications...",
+        "image": "papers/2021-electrical-characterization-of-the-tongue-and-the-soft-palate-using-lumped-element-model-for-intraoral-neuromodulation/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "(a) Physiological model of oral mucosa, with the simpliﬁedequivalent impedance circuit model for each layer and (b) Equivalentimpedance circuit model. E1 and E2 represent bipolar stainless-steelelectrodes attached ont...",
+        "image": "papers/2021-electrical-characterization-of-the-tongue-and-the-soft-palate-using-lumped-element-model-for-intraoral-neuromodulation/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "(a) Graphical description of the intraoral electrodes embeddedonto the retainer and tongue postures to measure the characteristicsof electrical interface onto the soft palate, the tongue tip, and thelateral-inferior s...",
+        "image": "papers/2021-electrical-characterization-of-the-tongue-and-the-soft-palate-using-lumped-element-model-for-intraoral-neuromodulation/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Measurement results of (a) perception threshold (PT) and (b)discomfort threshold (DT), for each of four subjects for three intraorallocations (TT, TS, and SP) for two stimulation frequencies (25 and 100Hz).",
+        "image": "papers/2021-electrical-characterization-of-the-tongue-and-the-soft-palate-using-lumped-element-model-for-intraoral-neuromodulation/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Exemplary measurement results (gray circles) and curve ﬁtting (dotted lines) results of lateral-inferior side of the tongue (TS) location withsubject #1, are shown. Dashed lines indicate the current input.",
+        "image": "papers/2021-electrical-characterization-of-the-tongue-and-the-soft-palate-using-lumped-element-model-for-intraoral-neuromodulation/figures/figure_05.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Extracted parameter values as a result of the curve ﬁtting with R-C-R-R-C model: (a) RP, (b) CP, (c) RS, (d) RN, and (e) CN for the equivalentcircuit model on three intraoral locations (TT, TS, and SP), obtained from...",
+        "image": "papers/2021-electrical-characterization-of-the-tongue-and-the-soft-palate-using-lumped-element-model-for-intraoral-neuromodulation/figures/figure_06.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "R2 values as a result of the curve ﬁtting, with (a) R-C model,(b) R-C-R model, and (c) R-C-R-R-C model. Values are represented asMean ± STE. ∗p<0.05.",
+        "image": "papers/2021-electrical-characterization-of-the-tongue-and-the-soft-palate-using-lumped-element-model-for-intraoral-neuromodulation/figures/figure_07.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": "I",
+        "caption": "TABLE OF MEASURED ELECTRICAL IMPEDANCE AND MEASUREMENTCONDITION, IN COMPARISON WITH OTHER R-C-R MODELS IN SKIN STUDIES",
+        "image": "papers/2021-electrical-characterization-of-the-tongue-and-the-soft-palate-using-lumped-element-model-for-intraoral-neuromodulation/tables/table_01.png",
+        "md_file": "papers/2021-electrical-characterization-of-the-tongue-and-the-soft-palate-using-lumped-element-model-for-intraoral-neuromodulation/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2021-electrical-characterization-of-the-tongue-and-the-soft-palate-using-lumped-element-model-for-intraoral-neuromodulation/analysis.md",
+    "paper_md_path": "papers/2021-electrical-characterization-of-the-tongue-and-the-soft-palate-using-lumped-element-model-for-intraoral-neuromodulation/paper.md",
+    "pdf_path": "papers/2021-electrical-characterization-of-the-tongue-and-the-soft-palate-using-lumped-element-model-for-intraoral-neuromodulation/paper.pdf"
+  },
+  {
+    "slug": "2021-inhibiting-spasticity-by-blocking-nerve-signal-conduction-in-rats-with-spinal-cord-transection",
+    "title": "Inhibiting Spasticity by Blocking Nerve Signal Conduction in Rats With Spinal Cord Transection",
+    "authors": "Jianjun Zhang, Guangwei Mao, Yunhua Feng, Bin Zhang, Baiyun Liu, Xiaoying Lü, and Zhigong Wang",
+    "affiliations": "State Key Laboratory of Bioelectronics, Southeast University, Nanjing 210009, China (J. Zhang, G. Mao, Y. Feng, X. Lü); Beijing Tiantan Hospital, Beijing 100070, China (B. Zhang, B. Liu); Institute of RF- & OE-ICs, Southeast University, Nanjing 210009, China (Z. Wang)",
+    "publication": "IEEE Transactions on Neural Systems and Rehabilitation Engineering (TNSRE)",
+    "year": 2021,
+    "doi": "10.1109/TNSRE.2021.3124530",
+    "tldr": "- Problem: Muscle spasticity affects 50%–60% of spinal cord injury (SCI) patients and 20%–40% of stroke patients, while existing pharmacological, surgical, and kilohertz high-frequency (HF) nerve-block treatments suffer from side effects, irreversibility, or onset firing.\n- Method: Established a lower-limb spasticity model in Sprague-Dawley rats via complete T9 spinal cord transection (verified 4 weeks post-op by H/M ratio and rate-dependent depression) and applied a monophasic inverted-triangle voltage blocking waveform (3–6 V, 100–300 ms) through an asymmetric transverse platinum electrode (5 mm × 6 mm anode, 0.5 mm wire cathode) on the sciatic nerve.\n- Main result: The spike-trapping nerve block (STNB) waveform reversibly suppressed gastrocnemius spastic EMG activity induced by Achilles tendon pressing without onset excitation; at 300 ms pulse width, effective blocking time scaled linearly from 66.3 ± 5.09 ms (3 V) to 156 ± 6 ms (6 V), and blocking efficiency reached 0.72 ± 0.04 (up to 73% reported in abstract/conclusion).\n- Significance: Demonstrates in-vivo feasibility of inhibiting lower-limb spasticity via spike-trapping nerve conduction block, while identifying charge-balanced biphasic waveforms and pathological-spike selectivity as key next steps for chronic clinical translation.",
+    "structured_digest": {
+      "problem": "Muscle spasticity affects 50%–60% of spinal cord injury (SCI) patients and 20%–40% of stroke patients, while existing pharmacological, surgical, and kilohertz high-frequency (HF) nerve-block treatments suffer from side effects, irreversibility, or onset firing.",
+      "method": "Established a lower-limb spasticity model in Sprague-Dawley rats via complete T9 spinal cord transection (verified 4 weeks post-op by H/M ratio and rate-dependent depression) and applied a monophasic inverted-triangle voltage blocking waveform (3–6 V, 100–300 ms) through an asymmetric transverse platinum electrode (5 mm × 6 mm anode, 0.5 mm wire cathode) on the sciatic nerve.",
+      "result": "The spike-trapping nerve block (STNB) waveform reversibly suppressed gastrocnemius spastic EMG activity induced by Achilles tendon pressing without onset excitation; at 300 ms pulse width, effective blocking time scaled linearly from 66.3 ± 5.09 ms (3 V) to 156 ± 6 ms (6 V), and blocking efficiency reached 0.72 ± 0.04 (up to 73% reported in abstract/conclusion).",
+      "significance": "Demonstrates in-vivo feasibility of inhibiting lower-limb spasticity via spike-trapping nerve conduction block, while identifying charge-balanced biphasic waveforms and pathological-spike selectivity as key next steps for chronic clinical translation."
+    },
+    "archetype": {
+      "id": "ccs",
+      "name": "Current-Controlled Stimulator (CCS)",
+      "badge": "Current-Mode",
+      "color": "#3b82f6",
+      "description": "Current-DAC or current-source output stages delivering programmable biphasic/monophasic rectangular current pulses with active or passive charge balancing."
+    },
+    "technology": "CMOS (Integrated Circuit)",
+    "voltage_compliance": "Not reported",
+    "supply_voltage": "Not reported",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "In-Vivo Biological",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "2",
+        "caption": "Schematic diagram of the experimental instrument connection.",
+        "image": "papers/2021-inhibiting-spasticity-by-blocking-nerve-signal-conduction-in-rats-with-spinal-cord-transection/figures/figure_02.png"
+      },
+      {
+        "figure_number": "1",
+        "caption": "Schematic diagram of the relative position of the electrodes andnerves.",
+        "image": "papers/2021-inhibiting-spasticity-by-blocking-nerve-signal-conduction-in-rats-with-spinal-cord-transection/figures/figure_01.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Schematic diagram of the blocking signal (the red line indicatesthe effective blocking time, not a ﬁxed value).",
+        "image": "papers/2021-inhibiting-spasticity-by-blocking-nerve-signal-conduction-in-rats-with-spinal-cord-transection/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Experimental ﬂowchart.",
+        "image": "papers/2021-inhibiting-spasticity-by-blocking-nerve-signal-conduction-in-rats-with-spinal-cord-transection/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "H/M ratio of 8 spastic and 8 normal rats. The value was foundto be normally distributed. A one-way analysis of variance revealed asigniﬁcant difference between the H/M of normal rat and spastic rat(p∗∗∗< 10−3).",
+        "image": "papers/2021-inhibiting-spasticity-by-blocking-nerve-signal-conduction-in-rats-with-spinal-cord-transection/figures/figure_05.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "The results of frequency-dependent inhibition in 8 spastic ratsand 8 normal rats. The value was found to be normally distributed. A one-way analysis of variance revealed a signiﬁcant difference between thetwo sets of...",
+        "image": "papers/2021-inhibiting-spasticity-by-blocking-nerve-signal-conduction-in-rats-with-spinal-cord-transection/figures/figure_06.png"
+      },
+      {
+        "figure_number": "9",
+        "caption": "Blocking results under different conditions.",
+        "image": "papers/2021-inhibiting-spasticity-by-blocking-nerve-signal-conduction-in-rats-with-spinal-cord-transection/figures/figure_09.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Time-domain diagram of the spastic EMG signals recorded onthe rat’s gastrocnemius muscle at rest and when the Achilles tendon waspressed. The red line indicates that the rat’s Achilles tendon was pressedduring this time.",
+        "image": "papers/2021-inhibiting-spasticity-by-blocking-nerve-signal-conduction-in-rats-with-spinal-cord-transection/figures/figure_07.png"
+      },
+      {
+        "figure_number": "10",
+        "caption": "Minimum pulse width under different blocking amplitudes (in 8spastic rats).",
+        "image": "papers/2021-inhibiting-spasticity-by-blocking-nerve-signal-conduction-in-rats-with-spinal-cord-transection/figures/figure_10.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "The RMS value of the EMG signal of 8 rats with spasms atrest and when pressing the Achilles tendon. The value was found to benormally distributed. One-way analysis of variance showed that there isa signiﬁcant differen...",
+        "image": "papers/2021-inhibiting-spasticity-by-blocking-nerve-signal-conduction-in-rats-with-spinal-cord-transection/figures/figure_08.png"
+      },
+      {
+        "figure_number": "13",
+        "caption": "Effective blocking time under different blocking amplitudes andtheir corresponding minimum pulse widths (in 8 spastic rats).",
+        "image": "papers/2021-inhibiting-spasticity-by-blocking-nerve-signal-conduction-in-rats-with-spinal-cord-transection/figures/figure_13.png"
+      },
+      {
+        "figure_number": "11",
+        "caption": "Effective blocking time under the condition of different blockingamplitudes with a 300 ms pulse width (in 8 spastic rats).",
+        "image": "papers/2021-inhibiting-spasticity-by-blocking-nerve-signal-conduction-in-rats-with-spinal-cord-transection/figures/figure_11.png"
+      },
+      {
+        "figure_number": "12",
+        "caption": "Blocking effect under different blocking amplitudes with a 300 mspulse width.",
+        "image": "papers/2021-inhibiting-spasticity-by-blocking-nerve-signal-conduction-in-rats-with-spinal-cord-transection/figures/figure_12.png"
+      },
+      {
+        "figure_number": "14",
+        "caption": "Comparison of effective blocking time between minimumblocking pulse width and 300 ms ﬁxed pulse width. The value was foundto be normally distributed. A one-way analysis of variance revealed asigniﬁcant difference betw...",
+        "image": "papers/2021-inhibiting-spasticity-by-blocking-nerve-signal-conduction-in-rats-with-spinal-cord-transection/figures/figure_14.png"
+      },
+      {
+        "figure_number": "15",
+        "caption": "Blocking efﬁciency under different blocking signal amplitudesat a 300-ms pulse width (in 8 spastic rats).",
+        "image": "papers/2021-inhibiting-spasticity-by-blocking-nerve-signal-conduction-in-rats-with-spinal-cord-transection/figures/figure_15.png"
+      },
+      {
+        "figure_number": "16",
+        "caption": "The H-reﬂex EMG signal of spastic and normal rats.",
+        "image": "papers/2021-inhibiting-spasticity-by-blocking-nerve-signal-conduction-in-rats-with-spinal-cord-transection/figures/figure_16.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2021-inhibiting-spasticity-by-blocking-nerve-signal-conduction-in-rats-with-spinal-cord-transection/analysis.md",
+    "paper_md_path": "papers/2021-inhibiting-spasticity-by-blocking-nerve-signal-conduction-in-rats-with-spinal-cord-transection/paper.md",
+    "pdf_path": "papers/2021-inhibiting-spasticity-by-blocking-nerve-signal-conduction-in-rats-with-spinal-cord-transection/paper.pdf"
+  },
+  {
+    "slug": "2021-low-power-256-channel-nanowire-electrode-on-chip-neural-interface-for-intracellular-electrophysiology",
+    "title": "Low-Power 256-Channel Nanowire Electrode-on-Chip Neural Interface for Intracellular Electrophysiology",
+    "authors": "Jun Wang, Ren Liu, Youngbin Tchoe, Alessio Paolo Buccino, Akshay Paul, Agnieszka D’Antonio-Chronowska, Kelly A. Frazer, Chul Kim, Shadi Dayeh, and Gert Cauwenberghs",
+    "affiliations": "University of California, San Diego, La Jolla, CA, 92093",
+    "publication": "2021 IEEE Biomedical Circuits and Systems Conference (BioCAS)",
+    "year": 2021,
+    "doi": "10.1109/BIOCAS49922.2021.9645036",
+    "tldr": "- Presents a 256-channel electrophysiology system-on-chip (eSoC) in 180 nm CMOS (`2.236 mm × 2.236 mm`, `1.8 V` supply) with post-fabricated sharp-tipped Pt nanowire electrodes on-chip for simultaneous current-clamp stimulation and intracellular voltage recording.\n- Integrates per-channel analog front-ends (AFEs) with correlated double sampling (CDS), programmable gain (`1×` / `10×`), configurable bandwidth (`0.5–12.5 kHz`), and a shared-ramp 10-bit single-slope ADC with Gray-code counter and time-multiplexed readout at `25 kHz`.\n- Achieves `0.47 µW` per channel (`< 20 fJ/conversion-step`), `0.0156 mm²/ch` area, `20 ± 0.1 dB` gain (`10×` mode), `54–59 dB` peak SNR, `132 µVrms` input-referred noise (`10×` gain), and `-40.6 dB` worst-case (`-55.3 dB` average) through-air cross-talk.\n- Validated electrically in `1× PBS` saline using reconstituted prerecorded intracellular action potentials across all 256 channels.",
+    "structured_digest": {
+      "problem": "Conventional patch-clamp electrophysiology using glass micropipettes provides high-fidelity intracellular access but is fundamentally limited to recording from only a few cells simultaneously, preventing high-throughput observation of neuronal network dynamics. While CMOS microelectrode and nanoelectrode arrays have scaled channel counts to hundreds or thousands of sites, most existing intracellular nanoelectrode CMOS systems lack on-chip data acquisition and digitization, requiring off-chip analog signaling and external ADCs that increase powe...",
+      "method": "- **Global & Per-Channel Architecture (Fig. 2):** Each of the 256 channels contains an AFE for simultaneous current-clamp stimulation and voltage recording, a continuous-time comparator, a 10-bit latch, a buffer, and a readout MUX (`d9~d0` controlled by `a8~a0` and off-chip FPGA). All channels share a global reference generator producing a linear voltage ramp `Vslope` (`1 Vpp` in measurements) and a synchronous 10-bit Gray-code `Count`.",
+      "result": "- Power & Efficiency: `0.47 µW/ch` total (`< 0.5 µW/ch`, ~`1/3` in digital blocks) at `25 kHz` and `10`-bit resolution, corresponding to `< 20 fJ/conversion-step` and a Power Efficiency Factor (PEF) of `0.953e3`.\n- Gain & SNR (Fig. 6): In `10×` gain mode across `N = 256` channels, measured gain is `µ = 19.98 dB`, `σ = 0.07 dB` (`20 ± 0.1 dB`), and peak SNR is `µ = 58.66 dB`, `σ = 1.22 dB` (range `54–59 dB`, with one outlier near `52 dB`).",
+      "significance": "- A 256-channel `180 nm` CMOS electrophysiology SoC (`0.47 µW/ch`, `0.0156 mm²/ch`) integrating simultaneous current-clamp stimulation, voltage recording, and 10-bit single-slope ADC digitization on-chip.\n- Spatially and temporally programmable ternary current stimulation (`-1, 0, +1` local × `-Istim, 0, +Istim` global) sharing bias voltages across the array.\n- Proof-of-concept post-fabrication integration of FIB-deposited sharp-tipped Pt nanowire electrodes on reinforced top-metal CMOS pads with PDMS/acrylic in vitro culture ring packaging."
+    },
+    "archetype": {
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
+    },
+    "technology": "180 nm",
+    "voltage_compliance": "Bounded by supply (1.8 V)",
+    "supply_voltage": "1.8 V",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "256",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": "< 10 nA",
+    "area_per_channel": "0.0156 mm²",
+    "standby_power": "0.47 µW",
+    "validation_model": "In-Vitro Saline / MEA",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Integrated system-on-chip for in vitro intracellular electrophysiologywith four wells of 8 × 8 nanowire electrodes.",
+        "image": "papers/2021-low-power-256-channel-nanowire-electrode-on-chip-neural-interface-for-intracellular-electrophysiology/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Architecture system diagram.",
+        "image": "papers/2021-low-power-256-channel-nanowire-electrode-on-chip-neural-interface-for-intracellular-electrophysiology/figures/figure_02.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Transistor-level detail of select circuit components. (a) Operationaltransconductance ampliﬁer (OTA); (b) Continuous-time comparator; (c)Latch; (d) Slope generator.",
+        "image": "papers/2021-low-power-256-channel-nanowire-electrode-on-chip-neural-interface-for-intracellular-electrophysiology/figures/figure_05.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Analog front-end (AFE) circuit implementation. The currentclamp conﬁguration supports simultaneous current stimulation and voltagerecording through the same electrode.The AFE is followed by a single-slope analog-to-di...",
+        "image": "papers/2021-low-power-256-channel-nanowire-electrode-on-chip-neural-interface-for-intracellular-electrophysiology/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Control timing diagram.The stimulation current is controlled by the product ofa locally stored ternary coefﬁcient (-1, 0, and +1) and aglobally supplied ternary envelope waveform (-Istim, 0, and",
+        "image": "papers/2021-low-power-256-channel-nanowire-electrode-on-chip-neural-interface-for-intracellular-electrophysiology/figures/figure_04.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Spread of gain and peak signal-to-noise ratio (SNR) across all 256channels.",
+        "image": "papers/2021-low-power-256-channel-nanowire-electrode-on-chip-neural-interface-for-intracellular-electrophysiology/figures/figure_06.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Input-referred noise (IRN) density across 256 channels, at 1× (red)and 10× (black) gain.",
+        "image": "papers/2021-low-power-256-channel-nanowire-electrode-on-chip-neural-interface-for-intracellular-electrophysiology/figures/figure_07.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "Electrode self-impedance and cross-talk in air. Lower left: square-wave current stimulus generated through a center electrode. Top left:corresponding voltage recorded across the well 8 × 8 array. Top right:zoom-in of...",
+        "image": "papers/2021-low-power-256-channel-nanowire-electrode-on-chip-neural-interface-for-intracellular-electrophysiology/figures/figure_08.png"
+      },
+      {
+        "figure_number": "9",
+        "caption": "Characterization with reconstituted prerecorded intracellular actionpotentials. Top: experimental set up. Bottom: uniform recording across all256 channels.",
+        "image": "papers/2021-low-power-256-channel-nanowire-electrode-on-chip-neural-interface-for-intracellular-electrophysiology/figures/figure_09.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": "I",
+        "caption": "Summary",
+        "image": "papers/2021-low-power-256-channel-nanowire-electrode-on-chip-neural-interface-for-intracellular-electrophysiology/tables/table_01.png",
+        "md_file": "papers/2021-low-power-256-channel-nanowire-electrode-on-chip-neural-interface-for-intracellular-electrophysiology/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2021-low-power-256-channel-nanowire-electrode-on-chip-neural-interface-for-intracellular-electrophysiology/analysis.md",
+    "paper_md_path": "papers/2021-low-power-256-channel-nanowire-electrode-on-chip-neural-interface-for-intracellular-electrophysiology/paper.md",
+    "pdf_path": "papers/2021-low-power-256-channel-nanowire-electrode-on-chip-neural-interface-for-intracellular-electrophysiology/paper.pdf"
   },
   {
     "slug": "2021-multisite-bio-stimulating-implants-magnetoelectrically-powered-and-individually-programmed-by-a-single-transmitter",
@@ -33754,6 +34237,83 @@
     "analysis_path": "papers/2021-multisite-bio-stimulating-implants-magnetoelectrically-powered-and-individually-programmed-by-a-single-transmitter/analysis.md",
     "paper_md_path": "papers/2021-multisite-bio-stimulating-implants-magnetoelectrically-powered-and-individually-programmed-by-a-single-transmitter/paper.md",
     "pdf_path": "papers/2021-multisite-bio-stimulating-implants-magnetoelectrically-powered-and-individually-programmed-by-a-single-transmitter/paper.pdf"
+  },
+  {
+    "slug": "2021-neural-probe-utilizing-programmable-micro-coil-magnetic-stimulation",
+    "title": "Neural Probe Utilizing Programmable Micro-coil Magnetic Stimulation",
+    "authors": "Edward C. Szoka¹, Jesse C. Werth², Sunwoo Lee¹, Jae-Ik Lee³, Alejandro J. Cortese¹, Thomas A. Cleland², Shelley Fried³,⁴, Alyosha Molnar¹",
+    "affiliations": "¹ Department of Electrical and Computer Engineering, Cornell University, Ithaca, NY 14853, USA; ² Department of Psychology, Cornell University, Ithaca, NY 14853, USA; ³ Department of Neurosurgery, Massachusetts General Hospital (MGH), Harvard Medical School, Boston, MA 02114, USA; ⁴ Boston VA Healthcare System, Boston, MA 02130, USA",
+    "publication": "2021 10th International IEEE/EMBS Conference on Neural Engineering (NER)",
+    "year": 2021,
+    "doi": "10.1109/NER49283.2021.9441227",
+    "tldr": "- **Problem:** Existing implantable micro-coil magnetic neural stimulators have fixed stimulation sites post-insertion because they lack reconfigurable on-probe hardware.\n- **Method:** The authors co-design micro-coils with CMOS transmission-gate switching networks (180 nm 1P6M CMOS) and post-CMOS DRIE nanofabrication thinning/release (down to 70 µm thickness, 4 µm parylene C encapsulation) to create spatially programmable stimulation sites along a 1.9 mm × 110 µm probe.\n- **Results:** COMSOL simulations at 100 mA, 5 kHz show programmable electric-field gradients of 6.57/6.39 V/m² (`through`), 5.29/5.01 V/m² (`short`), and 10.73/11.06 V/m² (`cross` at switches); *in-vitro* mouse olfactory bulb MEA experiments (150 mA, 10 Hz ramps) demonstrate state-dependent, statistically significant inhibitory neural modulation ($p < 0.01$, Wilcoxon signed-rank test).\n- **Significance:** Enables post-insertion spatial steering of magnetic neurostimulation (e.g., targeting distinct cortical layers) without direct electrode-tissue contact, avoiding electrochemical corrosion and glial-scarring degradation.",
+    "structured_digest": {
+      "problem": "Existing implantable micro-coil magnetic neural stimulators have fixed stimulation sites post-insertion because they lack reconfigurable on-probe hardware.",
+      "method": "The authors co-design micro-coils with CMOS transmission-gate switching networks (180 nm 1P6M CMOS) and post-CMOS DRIE nanofabrication thinning/release (down to 70 µm thickness, 4 µm parylene C encapsulation) to create spatially programmable stimulation sites along a 1.9 mm × 110 µm probe.",
+      "result": "COMSOL simulations at 100 mA, 5 kHz show programmable electric-field gradients of 6.57/6.39 V/m² (`through`), 5.29/5.01 V/m² (`short`), and 10.73/11.06 V/m² (`cross` at switches); *in-vitro* mouse olfactory bulb MEA experiments (150 mA, 10 Hz ramps) demonstrate state-dependent, statistically significant inhibitory neural modulation ($p < 0.01$, Wilcoxon signed-rank test).",
+      "significance": "Enables post-insertion spatial steering of magnetic neurostimulation (e.g., targeting distinct cortical layers) without direct electrode-tissue contact, avoiding electrochemical corrosion and glial-scarring degradation."
+    },
+    "archetype": {
+      "id": "ccs",
+      "name": "Current-Controlled Stimulator (CCS)",
+      "badge": "Current-Mode",
+      "color": "#3b82f6",
+      "description": "Current-DAC or current-source output stages delivering programmable biphasic/monophasic rectangular current pulses with active or passive charge balancing."
+    },
+    "technology": "180 nm 1P6M CMOS",
+    "voltage_compliance": "Not reported",
+    "supply_voltage": "Not reported",
+    "max_current": "200 mA",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "In-Vivo Biological",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Electromagnetic simulations for various programmable micro-coil conﬁgurations. (A) Conceptual diagram for micro-coil based magnetic stimulationfor the ‘through’ state. (B) Normalized induced electric ﬁeld in the xy-pl...",
+        "image": "papers/2021-neural-probe-utilizing-programmable-micro-coil-magnetic-stimulation/figures/figure_01.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Post-nanofabrication processing. (A) Nanofabrication process torelease the neural probes from the original chip packaging. Mask layersthat are no longer being used are etched away between the shown steps. (B)Micrograp...",
+        "image": "papers/2021-neural-probe-utilizing-programmable-micro-coil-magnetic-stimulation/figures/figure_03.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "High-level diagram of the proposed neural probe with the circuitimplementation of the programmable micro-coil neurostimulation sites.at a W/L of 1.5mm/180nm and 3mm/180nm respectively.The sizing was selected to allow...",
+        "image": "papers/2021-neural-probe-utilizing-programmable-micro-coil-magnetic-stimulation/figures/figure_02.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Micrograph of an unreleased neural probe and stimulation sites.",
+        "image": "papers/2021-neural-probe-utilizing-programmable-micro-coil-magnetic-stimulation/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "The in-vitro experiment setup with time-aligned spikes detected by[8] on electrodes K9 and K11. The olfactory bulb slice is placed on top ofthe electrode array and the proposed probe lays ﬂat on the top of the slice.f...",
+        "image": "papers/2021-neural-probe-utilizing-programmable-micro-coil-magnetic-stimulation/figures/figure_05.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Transient measurements of the stimulation current and ﬁltered input-referred voltages for electrode K11 during one of the stimulation trains.Stimulation aligned dot plots are shown for all eighteen stimulation trainsa...",
+        "image": "papers/2021-neural-probe-utilizing-programmable-micro-coil-magnetic-stimulation/figures/figure_06.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Box plots for the normalized difference spike count of electrodesK9 and K11 for all micro-coil states. Whiskers extend to the min and maxvalues. Stimulation sites and p-values for the Wilcoxon signed-rank test areshow...",
+        "image": "papers/2021-neural-probe-utilizing-programmable-micro-coil-magnetic-stimulation/figures/figure_07.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2021-neural-probe-utilizing-programmable-micro-coil-magnetic-stimulation/analysis.md",
+    "paper_md_path": "papers/2021-neural-probe-utilizing-programmable-micro-coil-magnetic-stimulation/paper.md",
+    "pdf_path": "papers/2021-neural-probe-utilizing-programmable-micro-coil-magnetic-stimulation/paper.pdf"
   },
   {
     "slug": "2021-redundant-crossfire-a-technique-to-achieve-super-resolution-in-neurostimulator-design-by-exploiting-transistor-mismatch",
