@@ -17933,6 +17933,276 @@
     "pdf_path": "papers/2015-light-controlled-biphasic-current-stimulator-ic-using-cmos-image-sensors-for-high-resolution-retinal-prosthesis-and-in-vitro-experimental-results-with-rd1/paper.pdf"
   },
   {
+    "slug": "2015-output-stage-of-a-dynamic-current-steering-deep-brain-stimulator",
+    "title": "Output Stage of a Dynamic Current Steering Deep Brain Stimulator",
+    "authors": "Ameer Mohammed\\, Virgilio Valente\\, Richard Bayford†, and Andreas Demosthenous\\",
+    "affiliations": "\\Department of Electronic and Electrical Engineering, University College London, London WC1E 7JE, UK; †Department of Natural Sciences, Middlesex University, London NW4 4BT, UK",
+    "publication": "IEEE International Conference on Electronics, Circuits, and Systems (ICECS)",
+    "year": 2015,
+    "doi": "10.1109/ICECS.2015.7440254",
+    "tldr": "- **Problem:** Conventional clinical deep brain stimulation (DBS) uses cylindrical electrodes that generate radially symmetric spherical fields, stimulating unintended neural structures and causing side effects, while commercial multi-source current-steering systems (e.g., Boston Scientific Vercise) incur high silicon area and power consumption.\n- **Method:** Proposes an output stage in 0.18 μm CMOS (3.3 V supply) combining a single current DAC ($I_{\\text{DAC}}$), PMOS and NMOS dynamic current sources (DCS) in a voltage-controlled resistor (VCR) topology, 8 binary-weighted push-pull current sources ($I/2$ down to $I/128$), and a complementary-switching multiplexing stage interfacing to 16 electrodes.\n- **Operation:** Operates in two phases—programming ($\\varphi_1$, 5 μs) to store $V_{\\text{GS}}$ on $C_{\\text{GSP}}/C_{\\text{GSN}}$ (1 pF) using a single bias branch, and stimulation ($\\varphi_2$, 100 μs anodic, 100 μs interphase delay, 100 μs cathodic in a 10 ms period)—plus an idle mode isolating the output stage from the supply.\n- **Results:** Cadence Spectre simulations driving a 5 kΩ load up to 0.5 mA show <300 mV output headroom, <4% anodic/cathodic current mismatch across the operating range (±2% transient steering accuracy across E1, E8, E16), and 200-run 3-$\\sigma$ Monte Carlo yield within 10% tolerance of 77% at $I_{\\text{DAC}} = 100\\text{ }\\mu\\text{A}$ (mean 90.54 μA, std 0.84 μA) and 100% at $I_{\\text{DAC}} = 500\\text{ }\\mu\\text{A}$ (mean 498.06 μA, std 3.87 μA).",
+    "structured_digest": {
+      "problem": "Conventional clinical deep brain stimulation (DBS) uses cylindrical electrodes that generate radially symmetric spherical fields, stimulating unintended neural structures and causing side effects, while commercial multi-source current-steering systems (e.g., Boston Scientific Vercise) incur high silicon area and power consumption.",
+      "method": "Proposes an output stage in 0.18 μm CMOS (3.3 V supply) combining a single current DAC ($I_{\\text{DAC}}$), PMOS and NMOS dynamic current sources (DCS) in a voltage-controlled resistor (VCR) topology, 8 binary-weighted push-pull current sources ($I/2$ down to $I/128$), and a complementary-switching multiplexing stage interfacing to 16 electrodes.\n- **Operation:** Operates in two phases—programming ($\\varphi_1$, 5 μs) to store $V_{\\text{GS}}$ on $C_{\\text{GSP}}/C_{\\text{GSN}}$ (1 pF) using a single bias branch, and stimulation ($\\varphi_2$, 100 μs anodic, 100 μs interphase delay, 100 μs cathodic in a 10 ms period)—plus an idle mode isolating the output stage from the supply.",
+      "result": "Cadence Spectre simulations driving a 5 kΩ load up to 0.5 mA show <300 mV output headroom, <4% anodic/cathodic current mismatch across the operating range (±2% transient steering accuracy across E1, E8, E16), and 200-run 3-$\\sigma$ Monte Carlo yield within 10% tolerance of 77% at $I_{\\text{DAC}} = 100\\text{ }\\mu\\text{A}$ (mean 90.54 μA, std 0.84 μA) and 100% at $I_{\\text{DAC}} = 500\\text{ }\\mu\\text{A}$ (mean 498.06 μA, std 3.87 μA).",
+      "significance": "- Proposed a dynamic current-steering DBS output stage in 0.18 μm CMOS combining a single $I_{\\text{DAC}}$, PMOS/NMOS VCR-based dynamic current sources, 8 binary-weighted push-pull current sources, and a 16-electrode multiplexing stage."
+    },
+    "archetype": {
+      "id": "vcs",
+      "name": "Voltage-Controlled Stimulator (VCS)",
+      "badge": "Voltage-Mode",
+      "color": "#8b5cf6",
+      "description": "Direct voltage-pulse stimulation, active pulse-clamp discharge, or H-bridge switched stimulus drivers."
+    },
+    "technology": "0.18 µm CMOS",
+    "voltage_compliance": "3.3 V",
+    "supply_voltage": "3.3 V",
+    "max_current": "10 µA – 0.5 mA",
+    "efficiency": "Not reported",
+    "num_channels": "16",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": "2% mismatch",
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "Bench Electrical (Dummy Load)",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Architecture of the stimulator output stage.",
+        "image": "papers/2015-output-stage-of-a-dynamic-current-steering-deep-brain-stimulator/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Architecture of the DCS interfaced to the binary-weighted anodic and cathodic current sources.",
+        "image": "papers/2015-output-stage-of-a-dynamic-current-steering-deep-brain-stimulator/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Timing diagram of the biphasic stimulus. The labels indicate periods and pulses for: (1) Programming phase = 5 μs, (2) Anodic stimulation phase = 100 μs (3) Interphase delay between anodic and cathodic stimulus = 100...",
+        "image": "papers/2015-output-stage-of-a-dynamic-current-steering-deep-brain-stimulator/figures/figure_03.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Transient operation of current driver (configuration as depicted in Fig. 4) using E1 and E16 as cathodes, with E8 as anode during initial stimulation phase.",
+        "image": "papers/2015-output-stage-of-a-dynamic-current-steering-deep-brain-stimulator/figures/figure_05.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Schematic of the proposed multiplexing stage showing how the current sources are interfaced to the stimulating electrodes.",
+        "image": "papers/2015-output-stage-of-a-dynamic-current-steering-deep-brain-stimulator/figures/figure_04.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Output characteristic depicting the headroom voltage requirements for different levels of output current under load conditions.",
+        "image": "papers/2015-output-stage-of-a-dynamic-current-steering-deep-brain-stimulator/figures/figure_06.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "Monte Carlo Analysis of effects of process variations and mismatches on the output current IOUT depicted using 10 bins. The analysis was done on 200 runs for 3-ı models.",
+        "image": "papers/2015-output-stage-of-a-dynamic-current-steering-deep-brain-stimulator/figures/figure_08.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Transfer characteristics of the current driver for 5 k load, IP (Anodic current) and IN (Cathodic current).",
+        "image": "papers/2015-output-stage-of-a-dynamic-current-steering-deep-brain-stimulator/figures/figure_07.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": "I",
+        "caption": "OUTPUT STAGE PARAMETERS",
+        "image": "papers/2015-output-stage-of-a-dynamic-current-steering-deep-brain-stimulator/tables/table_01.png",
+        "md_file": "papers/2015-output-stage-of-a-dynamic-current-steering-deep-brain-stimulator/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2015-output-stage-of-a-dynamic-current-steering-deep-brain-stimulator/analysis.md",
+    "paper_md_path": "papers/2015-output-stage-of-a-dynamic-current-steering-deep-brain-stimulator/paper.md",
+    "pdf_path": "papers/2015-output-stage-of-a-dynamic-current-steering-deep-brain-stimulator/paper.pdf"
+  },
+  {
+    "slug": "2015-sensing-of-stimulus-artifact-suppressed-signals-from-electrode-interfaces",
+    "title": "Sensing of Stimulus Artifact Suppressed Signals From Electrode Interfaces",
+    "authors": "Sudip Nag, Sujit Kumar Sikdar, Nitish Vyomesh Thakor, Valipe Ramgopal Rao, Dinesh Sharma",
+    "affiliations": "National University of Singapore (Singapore Institute for Neurotechnology); Indian Institute of Science, Bangalore; Johns Hopkins University; Indian Institute of Technology Bombay",
+    "publication": "IEEE Sensors Journal",
+    "year": 2015,
+    "doi": "10.1109/JSEN.2015.2399248",
+    "tldr": "- **Problem:** Simultaneous electrical stimulation and recording on the same electrode produces large post-stimulus artifacts (hundreds of mV) that saturate high-gain neural amplifiers for several milliseconds, masking short-latency evoked biological potentials.\n- **Method:** Two matched electrodes ($A$ and $B$) are stimulated simultaneously with identical biphasic constant-current pulses and read out differentially ($V_{A-B}$) using a high-gain, DC-coupled instrumentation amplifier so that the common-mode stimulus artifact cancels without electrode shorting/discharging or amplifier blanking.\n- **Calibration:** A step-voltage parameter extraction method estimates each electrode's first-order Randles-like parameters ($R_s$, $R_t$, $C_{dl}$), and an iterative calibration algorithm adds a series compensating resistor to match electrode time constants and voltage profiles.\n- **Results:** Artifact duration is reduced to $50\\text{--}70\\ \\mu\\text{s}$ on RC equivalent loads (vs. $>1.5\\text{ ms}$ single-ended), $150\\text{--}200\\ \\mu\\text{s}$ on platinum-black MED64 electrodes in 1x PBS, and $<200\\ \\mu\\text{s}$ on TiN HexMEA36 electrodes in ACSF at amplifier gain up to $10{,}000$ ($\\sim 6\\times$ improvement over prior art).\n- **Significance:** Preserves net charge balance (no post-stimulus shorting), avoids switching/blanking transients and post-processing, and enables same-electrode closed-loop neural stimulation and recording.",
+    "structured_digest": {
+      "problem": "Simultaneous electrical stimulation and recording on the same electrode produces large post-stimulus artifacts (hundreds of mV) that saturate high-gain neural amplifiers for several milliseconds, masking short-latency evoked biological potentials.",
+      "method": "Two matched electrodes ($A$ and $B$) are stimulated simultaneously with identical biphasic constant-current pulses and read out differentially ($V_{A-B}$) using a high-gain, DC-coupled instrumentation amplifier so that the common-mode stimulus artifact cancels without electrode shorting/discharging or amplifier blanking.\n- **Calibration:** A step-voltage parameter extraction method estimates each electrode's first-order Randles-like parameters ($R_s$, $R_t$, $C_{dl}$), and an iterative calibration algorithm adds a series compensating resistor to match electrode time constants and voltage profiles.",
+      "result": "Artifact duration is reduced to $50\\text{--}70\\ \\mu\\text{s}$ on RC equivalent loads (vs. $>1.5\\text{ ms}$ single-ended), $150\\text{--}200\\ \\mu\\text{s}$ on platinum-black MED64 electrodes in 1x PBS, and $<200\\ \\mu\\text{s}$ on TiN HexMEA36 electrodes in ACSF at amplifier gain up to $10{,}000$ ($\\sim 6\\times$ improvement over prior art).",
+      "significance": "Preserves net charge balance (no post-stimulus shorting), avoids switching/blanking transients and post-processing, and enables same-electrode closed-loop neural stimulation and recording."
+    },
+    "archetype": {
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
+    },
+    "technology": "CMOS (Integrated Circuit)",
+    "voltage_compliance": "Not reported",
+    "supply_voltage": "Not reported",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "2",
+    "charge_balancing": "Yes",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "In-Vitro Saline / MEA",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "(a) A typical stimulus artifact contaminated signal obtained from aneural ampliﬁer. (b) Power spectral density of neural and stimulation artifactsignal [2].",
+        "image": "papers/2015-sensing-of-stimulus-artifact-suppressed-signals-from-electrode-interfaces/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "(a) Equivalent circuit representing an electrical stimulator and twoelectrode-electrolyte interfaces. (b) Waveforms representing biphasic constantcurrent stimulation pulse (top) and electrode voltage proﬁles.",
+        "image": "papers/2015-sensing-of-stimulus-artifact-suppressed-signals-from-electrode-interfaces/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Common-mode artifact suppression principle using a neural ampliﬁerwith differential inputs.",
+        "image": "papers/2015-sensing-of-stimulus-artifact-suppressed-signals-from-electrode-interfaces/figures/figure_03.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Set-up for model parameter extraction of electrode-electrolyteinterfaces. (a) Schematic of the test set-up with step voltage actuation.(b) Timing waveforms for actuation voltage (top) and response current throughthe e...",
+        "image": "papers/2015-sensing-of-stimulus-artifact-suppressed-signals-from-electrode-interfaces/figures/figure_05.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "(a) Functional block diagram of stimulus artifact suppression usingtwo-electrode stimulation and common-mode rejection schemes. (b) Timingwaveforms representing stimulus currents and ampliﬁed voltages.",
+        "image": "papers/2015-sensing-of-stimulus-artifact-suppressed-signals-from-electrode-interfaces/figures/figure_04.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Algorithm for stimulus artifact suppression.",
+        "image": "papers/2015-sensing-of-stimulus-artifact-suppressed-signals-from-electrode-interfaces/figures/figure_06.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Oscilloscope traces of measured stimulation and recording signalsusing a resistor-capacitor (RC) impedance as an equivalent electrode model.",
+        "image": "papers/2015-sensing-of-stimulus-artifact-suppressed-signals-from-electrode-interfaces/figures/figure_07.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "Schematic of the experimental setup for suppression of stimulusartifacts in saline-electrode interface.",
+        "image": "papers/2015-sensing-of-stimulus-artifact-suppressed-signals-from-electrode-interfaces/figures/figure_08.png"
+      },
+      {
+        "figure_number": "9",
+        "caption": "(a) Image of the experimental set-up using the custom stimulator,ampliﬁer and multi-electrode array. (b) MED64 multielectrode array andplatinum black contact pads [31].",
+        "image": "papers/2015-sensing-of-stimulus-artifact-suppressed-signals-from-electrode-interfaces/figures/figure_09.png"
+      },
+      {
+        "figure_number": "10",
+        "caption": "Measured stimulation and recording signals using MED64 elec-trode array and saline solution with: (a) Cathodic-ﬁrst and (b) anodic-ﬁrststimulation pulses.",
+        "image": "papers/2015-sensing-of-stimulus-artifact-suppressed-signals-from-electrode-interfaces/figures/figure_10.png"
+      },
+      {
+        "figure_number": "11",
+        "caption": "Stimulus artifact magnitude and duration as functions of biphasiccurrent strength. Measured from (a) and (c) normal ampliﬁers (AA and AB),and (b) and (d) artifact suppression ampliﬁer (AA−B ). (Note: PW: PulseWidth, I...",
+        "image": "papers/2015-sensing-of-stimulus-artifact-suppressed-signals-from-electrode-interfaces/figures/figure_11.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": "I",
+        "caption": "SPECIFICATIONS AND COMPARISON OF STIMULUS",
+        "image": "papers/2015-sensing-of-stimulus-artifact-suppressed-signals-from-electrode-interfaces/tables/table_01.png",
+        "md_file": "papers/2015-sensing-of-stimulus-artifact-suppressed-signals-from-electrode-interfaces/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2015-sensing-of-stimulus-artifact-suppressed-signals-from-electrode-interfaces/analysis.md",
+    "paper_md_path": "papers/2015-sensing-of-stimulus-artifact-suppressed-signals-from-electrode-interfaces/paper.md",
+    "pdf_path": "papers/2015-sensing-of-stimulus-artifact-suppressed-signals-from-electrode-interfaces/paper.pdf"
+  },
+  {
+    "slug": "2015-vlsi-circuits-for-bidirectional-interface-to-peripheral-and-visceral-nerves",
+    "title": "VLSI Circuits for Bidirectional Interface to Peripheral and Visceral Nerves",
+    "authors": "Elliot Greenwald, Qihong Wang, and Nitish V. Thakor#, Fellow, IEEE",
+    "affiliations": "Johns Hopkins University; SINAPSE (Singapore Institute for Neurotechnology); #National University of Singapore",
+    "publication": "2015 37th Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC)",
+    "year": 2015,
+    "doi": "10.1109/EMBC.2015.7318818",
+    "tldr": "- **Problem:** Modulating peripheral and visceral nerves for neuroprosthetics and organ therapy requires miniaturized, implantable bidirectional interfaces capable of both low-noise neural recording and charge-balanced stimulation.\n- **Architecture:** Presents a three-stage CMOS VLSI bidirectional interface comprising a capacitively coupled OTA recording front-end + ADC, a digital signal processor (10 ms 1-norm $\\|x\\|_1$, FIR low-pass filter, threshold detector), and a regulated-cascode biphasic constant-current stimulator with dual current-mode DACs (`DAC-A`, `DAC-C`) and on-chip matching calibration.\n- **Validation:** Demonstrates the recording front-end on 4-channel rat EEG (prior fabricated chip [9]) and validates the stimulator *in vivo* on rat left cervical vagus nerve (125 µA, 200 µs, 120 Hz, 1 s trains every ~2 s).\n- **Key Result:** Vagus nerve stimulation produces a delayed, transient reduction in systolic blood pressure and mean arterial pressure (nadir at $t = 37\\text{ s}$ after $t = 13\\text{ s}$ onset, partial rebound by $t = 80\\text{ s}$), whereas heart rate responds nearly instantaneously beat-to-beat across 67 stimulation trains.\n- **Future Direction:** Proposes a closed-loop hypertension control strategy recording from and stimulating both the vagus and renal sympathetic nerves, highlighting selective stimulation as a key remaining challenge.",
+    "structured_digest": {
+      "problem": "Modulating peripheral and visceral nerves for neuroprosthetics and organ therapy requires miniaturized, implantable bidirectional interfaces capable of both low-noise neural recording and charge-balanced stimulation.\n- **Architecture:** Presents a three-stage CMOS VLSI bidirectional interface comprising a capacitively coupled OTA recording front-end + ADC, a digital signal processor (10 ms 1-norm $\\|x\\|_1$, FIR low-pass filter, threshold detector), and a regulated-cascode biphasic constant-current stimulator with dual current-mode DACs (`DAC-A`, `DAC-C`) and on-chip matching calibration.\n- **Validation:** Demonstrates the recording front-end on 4-channel rat EEG (prior fabricated chip [9]) and validates the stimulator *in vivo* on rat left cervical vagus nerve (125 µA, 200 µs, 120 Hz, 1 s trains every ~2 s).\n- **Key Result:** Vagus nerve stimulation produces a delayed, transient reduction in systolic blood pressure and mean arterial pressure (nadir at $t = 37\\text{ s}$ after $t = 13\\text{ s}$ onset, partial rebound by $t = 80\\text{ s}$), whereas heart rate responds nearly instantaneously beat-to-beat across 67 stimulation trains.\n- **Future Direction:** Proposes a closed-loop hypertension control strategy recording from and stimulating both the vagus and renal sympathetic nerves, highlighting selective stimulation as a key remaining challenge.",
+      "method": "- **Recording Front-End (Fig. 1(a)):** A 1-to-2 stage operational transconductance amplifier (OTA) with capacitive input coupling and MOS-bipolar feedback elements amplifies and bandpass-filters weak biopotential signals, followed immediately by an analog-to-digital converter (ADC) for quantization. (Illustrated with the 4-channel VLSI recording circuit from [9] in Fig. 2.)",
+      "result": "- **Recording (prior chip [9], Fig. 2):** Demonstrates 4-channel rat EEG recording over a 2 s clip (200 µV, 100 ms scale) using the capacitive-feedback OTA architecture.\n- **Arterial blood pressure (Fig. 4):** Across a ~180 s (~3 min shown, described as ~2 min in caption) recording with stimulation trains starting at $t = 13\\text{ s}$, pausing at $t = 80\\text{ s}$, and resuming at $t = 90\\text{ s}$:",
+      "significance": "- Presents an integrated CMOS VLSI bidirectional neural interface architecture combining low-noise recording, reconfigurable digital 1-norm/LPF/threshold processing, and calibrated biphasic constant-current stimulation for peripheral and visceral nerves.\n- Demonstrates circuit-level design of a regulated-cascode biphasic stimulator with dual independent current-mode DACs (`DAC-A`, `DAC-C`) and on-chip matching calibration [12]."
+    },
+    "archetype": {
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
+    },
+    "technology": "CMOS (Integrated Circuit)",
+    "voltage_compliance": "Not reported",
+    "supply_voltage": "Not reported",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "4",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "In-Vivo Biological",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Bidirectional neural interface architecture. (a) A commonly used amplifier for amplifying and filtering biopotential signals. (b) A digital sub-system for processing the recorded signals. An analog-to-digital converte...",
+        "image": "papers/2015-vlsi-circuits-for-bidirectional-interface-to-peripheral-and-visceral-nerves/figures/figure_01.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Biphasic stimulator design. Two independent current-mode DACs with replica biasing circuits interface to regulated cascode current sources. Independent control of the DACs along with a calibration circuit (not shown)...",
+        "image": "papers/2015-vlsi-circuits-for-bidirectional-interface-to-peripheral-and-visceral-nerves/figures/figure_03.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Biopotential recording with a VLSI neural interface. Using the typical recording architecture, 4 channels of EEG in rat were recorded. (top left) electrode positions used for these recordings. (top right) Recording ci...",
+        "image": "papers/2015-vlsi-circuits-for-bidirectional-interface-to-peripheral-and-visceral-nerves/figures/figure_02.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "The effect of vagus nerve stimulation on heart rate. Effects of heart rate at onset and offset of stimulation are nearly instantaneous.",
+        "image": "papers/2015-vlsi-circuits-for-bidirectional-interface-to-peripheral-and-visceral-nerves/figures/figure_05.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "The effect of vagus nerve stimulation on blood pressure. (Top) Raw arterial blood pressure waveform over the course of ~ 2 min. Red dots indicate the onset of a stimulation pulse. (Bottom left) Systolic blood pressure...",
+        "image": "papers/2015-vlsi-circuits-for-bidirectional-interface-to-peripheral-and-visceral-nerves/figures/figure_04.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Response of heart rate to the onset and offset of stimulation trains. Heart rate data (Fig 5) was time aligned to the beginning and cessation of stimulation trains, and the heart rate associated with the first three b...",
+        "image": "papers/2015-vlsi-circuits-for-bidirectional-interface-to-peripheral-and-visceral-nerves/figures/figure_06.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Proposed strategy for closed loop control of blood pressure. This block diagram represents a simplified strategy for controlling blood pressure. Stimulation of the vagus nerve and/or renal sympathetic nerves could be...",
+        "image": "papers/2015-vlsi-circuits-for-bidirectional-interface-to-peripheral-and-visceral-nerves/figures/figure_07.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2015-vlsi-circuits-for-bidirectional-interface-to-peripheral-and-visceral-nerves/analysis.md",
+    "paper_md_path": "papers/2015-vlsi-circuits-for-bidirectional-interface-to-peripheral-and-visceral-nerves/paper.md",
+    "pdf_path": "papers/2015-vlsi-circuits-for-bidirectional-interface-to-peripheral-and-visceral-nerves/paper.pdf"
+  },
+  {
     "slug": "2016-22-2-a-176-channel-0-5cm3-0-7g-wireless-implant-for-motor-function-recovery-after-spinal-cord-injury",
     "title": "A 176-Channel 0.5cm3 0.7g Wireless Implant for Motor Function Recovery after Spinal Cord Injury",
     "authors": "Yi-Kai Lo, Chih-Wei Chang, Yen-Cheng Kuan, Stanislav Culaclii, Brian Kim, Kuanfu Chen, Parag Gad, V. Reggie Edgerton, and Wentai Liu",
