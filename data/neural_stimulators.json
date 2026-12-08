@@ -34431,6 +34431,230 @@
     "pdf_path": "papers/2021-redundant-crossfire-a-technique-to-achieve-super-resolution-in-neurostimulator-design-by-exploiting-transistor-mismatch/paper.pdf"
   },
   {
+    "slug": "2021-session-18-overview-biomedical-devices-circuits-and-systems",
+    "title": "Session 18 Overview: Biomedical Devices, Circuits, and Systems",
+    "authors": "Rabia Tugce Yazicigil (Session Chair), Milin Zhang (Session Co-Chair), Patrick P. Mercier (Session Moderator)",
+    "affiliations": "Boston University, Boston, MA (R. T. Yazicigil); Tsinghua University, Beijing, China (M. Zhang); University of California San Diego, La Jolla, CA (P. P. Mercier)",
+    "publication": "2021 IEEE International Solid-State Circuits Conference (ISSCC), Digest of Technical Papers",
+    "year": 2021,
+    "doi": "10.1109/ISSCC42613.2021.9366033",
+    "tldr": "- Summarizes ISSCC 2021 Session 18 (Technology Directions Subcommittee) on Biomedical Devices, Circuits, and Systems, chaired by Rabia Tugce Yazicigil, co-chaired by Milin Zhang, and moderated by Patrick P. Mercier.\n- Highlights four papers spanning device-, circuit-, and system-level biomedical innovations: an optically-addressed 1512-channel retinal prosthesis (Paper 18.1), a pneumatic-free CMOS-microfluidic point-of-care bio-sensing platform (Paper 18.2), a 12-pixel thermal actuation/sensing array for magnetic nanoparticle hyperthermia (Paper 18.3), and a wireless multimodality SoC for chronic wound monitoring and stimulation (Paper 18.4).\n- Demonstrates cross-layer co-design trends in implantable/wearable biomedical ICs: offloading complex control to external transmitters (73% RF-to-stimulation efficiency), integrating non-electrical actuation (electro-kinetics, localized RF heating) directly on CMOS, and combining multi-modal electrochemical/thermal sensing with therapeutic stimulation.",
+    "structured_digest": {
+      "problem": "Modern biomedical microsystems face stringent trade-offs across channel count, power efficiency, form factor, safety near biological tissue, and multi-modal integration. In retinal prostheses, scaling to >1,000 stimulation channels while maintaining high RF-to-stimulation efficiency and strict charge balancing near sensitive retinal tissue is challenging when regulation and balancing circuitry reside solely on the implant. In point-of-care diagnostics, conventional microfluidics rely on bulky external pneumatic pumps.",
+      "method": "- **Optically-Addressed Retinal Prosthesis (Paper 18.1, A. Akinin, UCSD & Nanovision Biosciences):** Scales to 1,512 channels using an optically-addressed nanowire array paired with a transmitter-offloaded wireless neural stimulation architecture. An integrated charge-metering feedback loop telemeters wireless charge ($20\\,\\text{nC}$ to $3\\,\\mu\\text{C}$) so charge balancing and regulation are handled by the wearable transmitter.",
+      "result": "- **Paper 18.1 (Retinal Prosthesis):** 1,512 stimulation channels; $73\\%$ RF-to-stimulation power efficiency; $20\\,\\text{nC}\\text{ to }3\\,\\mu\\text{C}$ wireless charge telemetering.\n- **Paper 18.2 (CMOS Microfluidics):** Bulk fluid velocity up to $160\\,\\mu\\text{m/s}$ at $100\\,\\text{kHz}$ drive; cell focus precision within $\\pm 3\\,\\mu\\text{m}$ of a central flow.",
+      "significance": "- Provides a curated technical overview of ISSCC 2021 Session 18 (Biomedical Devices, Circuits, and Systems) under the Technology Directions Subcommittee.\n- Synthesizes four cross-layer biomedical IC designs spanning neural prosthetics (18.1), CMOS microfluidics (18.2), localized RF thermal therapy (18.3), and closed-loop chronic wound care (18.4).\n- Documents key headline performance benchmarks and institutional contributors for each session paper."
+    },
+    "archetype": {
+      "id": "ccs",
+      "name": "Current-Controlled Stimulator (CCS)",
+      "badge": "Current-Mode",
+      "color": "#3b82f6",
+      "description": "Current-DAC or current-source output stages delivering programmable biphasic/monophasic rectangular current pulses with active or passive charge balancing."
+    },
+    "technology": "System / Clinical Review",
+    "voltage_compliance": "Not reported",
+    "supply_voltage": "Not reported",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "1512",
+    "charge_balancing": "Charge-metering",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "Review / Analytical",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [],
+    "tables": [],
+    "analysis_path": "papers/2021-session-18-overview-biomedical-devices-circuits-and-systems/analysis.md",
+    "paper_md_path": "papers/2021-session-18-overview-biomedical-devices-circuits-and-systems/paper.md",
+    "pdf_path": "papers/2021-session-18-overview-biomedical-devices-circuits-and-systems/paper.pdf"
+  },
+  {
+    "slug": "2021-study-of-effect-of-silver-nanoparticles-on-the-electrical-excitability-of-hippocampal-neuronal-network-based-on-voltage-threshold-measurement-method",
+    "title": "Study of effect of silver nanoparticles on the electrical excitability of hippocampal neuronal network based on “Voltage Threshold Measurement Method”",
+    "authors": "Kun Hou, Chen Meng, Yan Huang, Xiao-Ying Lü, Zhi-Gong Wang (corresponding authors)",
+    "affiliations": "State Key Laboratory of Bioelectronics, Southeast University, Nanjing, China (Hou, Meng, Huang, Lü); Institute of RF- & OE-ICs, Southeast University, Nanjing, China (Wang); Co-innovation Center of Neuroregeneration, Nantong University, Nantong, China (Lü, Wang)",
+    "publication": "2021 IEEE International Biomedical Instrumentation and Technology Conference (IBITeC)",
+    "year": 2021,
+    "doi": "10.1109/IBITeC53045.2021.9649078",
+    "tldr": "- **Problem:** Prior studies evaluated silver nanoparticle (SNP) neurotoxicity on single hippocampal neurons over short durations using patch-clamp, leaving quantitative, long-term network-level excitability effects uncharacterized.\n- **Method:** Applied a micro-electrode array (MEA)-based Voltage Threshold Measurement Method (VTMM) to primary rat hippocampal neuronal networks (13 DIV) exposed to 20-nm SNPs (19.50 ± 5.05 nm) at 5 μM (non-cytotoxic) and 100 μM (cytotoxic) over 4, 12, 24, 48, and 72 h ($n = 7$).\n- **Main Result:** 5-μM SNPs lowered the voltage threshold ($V_{\\text{Th}}$) at all time points (51.71–53.85 mV vs. control 54.71–55.14 mV), indicating sustained excitation; 100-μM SNPs lowered $V_{\\text{Th}}$ at 4–24 h (51.57–53.85 mV, excitatory) but raised $V_{\\text{Th}}$ at 48–72 h (56.57 and 57.57 mV, inhibitory).\n- **Significance:** Demonstrates that SNP effects on hippocampal network excitability are concentration- and time-dependent and validates MEA-based VTMM as a quantitative, non-destructive neurotoxicity screening assay.",
+    "structured_digest": {
+      "problem": "Prior studies evaluated silver nanoparticle (SNP) neurotoxicity on single hippocampal neurons over short durations using patch-clamp, leaving quantitative, long-term network-level excitability effects uncharacterized.",
+      "method": "Applied a micro-electrode array (MEA)-based Voltage Threshold Measurement Method (VTMM) to primary rat hippocampal neuronal networks (13 DIV) exposed to 20-nm SNPs (19.50 ± 5.05 nm) at 5 μM (non-cytotoxic) and 100 μM (cytotoxic) over 4, 12, 24, 48, and 72 h ($n = 7$).",
+      "result": "5-μM SNPs lowered the voltage threshold ($V_{\\text{Th}}$) at all time points (51.71–53.85 mV vs. control 54.71–55.14 mV), indicating sustained excitation; 100-μM SNPs lowered $V_{\\text{Th}}$ at 4–24 h (51.57–53.85 mV, excitatory) but raised $V_{\\text{Th}}$ at 48–72 h (56.57 and 57.57 mV, inhibitory).",
+      "significance": "Demonstrates that SNP effects on hippocampal network excitability are concentration- and time-dependent and validates MEA-based VTMM as a quantitative, non-destructive neurotoxicity screening assay."
+    },
+    "archetype": {
+      "id": "ccs",
+      "name": "Current-Controlled Stimulator (CCS)",
+      "badge": "Current-Mode",
+      "color": "#3b82f6",
+      "description": "Current-DAC or current-source output stages delivering programmable biphasic/monophasic rectangular current pulses with active or passive charge balancing."
+    },
+    "technology": "CMOS (Integrated Circuit)",
+    "voltage_compliance": "Not reported",
+    "supply_voltage": "Not reported",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "Bench Electrical",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Block diagram of the VTMM system",
+        "image": "papers/2021-study-of-effect-of-silver-nanoparticles-on-the-electrical-excitability-of-hippocampal-neuronal-network-based-on-voltage-threshold-measurement-method/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Hippocampal neuronal network (13 days) cultured on an MEA. The red box shows the position of electrode for stimulation and the yellow box shows the position of electrodes for recording.",
+        "image": "papers/2021-study-of-effect-of-silver-nanoparticles-on-the-electrical-excitability-of-hippocampal-neuronal-network-based-on-voltage-threshold-measurement-method/figures/figure_02.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "TEM photos (a) and UV/Vis absorption spectra of SNPs (b)",
+        "image": "papers/2021-study-of-effect-of-silver-nanoparticles-on-the-electrical-excitability-of-hippocampal-neuronal-network-based-on-voltage-threshold-measurement-method/figures/figure_04.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Waveform of the stimulation pulse [13,14].",
+        "image": "papers/2021-study-of-effect-of-silver-nanoparticles-on-the-electrical-excitability-of-hippocampal-neuronal-network-based-on-voltage-threshold-measurement-method/figures/figure_03.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "The typical waveform of evoked APs of hippocampal neuronal network: (a) oscillograph images of evoked APs under 55-mV stimulation; (b) unfolded images of evoked APs under 55-mV stimulation (The first channel is the st...",
+        "image": "papers/2021-study-of-effect-of-silver-nanoparticles-on-the-electrical-excitability-of-hippocampal-neuronal-network-based-on-voltage-threshold-measurement-method/figures/figure_05.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "VTh curves of hippocampal neuronal networks treated by SNPs for different time (the data are expressed as mean ± SD, n = 7. Comparing 5-μM SNPs treatment group with control group, *p< 0.05, * *p< 0.01; Comparing 100-μ...",
+        "image": "papers/2021-study-of-effect-of-silver-nanoparticles-on-the-electrical-excitability-of-hippocampal-neuronal-network-based-on-voltage-threshold-measurement-method/figures/figure_06.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": "I",
+        "caption": "VTH OF NEURONAL NETWORKS TREATED WITH DIFFERENT",
+        "image": "papers/2021-study-of-effect-of-silver-nanoparticles-on-the-electrical-excitability-of-hippocampal-neuronal-network-based-on-voltage-threshold-measurement-method/tables/table_01.png",
+        "md_file": "papers/2021-study-of-effect-of-silver-nanoparticles-on-the-electrical-excitability-of-hippocampal-neuronal-network-based-on-voltage-threshold-measurement-method/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2021-study-of-effect-of-silver-nanoparticles-on-the-electrical-excitability-of-hippocampal-neuronal-network-based-on-voltage-threshold-measurement-method/analysis.md",
+    "paper_md_path": "papers/2021-study-of-effect-of-silver-nanoparticles-on-the-electrical-excitability-of-hippocampal-neuronal-network-based-on-voltage-threshold-measurement-method/paper.md",
+    "pdf_path": "papers/2021-study-of-effect-of-silver-nanoparticles-on-the-electrical-excitability-of-hippocampal-neuronal-network-based-on-voltage-threshold-measurement-method/paper.pdf"
+  },
+  {
+    "slug": "2022-a-4-channel-neural-stimulation-ic-design-with-charge-balancing-and-exponential-current-output",
+    "title": "A 4-Channel Neural Stimulation IC Design with Charge Balancing and Exponential Current Output",
+    "authors": "Juzhe Li, Xu Liu, Peiyuan Wan, Zhijie Chen",
+    "affiliations": "College of Microelectronics, Beijing University of Technology, Beijing, China (`liuxu16@bjut.edu.cn`)",
+    "publication": "2022 IEEE Asia Pacific Conference on Circuits and Systems (APCCAS)",
+    "year": 2022,
+    "doi": "10.1109/APCCAS55924.2022.10090390",
+    "tldr": "- Problem: Conventional constant-current neural stimulators (CCS) suffer from large output-stage voltage headroom across capacitive electrode-tissue loads, causing excessive thermal dissipation, while prior exponential-current stimulators were limited to short pulse durations (< 200 μs) and lacked fast, accurate biphasic charge matching.\n- Method: Implements a 4-channel 180-nm CMOS neural stimulator featuring a right-shifted Taylor-series exponential current generator with dual 6-bit current-mode DACs, an impedance-matching gating circuit for independent cathodic/anodic decay tuning, and a two-stage charge-balancing scheme (NMOS current-splitter synchronous charge detection + ±50 mV short-time pulse insertion).\n- Main result: Post-layout simulations demonstrate 90% peak output-stage power efficiency (at 1.89 V compliance under a 2.1 V supply), 700 μs maximum stimulation duration (3× longer than prior exponential stimulator [5]), 55 μs charge-balancing time, and 84 pC maximum single-cycle residual charge across a 7× channel impedance range (50 nF to 350 nF).\n- Why it matters: Combines high output-stage efficiency with sub-100 pC residual charge in a standard low-voltage 180-nm CMOS process, mitigating tissue heating and electrochemical damage in multi-channel implantable brain-machine interfaces.",
+    "structured_digest": {
+      "problem": "Conventional constant-current neural stimulators (CCS) suffer from large output-stage voltage headroom across capacitive electrode-tissue loads, causing excessive thermal dissipation, while prior exponential-current stimulators were limited to short pulse durations (< 200 μs) and lacked fast, accurate biphasic charge matching.",
+      "method": "Implements a 4-channel 180-nm CMOS neural stimulator featuring a right-shifted Taylor-series exponential current generator with dual 6-bit current-mode DACs, an impedance-matching gating circuit for independent cathodic/anodic decay tuning, and a two-stage charge-balancing scheme (NMOS current-splitter synchronous charge detection + ±50 mV short-time pulse insertion).",
+      "result": "Post-layout simulations demonstrate 90% peak output-stage power efficiency (at 1.89 V compliance under a 2.1 V supply), 700 μs maximum stimulation duration (3× longer than prior exponential stimulator [5]), 55 μs charge-balancing time, and 84 pC maximum single-cycle residual charge across a 7× channel impedance range (50 nF to 350 nF).\n- Why it matters: Combines high output-stage efficiency with sub-100 pC residual charge in a standard low-voltage 180-nm CMOS process, mitigating tissue heating and electrochemical damage in multi-channel implantable brain-machine interfaces.",
+      "significance": "- Proposed and implemented a 4-channel exponential-current-output neural stimulator IC in 180-nm CMOS with a right-shifted Taylor-series exponential current generator that triples maximum stimulation duration to 700 μs.\n- Designed an impedance-matching gating circuit that independently adjusts cathodic and anodic exponential decay rates ($I_{B3}$) to maintain constant electrode voltage and high efficiency despite phase-dependent impedance asymmetry."
+    },
+    "archetype": {
+      "id": "modular",
+      "name": "High-Density & Distributed Modular",
+      "badge": "High-Density",
+      "color": "#ec4899",
+      "description": "Pad-pitch matched output stages (<0.05 mm²/ch), wireless micro-implants (ultrasound/RF/optical), and scalable 64-1024+ channel stimulators."
+    },
+    "technology": "180 nm",
+    "voltage_compliance": "2.1 V",
+    "supply_voltage": "2.1 V",
+    "max_current": "10 µA–630 µA",
+    "efficiency": "90% peak",
+    "num_channels": "4",
+    "charge_balancing": "Synchronous detection & current pulse insertion",
+    "residual_charge_after_charge_balancing": "84 pC",
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "1.93 mm²",
+    "standby_power": "2.04 mW",
+    "validation_model": "Simulation Only",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "The concept diagram of a brain-machine interface system.",
+        "image": "papers/2022-a-4-channel-neural-stimulation-ic-design-with-charge-balancing-and-exponential-current-output/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "The neural stimulation waveform with the output of (a) constant current and (b) exponential current.",
+        "image": "papers/2022-a-4-channel-neural-stimulation-ic-design-with-charge-balancing-and-exponential-current-output/figures/figure_02.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "The schematic of the proposed exponential current generator.",
+        "image": "papers/2022-a-4-channel-neural-stimulation-ic-design-with-charge-balancing-and-exponential-current-output/figures/figure_04.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "The system architecture of the proposed neural stimulator.",
+        "image": "papers/2022-a-4-channel-neural-stimulation-ic-design-with-charge-balancing-and-exponential-current-output/figures/figure_03.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "(a) The stimulation with first-order electrode-tissue interface characteristic impedance model. (b)The schematic of the impedance matching gating circuit.",
+        "image": "papers/2022-a-4-channel-neural-stimulation-ic-design-with-charge-balancing-and-exponential-current-output/figures/figure_05.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "The block diagram of the synchronous charge detection system.",
+        "image": "papers/2022-a-4-channel-neural-stimulation-ic-design-with-charge-balancing-and-exponential-current-output/figures/figure_06.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "The schematic of the current splitter circuit with adjustable compensation current.",
+        "image": "papers/2022-a-4-channel-neural-stimulation-ic-design-with-charge-balancing-and-exponential-current-output/figures/figure_07.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "The implementation of short-time pulse insertion circuit.",
+        "image": "papers/2022-a-4-channel-neural-stimulation-ic-design-with-charge-balancing-and-exponential-current-output/figures/figure_08.png"
+      },
+      {
+        "figure_number": "9",
+        "caption": "The layout of the proposed neural stimulator chip.",
+        "image": "papers/2022-a-4-channel-neural-stimulation-ic-design-with-charge-balancing-and-exponential-current-output/figures/figure_09.png"
+      },
+      {
+        "figure_number": "10",
+        "caption": "The post-layout simulation result of the 4-channel neural stimulator in difference electrode impedance (CH-1: width=100μs, RS=2 KΩ, CH=50 nF; CH-2: width=300 μs, RS=1.5 KΩ, CH=200 nF; CH-3: width=500 μs, RS=1.5 KΩ, CH...",
+        "image": "papers/2022-a-4-channel-neural-stimulation-ic-design-with-charge-balancing-and-exponential-current-output/figures/figure_10.png"
+      },
+      {
+        "figure_number": "11",
+        "caption": "The waveform under the maximum stimulation current (current=630 μA, width=300 μs, RS=1.5 KΩ, CH=200 nF).",
+        "image": "papers/2022-a-4-channel-neural-stimulation-ic-design-with-charge-balancing-and-exponential-current-output/figures/figure_11.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": "I",
+        "caption": "THE COMPARISON BETWEEN THIS WORK AND OTHER ARTICLES",
+        "image": "papers/2022-a-4-channel-neural-stimulation-ic-design-with-charge-balancing-and-exponential-current-output/tables/table_01.png",
+        "md_file": "papers/2022-a-4-channel-neural-stimulation-ic-design-with-charge-balancing-and-exponential-current-output/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2022-a-4-channel-neural-stimulation-ic-design-with-charge-balancing-and-exponential-current-output/analysis.md",
+    "paper_md_path": "papers/2022-a-4-channel-neural-stimulation-ic-design-with-charge-balancing-and-exponential-current-output/paper.md",
+    "pdf_path": "papers/2022-a-4-channel-neural-stimulation-ic-design-with-charge-balancing-and-exponential-current-output/paper.pdf"
+  },
+  {
     "slug": "2022-a-64-channel-back-gate-adapted-ultra-low-voltage-spike-aware-neural-recording-front-end-with-on-chip-lossless-near-lossless-compression-engine-and-3-3v-sti",
     "title": "A 64-Channel Back-Gate Adapted Ultra-Low-Voltage Spike-Aware Neural Recording Front-End with On-Chip Lossless/Near-Lossless Compression Engine and 3.3V Stimulator in 22nm FDSOI",
     "authors": "Franz Marcus Schüffny, Seyed Mohammad Ali Zeinolabedin, Sören Höppner, and Christian Mayr",
