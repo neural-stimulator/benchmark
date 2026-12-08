@@ -18,7 +18,6 @@ document.addEventListener('DOMContentLoaded', async () => {
   sortData();
   updateSortHeaderClasses();
   renderLeaderboard();
-  renderFomTrendChart();
   const countBadge = document.getElementById('table-count-badge');
   if (countBadge) {
     countBadge.textContent = `Showing ${filteredData.length} Circuits`;
@@ -259,7 +258,6 @@ function applyFilters(query) {
 
   sortData();
   renderLeaderboard();
-  renderFomTrendChart();
 
   const countBadge = document.getElementById('table-count-badge');
   if (countBadge) {
