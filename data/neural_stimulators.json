@@ -26074,6 +26074,312 @@
     "pdf_path": "papers/2018-energy-efficient-bio-feedback-stimulation-system-with-adaptive-parameters-optimization-closed-loop/paper.pdf"
   },
   {
+    "slug": "2018-implantable-iot-system-for-closed-loop-epilepsy-control-based-on-electrical-neuromodulation",
+    "title": "Implantable IoT System for Closed-Loop Epilepsy Control based on Electrical Neuromodulation",
+    "authors": "Reza Ranjandish, Alexandre Schmid",
+    "affiliations": "Microelectronic Systems Laboratory, Swiss Federal Institute of Technology (EPFL), Switzerland",
+    "publication": "2018 IFIP/IEEE International Conference on Very Large Scale Integration (VLSI-SoC)",
+    "year": 2018,
+    "doi": "10.1109/VLSI-SoC.2018.8645023",
+    "tldr": "- Proposes an IoT-based closed-loop epilepsy control architecture combining an implantable cortical recording/stimulation IC with seven external wearable/bedside physiological sensor modalities (sEMG, EDA, EKG, ACM, NIRS, skin temperature, respiratory monitor) via an external base-station.\n- Implements the implantable SoC in `0.18 μm` CMOS at `1.5 V`, featuring a switched-resistor high dynamic-range amplifier (`20 dB` gain, `50 Hz–1 kHz` bandwidth, `3 μVrms` noise, `750 nW`), a dual-mode sub-ranging/amplification stage (`150 nW`), a `10-bit` SAR ADC, a line-length (coastline) feature extractor, and a charge-balanced stimulator.\n- During non-stimulation, the sub-ranging/amplification stage provides `18 dB` additional gain (`38 dB` total front-end gain); during stimulation (`φ_stim`), it switches to a 2-stage coarse ADC (`3 bits`) forming a SAR-assisted pipeline ADC to preserve neural signal resolution alongside stimulation artifacts for off-chip artifact cancellation.\n- Validated in silicon against a `100 nF` + `10 kΩ` Randles-like tissue load model, demonstrating biphasic stimulation with post-pulse residual electrode voltage returning near `0 V` within the safe electrochemical window (`±100 mV`).",
+    "structured_digest": {
+      "problem": "Approximately 30% of epilepsy patients remain untreated or poorly treated by medication and surgery due to diffuse, multifocal, eloquent-cortex, or medically inoperable seizures. Open-loop electrical neuromodulation devices such as FDA-approved Vagus Nerve Stimulators (VNS) reduce seizure rates by up to 90%, but continuous time-patterned stimulation is power-hungry and can suffer from neural adaptation.",
+      "method": "- External IoT layer: Seven non-invasive sensor nodes (sEMG, EDA, EKG, ACM, NIRS, skin temperature, respiratory monitor) communicate via far-field wireless links to an external base-station.\n- Base-station to implant link: Near-field wireless communication delivers aggregated external detection cues to the implant, receives ECoG data for screening, and supplies energy via wireless power transfer (WPT). (External nodes and wireless links are architectural and not integrated on the presented silicon die.)",
+      "result": "- HDR Amplifier (alone): `20 dB` mid-band gain, `50 Hz` high-pass corner, `1 kHz` low-pass corner, `3 μVrms` integrated input-referred noise, `0.5 μA` current draw from `1.5 V` (`750 nW` power).\n- HDR Amplifier + Sub-ranging/Amplification Stage (normal mode): `38 dB` total mid-band gain; the sub-ranging/amplification stage draws `0.1 μA` from `1.5 V` (`150 nW` power).",
+      "significance": "- Proposed for the first time an implantable IoT closed-loop epilepsy control system combining an invasive cortical recording/stimulation implant with external non-invasive physiological sensors via an external base-station."
+    },
+    "archetype": {
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
+    },
+    "technology": "0.18 µm CMOS",
+    "voltage_compliance": "Not reported",
+    "supply_voltage": "Not reported",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": "±100 mV offset",
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "750 nW",
+    "validation_model": "In-Vivo Biological",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Illustration of an IoT healthcare system constructed from implantablepart and external nodes.",
+        "image": "papers/2018-implantable-iot-system-for-closed-loop-epilepsy-control-based-on-electrical-neuromodulation/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Structure of the implantable part of the system.",
+        "image": "papers/2018-implantable-iot-system-for-closed-loop-epilepsy-control-based-on-electrical-neuromodulation/figures/figure_02.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "General structure of single stage of the subranging/ampliﬁcation stage.",
+        "image": "papers/2018-implantable-iot-system-for-closed-loop-epilepsy-control-based-on-electrical-neuromodulation/figures/figure_04.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Structure of the high dynamic-range ampliﬁer employed in the system.",
+        "image": "papers/2018-implantable-iot-system-for-closed-loop-epilepsy-control-based-on-electrical-neuromodulation/figures/figure_03.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Performance of the (a) high dynamic range ampliﬁer and (b) the chainof high dynamic-range ampliﬁer connected to the subranging/ampliﬁcationstage.",
+        "image": "papers/2018-implantable-iot-system-for-closed-loop-epilepsy-control-based-on-electrical-neuromodulation/figures/figure_06.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Die photograph of the implantable part.",
+        "image": "papers/2018-implantable-iot-system-for-closed-loop-epilepsy-control-based-on-electrical-neuromodulation/figures/figure_05.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Measured results obtained from the electrical stimulator using anelectrical model of the tissue.",
+        "image": "papers/2018-implantable-iot-system-for-closed-loop-epilepsy-control-based-on-electrical-neuromodulation/figures/figure_07.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2018-implantable-iot-system-for-closed-loop-epilepsy-control-based-on-electrical-neuromodulation/analysis.md",
+    "paper_md_path": "papers/2018-implantable-iot-system-for-closed-loop-epilepsy-control-based-on-electrical-neuromodulation/paper.md",
+    "pdf_path": "papers/2018-implantable-iot-system-for-closed-loop-epilepsy-control-based-on-electrical-neuromodulation/paper.pdf"
+  },
+  {
+    "slug": "2018-low-cost-implantable-wireless-sensor-platform-for-neuromodulation-research",
+    "title": "Low-cost, Implantable Wireless Sensor Platform for Neuromodulation Research",
+    "authors": "Ian McAdams, Hannah Kenyon, Dennis Bourbeau, Margot S. Damaser, Christian Zorman, and Steve J.A. Majerus",
+    "affiliations": "1: Dept. of Biomedical Engineering, Lerner Research Institute, Cleveland Clinic; 2: Dept. of Electrical Engineering and Computer Science, Case Western Reserve University, Cleveland, Ohio, USA; 3: Functional Electrical Stimulation Center, Louis Stokes Veterans Affairs Medical Center, Cleveland, Ohio, USA; 4: Glickman Urological and Kidney Institute, Cleveland Clinic; 5: Advanced Platform Technology Center, Louis Stokes Veterans Affairs Medical Center, Cleveland, Ohio, USA",
+    "publication": "2018 IEEE Biomedical Circuits and Systems Conference (BioCAS)",
+    "year": 2018,
+    "doi": "10.1109/BIOCAS.2018.8584729",
+    "tldr": "- **Problem:** Studying peripheral nerve–organ interactions for neuromodulation requires implantable, organ-specific sensors that operate in conscious, freely moving animals rather than under anesthesia, without causing tissue erosion or requiring costly hermetic packaging.\n- **Platform:** A customizable, commercial off-the-shelf (COTS) wireless sensor platform built around an ultra-low-power microcontroller (`MSP430FR2532`), an RF-DC energy harvester (`SPV1050`) tuned to 6.78 MHz, a 5.5 mAh rechargeable coin-cell battery (`Seiko MS621 FE`), 4 MHz OOK inductive telemetry (10–20 cm range), and non-hermetic polymer encapsulation.\n- **Case study:** A feline intravesical (bladder lumen) sensor measuring 12 × 18 × 3.7 mm (~0.7 cm³) that monitors bladder pressure (10 Hz oversampled, 1 Hz EMA bandwidth) and concentration-corrected urine volume (0.2 Hz via dual-path ionic conductance ratio $I_{C1}/I_{C2}$).\n- **Results:** In vitro testing showed pressure RMS error of 1.9 cmH2O (1.08% full-scale over 0–200 cmH2O), average volume error < 5 mL across 0–40 mL in cat urine, 125 μA worst-case active current draw (~40 h active lifetime), 1.5 μA deep-sleep draw (95 nA into MCU), and 30-day sham implantation in a feline bladder with no UTIs or behavioral changes.",
+    "structured_digest": {
+      "problem": "Studying peripheral nerve–organ interactions for neuromodulation requires implantable, organ-specific sensors that operate in conscious, freely moving animals rather than under anesthesia, without causing tissue erosion or requiring costly hermetic packaging.\n- **Platform:** A customizable, commercial off-the-shelf (COTS) wireless sensor platform built around an ultra-low-power microcontroller (`MSP430FR2532`), an RF-DC energy harvester (`SPV1050`) tuned to 6.78 MHz, a 5.5 mAh rechargeable coin-cell battery (`Seiko MS621 FE`), 4 MHz OOK inductive telemetry (10–20 cm range), and non-hermetic polymer encapsulation.\n- **Case study:** A feline intravesical (bladder lumen) sensor measuring 12 × 18 × 3.7 mm (~0.7 cm³) that monitors bladder pressure (10 Hz oversampled, 1 Hz EMA bandwidth) and concentration-corrected urine volume (0.2 Hz via dual-path ionic conductance ratio $I_{C1}/I_{C2}$).",
+      "result": "In vitro testing showed pressure RMS error of 1.9 cmH2O (1.08% full-scale over 0–200 cmH2O), average volume error < 5 mL across 0–40 mL in cat urine, 125 μA worst-case active current draw (~40 h active lifetime), 1.5 μA deep-sleep draw (95 nA into MCU), and 30-day sham implantation in a feline bladder with no UTIs or behavioral changes.",
+      "method": "- **Core microcontroller:** Commercial low-power MCU (`TI MSP430FR2532`) with reconfigurable I/O, internal ADC, capacitive-touch module, and serial interfaces (I2C, SPI) supporting up to 4 bio-media sensors (inert platinum or graphite electrodes for conductance/impedance, plus serial-interfaced pressure transducers).",
+      "significance": "- Presented a low-cost, customizable, COTS-component implantable wireless sensor platform (`MSP430FR2532`, `SPV1050`, 4 MHz OOK telemetry, 6.78 MHz inductive recharge) for conscious, freely moving neuromodulation studies.\n- Demonstrated a dual-sleep-mode circular state machine with RF-triggered GPIO wake-up achieving 95 nA MCU deep-sleep current and 125 μA worst-case active current."
+    },
+    "archetype": {
+      "id": "ccs",
+      "name": "Current-Controlled Stimulator (CCS)",
+      "badge": "Current-Mode",
+      "color": "#3b82f6",
+      "description": "Current-DAC or current-source output stages delivering programmable biphasic/monophasic rectangular current pulses with active or passive charge balancing."
+    },
+    "technology": "Discrete / Board-Level PCB",
+    "voltage_compliance": "Not reported",
+    "supply_voltage": "Not reported",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "In-Vivo Biological",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "The sensor platform architecture is shown for a bladder monitoring study (a). A low-power microcontroller and RF energy harvester are the core ICs for the implanted device. Reconfigurable I/O of the microcontroller en...",
+        "image": "papers/2018-low-cost-implantable-wireless-sensor-platform-for-neuromodulation-research/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "The fabricated sensor for bladder monitoring included a pressure sensor and solder pads for urine volume measurement. Platinum electrodes (not shown) are soldered to the pads prior to device encapsulation.",
+        "image": "papers/2018-low-cost-implantable-wireless-sensor-platform-for-neuromodulation-research/figures/figure_02.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "(Top) Reference pressure sensor output vs. platform sensor output over four repeat trials, with average transfer function overlaid (black). (Bottom) Mean C1 cathode output vs. saline conductivity from a commercial pro...",
+        "image": "papers/2018-low-cost-implantable-wireless-sensor-platform-for-neuromodulation-research/figures/figure_04.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Image of an encapsulated, wired sensor prototype with cathodes and anode (red), and pressure sensor with nylon-reinforced PDMS layer (yellow).",
+        "image": "papers/2018-low-cost-implantable-wireless-sensor-platform-for-neuromodulation-research/figures/figure_03.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "(Left) exposed bladder with sham device. (Right) Fluoroscopy image of implanted, non-functional sham device (red) in feline bladder (yellow). The animal showed no signs of discomfort or change in urinary behavior over...",
+        "image": "papers/2018-low-cost-implantable-wireless-sensor-platform-for-neuromodulation-research/figures/figure_07.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Linearized sensor output error of volume predictions in cat urine, with mean error (black line) and repeat trials in color.",
+        "image": "papers/2018-low-cost-implantable-wireless-sensor-platform-for-neuromodulation-research/figures/figure_05.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Measured sensor power draw in active measurement (125 μA), recharge (15 μA), and deep sleep (1.5 μA) modes. Sensor current draw varies dynamically, with the largest power draw occurring during volume measurement phase...",
+        "image": "papers/2018-low-cost-implantable-wireless-sensor-platform-for-neuromodulation-research/figures/figure_06.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2018-low-cost-implantable-wireless-sensor-platform-for-neuromodulation-research/analysis.md",
+    "paper_md_path": "papers/2018-low-cost-implantable-wireless-sensor-platform-for-neuromodulation-research/paper.md",
+    "pdf_path": "papers/2018-low-cost-implantable-wireless-sensor-platform-for-neuromodulation-research/paper.pdf"
+  },
+  {
+    "slug": "2018-neural-representation-of-harmonic-single-sideband-encoder-in-inferior-colliculus-of-guinea-pigs",
+    "title": "Neural Representation of Harmonic single sideband encoder in inferior colliculus of guinea pigs",
+    "authors": "Xing Wang, Wei Xiong, Bin Jiang, Fei Peng, Ning Hu, Chunye Chen, Yi Zhou, Wensheng Hou",
+    "affiliations": "Bioengineering College of Chongqing University, Chongqing, China (W. Xiong, B. Jiang, F. Peng); Neurobiology Department, Chongqing Key Laboratory of Neurobiology, Chinese Army Medical University, Chongqing, China (Y. Zhou); Collaborative Innovation Center for Brain Science, Chongqing University, Chongqing, China (X. Wang, N. Hu, C. Y. Chen, W. S. Hou)",
+    "publication": "2018 40th Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC)",
+    "year": 2018,
+    "doi": "10.1109/EMBC.2018.8512824",
+    "tldr": "- **Problem:** Traditional cochlear implant (CI) strategies such as continuous interleaved sampling (CIS) discard temporal fine structure (TFS) and low-frequency harmonics, degrading Mandarin Chinese lexical tone recognition, while behavioral vocoder tests are slow and subjective and peripheral auditory nerve fiber (ANF) models cannot capture midbrain processing.\n- **Method:** Recorded *in vivo* neural responses from 92 inferior colliculus (IC) neurons in guinea pigs to 20 Mandarin tonal syllables, trained a spectro-temporal receptive field (STRF) generalized linear model on 5 high-firing-rate neurons (16 train / 4 test stimuli), and predicted IC responses to harmonic single sideband encoder (HSSE) vs. CIS coded speech.\n- **Main result:** HSSE preserved $F_0$ trajectories significantly better than CIS acoustically ($0.40 \\pm 0.05$ vs. $0.22 \\pm 0.07$ cc, $t = 2.417, p = 0.02$), yielded higher predicted IC response similarity to original speech ($0.68 \\pm 0.01$ vs. $0.63 \\pm 0.01$ cc), and achieved higher predicted tone recognition correlation on 8 kHz CF neurons ($0.34 \\pm 0.03$ vs. $0.21 \\pm 0.04$ cc, $t = 2.15, p = 0.041$).\n- **Significance:** Establishes an objective, repeatable IC-level STRF computational-electrophysiological framework for evaluating how novel CI speech coding strategies preserve TFS and pitch cues in the central auditory midbrain.",
+    "structured_digest": {
+      "problem": "Traditional cochlear implant (CI) strategies such as continuous interleaved sampling (CIS) discard temporal fine structure (TFS) and low-frequency harmonics, degrading Mandarin Chinese lexical tone recognition, while behavioral vocoder tests are slow and subjective and peripheral auditory nerve fiber (ANF) models cannot capture midbrain processing.",
+      "method": "Recorded *in vivo* neural responses from 92 inferior colliculus (IC) neurons in guinea pigs to 20 Mandarin tonal syllables, trained a spectro-temporal receptive field (STRF) generalized linear model on 5 high-firing-rate neurons (16 train / 4 test stimuli), and predicted IC responses to harmonic single sideband encoder (HSSE) vs. CIS coded speech.",
+      "result": "HSSE preserved $F_0$ trajectories significantly better than CIS acoustically ($0.40 \\pm 0.05$ vs. $0.22 \\pm 0.07$ cc, $t = 2.417, p = 0.02$), yielded higher predicted IC response similarity to original speech ($0.68 \\pm 0.01$ vs. $0.63 \\pm 0.01$ cc), and achieved higher predicted tone recognition correlation on 8 kHz CF neurons ($0.34 \\pm 0.03$ vs. $0.21 \\pm 0.04$ cc, $t = 2.15, p = 0.041$).",
+      "significance": "Establishes an objective, repeatable IC-level STRF computational-electrophysiological framework for evaluating how novel CI speech coding strategies preserve TFS and pitch cues in the central auditory midbrain."
+    },
+    "archetype": {
+      "id": "ccs",
+      "name": "Current-Controlled Stimulator (CCS)",
+      "badge": "Current-Mode",
+      "color": "#3b82f6",
+      "description": "Current-DAC or current-source output stages delivering programmable biphasic/monophasic rectangular current pulses with active or passive charge balancing."
+    },
+    "technology": "CMOS (Integrated Circuit)",
+    "voltage_compliance": "Not reported",
+    "supply_voltage": "Not reported",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "In-Vivo Biological",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "The schematic of IC study protocol. (A) The overall design of the current study on IC representation of fine structures in tonal speech. (B). The stimulating and recording paradigms. CI was under the center of circle....",
+        "image": "papers/2018-neural-representation-of-harmonic-single-sideband-encoder-in-inferior-colliculus-of-guinea-pigs/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "(A) STRF model Prediction of the neural response. (B) The spectrogram of syllable ‘da’ with four different tones. The color denoted the energy intensity of syllable. The red color meant the highest intensity and the b...",
+        "image": "papers/2018-neural-representation-of-harmonic-single-sideband-encoder-in-inferior-colliculus-of-guinea-pigs/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Pitch contours of input speech in different coding strategies. Panels (A-D) corresponded to stimulus ‘yi’ with a flat, rising, falling then rising, and a falling F0 respectively. In each panel, ‘ORIG’ meant the origin...",
+        "image": "papers/2018-neural-representation-of-harmonic-single-sideband-encoder-in-inferior-colliculus-of-guinea-pigs/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "IC vivo response and predicted response. (A) in vivo Response PSTH evoked by original ‘yǐ’. (B) Predicted response PSTH evoked by original ‘yǐ’. (C) The similarity degree was denoted by correlation coefficient between...",
+        "image": "papers/2018-neural-representation-of-harmonic-single-sideband-encoder-in-inferior-colliculus-of-guinea-pigs/figures/figure_04.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2018-neural-representation-of-harmonic-single-sideband-encoder-in-inferior-colliculus-of-guinea-pigs/analysis.md",
+    "paper_md_path": "papers/2018-neural-representation-of-harmonic-single-sideband-encoder-in-inferior-colliculus-of-guinea-pigs/paper.md",
+    "pdf_path": "papers/2018-neural-representation-of-harmonic-single-sideband-encoder-in-inferior-colliculus-of-guinea-pigs/paper.pdf"
+  },
+  {
+    "slug": "2018-stimulation-efficiency-with-decaying-exponential-waveforms-in-a-wirelessly-powered-switched-capacitor-discharge-stimulation-system",
+    "title": "Stimulation Efficiency With Decaying Exponential Waveforms in a Wirelessly Powered Switched-Capacitor Discharge Stimulation System",
+    "authors": "Hyung-Min Lee, Bryan Howell, Warren M. Grill, Maysam Ghovanloo",
+    "affiliations": "School of Electrical and Computer Engineering, Georgia Institute of Technology (H.-M. Lee, M. Ghovanloo; H.-M. Lee now at Korea University); Department of Biomedical Engineering, Duke University (B. Howell, W. M. Grill; B. Howell now at Case Western Reserve University)",
+    "publication": "IEEE Transactions on Biomedical Engineering (TBME)",
+    "year": 2018,
+    "doi": "10.1109/TBME.2017.2741107",
+    "tldr": "- **Problem:** Wirelessly powered implantable pulse generators (IPGs) with conventional voltage- or current-controlled stimulation (VCS/CCS) suffer from multi-stage power losses across rectifiers, regulators, and output drivers, limiting implant miniaturization and increasing tissue heating.\n- **Method:** Combined an MRI-derived 3D finite-element model of the cat head paired with NEURON myelinated corticospinal tract (CST) axon models and acute *in vivo* cat posterior internal capsule (IC) stimulation (evoked EMG) to compare decaying exponential waveforms from a 0.35-μm CMOS wireless switched-capacitor discharge stimulation (SCDS) system against rectangular VCS waveforms.\n- **Main result:** Decaying exponential waveforms ($\\tau \\ge 500\\text{ }\\mu\\text{s}$) required 2%–4% less stimulus energy in simulation and 0.4%–2% less stimulus energy ($f_{\\text{STIM}} = 0.98$) *in vivo* than rectangular waveforms, while requiring ~10% higher peak voltage.\n- **System impact:** Accounting for power-delivery and driver efficiencies ($\\eta_{\\text{SYS,SCDS}} = 58.9\\%$ vs. $\\eta_{\\text{SYS,VCS}} = 27\\%$), the wireless SCDS IPG is predicted to save **40.7%** overall input energy (39.5% worst-case if $f_{\\text{STIM}} = 1$) compared to a conventional wireless VCS IPG.",
+    "structured_digest": {
+      "problem": "Wirelessly powered implantable pulse generators (IPGs) with conventional voltage- or current-controlled stimulation (VCS/CCS) suffer from multi-stage power losses across rectifiers, regulators, and output drivers, limiting implant miniaturization and increasing tissue heating.",
+      "method": "Combined an MRI-derived 3D finite-element model of the cat head paired with NEURON myelinated corticospinal tract (CST) axon models and acute *in vivo* cat posterior internal capsule (IC) stimulation (evoked EMG) to compare decaying exponential waveforms from a 0.35-μm CMOS wireless switched-capacitor discharge stimulation (SCDS) system against rectangular VCS waveforms.",
+      "result": "Decaying exponential waveforms ($\\tau \\ge 500\\text{ }\\mu\\text{s}$) required 2%–4% less stimulus energy in simulation and 0.4%–2% less stimulus energy ($f_{\\text{STIM}} = 0.98$) *in vivo* than rectangular waveforms, while requiring ~10% higher peak voltage.\n- **System impact:** Accounting for power-delivery and driver efficiencies ($\\eta_{\\text{SYS,SCDS}} = 58.9\\%$ vs. $\\eta_{\\text{SYS,VCS}} = 27\\%$), the wireless SCDS IPG is predicted to save **40.7%** overall input energy (39.5% worst-case if $f_{\\text{STIM}} = 1$) compared to a conventional wireless VCS IPG.",
+      "significance": "- Constructed an anatomically realistic 3D MRI-based FEM volume conductor model of the cat head coupled with 300 myelinated CST axon cable models to quantify theoretical stimulation efficiency of decaying exponential vs. rectangular waveforms.\n- Validated model predictions *in vivo* ($n = 4$ cats) by stimulating the posterior internal capsule with a wirelessly powered 0.35-μm CMOS SCDS system ($C_S = 2\\text{ }\\mu\\text{F}$ and $10\\text{ }\\mu\\text{F}$) and a conventional VCS stimulator while recording contralateral forelimb EMG."
+    },
+    "archetype": {
+      "id": "qcs",
+      "name": "Charge-Controlled & Switched-Capacitor",
+      "badge": "Charge-Metering",
+      "color": "#06b6d4",
+      "description": "Flying-capacitor charge redistribution, charge-metering packets, and multi-phase capacitive pumps ensuring inherent charge neutrality."
+    },
+    "technology": "0.35 µm CMOS",
+    "voltage_compliance": "Bounded by supply (±2.1 V)",
+    "supply_voltage": "±2.1 V",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "In-Vivo Biological",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Key power delivery/management blocks and stimulus wave-forms of wireless stimulation systems. A power transmitter (Tx) drives aprimary coil, L1, at the carrier frequency, fC , generating an ac voltage,VC O I L , acros...",
+        "image": "papers/2018-stimulation-efficiency-with-decaying-exponential-waveforms-in-a-wirelessly-powered-switched-capacitor-discharge-stimulation-system/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "A magnetic resonance image of the cat head segmented intothree regions. (a) A T1-weighted (T1w) magnetic resonance (MR) imagewas used to construct three volumes: a brain (yellow), a skull that sur-rounds the brain (re...",
+        "image": "papers/2018-stimulation-efficiency-with-decaying-exponential-waveforms-in-a-wirelessly-powered-switched-capacitor-discharge-stimulation-system/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Electrical stimulation of corticospinal tract (CST) axons in amodel of the cat head. (a) Isopotential contours surrounding the ac-tive electrode in monopolar anodic conﬁguration. (b) Applied rectangularand decaying ex...",
+        "image": "papers/2018-stimulation-efficiency-with-decaying-exponential-waveforms-in-a-wirelessly-powered-switched-capacitor-discharge-stimulation-system/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Block diagram of the in vivo experimental setup with the SCDSsystem. The wirelessly-powered SCDS system and its recording setupenable simultaneous brain stimulation to the posterior IC and EMGrecording from the upper...",
+        "image": "papers/2018-stimulation-efficiency-with-decaying-exponential-waveforms-in-a-wirelessly-powered-switched-capacitor-discharge-stimulation-system/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Efﬁciencies of rectangular and decaying exponential stimulus waveforms from computational models. Normalized (a) stimulus energy,(b) injected charge, and (c) peak stimulus voltage required to activate 50% of the popul...",
+        "image": "papers/2018-stimulation-efficiency-with-decaying-exponential-waveforms-in-a-wirelessly-powered-switched-capacitor-discharge-stimulation-system/figures/figure_05.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "In vivo stimulation efﬁciency of the SCDS system compared to the conventional VCS system. (a) The integral of rectiﬁed EMG voltage(IRE) vs. peak stimulus voltage and (b) IRE vs. stimulus energy graphs from in vivo exp...",
+        "image": "papers/2018-stimulation-efficiency-with-decaying-exponential-waveforms-in-a-wirelessly-powered-switched-capacitor-discharge-stimulation-system/figures/figure_06.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Comparison of stimulation efﬁciencies between SCDS and VCSsystems. Peak voltage amplitude, stimulus energy, and injected chargeof SCDS-based decaying exponential stimuli (storage capacitance of2 μF or 10 μF) required...",
+        "image": "papers/2018-stimulation-efficiency-with-decaying-exponential-waveforms-in-a-wirelessly-powered-switched-capacitor-discharge-stimulation-system/figures/figure_07.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": "I",
+        "caption": "SPECIFICATIONS OF THE WIRELESS SCDS SYSTEM",
+        "image": "papers/2018-stimulation-efficiency-with-decaying-exponential-waveforms-in-a-wirelessly-powered-switched-capacitor-discharge-stimulation-system/tables/table_01.png",
+        "md_file": "papers/2018-stimulation-efficiency-with-decaying-exponential-waveforms-in-a-wirelessly-powered-switched-capacitor-discharge-stimulation-system/tables/table_01.md"
+      },
+      {
+        "table_number": "II",
+        "caption": "BENCHMARKING WIRELESS IPG SYSTEMS",
+        "image": "papers/2018-stimulation-efficiency-with-decaying-exponential-waveforms-in-a-wirelessly-powered-switched-capacitor-discharge-stimulation-system/tables/table_01.png",
+        "md_file": "papers/2018-stimulation-efficiency-with-decaying-exponential-waveforms-in-a-wirelessly-powered-switched-capacitor-discharge-stimulation-system/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2018-stimulation-efficiency-with-decaying-exponential-waveforms-in-a-wirelessly-powered-switched-capacitor-discharge-stimulation-system/analysis.md",
+    "paper_md_path": "papers/2018-stimulation-efficiency-with-decaying-exponential-waveforms-in-a-wirelessly-powered-switched-capacitor-discharge-stimulation-system/paper.md",
+    "pdf_path": "papers/2018-stimulation-efficiency-with-decaying-exponential-waveforms-in-a-wirelessly-powered-switched-capacitor-discharge-stimulation-system/paper.pdf"
+  },
+  {
     "slug": "2018-the-microbead-a-highly-miniaturized-wirelessly-powered-implantable-neural-stimulating-system",
     "title": "The Microbead: A Highly Miniaturized Wirelessly Powered Implantable Neural Stimulating System",
     "authors": "Adam Khalifa, Yasha Karimi, Qihong Wang, Sahithi Garikapati, Webert Montlouis, Milutin Stanaćević, Nitish Thakor, and Ralph Etienne-Cummings",
@@ -26191,6 +26497,178 @@
     "analysis_path": "papers/2018-the-microbead-a-highly-miniaturized-wirelessly-powered-implantable-neural-stimulating-system/analysis.md",
     "paper_md_path": "papers/2018-the-microbead-a-highly-miniaturized-wirelessly-powered-implantable-neural-stimulating-system/paper.md",
     "pdf_path": "papers/2018-the-microbead-a-highly-miniaturized-wirelessly-powered-implantable-neural-stimulating-system/paper.pdf"
+  },
+  {
+    "slug": "2018-toward-an-energy-efficient-high-voltage-compliant-visual-intracortical-multichannel-stimulator",
+    "title": "Toward an Energy-Efficient High-Voltage Compliant Visual Intracortical Multichannel Stimulator",
+    "authors": "Md. Hasanuzzaman, Bahareh G. Motlagh, Faycal Mounaim, Ahmad Hassan, Rabin Raut, and Mohamad Sawan",
+    "affiliations": "Polystim Neurotech Laboratory, Electrical Engineering Department, Polytechnique Montreal, Montreal, QC H3T 1J4, Canada (Hasanuzzaman, Motlagh, Mounaim, Hassan, Sawan); Department of Electrical and Computer Engineering, Concordia University, Montreal, QC H3G 1M8, Canada (Raut)",
+    "publication": "IEEE Transactions on Very Large Scale Integration (VLSI) Systems",
+    "year": 2018,
+    "doi": "10.1109/TVLSI.2018.2794445",
+    "tldr": "- Presents a modular, multichip implantable visual intracortical microstimulator combining a 0.13-µm CMOS four-channel energy-efficient stimuli generator (SG) and a 0.8-µm 5-/20-V CMOS/DMOS high-voltage compliant microelectrode array driver (MED), powered via a 13.56-MHz inductive link with a custom 20-V CMOS/DMOS rectifier.\n- The SG produces constant-current (rectangular), half-sine (HS), plateau-sine (PS), and mixed-type waveforms (2.32–220 µA/channel in 7-bit resolution), while the MED distributes up to 400 µA per input channel and 100 µA per output channel across 16 monopolar or 8 bipolar sites with 20 V compliance per phase (at ±13 V supplies, or 20 V biphasic at ±10 V).\n- Measured quiescent DC power is 1.92 mW (at V_DA = 1.2 V) or 3.66 mW (at V_DA = 1.45 V) for the SG and 0.944 mW for the MED (total 4.66 mW reported with 2.56 mW SG at 1.2 V + 2.1 mW MED including dynamic power), achieving up to 92% rectifier efficiency at 6 mA load.\n- The assembled three-PCB prototype is interfaced with a custom 3-D Pt-coated pyramidal microelectrode array (70 kΩ at 1 kHz in 0.9% PBS) and validated in 0.15-M NaCl in vitro tests with charge-balanced biphasic stimulation and on-board 12-bit SAR ADC electrode-tissue interface (ETI) voltage monitoring.",
+    "structured_digest": {
+      "problem": "Implantable visual intracortical prostheses require stimulating 625–1000 phosphenes in the primary visual cortex (V1) to restore useful vision, demanding high-channel-count, wirelessly powered and controlled microstimulators. However, micromachined intracortical microelectrodes exhibit high electrode–tissue interface (ETI) resistive impedances (typically 70–400 kΩ), which require high compliance voltages (15–20 V) to deliver ~100 µA stimulation currents without saturating the output stage.",
+      "method": "- Tuned parallel LC tank at 13.56 MHz feeds a full-wave bridge rectifier fabricated in Teledyne DALSA C08E 0.8-µm 20-V CMOS/DMOS technology.\n- Main rectifier uses cross-coupled pMOS (P11, P12) and $V_{\\text{th}}$-canceled diode-connected nMOS (N11, N12) biased via resistor $R_N$, diode-connected N3, and capacitor $C_N$. A smaller secondary rectifier (N21, N22, P21, P22 with $C_H, C_L$) generates substrate bias voltages $V_H$ and $V_L$ to prevent clamping and substrate leakage.",
+      "result": "- **Power recovery:** With 100-$V_{\\text{pp}}$ transmitted at 13.56 MHz, received 38-$V_{\\text{pp}}$; rectified filtered output averaged 12 V (supporting 1–13 mA load at 3.5–15 V) with 92% peak rectifier efficiency at 6 mA load. MAX864 efficiency reached 71% at 5 V input, 22.5 mA load.",
+      "significance": "- Design, fabrication, and experimental validation of a highly configurable, multichannel, high-voltage compliant (up to 20 V/phase) microelectrode array driver (MED) chip in 0.8-µm 5-/20-V CMOS/DMOS.\n- Design and fabrication of an energy-efficient 0.13-µm CMOS stimuli generator (SG) chip capable of generating rectangular, half-sine (HS), plateau-sine (PS), and shifted/mixed current waveforms."
+    },
+    "archetype": {
+      "id": "hv_bcd",
+      "name": "High-Voltage BCD & Output Drivers",
+      "badge": "High-Voltage",
+      "color": "#f59e0b",
+      "description": "High-voltage BCD, DMOS, or stacked CMOS drivers providing >12V to 100V compliance for high-impedance microelectrodes and deep neural tissue."
+    },
+    "technology": "DALSA 0.8µm 5V/20V CMOS/DMOS",
+    "voltage_compliance": "±13 V",
+    "supply_voltage": "±13 V",
+    "max_current": "0 - 400 µA / 0 - 100 µA",
+    "efficiency": "92% peak",
+    "num_channels": "16",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "1.75x1.75mm²",
+    "standby_power": "140 µW/ch",
+    "validation_model": "In-Vivo Biological",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Main parts of an implantable visual intracortical stimulator [8].",
+        "image": "papers/2018-toward-an-energy-efficient-high-voltage-compliant-visual-intracortical-multichannel-stimulator/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Overview of the architecture of the proposed visual intracorticalmicrostimulator. A single hybrid wireless data and power receiver blocktransmits stimulation parameters and delivers power to N number of MSMs.Each MSM...",
+        "image": "papers/2018-toward-an-energy-efficient-high-voltage-compliant-visual-intracortical-multichannel-stimulator/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Architecture of the proposed visual intracortical microstimulator.Each stimulation module is designed to drive an array of 16 microelectrodes.",
+        "image": "papers/2018-toward-an-energy-efficient-high-voltage-compliant-visual-intracortical-multichannel-stimulator/figures/figure_03.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "16-bit data stream containing stimulation parameters for the SG andmicroelectrode driver chips, and the SAR ADC.",
+        "image": "papers/2018-toward-an-energy-efficient-high-voltage-compliant-visual-intracortical-multichannel-stimulator/figures/figure_06.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Schematics of the power recovery unit. The rectiﬁer chip is designedin Teledyne DALSA C08E 0.8-μm 20 V CMOS/DMOS process. The 20-VZener diode, resistor R, inductor L, capacitors C, Cﬁlter, Cout, LDOs, andthe charge pu...",
+        "image": "papers/2018-toward-an-energy-efficient-high-voltage-compliant-visual-intracortical-multichannel-stimulator/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Circuit diagram of the rectiﬁer chip designed using 20-Vtransistors [37].",
+        "image": "papers/2018-toward-an-energy-efficient-high-voltage-compliant-visual-intracortical-multichannel-stimulator/figures/figure_05.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Architecture of the proposed MSM along with its building blocks.Electrode array is not part of this design but connected to the MSM.",
+        "image": "papers/2018-toward-an-energy-efficient-high-voltage-compliant-visual-intracortical-multichannel-stimulator/figures/figure_07.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "Block diagram of the SG, implemented in 0.13-μm CMOS process.",
+        "image": "papers/2018-toward-an-energy-efficient-high-voltage-compliant-visual-intracortical-multichannel-stimulator/figures/figure_08.png"
+      },
+      {
+        "figure_number": "9",
+        "caption": "Block diagram of the sink digital-to-analog converter included infour channels of the SG.",
+        "image": "papers/2018-toward-an-energy-efficient-high-voltage-compliant-visual-intracortical-multichannel-stimulator/figures/figure_09.png"
+      },
+      {
+        "figure_number": "12",
+        "caption": "Circuit for programmable RMPG to deliver increasing ramp voltage,required to set the durations of HS and PS pulses. Transistor dimensions arein μm.",
+        "image": "papers/2018-toward-an-energy-efficient-high-voltage-compliant-visual-intracortical-multichannel-stimulator/figures/figure_12.png"
+      },
+      {
+        "figure_number": "10",
+        "caption": "(a) Block diagram of the thermometer decoder. (b) Modiﬁed circuitof the matrix switching decoder. (c) 2-bit DAC to set three ranges of Iref.",
+        "image": "papers/2018-toward-an-energy-efficient-high-voltage-compliant-visual-intracortical-multichannel-stimulator/figures/figure_10.png"
+      },
+      {
+        "figure_number": "11",
+        "caption": "Transistor-level representations and block diagram of 1-, 2-, and8-LSB current sources of sink DAC.",
+        "image": "papers/2018-toward-an-energy-efficient-high-voltage-compliant-visual-intracortical-multichannel-stimulator/figures/figure_11.png"
+      },
+      {
+        "figure_number": "14",
+        "caption": "Microelectrode–tissue interface voltage monitoring unit: variablegain attenuator followed by the 3.3-V SAR ADC.",
+        "image": "papers/2018-toward-an-energy-efficient-high-voltage-compliant-visual-intracortical-multichannel-stimulator/figures/figure_14.png"
+      },
+      {
+        "figure_number": "13",
+        "caption": "Architecture of the proposed high-impedance MED. The 32-bitregister and the FSLCs are implemented using low-voltage digital components.The other functional blocks are analog units.",
+        "image": "papers/2018-toward-an-energy-efficient-high-voltage-compliant-visual-intracortical-multichannel-stimulator/figures/figure_13.png"
+      },
+      {
+        "figure_number": "17",
+        "caption": "(a) Oscilloscope graphs of the transmitted and received RF signalsat 13.56-MHz frequency. (b) Measurement results showing the transmittedsignal and the output of the rectiﬁer.",
+        "image": "papers/2018-toward-an-energy-efficient-high-voltage-compliant-visual-intracortical-multichannel-stimulator/figures/figure_17.png"
+      },
+      {
+        "figure_number": "15",
+        "caption": "(a) Microphotograph of the rectiﬁer chip. (b) Assembled powerrecovery unit on miniature PCB: wire-bonded rectiﬁer chip and discretecomponents.",
+        "image": "papers/2018-toward-an-energy-efficient-high-voltage-compliant-visual-intracortical-multichannel-stimulator/figures/figure_15.png"
+      },
+      {
+        "figure_number": "16",
+        "caption": "Microphotograph of the fabricated microchips. (a) ICJPMSMX:A-CMs, high-voltage LSs, and switches; B-node selection circuitry; C-32-bitSIPO shift register; and D-32-bit LS and SMX. (b) ICGPMSTG: A1-DC;B1-DACs, and RG;...",
+        "image": "papers/2018-toward-an-energy-efficient-high-voltage-compliant-visual-intracortical-multichannel-stimulator/figures/figure_16.png"
+      },
+      {
+        "figure_number": "18",
+        "caption": "Oscilloscope graphs of pulse-width variations of measured HS pulses(a) for multiple charging currents and (b) for various capacitances.",
+        "image": "papers/2018-toward-an-energy-efficient-high-voltage-compliant-visual-intracortical-multichannel-stimulator/figures/figure_18.png"
+      },
+      {
+        "figure_number": "19",
+        "caption": "Oscilloscope traces of the various forms of current signals, shownin (a)–(h), measured across 1-k\u0002 resistors, in Ch3 and Ch4 of the SG chip.",
+        "image": "papers/2018-toward-an-energy-efficient-high-voltage-compliant-visual-intracortical-multichannel-stimulator/figures/figure_19.png"
+      },
+      {
+        "figure_number": "20",
+        "caption": "(a) Pulse-width variations of the measured PS pulses in Ch3 of theSG for different capacitances. (b) Signals showing the linearity of the CMand at the output of the MED, illustrated in oscilloscope graphs.",
+        "image": "papers/2018-toward-an-energy-efficient-high-voltage-compliant-visual-intracortical-multichannel-stimulator/figures/figure_20.png"
+      },
+      {
+        "figure_number": "24",
+        "caption": "Measured charge balanced biphasic stimulation signal acrossmicroelectrode for the calculation of delivered charge.",
+        "image": "papers/2018-toward-an-energy-efficient-high-voltage-compliant-visual-intracortical-multichannel-stimulator/figures/figure_24.png"
+      },
+      {
+        "figure_number": "21",
+        "caption": "Experimental results: generated waveforms due to (a) PS and (b) HScurrent pulses from the SG (top) and the corresponding stimulation signals atthe output of the MED (a) and (b) (bottom).",
+        "image": "papers/2018-toward-an-energy-efficient-high-voltage-compliant-visual-intracortical-multichannel-stimulator/figures/figure_21.png"
+      },
+      {
+        "figure_number": "22",
+        "caption": "(a) Measured stimulation signals in four output channels of theMED for resistive loads and different constant current levels. (b) In vitroexperimental results obtained using Pt-coated MEA.",
+        "image": "papers/2018-toward-an-energy-efficient-high-voltage-compliant-visual-intracortical-multichannel-stimulator/figures/figure_22.png"
+      },
+      {
+        "figure_number": "23",
+        "caption": "SEM images of the MEA. (a) 3-D penetrating MEA. (b) Tips ofthe electrode sputter-deposited with Pt. The outermost electrodes are dummyto protect 5 × 5 inner electrodes.",
+        "image": "papers/2018-toward-an-energy-efficient-high-voltage-compliant-visual-intracortical-multichannel-stimulator/figures/figure_23.png"
+      },
+      {
+        "figure_number": "25",
+        "caption": "Oscilloscope traces. (a) Biphasic stimulation signal in channel 1output of the MED (top), attenuated signal (middle), and ADC output(bottom). (b) Control signals to the ADC and zoomed-in view of the resultingbinary ou...",
+        "image": "papers/2018-toward-an-energy-efficient-high-voltage-compliant-visual-intracortical-multichannel-stimulator/figures/figure_25.png"
+      },
+      {
+        "figure_number": "26",
+        "caption": "Assembled microstimulator prototype. (a) Top view of PCB1.(b) Bottom side of PCB1. (c) Top side of PCB2. (d) Monitoring unit (theattenuator and ADC). (e) Vertically stacked PCBs. (f) Basin ﬁlled with0.15-M NaCl soluti...",
+        "image": "papers/2018-toward-an-energy-efficient-high-voltage-compliant-visual-intracortical-multichannel-stimulator/figures/figure_26.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2018-toward-an-energy-efficient-high-voltage-compliant-visual-intracortical-multichannel-stimulator/analysis.md",
+    "paper_md_path": "papers/2018-toward-an-energy-efficient-high-voltage-compliant-visual-intracortical-multichannel-stimulator/paper.md",
+    "pdf_path": "papers/2018-toward-an-energy-efficient-high-voltage-compliant-visual-intracortical-multichannel-stimulator/paper.pdf"
   },
   {
     "slug": "2019-a-0-034-charge-imbalanced-neural-stimulation-front-end-sfe-ic-with-on-chip-voltage-compliance-monitoring-circuit-and-analysis-on-resti",
@@ -26524,6 +27002,179 @@
     "analysis_path": "papers/2019-a-0-338-cm3-artifact-free-64-contact-neuromodulation-platform-for-simultaneous-stimulation-and-sensing/analysis.md",
     "paper_md_path": "papers/2019-a-0-338-cm3-artifact-free-64-contact-neuromodulation-platform-for-simultaneous-stimulation-and-sensing/paper.md",
     "pdf_path": "papers/2019-a-0-338-cm3-artifact-free-64-contact-neuromodulation-platform-for-simultaneous-stimulation-and-sensing/paper.pdf"
+  },
+  {
+    "slug": "2019-a-100-mvpp-input-range-10-khz-bw-vco-based-ct-dsm-neuro-recording-ic-in-40-nm-cmos",
+    "title": "A 100-mVpp Input Range 10-kHz BW VCO-based CT-DSM Neuro-Recording IC in 40-nm CMOS",
+    "authors": "Wei Zhou, Wang Ling Goh, Yi Chen, Tantan Zhang, Yuan Gao",
+    "affiliations": "VIRTUS, School of Electrical and Electronic Engineering, Nanyang Technological University, Singapore; †Institute of Microelectronics, Agency for Science, Technology and Research (ASTAR), Singapore",
+    "publication": "2019 32nd IEEE International System-on-Chip Conference (SOCC)",
+    "year": 2019,
+    "doi": "10.1109/SOCC46988.2019.1570553458",
+    "tldr": "- Presents a closed-loop VCO-based continuous-time delta-sigma modulator (CT-DSM) neuro-recording front-end designed in a commercial 40-nm CMOS process for closed-loop neural stimulation systems.\n- Combines an AC-coupled input high-pass filter ($C_{in}$ and pseudo-resistor $R_{bias}$), a current-reused fully differential OTA, dual current-starved ring-oscillator VCOs, a counter-based 5-bit phase quantizer, and a 5-to-32 Data Weighted Averaging (DWA) capacitive DAC feedback loop.\n- Achieves a 100-mVpp maximum linear input swing, 59 dB SNDR (HD3 $\\approx -72\\text{ dB}$, THD $= -70\\text{ dB}$) over a 10-kHz bandwidth at $f_s = 6.2\\text{ MHz}$, while consuming $19.5\\ \\mu\\text{W}$ ($16.3\\ \\mu\\text{A}$ from a 1.2-V supply) in $0.25\\text{ mm}^2$ active layout area.\n- Attains a Schreier FoM ($\\text{FoM}_s$) of 147.1 dB and a Walden FoM ($\\text{FoM}_w$) of 1.19 pJ/conv, demonstrating 12.5× larger input range and 2× wider bandwidth than open-loop CCO-based DSM [7], and 50× wider bandwidth with lower feedback complexity than digital NLC-based DSM [4].",
+    "structured_digest": {
+      "problem": "In closed-loop neural stimulation systems for central nervous system (CNS) and peripheral nerve system (PNS) therapies, the recording front-end must capture small evoked action potentials (EAPs) or local field potentials (LFPs) ranging from a few $\\mu\\text{V}$ to $\\sim 1\\text{ mV}$ in the presence of large stimulation artifacts and electrode DC offsets that can reach up to 100 mV. These large interferences saturate conventional analog recording front-ends and degrade or disable neural recording.",
+      "method": "- **AC-Coupled Input High-Pass Filter (HPF):** Input capacitors $C_{in}$ ($10\\text{ pF}$), pseudo-resistors $R_{bias}$ ($\\ge 15.9\\text{ G}\\Omega$), and OTA input impedance $R_{in}$ form an input HPF with corner frequency $f_c < 10\\text{ Hz}$ to reject electrode DC offset and set the OTA input common-mode voltage $V_{cm}$ ($0.6\\text{ V}$). Per [4, 8], the HPF noise scales as:",
+      "result": "- **Power & Area:** Draws $16.3\\ \\mu\\text{A}$ total current ($19.5\\ \\mu\\text{W}$ at 1.2 V) with an active layout area of $0.25\\text{ mm}^2$ ($500\\ \\mu\\text{m} \\times 500\\ \\mu\\text{m}$).",
+      "significance": "- Proposed a closed-loop VCO-based CT-DSM architecture in 40-nm CMOS combining a current-reused OTA, current-starved ring-oscillator VCOs, a 5-bit counter-based phase quantizer, and a 5-to-32 DWA capacitive DAC feedback loop.\n- Achieved 100-mVpp linear input range with 59 dB SNDR over a 10-kHz bandwidth while consuming $19.5\\ \\mu\\text{W}$ from a 1.2-V supply."
+    },
+    "archetype": {
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
+    },
+    "technology": "40 nm",
+    "voltage_compliance": "Bounded by supply (1.2 V)",
+    "supply_voltage": "1.2 V",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "0.25mm²",
+    "standby_power": "19.5 µW",
+    "validation_model": "Bench Electrical (Dummy Load)",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Amplitude ranges of signals.",
+        "image": "papers/2019-a-100-mvpp-input-range-10-khz-bw-vco-based-ct-dsm-neuro-recording-ic-in-40-nm-cmos/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Block diagram of proposed VCO-based CT-DSM.",
+        "image": "papers/2019-a-100-mvpp-input-range-10-khz-bw-vco-based-ct-dsm-neuro-recording-ic-in-40-nm-cmos/figures/figure_02.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Schematic of ring oscillator-based VCO.",
+        "image": "papers/2019-a-100-mvpp-input-range-10-khz-bw-vco-based-ct-dsm-neuro-recording-ic-in-40-nm-cmos/figures/figure_04.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Schematic of current-reused OTA.",
+        "image": "papers/2019-a-100-mvpp-input-range-10-khz-bw-vco-based-ct-dsm-neuro-recording-ic-in-40-nm-cmos/figures/figure_03.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Input-referred noise PSD of the VCO.",
+        "image": "papers/2019-a-100-mvpp-input-range-10-khz-bw-vco-based-ct-dsm-neuro-recording-ic-in-40-nm-cmos/figures/figure_06.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Phase noise plot of VCO.",
+        "image": "papers/2019-a-100-mvpp-input-range-10-khz-bw-vco-based-ct-dsm-neuro-recording-ic-in-40-nm-cmos/figures/figure_05.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "Output PSD of DSM.",
+        "image": "papers/2019-a-100-mvpp-input-range-10-khz-bw-vco-based-ct-dsm-neuro-recording-ic-in-40-nm-cmos/figures/figure_08.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Layout of CT-DSM.",
+        "image": "papers/2019-a-100-mvpp-input-range-10-khz-bw-vco-based-ct-dsm-neuro-recording-ic-in-40-nm-cmos/figures/figure_07.png"
+      },
+      {
+        "figure_number": "9",
+        "caption": "SNDR versus bandwidth.",
+        "image": "papers/2019-a-100-mvpp-input-range-10-khz-bw-vco-based-ct-dsm-neuro-recording-ic-in-40-nm-cmos/figures/figure_09.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": "I",
+        "caption": "PERFORMANCE SUMMARY",
+        "image": "papers/2019-a-100-mvpp-input-range-10-khz-bw-vco-based-ct-dsm-neuro-recording-ic-in-40-nm-cmos/tables/table_01.png",
+        "md_file": "papers/2019-a-100-mvpp-input-range-10-khz-bw-vco-based-ct-dsm-neuro-recording-ic-in-40-nm-cmos/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2019-a-100-mvpp-input-range-10-khz-bw-vco-based-ct-dsm-neuro-recording-ic-in-40-nm-cmos/analysis.md",
+    "paper_md_path": "papers/2019-a-100-mvpp-input-range-10-khz-bw-vco-based-ct-dsm-neuro-recording-ic-in-40-nm-cmos/paper.md",
+    "pdf_path": "papers/2019-a-100-mvpp-input-range-10-khz-bw-vco-based-ct-dsm-neuro-recording-ic-in-40-nm-cmos/paper.pdf"
+  },
+  {
+    "slug": "2019-a-charge-balanced-neural-stimulator-using-chopped-anodic-pulse-control",
+    "title": "A Charge Balanced Neural Stimulator Using Chopped Anodic Pulse Control",
+    "authors": "Jin-Young Son, Hyouk-Kyu Cha",
+    "affiliations": "Department of Electrical and Information Engineering, Seoul National University of Science and Technology, Seoul, Korea (`jyson@seoultech.ac.kr`)",
+    "publication": "2019 34th International Technical Conference on Circuits/Systems, Computers and Communications (ITC-CSCC)",
+    "year": 2019,
+    "doi": "10.1109/ITC-CSCC.2019.8793339",
+    "tldr": "- Problem: Implantable neural stimulators must prevent tissue damage and electrode corrosion from residual charge accumulation while achieving high stimulation power efficiency and high-voltage (HV) compliance (>10 V for 1 mA into 10 kΩ) without expensive HV CMOS processes.\n- Method: Combines a biphasic chopped-pulse stimulation waveform with a 4-transistor stacked bipolar output current driver (with dynamic gate biasing) in a standard low-voltage (LV) 0.18-µm (3.3-V) CMOS process, plus a simple digital active charge-balancing loop (comparator, D-latch, and AND gate) that samples residual voltage during the LOW intervals of the chopped anodic phase and halts anodic pulsing once polarity flips positive.\n- Key result: Simulation at 12.8 V supply driving a 10 kΩ tissue load with a 5-bit current-steering DAC (32–992 µA) demonstrates automatic termination of anodic chopped pulses with residual electrode voltages of 4.9 mV and 10.4 mV across two consecutive stimulation cycles.\n- Why it matters: Enables HV-compliant, actively charge-balanced neural stimulation in a low-cost standard 0.18-µm CMOS process without extra charge-injection circuitry or HV-exposed comparator inputs.",
+    "structured_digest": {
+      "problem": "Implantable neural stimulators must prevent tissue damage and electrode corrosion from residual charge accumulation while achieving high stimulation power efficiency and high-voltage (HV) compliance (>10 V for 1 mA into 10 kΩ) without expensive HV CMOS processes.",
+      "method": "Combines a biphasic chopped-pulse stimulation waveform with a 4-transistor stacked bipolar output current driver (with dynamic gate biasing) in a standard low-voltage (LV) 0.18-µm (3.3-V) CMOS process, plus a simple digital active charge-balancing loop (comparator, D-latch, and AND gate) that samples residual voltage during the LOW intervals of the chopped anodic phase and halts anodic pulsing once polarity flips positive.\n- Key result: Simulation at 12.8 V supply driving a 10 kΩ tissue load with a 5-bit current-steering DAC (32–992 µA) demonstrates automatic termination of anodic chopped pulses with residual electrode voltages of 4.9 mV and 10.4 mV across two consecutive stimulation cycles.\n- Why it matters: Enables HV-compliant, actively charge-balanced neural stimulation in a low-cost standard 0.18-µm CMOS process without extra charge-injection circuitry or HV-exposed comparator inputs.",
+      "result": "- **Functional charge balancing (Fig. 6):** Across two consecutive 500-µs-period biphasic chopped stimulation cycles (0–1.00 ms), electrode voltage swings to approximately ±10 V across the 10 kΩ load. Once the residual voltage crosses zero into positive polarity during a chopped anodic off-interval, the D-latch/AND logic halts $\\Phi_{\\text{anod,CB}}$, leaving small post-stimulation residual voltages of **4.9 mV** (cycle 1) and **10.4 mV** (cycle 2).",
+      "significance": "- Proposed a neural stimulator IC in standard LV 0.18-µm CMOS that combines a biphasic chopped-pulse stimulation waveform with active charge balancing.\n- Implemented a 12.8-V-compliant bipolar output current driver using 4-transistor stacking and dynamic gate biasing with 3.3-V devices, avoiding HV CMOS process overhead.\n- Connected the active charge-balancing comparator to the drain of the lowermost stacked switch ($C_1, C_2$) to protect comparator devices from high electrode voltages."
+    },
+    "archetype": {
+      "id": "hv_bcd",
+      "name": "High-Voltage BCD & Output Drivers",
+      "badge": "High-Voltage",
+      "color": "#f59e0b",
+      "description": "High-voltage BCD, DMOS, or stacked CMOS drivers providing >12V to 100V compliance for high-impedance microelectrodes and deep neural tissue."
+    },
+    "technology": "LV 0.18 µm CMOS",
+    "voltage_compliance": "10 V",
+    "supply_voltage": "12.8 V",
+    "max_current": "32–992 µA",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Active (Active Charge Balancing)",
+    "residual_charge_after_charge_balancing": "4.9 mV offset",
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "Bench Electrical (Dummy Load)",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Biphasic Chopped Pulse Waveform",
+        "image": "papers/2019-a-charge-balanced-neural-stimulator-using-chopped-anodic-pulse-control/figures/figure_01.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Simplified Schematic of Output Current Driver terminal within 3.3 V to prevent breakdown due to high supply voltage.",
+        "image": "papers/2019-a-charge-balanced-neural-stimulator-using-chopped-anodic-pulse-control/figures/figure_03.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Neural Stimulator IC Architecture pulse waveform, the proposed stimulation system not only improves the power efficiency of stimulation but also can perform simple and efficient charge balancing. The design details of...",
+        "image": "papers/2019-a-charge-balanced-neural-stimulator-using-chopped-anodic-pulse-control/figures/figure_02.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Biphasic Chopped Pulse Waveform",
+        "image": "papers/2019-a-charge-balanced-neural-stimulator-using-chopped-anodic-pulse-control/figures/figure_06.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Proposed System Structure: (a) Simplified overall stimulator system and (b) Digital logic circuit for proposed active charge balancing",
+        "image": "papers/2019-a-charge-balanced-neural-stimulator-using-chopped-anodic-pulse-control/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Concept of Proposed Charge Balancing using Chopped Pulse Waveform 3.3. Proposed Charge Balancing Method",
+        "image": "papers/2019-a-charge-balanced-neural-stimulator-using-chopped-anodic-pulse-control/figures/figure_05.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": "1",
+        "caption": "Performance summary of proposed neural stimulator",
+        "image": "papers/2019-a-charge-balanced-neural-stimulator-using-chopped-anodic-pulse-control/tables/table_01.png",
+        "md_file": "papers/2019-a-charge-balanced-neural-stimulator-using-chopped-anodic-pulse-control/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2019-a-charge-balanced-neural-stimulator-using-chopped-anodic-pulse-control/analysis.md",
+    "paper_md_path": "papers/2019-a-charge-balanced-neural-stimulator-using-chopped-anodic-pulse-control/paper.md",
+    "pdf_path": "papers/2019-a-charge-balanced-neural-stimulator-using-chopped-anodic-pulse-control/paper.pdf"
   },
   {
     "slug": "2019-a-closed-loop-controlled-neural-stimulator-with-high-voltage-compliance-in-0-18-m-low-voltage-cmos-teachnology",
