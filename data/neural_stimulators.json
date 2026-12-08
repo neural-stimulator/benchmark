@@ -37732,6 +37732,105 @@
     "pdf_path": "papers/2023-a-time-domain-charge-balancing-method-for-neuromodulators/paper.pdf"
   },
   {
+    "slug": "2023-a-wireless-bimodal-16-channel-12-v-compliant-current-controlled-neural-stimulation-ic-in-a-standard-cmos-technology",
+    "title": "A Wireless Bimodal 16-Channel 12-V-Compliant Current-Controlled Neural Stimulation IC in a Standard CMOS Technology",
+    "authors": "Yi Ding, Xinyue Gu, Xinqin Guo, Hongming Lyu",
+    "affiliations": "1. School of Information Science and Technology, ShanghaiTech University, Shanghai, China; 2. Shanghai Institute of Microsystem and Information Technology, Chinese Academy of Sciences, Shanghai, China; 3. University of Chinese Academy of Sciences, Beijing, China; 4. Lingang Laboratory, Shanghai, China; 5. Shanghai Engineering Research Center of Energy Efficient and Custom AI IC, Shanghai, China",
+    "publication": "2023 IEEE Biomedical Circuits and Systems Conference (BioCAS)",
+    "year": 2023,
+    "doi": "10.1109/BioCAS58349.2023.10388986",
+    "tldr": "- Presents a wireless bimodal 16-channel current-controlled neural stimulation IC fabricated in a standard 0.18-µm 1.8-V/3.3-V CMOS process that achieves 12-V ($4 \\times V_{DD}$) voltage compliance using transistor-stacked output and current-magnification topologies.\n- Introduces a 13.56-MHz OOK front-end and Hogge-PD-based CDR with dual Manchester decoding (supporting both IEEE 802.3 and G. E. Thomas conventions) plus a CRC-protected digital demodulator.\n- Supports two packetized operating modes: a shorter single-channel mode reaching 635 Hz stimulation rate and a 16-channel simultaneous mode reaching 533 Hz.\n- Achieves 8.88 µW IC idle power and 132 µW total wireless system idle power (enabling >3 months continuous operation from a 3-V coin battery) in a 29 mm × 18 mm form factor, verified over 100 million 12-V stimulation cycles.",
+    "structured_digest": {
+      "problem": "Neural stimulation implants must deliver safe, charge-balanced current-controlled stimulation (CCS) across electrode-tissue impedances that vary widely with electrode geometry and implantation status, which demands high voltage compliance (e.g., 12 V). Conventionally, high-voltage stimulators rely on specialized BCD or high-voltage CMOS processes, which increases cost and complicates monolithic integration with low-voltage digital control and clock/data recovery circuits.",
+      "method": "- **Current Magnification Module (Fig. 2(a))**: A 3-bit DAC generates reference current $I_{st}$ (7 non-zero steps), which is up-mirrored by $10^4\\times$ (via cascaded $1:10$ current mirrors) to produce two identical tail currents $I_p$ and $I_n$ up to $100\\text{ }\\mu\\text{A}$ per channel. NMOS devices sit in deep N-wells (DNWs), and three transistor pairs are stacked and biased at $3 \\times V_{DD}$, $2 \\times V_{DD}$, and $V_{DD}$ so every terminal-to-terminal voltage remains $< V_{DD}$.",
+      "result": "- **Idle Power & Lifetime**: In non-stimulation idle mode, the IC consumes $8.88\\text{ }\\mu\\text{W}$, the envelope detector consumes $17.67\\text{ }\\mu\\text{W}$, and the DC-DC converter consumes $105.09\\text{ }\\mu\\text{W}$, totaling $\\approx 132\\text{ }\\mu\\text{W}$ ($131.64\\text{ }\\mu\\text{W}$). This supports $>3$ months of continuous standby operation from a coin battery.",
+      "significance": "- Proposed a 16-channel, 12-V-compliant bipolar biphasic current-controlled neural stimulation IC in a standard 0.18-µm 1.8-V/3.3-V CMOS technology using stacked-transistor current magnification and stimulus driver stages.\n- Proposed a Hogge-PD-based CDR with a dual-polarity Manchester decoder capable of decoding both IEEE 802.3 and G. E. Thomas Manchester schemes while running the digital core at a halved 40-kHz clock."
+    },
+    "archetype": {
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
+    },
+    "technology": "0.18 µm CMOS",
+    "voltage_compliance": "12 V",
+    "supply_voltage": "Not reported",
+    "max_current": "100 µA",
+    "efficiency": "Not reported",
+    "num_channels": "16",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "0.09 mm²",
+    "standby_power": "Not reported",
+    "validation_model": "Bench Electrical (Dummy Load)",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "The architecture of the proposed (a) wireless stimulation system and (b) the IC.",
+        "image": "papers/2023-a-wireless-bimodal-16-channel-12-v-compliant-current-controlled-neural-stimulation-ic-in-a-standard-cmos-technology/figures/figure_01.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "(a) The schematic of the proposed CDR loop and Manchester decoder. (b) Illustration on Manchester coding schemes. (c) Illustrative waveforms of the CDR operation",
+        "image": "papers/2023-a-wireless-bimodal-16-channel-12-v-compliant-current-controlled-neural-stimulation-ic-in-a-standard-cmos-technology/figures/figure_03.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "The transistor-level schematics of (a) the current magnification module and (b) the stimulus driver.",
+        "image": "papers/2023-a-wireless-bimodal-16-channel-12-v-compliant-current-controlled-neural-stimulation-ic-in-a-standard-cmos-technology/figures/figure_02.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Wireless data packetization formats.",
+        "image": "papers/2023-a-wireless-bimodal-16-channel-12-v-compliant-current-controlled-neural-stimulation-ic-in-a-standard-cmos-technology/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Workflow of the proposed digital demodulator.",
+        "image": "papers/2023-a-wireless-bimodal-16-channel-12-v-compliant-current-controlled-neural-stimulation-ic-in-a-standard-cmos-technology/figures/figure_05.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "(a) Microphotograph of the IC. (b) Photo of the proposed wireless stimulation system.",
+        "image": "papers/2023-a-wireless-bimodal-16-channel-12-v-compliant-current-controlled-neural-stimulation-ic-in-a-standard-cmos-technology/figures/figure_07.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Peripheral circuits. (a) DC-DC converter. (b) OOK receiver.",
+        "image": "papers/2023-a-wireless-bimodal-16-channel-12-v-compliant-current-controlled-neural-stimulation-ic-in-a-standard-cmos-technology/figures/figure_06.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "Measurement results of the front-end receiver and the CDR module.",
+        "image": "papers/2023-a-wireless-bimodal-16-channel-12-v-compliant-current-controlled-neural-stimulation-ic-in-a-standard-cmos-technology/figures/figure_08.png"
+      },
+      {
+        "figure_number": "9",
+        "caption": "Measured biphasic current stimulation waveforms with step-tuning.",
+        "image": "papers/2023-a-wireless-bimodal-16-channel-12-v-compliant-current-controlled-neural-stimulation-ic-in-a-standard-cmos-technology/figures/figure_09.png"
+      },
+      {
+        "figure_number": "10",
+        "caption": "(a) Single-channel stimulation at the maximum rate of 635 Hz. (b) Simultaneous multi-channel stimulation at the maximum rate of 533 Hz.",
+        "image": "papers/2023-a-wireless-bimodal-16-channel-12-v-compliant-current-controlled-neural-stimulation-ic-in-a-standard-cmos-technology/figures/figure_10.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": "I",
+        "caption": "PERFORMANCE COMPARISON WITH PRIOR ARTS",
+        "image": "papers/2023-a-wireless-bimodal-16-channel-12-v-compliant-current-controlled-neural-stimulation-ic-in-a-standard-cmos-technology/tables/table_01.png",
+        "md_file": "papers/2023-a-wireless-bimodal-16-channel-12-v-compliant-current-controlled-neural-stimulation-ic-in-a-standard-cmos-technology/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2023-a-wireless-bimodal-16-channel-12-v-compliant-current-controlled-neural-stimulation-ic-in-a-standard-cmos-technology/analysis.md",
+    "paper_md_path": "papers/2023-a-wireless-bimodal-16-channel-12-v-compliant-current-controlled-neural-stimulation-ic-in-a-standard-cmos-technology/paper.md",
+    "pdf_path": "papers/2023-a-wireless-bimodal-16-channel-12-v-compliant-current-controlled-neural-stimulation-ic-in-a-standard-cmos-technology/paper.pdf"
+  },
+  {
     "slug": "2023-a-wireless-implantable-opto-electro-neural-interface-asic-for-simultaneous-neural-recording-and-stimulation",
     "title": "A Wireless Implantable Opto-Electro Neural Interface ASIC for Simultaneous Neural Recording and Stimulation",
     "authors": "Linran Zhao, Yan Gong, Wei Shi, Raymond Stephany, Wen Li, Yaoyao Jia",
@@ -37814,6 +37913,431 @@
     "analysis_path": "papers/2023-a-wireless-implantable-opto-electro-neural-interface-asic-for-simultaneous-neural-recording-and-stimulation/analysis.md",
     "paper_md_path": "papers/2023-a-wireless-implantable-opto-electro-neural-interface-asic-for-simultaneous-neural-recording-and-stimulation/paper.md",
     "pdf_path": "papers/2023-a-wireless-implantable-opto-electro-neural-interface-asic-for-simultaneous-neural-recording-and-stimulation/paper.pdf"
+  },
+  {
+    "slug": "2023-a-wireless-neural-stimulator-ic-for-cortical-visual-prosthesis",
+    "title": "A Wireless Neural Stimulator IC for Cortical Visual Prosthesis",
+    "authors": "Jungho Lee1, Joseph Letner1, Jongyup Lim1, Yi Sun1, Seokhyeon Jeong1, Yejoong Kim1, Beomseo Koo1, Gabriele Atzeni2, Jiawei Liao2, Julianna Richie1, Elena della Valle1, Paras Patel1, Taekwang Jang2, Cynthia Chestek1, Jamie Phillips3, James Weiland1, Dennis Sylvester1, Hun-Seok Kim1, David Blaauw1",
+    "affiliations": "1 University of Michigan, Ann Arbor, MI, USA; 2 ETH Zürich, Zürich, Switzerland; 3 University of Delaware, Newark, DE, USA",
+    "publication": "2023 Symposium on VLSI Technology and Circuits Digest of Technical Papers (IEEE/JSAP)",
+    "year": 2023,
+    "doi": "",
+    "tldr": "- Problem: High-acuity visual cortex prostheses (VCP) require >100 individually addressable, free-floating stimulation channels within a 1 cm² cortical region, whereas prior wireless stimulators (6–500 mm³) are too large for dense implantation and lack multi-access control, and rigid 1 cm² wired arrays induce scar tissue from brain micro-motion.\n- Method: The authors propose StiMote, a 0.25 × 0.25 × 0.3 mm (~0.02 mm³) optically powered neural stimulation mote in 180 nm CMOS stacked with a 50 μm-thinned GaAs PV-PD/LED chip, a discrete 100 nF storage capacitor (0.004 mm³), and a PtIr-coated carbon fiber (PtIr-CF) electrode, using TDMA with a 16-bit PUF ID and a switched-capacitor current-mode driver with 16.6k-attenuated charge-monitoring balance.\n- Main Result: StiMote consumes 5.5 μW (excluding stimulation) from a 1.55 V supply, supports up to 1024 motes at 50 Hz stimulation and 7.5 kbps optical data rate, achieves 0.2 nC phase charge mismatch across 3-bit (7-level) modulation up to 16.3 nC (0.4 mA max current), and demonstrates evoked cortical spikes in an anesthetized Long Evans rat in vivo.\n- Significance: Marks the smallest reported wireless neural stimulation system (~0.02 mm³) and the first designed specifically for high-density multi-access cortical visual restoration.",
+    "structured_digest": {
+      "problem": "High-acuity visual cortex prostheses (VCP) require >100 individually addressable, free-floating stimulation channels within a 1 cm² cortical region, whereas prior wireless stimulators (6–500 mm³) are too large for dense implantation and lack multi-access control, and rigid 1 cm² wired arrays induce scar tissue from brain micro-motion.",
+      "method": "The authors propose StiMote, a 0.25 × 0.25 × 0.3 mm (~0.02 mm³) optically powered neural stimulation mote in 180 nm CMOS stacked with a 50 μm-thinned GaAs PV-PD/LED chip, a discrete 100 nF storage capacitor (0.004 mm³), and a PtIr-coated carbon fiber (PtIr-CF) electrode, using TDMA with a 16-bit PUF ID and a switched-capacitor current-mode driver with 16.6k-attenuated charge-monitoring balance.",
+      "result": "StiMote consumes 5.5 μW (excluding stimulation) from a 1.55 V supply, supports up to 1024 motes at 50 Hz stimulation and 7.5 kbps optical data rate, achieves 0.2 nC phase charge mismatch across 3-bit (7-level) modulation up to 16.3 nC (0.4 mA max current), and demonstrates evoked cortical spikes in an anesthetized Long Evans rat in vivo.",
+      "significance": "Marks the smallest reported wireless neural stimulation system (~0.02 mm³) and the first designed specifically for high-density multi-access cortical visual restoration."
+    },
+    "archetype": {
+      "id": "qcs",
+      "name": "Charge-Controlled & Switched-Capacitor",
+      "badge": "Charge-Metering",
+      "color": "#06b6d4",
+      "description": "Flying-capacitor charge redistribution, charge-metering packets, and multi-phase capacitive pumps ensuring inherent charge neutrality."
+    },
+    "technology": "180 nm",
+    "voltage_compliance": "Bounded by supply (1.55 V)",
+    "supply_voltage": "1.55 V",
+    "max_current": "0.4 mA",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "0.0625 mm²",
+    "standby_power": "Not reported",
+    "validation_model": "In-Vivo Biological",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Conceptual overview of the proposed free floating stimulation motes, their communication, and the 3D stack of chip layers with dimensions.",
+        "image": "papers/2023-a-wireless-neural-stimulator-ic-for-cortical-visual-prosthesis/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Top-level diagram of the StiMote system, with emphasis on CMOS-layer blocks.",
+        "image": "papers/2023-a-wireless-neural-stimulator-ic-for-cortical-visual-prosthesis/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "TIA structure and its operation for optical receiver with ambient light cancellation.",
+        "image": "papers/2023-a-wireless-neural-stimulator-ic-for-cortical-visual-prosthesis/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Processor state diagram for communication between StiMote and RU.",
+        "image": "papers/2023-a-wireless-neural-stimulator-ic-for-cortical-visual-prosthesis/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Optical testing setup and measured waveforms showing 7.5 kbps data rate when a 40 nA photodiode current is modulated by 850 nm NIR laser.",
+        "image": "papers/2023-a-wireless-neural-stimulator-ic-for-cortical-visual-prosthesis/figures/figure_05.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Stimulation control stages for charge balancing and its operation. Current is copied with 16.6k reduction and threshold crossings are counted to track and balance charge.",
+        "image": "papers/2023-a-wireless-neural-stimulator-ic-for-cortical-visual-prosthesis/figures/figure_06.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Measured waveforms (left) and charge balancing characteristics (right) including integrated charge during each phase for different QSTIM with a 100-kOhm electrode model.",
+        "image": "papers/2023-a-wireless-neural-stimulator-ic-for-cortical-visual-prosthesis/figures/figure_07.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "(a) In vivo testing setup, (b) evoked neural signals after a stimulation pulse, (c) average evoked spikes per stimulation across charge modulation codes for 16 recording electrodes.",
+        "image": "papers/2023-a-wireless-neural-stimulator-ic-for-cortical-visual-prosthesis/figures/figure_08.png"
+      },
+      {
+        "figure_number": "9",
+        "caption": "Photos of StiMote components: (a) CMOS chip in 180 nm process, (b) GaAs PV-PD/LED cell, (c) PtIr-plated CF electrode, and (d) a dummy mote with stacked CMOS and GaAs layers.",
+        "image": "papers/2023-a-wireless-neural-stimulator-ic-for-cortical-visual-prosthesis/figures/figure_09.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": "I",
+        "caption": "Comparison with state-of-the art wireless stimulation approaches",
+        "image": "papers/2023-a-wireless-neural-stimulator-ic-for-cortical-visual-prosthesis/tables/table_01.png",
+        "md_file": "papers/2023-a-wireless-neural-stimulator-ic-for-cortical-visual-prosthesis/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2023-a-wireless-neural-stimulator-ic-for-cortical-visual-prosthesis/analysis.md",
+    "paper_md_path": "papers/2023-a-wireless-neural-stimulator-ic-for-cortical-visual-prosthesis/paper.md",
+    "pdf_path": "papers/2023-a-wireless-neural-stimulator-ic-for-cortical-visual-prosthesis/paper.pdf"
+  },
+  {
+    "slug": "2023-a-wireless-sensor-brain-interface-system-for-tracking-and-guiding-animal-behaviors-through-goal-directed-closed-loop-neuromodulation",
+    "title": "A Wireless Sensor-Brain Interface System for Tracking and Guiding Animal Behaviors Through Goal-Directed Closed-loop Neuromodulation",
+    "authors": "Yi Zhu, Yuhan Hou, Jack Ji, Aaron Zhou, Andrew G. Richardson, and Xilin Liu",
+    "affiliations": "1: University of Toronto, Toronto, ON, Canada; 2: University Health Network, Toronto, ON, Canada; 3: University of Pennsylvania, Philadelphia, PA, USA (Corresponding author: `xilinliu@ece.utoronto.ca`)",
+    "publication": "2023 Symposium on VLSI Technology and Circuits Digest of Technical Papers (IEEE/JSAP)",
+    "year": 2023,
+    "doi": "",
+    "tldr": "- Problem: Existing animal sensor-brain interface (SBI) paradigms (e.g., Y-maze, Barnes maze) offer low degrees of freedom, passive learning, and coarse sensory feedback, limiting studies of how animals actively adapt to artificial sensory encoding.\n- Method: A wireless closed-loop SBI system fabricated in 180 nm CMOS combining a 160×160 digital pixel image sensor IC with on-chip 1-D convolutional object tracking, an FPGA behavioral/MVM accelerator (< 10 ms latency at 100 fps), a 35 Mbps UWB link, and a reused bidirectional neural interface IC (wearable + battery-free implantable) featuring adaptive-termination charge-balanced stimulation and pole-shifting artifact rejection.\n- Main Result: The implantable device consumes 93 μW in 20×9 mm², achieves < 0.5% stimulation charge accumulation without discharging, 4.7 μV input-referred noise (1 Hz–1 kHz), 11.2-bit ADC ENOB at 100 kSps, 96.7% tracking ROC AUC, 10⁻⁵ UWB BER at 3 m (9.7 pJ/bit TX, 131 pJ/bit RX), and enables three rats in a water maze to locate a submerged platform without visual cues as efficiently as with natural vision.\n- Why It Matters: Provides a sub-10 ms, battery-free, high-degree-of-freedom closed-loop neuromodulation platform for studying active sensorimotor adaptation and next-generation neuroprosthetics.",
+    "structured_digest": {
+      "problem": "Existing animal sensor-brain interface (SBI) paradigms (e.g., Y-maze, Barnes maze) offer low degrees of freedom, passive learning, and coarse sensory feedback, limiting studies of how animals actively adapt to artificial sensory encoding.",
+      "method": "A wireless closed-loop SBI system fabricated in 180 nm CMOS combining a 160×160 digital pixel image sensor IC with on-chip 1-D convolutional object tracking, an FPGA behavioral/MVM accelerator (< 10 ms latency at 100 fps), a 35 Mbps UWB link, and a reused bidirectional neural interface IC (wearable + battery-free implantable) featuring adaptive-termination charge-balanced stimulation and pole-shifting artifact rejection.",
+      "result": "The implantable device consumes 93 μW in 20×9 mm², achieves < 0.5% stimulation charge accumulation without discharging, 4.7 μV input-referred noise (1 Hz–1 kHz), 11.2-bit ADC ENOB at 100 kSps, 96.7% tracking ROC AUC, 10⁻⁵ UWB BER at 3 m (9.7 pJ/bit TX, 131 pJ/bit RX), and enables three rats in a water maze to locate a submerged platform without visual cues as efficiently as with natural vision.\n- Why It Matters: Provides a sub-10 ms, battery-free, high-degree-of-freedom closed-loop neuromodulation platform for studying active sensorimotor adaptation and next-generation neuroprosthetics.",
+      "significance": "- Presents a complete wireless closed-loop SBI system featuring a linked bidirectional neural interface IC and an object-tracking image sensor IC in 180 nm CMOS.\n- Demonstrates a novel water-maze behavioral paradigm where swimming rats navigate to a randomly placed submerged platform using only artificial brain stimulation."
+    },
+    "archetype": {
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
+    },
+    "technology": "180 nm (2 ICs)",
+    "voltage_compliance": "Bounded by supply (1.8 V)",
+    "supply_voltage": "1.8 V/3.3 V/5 V",
+    "max_current": "0.25 mA",
+    "efficiency": "Not reported",
+    "num_channels": "2",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "In-Vivo Biological",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Overview of the system and comparison with other paradigms.",
+        "image": "papers/2023-a-wireless-sensor-brain-interface-system-for-tracking-and-guiding-animal-behaviors-through-goal-directed-closed-loop-neuromodulation/figures/figure_01.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Image sensor with object tracking and stimulation modulation",
+        "image": "papers/2023-a-wireless-sensor-brain-interface-system-for-tracking-and-guiding-animal-behaviors-through-goal-directed-closed-loop-neuromodulation/figures/figure_05.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Proposed stimulation scheme with adaptive termination",
+        "image": "papers/2023-a-wireless-sensor-brain-interface-system-for-tracking-and-guiding-animal-behaviors-through-goal-directed-closed-loop-neuromodulation/figures/figure_02.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "UWB transceiver and measured key performance",
+        "image": "papers/2023-a-wireless-sensor-brain-interface-system-for-tracking-and-guiding-animal-behaviors-through-goal-directed-closed-loop-neuromodulation/figures/figure_06.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Water maze experimental results in three rats",
+        "image": "papers/2023-a-wireless-sensor-brain-interface-system-for-tracking-and-guiding-animal-behaviors-through-goal-directed-closed-loop-neuromodulation/figures/figure_07.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Circuit implementation of the stimulator and measurement",
+        "image": "papers/2023-a-wireless-sensor-brain-interface-system-for-tracking-and-guiding-animal-behaviors-through-goal-directed-closed-loop-neuromodulation/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Neural front-end and ADC with stimulation artifact rejection",
+        "image": "papers/2023-a-wireless-sensor-brain-interface-system-for-tracking-and-guiding-animal-behaviors-through-goal-directed-closed-loop-neuromodulation/figures/figure_04.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "Chip micrograph, device prototypes, and benchmarking table",
+        "image": "papers/2023-a-wireless-sensor-brain-interface-system-for-tracking-and-guiding-animal-behaviors-through-goal-directed-closed-loop-neuromodulation/figures/figure_08.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2023-a-wireless-sensor-brain-interface-system-for-tracking-and-guiding-animal-behaviors-through-goal-directed-closed-loop-neuromodulation/analysis.md",
+    "paper_md_path": "papers/2023-a-wireless-sensor-brain-interface-system-for-tracking-and-guiding-animal-behaviors-through-goal-directed-closed-loop-neuromodulation/paper.md",
+    "pdf_path": "papers/2023-a-wireless-sensor-brain-interface-system-for-tracking-and-guiding-animal-behaviors-through-goal-directed-closed-loop-neuromodulation/paper.pdf"
+  },
+  {
+    "slug": "2023-active-pulse-clamp-stimulation-for-rapid-recovery-charge-balanced-neural-stimulation",
+    "title": "Active Pulse-Clamp Stimulation for Rapid Recovery, Charge-Balanced Neural Stimulation",
+    "authors": "FNU Tala, and Benjamin C. Johnson",
+    "affiliations": "Electrical and Computer Engineering, Boise State University, Boise, ID USA (`bcjohnson@boisestate.edu`)",
+    "publication": "2023 IEEE International Symposium on Circuits and Systems (ISCAS)",
+    "year": 2023,
+    "doi": "10.1109/ISCAS46773.2023.10181786",
+    "tldr": "- **Problem:** Passive recharge guarantees charge balance but suffers from slow recovery dictated by the electrode time constant $\\tau = R_S C_{DL}$ ($\\approx 1.8\\text{ ms}$ for DBS electrodes), while biphasic stimulation achieves fast recovery but is vulnerable to current-source mismatch and electrode nonlinearity.\n- **Method:** Active Pulse-Clamp Stimulation (APCS) uses discrete-time feedback during recovery—alternating between sampling the double-layer voltage $V_{ERROR}$ onto a small capacitor $C_{SAP}$ and actively clamping the electrode with an amplifier of gain $A$—to reduce the effective spread resistance to $R_S/(1+A)$.\n- **Implementation:** A proof-of-concept H-bridge stimulator IC with an 8-bit thermometer-encoded regulated cascode current sink ($0\\text{–}1275\\,\\mu\\text{A}$, $5\\,\\mu\\text{A}$ LSB) is fabricated in $180\\text{ nm}$ HV CMOS ($10\\text{ V}$ devices, $0.03\\text{ mm}^2$ area, $8.9\\text{ V}$ compliance at $1.275\\text{ mA}$).\n- **Results:** On a Randles benchtop model ($R_S = 2\\text{ k}\\Omega$, $C_{DL} = 120\\text{ nF}$, $\\tau = 240\\,\\mu\\text{s}$), APCS scales recovery time from $132\\,\\mu\\text{s}$ ($A=1$) down to $36\\,\\mu\\text{s}$ ($A=6$); on a Medtronic 3389-40 DBS lead in saline at $A=6$, $\\tau$ improves $\\sim 7\\times$ from $\\approx 1.8\\text{ ms}$ to $\\approx 250\\,\\mu\\text{s}$.",
+    "structured_digest": {
+      "problem": "Passive recharge guarantees charge balance but suffers from slow recovery dictated by the electrode time constant $\\tau = R_S C_{DL}$ ($\\approx 1.8\\text{ ms}$ for DBS electrodes), while biphasic stimulation achieves fast recovery but is vulnerable to current-source mismatch and electrode nonlinearity.",
+      "method": "Active Pulse-Clamp Stimulation (APCS) uses discrete-time feedback during recovery—alternating between sampling the double-layer voltage $V_{ERROR}$ onto a small capacitor $C_{SAP}$ and actively clamping the electrode with an amplifier of gain $A$—to reduce the effective spread resistance to $R_S/(1+A)$.\n- **Implementation:** A proof-of-concept H-bridge stimulator IC with an 8-bit thermometer-encoded regulated cascode current sink ($0\\text{–}1275\\,\\mu\\text{A}$, $5\\,\\mu\\text{A}$ LSB) is fabricated in $180\\text{ nm}$ HV CMOS ($10\\text{ V}$ devices, $0.03\\text{ mm}^2$ area, $8.9\\text{ V}$ compliance at $1.275\\text{ mA}$).",
+      "result": "On a Randles benchtop model ($R_S = 2\\text{ k}\\Omega$, $C_{DL} = 120\\text{ nF}$, $\\tau = 240\\,\\mu\\text{s}$), APCS scales recovery time from $132\\,\\mu\\text{s}$ ($A=1$) down to $36\\,\\mu\\text{s}$ ($A=6$); on a Medtronic 3389-40 DBS lead in saline at $A=6$, $\\tau$ improves $\\sim 7\\times$ from $\\approx 1.8\\text{ ms}$ to $\\approx 250\\,\\mu\\text{s}$.",
+      "significance": "- Proposed Active Pulse-Clamp Stimulation (APCS), a discrete-time feedback stimulation paradigm that achieves guaranteed charge balance with rapid, customizable recovery time.\n- Derived the analytical theory for both continuous-time and discrete-time APCS, showing how feedback transforms electrode spread resistance $R_S$ into $R_{S\\_NEW}$ (for both $R_O \\gg R_S$ OTA and $R_O \\ll R_S$ OpAmp/INA regimes)."
+    },
+    "archetype": {
+      "id": "qcs",
+      "name": "Charge-Controlled & Switched-Capacitor",
+      "badge": "Charge-Metering",
+      "color": "#06b6d4",
+      "description": "Flying-capacitor charge redistribution, charge-metering packets, and multi-phase capacitive pumps ensuring inherent charge neutrality."
+    },
+    "technology": "180 nm HV CMOS",
+    "voltage_compliance": "8.9 V",
+    "supply_voltage": "10 V",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Active pulse",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "0.03 mm²",
+    "standby_power": "Not reported",
+    "validation_model": "In-Vitro Saline / MEA",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Feature comparison of three neural stimulation methods: passiverecharge, biphasic, and APCS.",
+        "image": "papers/2023-active-pulse-clamp-stimulation-for-rapid-recovery-charge-balanced-neural-stimulation/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Theory, (a) Randles circuit model and (b) passive recharge and (c)passive recharge to negative voltage (d) continuous time APCS and (e) discretetime APCS",
+        "image": "papers/2023-active-pulse-clamp-stimulation-for-rapid-recovery-charge-balanced-neural-stimulation/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Simplified architecture of APCS system implementation",
+        "image": "papers/2023-active-pulse-clamp-stimulation-for-rapid-recovery-charge-balanced-neural-stimulation/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Stimualtor chip architecture, die micrograph and measurements",
+        "image": "papers/2023-active-pulse-clamp-stimulation-for-rapid-recovery-charge-balanced-neural-stimulation/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Recovery time of error voltage across double layer capacitor ofRandles circuit mode with RS=2kΩand CDL=120nF under different INAgains.",
+        "image": "papers/2023-active-pulse-clamp-stimulation-for-rapid-recovery-charge-balanced-neural-stimulation/figures/figure_05.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "DBS electrode voltages and sampling capacitor voltage with gain ofamplifier set to 6",
+        "image": "papers/2023-active-pulse-clamp-stimulation-for-rapid-recovery-charge-balanced-neural-stimulation/figures/figure_06.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2023-active-pulse-clamp-stimulation-for-rapid-recovery-charge-balanced-neural-stimulation/analysis.md",
+    "paper_md_path": "papers/2023-active-pulse-clamp-stimulation-for-rapid-recovery-charge-balanced-neural-stimulation/paper.md",
+    "pdf_path": "papers/2023-active-pulse-clamp-stimulation-for-rapid-recovery-charge-balanced-neural-stimulation/paper.pdf"
+  },
+  {
+    "slug": "2023-an-adaptive-and-autonomous-system-on-chip-with-data-analysis-for-s-latency-closed-loop-optogenetics",
+    "title": "An Adaptive and Autonomous System-On-Chip with Data Analysis for µs-Latency Closed-Loop Optogenetics",
+    "authors": "G. Gagnon-Turcotte, I. Keramidis, Y. De Koninck, B. Gosselin",
+    "affiliations": "G. Gagnon-Turcotte, B. Gosselin: ECE Dept., Université Laval, Quebec, QC G1V 0A6, Canada; I. Keramidis, Y. De Koninck: CERVO Research Center, Université Laval, Quebec, QC G1J 2G3, Canada",
+    "publication": "2023 IEEE Biomedical Circuits and Systems Conference (BioCAS)",
+    "year": 2023,
+    "doi": "10.1109/BioCAS58349.2023.10388520",
+    "tldr": "- **Problem:** Existing custom closed-loop (CL) optogenetic ICs either cannot trigger on complex single-neuron firing patterns or suffer from >5 ms processing latencies exceeding biological neural circuit delays, while FPGA-based alternatives are too large and power-hungry for wireless rodent implants.\n- **Method:** The authors present the Adaptive Autonomous Neural IC (AANIC) in 130-nm TSMC CMOS, integrating 10 parallel recording channels (AC-coupled bioamplifier + 3rd-order MASH 2-1 ΔΣ ADC + CIC4 decimation filter), three dedicated digital cores (NEO-based AP detection, $O(n \\log n)$ Symmlet-2 DWT tree-sorting compression, and L1-distance unsupervised AP clustering), an embedded 16-bit openMSP430 MCU running a FIFO-based sliding-window CL algorithm, and two regulated current sources (0–35 mA) for LED-fiber photostimulation.\n- **Main result:** Operating at $V_{DD} = 1.3\\text{ V}$ and $F_{cpu} = 8\\text{ MHz}$, the 2 mm × 2 mm chip achieves 0.6 ms (600 µs) CL latency, 165 µW/ch total power (1269 µA total IC current), 8.68-bit ENOB (SNDR = 54 dB at OSR = 25), 4.8 µVrms IRN (0.3–6.5 kHz), and 1–400 Hz to 6.5 kHz tunable bandwidth.\n- **In vivo validation:** Integrated into a 1 g electronics (2 g with battery) wireless headstage with an nRF52832 Bluetooth module, the AANIC autonomously detected and silenced kainic-acid-induced hippocampal CA1 seizures in freely moving ChR2-expressing mice by triggering 10 ms optical stimulation upon detecting 3 spikes from a target neuron cluster within a 60 ms sliding window.",
+    "structured_digest": {
+      "problem": "Existing custom closed-loop (CL) optogenetic ICs either cannot trigger on complex single-neuron firing patterns or suffer from >5 ms processing latencies exceeding biological neural circuit delays, while FPGA-based alternatives are too large and power-hungry for wireless rodent implants.",
+      "method": "The authors present the Adaptive Autonomous Neural IC (AANIC) in 130-nm TSMC CMOS, integrating 10 parallel recording channels (AC-coupled bioamplifier + 3rd-order MASH 2-1 ΔΣ ADC + CIC4 decimation filter), three dedicated digital cores (NEO-based AP detection, $O(n \\log n)$ Symmlet-2 DWT tree-sorting compression, and L1-distance unsupervised AP clustering), an embedded 16-bit openMSP430 MCU running a FIFO-based sliding-window CL algorithm, and two regulated current sources (0–35 mA) for LED-fiber photostimulation.",
+      "result": "Operating at $V_{DD} = 1.3\\text{ V}$ and $F_{cpu} = 8\\text{ MHz}$, the 2 mm × 2 mm chip achieves 0.6 ms (600 µs) CL latency, 165 µW/ch total power (1269 µA total IC current), 8.68-bit ENOB (SNDR = 54 dB at OSR = 25), 4.8 µVrms IRN (0.3–6.5 kHz), and 1–400 Hz to 6.5 kHz tunable bandwidth.\n- **In vivo validation:** Integrated into a 1 g electronics (2 g with battery) wireless headstage with an nRF52832 Bluetooth module, the AANIC autonomously detected and silenced kainic-acid-induced hippocampal CA1 seizures in freely moving ChR2-expressing mice by triggering 10 ms optical stimulation upon detecting 3 spikes from a target neuron cluster within a 60 ms sliding window.",
+      "significance": "- A 130-nm CMOS mixed-signal SoC (AANIC) combining 10-channel neural recording, two 0–35 mA optical LED current drivers, three dedicated digital spike-processing cores, and an embedded 16-bit openMSP430 MCU for autonomous closed-loop optogenetics.\n- On-chip $O(n \\log n)$ Symmlet-2 lifting DWT tree-sorting compression core requiring no prior training, paired with an unsupervised L1-distance spike-clustering core (with dynamic cluster creation and merging) and NEO adaptive-threshold AP detector."
+    },
+    "archetype": {
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
+    },
+    "technology": "0.13 µm",
+    "voltage_compliance": "Not reported",
+    "supply_voltage": "Not reported",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "10",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "165 µW (AFE+ΣΔ+DF+processor)²",
+    "validation_model": "In-Vivo Biological",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "",
+        "image": "papers/2023-an-adaptive-and-autonomous-system-on-chip-with-data-analysis-for-s-latency-closed-loop-optogenetics/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "",
+        "image": "papers/2023-an-adaptive-and-autonomous-system-on-chip-with-data-analysis-for-s-latency-closed-loop-optogenetics/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "",
+        "image": "papers/2023-an-adaptive-and-autonomous-system-on-chip-with-data-analysis-for-s-latency-closed-loop-optogenetics/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "",
+        "image": "papers/2023-an-adaptive-and-autonomous-system-on-chip-with-data-analysis-for-s-latency-closed-loop-optogenetics/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "",
+        "image": "papers/2023-an-adaptive-and-autonomous-system-on-chip-with-data-analysis-for-s-latency-closed-loop-optogenetics/figures/figure_05.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "",
+        "image": "papers/2023-an-adaptive-and-autonomous-system-on-chip-with-data-analysis-for-s-latency-closed-loop-optogenetics/figures/figure_06.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "",
+        "image": "papers/2023-an-adaptive-and-autonomous-system-on-chip-with-data-analysis-for-s-latency-closed-loop-optogenetics/figures/figure_07.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "",
+        "image": "papers/2023-an-adaptive-and-autonomous-system-on-chip-with-data-analysis-for-s-latency-closed-loop-optogenetics/figures/figure_08.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2023-an-adaptive-and-autonomous-system-on-chip-with-data-analysis-for-s-latency-closed-loop-optogenetics/analysis.md",
+    "paper_md_path": "papers/2023-an-adaptive-and-autonomous-system-on-chip-with-data-analysis-for-s-latency-closed-loop-optogenetics/paper.md",
+    "pdf_path": "papers/2023-an-adaptive-and-autonomous-system-on-chip-with-data-analysis-for-s-latency-closed-loop-optogenetics/paper.pdf"
+  },
+  {
+    "slug": "2023-an-energy-efficient-scalable-neural-stimulation-ic-with-adaptive-dynamic-voltage-switching-for-cochlear-implant-system",
+    "title": "An Energy-Efficient, Scalable Neural Stimulation IC with Adaptive Dynamic Voltage Switching for Cochlear Implant System",
+    "authors": "Woojin Ahn1,2, Kim-Hoang Nguyen1, Jungwoo Lim2, Kyou Sik Min2, Hoseung Lee2, Sohmyung Ha3, and Minkyu Je1",
+    "affiliations": "1 School of Electrical Engineering, Korea Advanced Institute of Science and Technology (KAIST), Daejeon, Korea; 2 TODOC Co., Ltd., Seoul, Korea; 3 Division of Engineering, New York University Abu Dhabi, Abu Dhabi, United Arab Emirates",
+    "publication": "2023 IEEE International Symposium on Circuits and Systems (ISCAS)",
+    "year": 2023,
+    "doi": "10.1109/ISCAS46773.2023.10181719",
+    "tldr": "- **Problem:** Cochlear implant (CI) stimulation consumes tens of milliwatts and dominates implant power, while existing adaptive supply control (ACS) schemes are either too slow for continuous interleaved sampling (CIS) pulse widths (25 µs minimum) or unsuitable for wide-range inductive rectifier inputs.\n- **Method:** A 180-nm BCD stimulation IC combining a discontinuous-conduction-mode (DCM) single-inductor multiple-output (SIMO) boost converter (generating $V_{O1} > V_{O2} > V_{O3}$) with per-channel adaptive dynamic voltage switching (ADVS) switches, an H-bridge 8-bit current-DAC stimulator, and triode-region compliance detectors.\n- **Key Mechanism:** Initial supply selection is driven in real time by decoded sound-processor (SP) stimulation-amplitude commands, while on-chip compliance detectors override and step up $V_{\\mathrm{DDH}}$ (sub-µs switching) or boost $V_{O1}$ when a current source enters triode.\n- **Main Result:** In post-layout simulations with decoded real audio (\"annyeonghaseyo\" over 501 ms), ADVS reduces energy consumption from 561.1 µJ to 355.7 µJ (36.6% energy saving, $\\mathrm{EF}_{CS} = 0.63$) compared to fixed-supply stimulation.",
+    "structured_digest": {
+      "problem": "Cochlear implant (CI) stimulation consumes tens of milliwatts and dominates implant power, while existing adaptive supply control (ACS) schemes are either too slow for continuous interleaved sampling (CIS) pulse widths (25 µs minimum) or unsuitable for wide-range inductive rectifier inputs.",
+      "method": "A 180-nm BCD stimulation IC combining a discontinuous-conduction-mode (DCM) single-inductor multiple-output (SIMO) boost converter (generating $V_{O1} > V_{O2} > V_{O3}$) with per-channel adaptive dynamic voltage switching (ADVS) switches, an H-bridge 8-bit current-DAC stimulator, and triode-region compliance detectors.\n- **Key Mechanism:** Initial supply selection is driven in real time by decoded sound-processor (SP) stimulation-amplitude commands, while on-chip compliance detectors override and step up $V_{\\mathrm{DDH}}$ (sub-µs switching) or boost $V_{O1}$ when a current source enters triode.",
+      "result": "In post-layout simulations with decoded real audio (\"annyeonghaseyo\" over 501 ms), ADVS reduces energy consumption from 561.1 µJ to 355.7 µJ (36.6% energy saving, $\\mathrm{EF}_{CS} = 0.63$) compared to fixed-supply stimulation.",
+      "significance": "- Proposed an energy-efficient, scalable neural stimulation IC with ADVS tailored for high-channel-count CI systems.\n- Integrated a wide-input-range DCM SIMO boost converter generating three boosted supply rails ($V_{O1}, V_{O2}, V_{O3}$) from a varying rectifier voltage.\n- Designed an ADVS switch matrix with dynamic body biasing for sub-µs per-channel supply switching, combined with SP amplitude pre-selection and on-chip triode-region compliance detectors."
+    },
+    "archetype": {
+      "id": "dvs",
+      "name": "Dynamic Voltage Supply & Adiabatic (DVS)",
+      "badge": "Adiabatic / DVS",
+      "color": "#10b981",
+      "description": "Dynamic voltage scaling, inductive boost/buck tracking, or resonant switched-capacitor supplies tracking electrode polarization to minimize transistor dropout."
+    },
+    "technology": "180nm BCD",
+    "voltage_compliance": "Not reported",
+    "supply_voltage": "4 V-5.5 V",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "Bench Electrical (Dummy Load)",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Overall configuration of the CI system and block diagram of thestimulation IC in the implant unit.",
+        "image": "papers/2023-an-energy-efficient-scalable-neural-stimulation-ic-with-adaptive-dynamic-voltage-switching-for-cochlear-implant-system/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Block diagram of the proposed stimulation IC including the SIMOboost converter, ADVS circuit, and H-bridge-based multi-channel stimulator.",
+        "image": "papers/2023-an-energy-efficient-scalable-neural-stimulation-ic-with-adaptive-dynamic-voltage-switching-for-cochlear-implant-system/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "ADVS operation of the stimulation IC.",
+        "image": "papers/2023-an-energy-efficient-scalable-neural-stimulation-ic-with-adaptive-dynamic-voltage-switching-for-cochlear-implant-system/figures/figure_03.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Schematic of the multi-channel neural stimulator.",
+        "image": "papers/2023-an-energy-efficient-scalable-neural-stimulation-ic-with-adaptive-dynamic-voltage-switching-for-cochlear-implant-system/figures/figure_06.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Schematic of the SIMO boost converter.",
+        "image": "papers/2023-an-energy-efficient-scalable-neural-stimulation-ic-with-adaptive-dynamic-voltage-switching-for-cochlear-implant-system/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Schematic of the ADVS circuit.",
+        "image": "papers/2023-an-energy-efficient-scalable-neural-stimulation-ic-with-adaptive-dynamic-voltage-switching-for-cochlear-implant-system/figures/figure_05.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Simulation waveforms: (a) three outputs of the SIMO converter andVDDH determined by ADVS operation, (b) biphasic current pulses from fourstimulation channels.",
+        "image": "papers/2023-an-energy-efficient-scalable-neural-stimulation-ic-with-adaptive-dynamic-voltage-switching-for-cochlear-implant-system/figures/figure_07.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "Output waveforms when applying decoded real audio data input”annyeonghaseyo” (= “hello” in Korean): (a) SIMO converter outputs andVDDH, (b) current outputs from four stimulation channels.",
+        "image": "papers/2023-an-energy-efficient-scalable-neural-stimulation-ic-with-adaptive-dynamic-voltage-switching-for-cochlear-implant-system/figures/figure_08.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": "I",
+        "caption": "ENERGY CONSUMPTION OF THE STIMULATION IC WITH AND WITHOUTADVS UNDER VARIOUS STIMULATION SCENARIOS",
+        "image": "papers/2023-an-energy-efficient-scalable-neural-stimulation-ic-with-adaptive-dynamic-voltage-switching-for-cochlear-implant-system/tables/table_01.png",
+        "md_file": "papers/2023-an-energy-efficient-scalable-neural-stimulation-ic-with-adaptive-dynamic-voltage-switching-for-cochlear-implant-system/tables/table_01.md"
+      },
+      {
+        "table_number": "II",
+        "caption": "PERFORMANCE SUMMARY AND COMPARISON WITH PRIOR WORKS",
+        "image": "papers/2023-an-energy-efficient-scalable-neural-stimulation-ic-with-adaptive-dynamic-voltage-switching-for-cochlear-implant-system/tables/table_01.png",
+        "md_file": "papers/2023-an-energy-efficient-scalable-neural-stimulation-ic-with-adaptive-dynamic-voltage-switching-for-cochlear-implant-system/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2023-an-energy-efficient-scalable-neural-stimulation-ic-with-adaptive-dynamic-voltage-switching-for-cochlear-implant-system/analysis.md",
+    "paper_md_path": "papers/2023-an-energy-efficient-scalable-neural-stimulation-ic-with-adaptive-dynamic-voltage-switching-for-cochlear-implant-system/paper.md",
+    "pdf_path": "papers/2023-an-energy-efficient-scalable-neural-stimulation-ic-with-adaptive-dynamic-voltage-switching-for-cochlear-implant-system/paper.pdf"
   },
   {
     "slug": "2023-dense-11-v-tolerant-balanced-stimulator-ic-with-digital-time-domain-calibration-for-lt-100-na-error",
