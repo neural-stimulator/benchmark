@@ -27241,6 +27241,83 @@
     "pdf_path": "papers/2019-a-closed-loop-controlled-neural-stimulator-with-high-voltage-compliance-in-0-18-m-low-voltage-cmos-teachnology/paper.pdf"
   },
   {
+    "slug": "2019-a-distributed-wireless-network-of-implantable-sub-mm-cortical-microstimulators-for-brain-computer-interfaces",
+    "title": "A Distributed Wireless Network of Implantable Sub-mm Cortical Microstimulators for Brain-Computer Interfaces",
+    "authors": "Farah Laiwalla¹, Jihun Lee¹, Ah-Hyoung Lee², Florence Lee¹, Vincent Leung³, Steven Shellhammer⁴, Yoon-Kyu Song², Lawrence Larson¹, and Arto Nurmikko¹",
+    "affiliations": "¹ Brown University, Providence, RI 02906 USA; ² Seoul National University, Seoul, 08826 South Korea; ³ University of California San Diego, La Jolla, CA 92093 USA; ⁴ Qualcomm Inc, San Diego, CA 92121 USA",
+    "publication": "2019 41st Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC)",
+    "year": 2019,
+    "doi": "",
+    "tldr": "- **Problem:** Monolithic implantable neural interfaces (100–200 channels) face severe scalability, tethering, and packaging bottlenecks for high-density, multi-areal bidirectional Brain-Computer Interfaces (BCIs).\n- **Method:** The authors present a 65 nm CMOS wireless microstimulator chiplet (\"Neurograin\", $500\\,\\mu\\text{m} \\times 500\\,\\mu\\text{m} \\times 35\\,\\mu\\text{m}$, $<0.01\\text{ mm}^3$ packaged) powered at $\\sim 1\\text{ GHz}$ via a 3-coil inductive link, featuring a source-reuse VCR current-steering DAC, 10-bit laser-ablated fuse IDs, 1 Mbps ASK-PWM downlink, 10 Mbps BPSK backscatter uplink, and PEDOT:PSS/LCP or tungsten microwire electrodes.\n- **Main result:** Wireless benchtop and saline tests demonstrate $\\pm 25\\,\\mu\\text{A}$ charge-balanced biphasic stimulation and addressable $4\\times 4$ multi-chiplet patterning (recorded via a 96-channel Utah array), while *ex vivo* mouse cortical slice experiments confirm stimulation-evoked subthreshold neural depolarizations.\n- **Why it matters:** Establishes a post-processed, addressable sub-mm microstimulator building block toward a distributed, bidirectional \"cortical internet\" scaling to thousands of nodes.",
+    "structured_digest": {
+      "problem": "Monolithic implantable neural interfaces (100–200 channels) face severe scalability, tethering, and packaging bottlenecks for high-density, multi-areal bidirectional Brain-Computer Interfaces (BCIs).",
+      "method": "The authors present a 65 nm CMOS wireless microstimulator chiplet (\"Neurograin\", $500\\,\\mu\\text{m} \\times 500\\,\\mu\\text{m} \\times 35\\,\\mu\\text{m}$, $<0.01\\text{ mm}^3$ packaged) powered at $\\sim 1\\text{ GHz}$ via a 3-coil inductive link, featuring a source-reuse VCR current-steering DAC, 10-bit laser-ablated fuse IDs, 1 Mbps ASK-PWM downlink, 10 Mbps BPSK backscatter uplink, and PEDOT:PSS/LCP or tungsten microwire electrodes.",
+      "result": "Wireless benchtop and saline tests demonstrate $\\pm 25\\,\\mu\\text{A}$ charge-balanced biphasic stimulation and addressable $4\\times 4$ multi-chiplet patterning (recorded via a 96-channel Utah array), while *ex vivo* mouse cortical slice experiments confirm stimulation-evoked subthreshold neural depolarizations.\n- **Why it matters:** Establishes a post-processed, addressable sub-mm microstimulator building block toward a distributed, bidirectional \"cortical internet\" scaling to thousands of nodes.",
+      "significance": "- Demonstration of a wirelessly powered, sub-mm ($500\\,\\mu\\text{m} \\times 500\\,\\mu\\text{m} \\times 35\\,\\mu\\text{m}$, $<0.01\\text{ mm}^3$ packaged) 65 nm CMOS cortical microstimulator chiplet compatible with a distributed epicortical network architecture.\n- Integration of a source-reuse VCR current-steering DAC for intrinsically charge-balanced biphasic stimulation ($\\pm 12.5 / \\pm 25\\,\\mu\\text{A}$, $100\\,\\mu\\text{s}$, $100\\text{ Hz}$/single pulse) with 1 Mbps ASK-PWM downlink control and 10-bit laser-ablated deterministic fuse addressing."
+    },
+    "archetype": {
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
+    },
+    "technology": "65 nm RF-mixed signal CMOS",
+    "voltage_compliance": "Bounded by supply (1.1 V)",
+    "supply_voltage": "1.1 V",
+    "max_current": "± 25 µA",
+    "efficiency": "Not reported",
+    "num_channels": "200",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "500 µm x 500 µm",
+    "standby_power": "Not reported",
+    "validation_model": "In-Vivo Biological",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Concept of spatially-distributed implanted wireless neurograin network with a wireless intra-cranial implant interfacing with an external wearable wireless hub, routing neural information to a real-time computational...",
+        "image": "papers/2019-a-distributed-wireless-network-of-implantable-sub-mm-cortical-microstimulators-for-brain-computer-interfaces/figures/figure_01.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "(a) Time Domain Multiple Access (TDMA) protocol for synchronized bidirectional telemetry; (b) Amplitude Shift Keyed Pulse Width Modulated (ASK-PWM) downlink, utilizes ratios of high and low amplitude pulse lengths to...",
+        "image": "papers/2019-a-distributed-wireless-network-of-implantable-sub-mm-cortical-microstimulators-for-brain-computer-interfaces/figures/figure_03.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "(a) Circuit schematic, and (b) overall current source architecture; (c) Block diagram of the stimulation neurograin with RF power andtelemetry, current source and unique ID, and (d) photomicrograph of the stimulation...",
+        "image": "papers/2019-a-distributed-wireless-network-of-implantable-sub-mm-cortical-microstimulators-for-brain-computer-interfaces/figures/figure_02.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "(a) Nine-channel stim neurograin, with 120 µm PEDOT electrodes, packaged via thermocompression between 25 µm thick LCP sheets; (b) 3-D neurograin with intracortical penetrating microwire electrodes integrated on the s...",
+        "image": "papers/2019-a-distributed-wireless-network-of-implantable-sub-mm-cortical-microstimulators-for-brain-computer-interfaces/figures/figure_05.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "(a) Photomicrographs of stim Neurograin with 10-bit fuse-address,and (b) Close-up view of laser-ablated (left) vs intact (right) fuse; (c) 2-Dplot of backscattered RF data. Fifteen consecutive 32-bit data packetstrans...",
+        "image": "papers/2019-a-distributed-wireless-network-of-implantable-sub-mm-cortical-microstimulators-for-brain-computer-interfaces/figures/figure_04.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Validation of Stimulation Neurograin in ex-vivo rodent brain slice (a) Cortical brain slice with a network of stimulating neurograins. A standard recording electrode acts as a reference measurement; (b) Multiple insta...",
+        "image": "papers/2019-a-distributed-wireless-network-of-implantable-sub-mm-cortical-microstimulators-for-brain-computer-interfaces/figures/figure_07.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Benchtop validation of Stimulation Neurograin. (a) The fully wireless chip is wire-bonded and connected to a load resistance, and (b) Biphasic voltage waveform is measured across the load at benchtop and in saline (10...",
+        "image": "papers/2019-a-distributed-wireless-network-of-implantable-sub-mm-cortical-microstimulators-for-brain-computer-interfaces/figures/figure_06.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2019-a-distributed-wireless-network-of-implantable-sub-mm-cortical-microstimulators-for-brain-computer-interfaces/analysis.md",
+    "paper_md_path": "papers/2019-a-distributed-wireless-network-of-implantable-sub-mm-cortical-microstimulators-for-brain-computer-interfaces/paper.md",
+    "pdf_path": "papers/2019-a-distributed-wireless-network-of-implantable-sub-mm-cortical-microstimulators-for-brain-computer-interfaces/paper.pdf"
+  },
+  {
     "slug": "2019-a-fully-integrated-rf-powered-energy-replenishing-current-controlled-stimulator",
     "title": "A Fully Integrated RF-Powered Energy-Replenishing Current-Controlled Stimulator",
     "authors": "Sohmyung Ha, Chul Kim, Jiwoong Park, Gert Cauwenberghs, and Patrick P. Mercier",
@@ -27576,6 +27653,180 @@
     "analysis_path": "papers/2019-a-high-voltage-generation-charge-pump-ic-using-input-voltage-modulated-regulation-for-neural-implant-devices/analysis.md",
     "paper_md_path": "papers/2019-a-high-voltage-generation-charge-pump-ic-using-input-voltage-modulated-regulation-for-neural-implant-devices/paper.md",
     "pdf_path": "papers/2019-a-high-voltage-generation-charge-pump-ic-using-input-voltage-modulated-regulation-for-neural-implant-devices/paper.pdf"
+  },
+  {
+    "slug": "2019-a-novel-biomimetic-stimulator-system-for-neural-implant",
+    "title": "A Novel Biomimetic Stimulator System for Neural Implant",
+    "authors": "Po-Min Wang¹, Stanislav Culaclii¹, William Yang, Yan Long, Jonathan Massachi, Yi-Kai Lo, and Wentai Liu (¹Equal contribution)",
+    "affiliations": "Dept. of Bioengineering, University of California, Los Angeles, CA, USA (P.-M. Wang, S. Culaclii, J. Massachi, W. Liu); Dept. of Computer Science, University of California, Los Angeles, CA, USA (W. Yang); College of Electrical Engineering, Zhijiang Zhejiang University, Hangzhou, China (Y. Long); Niche Biomedical Inc., Los Angeles, CA, USA (Y.-K. Lo)",
+    "publication": "9th International IEEE EMBS Conference on Neural Engineering (NER)",
+    "year": 2019,
+    "doi": "",
+    "tldr": "- Problem: Non-periodic biomimetic stimulation (e.g., EMG-mimetic waveforms and exponentially distributed random inter-pulse intervals) outperforms periodic stimulation in spinal cord injury, DBS, and epiretinal prostheses, but existing generators are bulky benchtop/DAQ instruments while existing implantable stimulators cannot adapt pulse amplitude in real time.\n- Method: A portable, single-battery-powered (3.7 V Li-ion) 32-channel stimulator prototype built around a custom implantable stimulator SoC [9], a WiFi-connected microcontroller control unit (TI CC3200), a level shifter, and an Analog Devices multi-rail power supply (±12 V, ±1.8 V, 3.3 V) that streams per-pulse MSB/LSB command packets in real time.\n- Main result: Bench-top tests into 10 kΩ resistive loads demonstrate (1) 4-channel exponentially distributed random-IPI pulse trains (mean IPI 30 ms, 500 µA, 1–4 ms pulse width) and (2) 2-channel EMG-mimetic stimulation waveforms at 500 µs temporal resolution (with a 100 µs inter-sample command gap that can be eliminated by combining multiple channels).\n- Why it matters: Bridges benchtop biomimetic waveform flexibility and implantable SoC hardware, providing a compact (14 × 10 × 5.5 cm³) battery-powered platform for pre-clinical animal studies and a precursor to closed-loop implantable biomimetic stimulators.",
+    "structured_digest": {
+      "problem": "Non-periodic biomimetic stimulation (e.g., EMG-mimetic waveforms and exponentially distributed random inter-pulse intervals) outperforms periodic stimulation in spinal cord injury, DBS, and epiretinal prostheses, but existing generators are bulky benchtop/DAQ instruments while existing implantable stimulators cannot adapt pulse amplitude in real time.",
+      "method": "A portable, single-battery-powered (3.7 V Li-ion) 32-channel stimulator prototype built around a custom implantable stimulator SoC [9], a WiFi-connected microcontroller control unit (TI CC3200), a level shifter, and an Analog Devices multi-rail power supply (±12 V, ±1.8 V, 3.3 V) that streams per-pulse MSB/LSB command packets in real time.",
+      "result": "Bench-top tests into 10 kΩ resistive loads demonstrate (1) 4-channel exponentially distributed random-IPI pulse trains (mean IPI 30 ms, 500 µA, 1–4 ms pulse width) and (2) 2-channel EMG-mimetic stimulation waveforms at 500 µs temporal resolution (with a 100 µs inter-sample command gap that can be eliminated by combining multiple channels).\n- Why it matters: Bridges benchtop biomimetic waveform flexibility and implantable SoC hardware, providing a compact (14 × 10 × 5.5 cm³) battery-powered platform for pre-clinical animal studies and a precursor to closed-loop implantable biomimetic stimulators.",
+      "significance": "- Design and physical implementation of a portable, single-battery-powered (3.7 V Li-ion), WiFi-controlled 32-channel biomimetic neural stimulator prototype built around an implantable SoC [9].\n- Distributed real-time control logic across UI app, MCU firmware, and SoC VLSI digital controller that generates per-pulse MSB/LSB command packets without bloating the implantable SoC."
+    },
+    "archetype": {
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
+    },
+    "technology": "Discrete / Board-Level PCB",
+    "voltage_compliance": "Not reported",
+    "supply_voltage": "Not reported",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "32",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "Bench Electrical (Dummy Load)",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Conceptual diagram demonstrating applications of a next-generation biomimetic stimulator.",
+        "image": "papers/2019-a-novel-biomimetic-stimulator-system-for-neural-implant/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Functional diagram of the implemented biomimetic stimulator.",
+        "image": "papers/2019-a-novel-biomimetic-stimulator-system-for-neural-implant/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Logic flow diagram shows the sequence of control logic distributed between three main modules of the system.",
+        "image": "papers/2019-a-novel-biomimetic-stimulator-system-for-neural-implant/figures/figure_03.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "(a) Measured multi-channel simulation with random IPI following exponential random distribution. Each stimulation channel has a mean IPI of 30 ms and an output current of 500 µA. (b) Magnified view shows the different...",
+        "image": "papers/2019-a-novel-biomimetic-stimulator-system-for-neural-implant/figures/figure_05.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Physical implementation of the portable biomimetic stimulator: (a) our QFP-packaged SoC, (b) microcontroller in the control unit, and (c) part of the power supply unit. Other parts in the system are arranged below tho...",
+        "image": "papers/2019-a-novel-biomimetic-stimulator-system-for-neural-implant/figures/figure_04.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Bench-top demonstration of multi-channel dynamic waveform stimulation mimicking a recorded EMG waveform, which has been shown to be effective in epidural spinal cord stimulation for restoring motor function [4]. (a) D...",
+        "image": "papers/2019-a-novel-biomimetic-stimulator-system-for-neural-implant/figures/figure_06.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "A continuous biomimetic current waveform is achieved by combining multiple channels together into a single output.",
+        "image": "papers/2019-a-novel-biomimetic-stimulator-system-for-neural-implant/figures/figure_07.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2019-a-novel-biomimetic-stimulator-system-for-neural-implant/analysis.md",
+    "paper_md_path": "papers/2019-a-novel-biomimetic-stimulator-system-for-neural-implant/paper.md",
+    "pdf_path": "papers/2019-a-novel-biomimetic-stimulator-system-for-neural-implant/paper.pdf"
+  },
+  {
+    "slug": "2019-a-power-efficient-and-safe-neural-stimulator-using-ultra-high-frequency-current-pulses-for-nerve-conduction-block",
+    "title": "A Power-Efficient and Safe Neural Stimulator Using Ultra-High Frequency Current Pulses for Nerve Conduction Block",
+    "authors": "Rui Guan, Koen M. Emmer, Virgilio Valente, and Wouter A. Serdijn",
+    "affiliations": "Section Bioelectronics, Dept. Microelectronics, Faculty EEMCS, Delft University of Technology, Delft, The Netherlands",
+    "publication": "2019 IEEE Asia Pacific Conference on Circuits and Systems (APCCAS)",
+    "year": 2019,
+    "doi": "",
+    "tldr": "- Problem: Kilohertz-frequency alternating current (KHFAC) nerve conduction block is promising for treating urinary retention by relaxing the external urethral sphincter, but conventional constant-current KHFAC drivers have poor power efficiency and lack compact, implantable-grade active charge balancing (CB) to keep electrode offset voltages within the ±50 mV safety window.\n- Method: The authors first validate in NEURON using a 51-node McIntyre-Richardson-Grill (MRG) myelinated axon model that 1 MHz ultra-high frequency (UHF) current pulses modulated at 10 kHz (50 positive + 50 negative pulses per 0.1 ms period, 30 mA amplitude) achieve reversible nerve conduction block. They then implement a discrete PCB prototype combining a filter-less inductor-based DC-DC boost converter (1 MHz `Clk1`), an H-bridge (10 kHz `Clk2`), and a proportional negative-feedback active CB loop that modulates the H-bridge duty cycle (`D2`) via PWM.\n- Main results: The stimulator achieves up to 98% power efficiency (at `R_S` = 100 Ω, `D1` = 5%) on an equivalent electrode-tissue interface (ETI) load. In in vitro tests with titanium electrodes in PBS, the electrode offset voltage rises up to 1.3 V without CB (safe only for `D1` < 10%), whereas enabling active CB keeps the offset voltage below 42.5 mV across all tested stimulation intensities (`D1` = 5% to 95%).\n- Why it matters: This is the first demonstration of UHF current-pulse nerve conduction block and the first application of active charge balancing to KHFAC stimulation, eliminating bulky DC-blocking/filtering capacitors while maintaining high efficiency and electrochemical safety.",
+    "structured_digest": {
+      "problem": "Kilohertz-frequency alternating current (KHFAC) nerve conduction block is promising for treating urinary retention by relaxing the external urethral sphincter, but conventional constant-current KHFAC drivers have poor power efficiency and lack compact, implantable-grade active charge balancing (CB) to keep electrode offset voltages within the ±50 mV safety window.",
+      "method": "The authors first validate in NEURON using a 51-node McIntyre-Richardson-Grill (MRG) myelinated axon model that 1 MHz ultra-high frequency (UHF) current pulses modulated at 10 kHz (50 positive + 50 negative pulses per 0.1 ms period, 30 mA amplitude) achieve reversible nerve conduction block. They then implement a discrete PCB prototype combining a filter-less inductor-based DC-DC boost converter (1 MHz `Clk1`), an H-bridge (10 kHz `Clk2`), and a proportional negative-feedback active CB loop that modulates the H-bridge duty cycle (`D2`) via PWM.",
+      "result": "The stimulator achieves up to 98% power efficiency (at `R_S` = 100 Ω, `D1` = 5%) on an equivalent electrode-tissue interface (ETI) load. In in vitro tests with titanium electrodes in PBS, the electrode offset voltage rises up to 1.3 V without CB (safe only for `D1` < 10%), whereas enabling active CB keeps the offset voltage below 42.5 mV across all tested stimulation intensities (`D1` = 5% to 95%).\n- Why it matters: This is the first demonstration of UHF current-pulse nerve conduction block and the first application of active charge balancing to KHFAC stimulation, eliminating bulky DC-blocking/filtering capacitors while maintaining high efficiency and electrochemical safety.",
+      "significance": "- Demonstrated for the first time via MRG axon simulation that ultra-high frequency (UHF) current pulses can induce successful, reversible nerve conduction block.\n- Designed and prototyped a battery-compatible, filter-less inductor-based DC-DC boost converter and H-bridge neural stimulator generating UHF current pulses, achieving up to 98% system power efficiency."
+    },
+    "archetype": {
+      "id": "dvs",
+      "name": "Dynamic Voltage Supply & Adiabatic (DVS)",
+      "badge": "Adiabatic / DVS",
+      "color": "#10b981",
+      "description": "Dynamic voltage scaling, inductive boost/buck tracking, or resonant switched-capacitor supplies tracking electrode polarization to minimize transistor dropout."
+    },
+    "technology": "Discrete / Board-Level PCB",
+    "voltage_compliance": "Not reported",
+    "supply_voltage": "Not reported",
+    "max_current": "30 mA",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Active charge balancing",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "In-Vitro Saline / MEA",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "3",
+        "caption": "Simulation results of nerve conduction block obtained from Neuron software. After the on-set response, there were no action potentials at the end of the axon, which proved that a successful nerve conduction block had...",
+        "image": "papers/2019-a-power-efficient-and-safe-neural-stimulator-using-ultra-high-frequency-current-pulses-for-nerve-conduction-block/figures/figure_03.png"
+      },
+      {
+        "figure_number": "1",
+        "caption": "A 51-node MRG model used to simulate nerve conduction block induced by UHF current pulses. Action potentials were generated at Node 0. The point electrode near Node 25 worked as block point with UHF current pulses, an...",
+        "image": "papers/2019-a-power-efficient-and-safe-neural-stimulator-using-ultra-high-frequency-current-pulses-for-nerve-conduction-block/figures/figure_01.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Principle circuit diagram of the designed filter-less boost converter and H-bridge. Stimulation intensity can be adjusted by the duty cycle of Clk1 (D1).",
+        "image": "papers/2019-a-power-efficient-and-safe-neural-stimulator-using-ultra-high-frequency-current-pulses-for-nerve-conduction-block/figures/figure_04.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Example of a KHFAC (ten periods), each period (0.1 ms) comprises of 50 positive UHF current pulses, followed by 50 negative UHF current pulses. Details of the stimulation current are shown by a zoomed-in view.",
+        "image": "papers/2019-a-power-efficient-and-safe-neural-stimulator-using-ultra-high-frequency-current-pulses-for-nerve-conduction-block/figures/figure_02.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "System overview of the active CB loop. Safety reference Vref is chosen to be 0 V in this work. A is a proportional controller. Block PWM controls the duty cycle of Clk2 (D2).",
+        "image": "papers/2019-a-power-efficient-and-safe-neural-stimulator-using-ultra-high-frequency-current-pulses-for-nerve-conduction-block/figures/figure_05.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Delivered average power to the equivalent circuit model of the ETI. PL is a function of the duty cycle of Clk1 (D1). An oscilloscope (Tektronix TDS 2014C) was used to measure the root mean square (rms) voltage on RF a...",
+        "image": "papers/2019-a-power-efficient-and-safe-neural-stimulator-using-ultra-high-frequency-current-pulses-for-nerve-conduction-block/figures/figure_07.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Equivalent circuit model of ETI, CH, RF, RS are the Helmholtz double layer capacitance, Faradaic resistance, and tissue resistance. Eq.1 describes its impedance, with one pole and one zero.",
+        "image": "papers/2019-a-power-efficient-and-safe-neural-stimulator-using-ultra-high-frequency-current-pulses-for-nerve-conduction-block/figures/figure_06.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "Measured power efficiency using the equivalent circuit model of the ETI, with CH = 1 uF, RF = 1 MΩ, and three different values of RS. The power efficiency changes with stimulation intensity and stimulation load.",
+        "image": "papers/2019-a-power-efficient-and-safe-neural-stimulator-using-ultra-high-frequency-current-pulses-for-nerve-conduction-block/figures/figure_08.png"
+      },
+      {
+        "figure_number": "9",
+        "caption": "In vitro experimental setup for validating safety of stimulator, using a multimeter (Hewlett Packard 34401A) measuring the offset voltage across titanium electrodes in the PBS solution. The whole system was implemente...",
+        "image": "papers/2019-a-power-efficient-and-safe-neural-stimulator-using-ultra-high-frequency-current-pulses-for-nerve-conduction-block/figures/figure_09.png"
+      },
+      {
+        "figure_number": "10",
+        "caption": "Measured electrode offset voltage as a function of stimulation intensity, while CB disabled. The dashed lines indicate the safety window of ±50 mV. The duty cycle of Clk2 (D2) is 50%.",
+        "image": "papers/2019-a-power-efficient-and-safe-neural-stimulator-using-ultra-high-frequency-current-pulses-for-nerve-conduction-block/figures/figure_10.png"
+      },
+      {
+        "figure_number": "11",
+        "caption": "Measured electrode offset voltage with active CB enabled. The offset voltage always stays within the safety window (i.e., between the dashed lines), despite varying stimulation intensity.",
+        "image": "papers/2019-a-power-efficient-and-safe-neural-stimulator-using-ultra-high-frequency-current-pulses-for-nerve-conduction-block/figures/figure_11.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2019-a-power-efficient-and-safe-neural-stimulator-using-ultra-high-frequency-current-pulses-for-nerve-conduction-block/analysis.md",
+    "paper_md_path": "papers/2019-a-power-efficient-and-safe-neural-stimulator-using-ultra-high-frequency-current-pulses-for-nerve-conduction-block/paper.md",
+    "pdf_path": "papers/2019-a-power-efficient-and-safe-neural-stimulator-using-ultra-high-frequency-current-pulses-for-nerve-conduction-block/paper.pdf"
   },
   {
     "slug": "2019-a-regulated-multiple-output-high-voltage-charge-pump-ic-for-implantable-neural-stimulators",
