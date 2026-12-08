@@ -30030,6 +30030,73 @@
     "pdf_path": "papers/2020-circuit-design-considerations-for-power-efficient-and-safe-implantable-electrical-neurostimulators/paper.pdf"
   },
   {
+    "slug": "2020-design-of-transcutaneous-stimulation-electrodes-for-wearable-neuroprostheses",
+    "title": "Design of Transcutaneous Stimulation Electrodes for Wearable Neuroprostheses",
+    "authors": "Narrendar RaviChandran, Mei Ying Teo, Kean Aw, and Andrew McDaid",
+    "affiliations": "Medical Devices and Technologies Group (N. RaviChandran, A. McDaid) and Smart Materials and Microtechnologies Group (M. Y. Teo, K. Aw), Department of Mechanical Engineering, The University of Auckland, Auckland 1010, New Zealand",
+    "publication": "IEEE Transactions on Neural Systems and Rehabilitation Engineering (TNSRE)",
+    "year": 2020,
+    "doi": "10.1109/TNSRE.2020.2994900",
+    "tldr": "- **Problem:** Small surface area (SSA) transcutaneous stimulation electrodes are needed for selective activation of tightly packed forearm muscles in wearable neuroprostheses, but they suffer from high current density, edge effects, charge spillage, and nociceptive discomfort.\n- **Method:** Evaluated twelve constant-area (450 mm²) SSA electrode geometries grouped into four perimeter-gain tiers (low, medium, high, very-high) against a conventional circular electrode using both a coupled 3D finite-element (FE) forearm + MRG motor/passive sensory nerve model and single-blinded human experiments ($N = 12$).\n- **Results:** Increasing electrode perimeter improved selectivity (higher recruitment index, up to $1.63 \\pm 0.47$ % MVIC/mA for spiral vs. $1.15 \\pm 0.30$ for circular; lower activation volume surface-to-volume ratio SA:V, down to $0.21 \\pm 0.03\\text{ mm}^{-1}$) and stimulation comfort (lower VAS scores, e.g., $4.56 \\pm 0.95$ very-high-gain vs. $5.87 \\pm 1.28$ circular; fewer active sensory fibers, $64.4 \\pm 3.98\\%$ vs. $72.79 \\pm 0.96\\%$).\n- **Key Outcome:** Ranking across model and experimental metrics identified concentric serpentine (VIII), 2nd-order Sierpiński (V), 3rd-order Sierpiński (X), and 3rd-order Hilbert (XI) as top-performing single-layer SSA geometries that balance selectivity, comfort, and safety.",
+    "structured_digest": {
+      "problem": "Small surface area (SSA) transcutaneous stimulation electrodes are needed for selective activation of tightly packed forearm muscles in wearable neuroprostheses, but they suffer from high current density, edge effects, charge spillage, and nociceptive discomfort.",
+      "method": "Evaluated twelve constant-area (450 mm²) SSA electrode geometries grouped into four perimeter-gain tiers (low, medium, high, very-high) against a conventional circular electrode using both a coupled 3D finite-element (FE) forearm + MRG motor/passive sensory nerve model and single-blinded human experiments ($N = 12$).",
+      "result": "Increasing electrode perimeter improved selectivity (higher recruitment index, up to $1.63 \\pm 0.47$ % MVIC/mA for spiral vs. $1.15 \\pm 0.30$ for circular; lower activation volume surface-to-volume ratio SA:V, down to $0.21 \\pm 0.03\\text{ mm}^{-1}$) and stimulation comfort (lower VAS scores, e.g., $4.56 \\pm 0.95$ very-high-gain vs. $5.87 \\pm 1.28$ circular; fewer active sensory fibers, $64.4 \\pm 3.98\\%$ vs. $72.79 \\pm 0.96\\%$).\n- **Key Outcome:** Ranking across model and experimental metrics identified concentric serpentine (VIII), 2nd-order Sierpiński (V), 3rd-order Sierpiński (X), and 3rd-order Hilbert (XI) as top-performing single-layer SSA geometries that balance selectivity, comfort, and safety.",
+      "significance": "- Proposed and validated a coupled 3D FE volume-conductor + compartmentalized MRG motor ($A\\alpha$) and passive sensory ($A\\delta$) nerve model in COMSOL, overcoming two-stage decoupling limitations.\n- Systematically evaluated 12 constant-area (450 mm²) SSA electrode geometries across four perimeter-gain tiers against a circular baseline using both computational modeling and single-blinded human experiments ($N = 12$)."
+    },
+    "archetype": {
+      "id": "ccs",
+      "name": "Current-Controlled Stimulator (CCS)",
+      "badge": "Current-Mode",
+      "color": "#3b82f6",
+      "description": "Current-DAC or current-source output stages delivering programmable biphasic/monophasic rectangular current pulses with active or passive charge balancing."
+    },
+    "technology": "Discrete / Board-Level PCB",
+    "voltage_compliance": "Not reported",
+    "supply_voltage": "Not reported",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "4",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "Bench Electrical",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "[a] Experimental setup for evaluating sensory and motorresponse.[b]Computationalmodelof theforearmrepresentingthe transcutaneous stimulation of sensory and motor nerve ﬁbers.[c] Electrode geometries included: circular...",
+        "image": "papers/2020-design-of-transcutaneous-stimulation-electrodes-for-wearable-neuroprostheses/figures/figure_01.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "[a] Percentage of active sensory ﬁbers. [b] Surface eccentricityof the activation volume. The errorbars in [a], [b] represent motor nervestimulation at depths of 12.4, 14.6, and 16.8 mm, respectively. Scoreson pain se...",
+        "image": "papers/2020-design-of-transcutaneous-stimulation-electrodes-for-wearable-neuroprostheses/figures/figure_03.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "[a] Comparing experimental (boxes) and model-predicted(circles) motor thresholds. [b] The activation volume for a circular elec-trode representing an isopotential surface of 19.7 V.[c] The surfaceto volume ratio (SA:V...",
+        "image": "papers/2020-design-of-transcutaneous-stimulation-electrodes-for-wearable-neuroprostheses/figures/figure_02.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Plot comparing the model-predicted non-uniformity coefﬁcient ofcurrent density and the electric ﬁeld across electrode groups. The color-bar represents the average current density on the respective electrodesurface. An...",
+        "image": "papers/2020-design-of-transcutaneous-stimulation-electrodes-for-wearable-neuroprostheses/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "[a] Fascicular organization of the motor nerve. The 200 µmthick fascicle embeds four motor ﬁbers, each 100 µm apart, in a matrixof endoneurium, bounded by a perineural layer. Each motor ﬁber was280 mm long, with 21 re...",
+        "image": "papers/2020-design-of-transcutaneous-stimulation-electrodes-for-wearable-neuroprostheses/figures/figure_05.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2020-design-of-transcutaneous-stimulation-electrodes-for-wearable-neuroprostheses/analysis.md",
+    "paper_md_path": "papers/2020-design-of-transcutaneous-stimulation-electrodes-for-wearable-neuroprostheses/paper.md",
+    "pdf_path": "papers/2020-design-of-transcutaneous-stimulation-electrodes-for-wearable-neuroprostheses/paper.pdf"
+  },
+  {
     "slug": "2020-design-trade-offs-for-neural-stimulators-optimization",
     "title": "Design Trade-offs for Neural Stimulators optimization",
     "authors": "Ali H. Hassan†, Zyad E. Mohamed†, Ahmed E. Fahmy†, Hassan Mostafa†‡, and Ahmed M. Soliman†",
@@ -30112,6 +30179,95 @@
     "analysis_path": "papers/2020-design-trade-offs-for-neural-stimulators-optimization/analysis.md",
     "paper_md_path": "papers/2020-design-trade-offs-for-neural-stimulators-optimization/paper.md",
     "pdf_path": "papers/2020-design-trade-offs-for-neural-stimulators-optimization/paper.pdf"
+  },
+  {
+    "slug": "2020-improved-design-and-in-vivo-animal-tests-of-bone-guided-cochlear-implant-microsystem-with-monopolar-biphasic-multiple-stimulation-and-neural-action-potenti",
+    "title": "Improved Design and In Vivo Animal Tests of Bone-Guided Cochlear Implant Microsystem with Monopolar Biphasic Multiple Stimulation and Neural Action Potential Acquisition",
+    "authors": "Sung-Hao Wang, Yu-Kai Huang, Ching-Yuan Chen, Chia-Fone Lee, Chia-Hsiang Yang, Chung-Chih Hung, Chien-Hao Liu, Ming-Dou Ker, and Chung-Yu Wu",
+    "affiliations": "1. Biomedical Electronics Translational Research Center (BETRC), National Chiao Tung University (NCTU), Hsinchu, Taiwan; 2. National Taiwan University (NTU), Taipei, Taiwan; 3. Department of Otolaryngology, Hualian Tzu Chi Hospital, Buddhist Tzu Chi Medical Foundation, Hualian, Taiwan",
+    "publication": "IEEE Asian Solid-State Circuits Conference (A-SSCC)",
+    "year": 2020,
+    "doi": "10.1109/A-SSCC48613.2020.9336120",
+    "tldr": "- Proposes an improved 0.18-μm CMOS bone-guided cochlear implant (BGCI) microsystem (13.5 mm² external unit, 12 mm² implanted SoC) supporting monopolar biphasic constant-current stimulation (CCS), double-electrode multiple stimulation, evoked compound action potential (ECAP) acquisition, and electrode-tissue impedance measurement.\n- Integrates on-chip positive (+6 V) and negative (-3 V, -6 V) voltage charge pumps using MIM capacitors and closed-loop PFM control, plus a 4-channel monopolar biphasic stimulator delivering 100 μA to 1.25 mA (10 μA/step, 7-bit) up to 3000 pps.\n- Achieves 90.1% rectifier power conversion efficiency (PCE) at 30 mA load on a 13.56-MHz wireless link with BPSK downlink and PLSK uplink.\n- Demonstrates electrical functionality (380-μs discharge/recovery blanking before ECAP recording; 0.34 Hz–3.07 kHz ECAP bandwidth) and in vivo guinea pig auditory nerve activation via EABR Wave III under double-electrode multiple stimulation.",
+    "structured_digest": {
+      "problem": "Conventional cochlear implants (CIs) insert an electrode array inside the cochlea, which is invasive, risks destroying residual low-frequency hearing, and carries a risk of meningitis. Bone-guided cochlear implants (BGCIs) place electrodes on the outer bone surface of the cochlea to preserve residual low-frequency hearing while restoring high-frequency hearing, but prior BGCI microsystems [2], [3] used bipolar stimulation (limiting current-focusing flexibility), lacked on-chip ECAP neural recording and electrode-tissue impedance diagnostics, an...",
+      "method": "- **ECAP Acquisition & Impedance Measurement (Fig. 2):**\n- **Input Protection Circuits (IPCs):** PMOS/NMOS I/O devices on CH1–CH4 and the round-window electrode block stimulation overstress and artifacts during stimulation/discharge.",
+      "result": "- **ECAP Acquisition:** IPCs successfully block 1-mA stimulation artifacts; CCCIA recovers after 380 μs of discharge and recovery (Fig. 6(a)). SC-Amp and 10-bit SAR ADC reconstruct the emulated ECAP waveform over a 0.34 Hz–3.07 kHz bandwidth (Fig. 6(b)).",
+      "significance": "- Proposed and fabricated an improved 0.18-μm CMOS BGCI microsystem (external unit + implanted SoC) with monopolar biphasic CCS and double-electrode multiple stimulation.\n- Integrated an on-chip ECAP acquisition circuit (with IPC, CCCIA, SC-LPF, SC-Amp, 10-bit SAR ADC) and a hardware-shared electrode-tissue impedance measurement circuit.\n- Designed on-chip positive (+6 V) and negative (-3 V, -6 V) charge pumps using all-MIM capacitors and closed-loop PFM control for up to 2.5 mA load current."
+    },
+    "archetype": {
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
+    },
+    "technology": "0.18 µm CMOS",
+    "voltage_compliance": "±6 V",
+    "supply_voltage": "1.8 V",
+    "max_current": "2.5 mA",
+    "efficiency": "Not reported",
+    "num_channels": "4",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "In-Vivo Biological",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "The overall architecture of the improved BGCI microsystem, where the improved blocks are marked by red lines.",
+        "image": "papers/2020-improved-design-and-in-vivo-animal-tests-of-bone-guided-cochlear-implant-microsystem-with-monopolar-biphasic-multiple-stimulation-and-neural-action-potenti/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "The block diagram of the ECAP acquisition circuit.",
+        "image": "papers/2020-improved-design-and-in-vivo-animal-tests-of-bone-guided-cochlear-implant-microsystem-with-monopolar-biphasic-multiple-stimulation-and-neural-action-potenti/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "The circuit block diagram of (a) positive voltage charge pump, and (b) negative voltage charge pump.",
+        "image": "papers/2020-improved-design-and-in-vivo-animal-tests-of-bone-guided-cochlear-implant-microsystem-with-monopolar-biphasic-multiple-stimulation-and-neural-action-potenti/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Schematics of (a) biphasic pulse generator and (b) 4-channel current driver.",
+        "image": "papers/2020-improved-design-and-in-vivo-animal-tests-of-bone-guided-cochlear-implant-microsystem-with-monopolar-biphasic-multiple-stimulation-and-neural-action-potenti/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Chip micrographs of both external unit and implanted SoC of the improved BGCI microsystem.",
+        "image": "papers/2020-improved-design-and-in-vivo-animal-tests-of-bone-guided-cochlear-implant-microsystem-with-monopolar-biphasic-multiple-stimulation-and-neural-action-potenti/figures/figure_05.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "The measured waveforms of (a) the output voltages of CCCIA in the ECAP pre-amp under stimulation and (b) the output voltages of SC- Amp with the emulated ECAP input signal.",
+        "image": "papers/2020-improved-design-and-in-vivo-animal-tests-of-bone-guided-cochlear-implant-microsystem-with-monopolar-biphasic-multiple-stimulation-and-neural-action-potenti/figures/figure_06.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "The measured waveforms of electrode output voltages of 4-channel monopolar biphasic stimulators in (a) monopolar stimulation phase and (b) double-electrode multiple stimulation phase. The electrodes are connected by the equivalent electrode-tissue circuit model in Fig. 2.",
+        "image": "papers/2020-improved-design-and-in-vivo-animal-tests-of-bone-guided-cochlear-implant-microsystem-with-monopolar-biphasic-multiple-stimulation-and-neural-action-potenti/figures/figure_07.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "(a) The measurement setup of in vivo animal tests and (b) the recorded EABR waveforms with the indicated Wave III under the double-electrode multiple stimulation with different currents.",
+        "image": "papers/2020-improved-design-and-in-vivo-animal-tests-of-bone-guided-cochlear-implant-microsystem-with-monopolar-biphasic-multiple-stimulation-and-neural-action-potenti/figures/figure_08.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": "I",
+        "caption": "The Measured Performance and comparison of improved",
+        "image": "papers/2020-improved-design-and-in-vivo-animal-tests-of-bone-guided-cochlear-implant-microsystem-with-monopolar-biphasic-multiple-stimulation-and-neural-action-potenti/tables/table_01.png",
+        "md_file": "papers/2020-improved-design-and-in-vivo-animal-tests-of-bone-guided-cochlear-implant-microsystem-with-monopolar-biphasic-multiple-stimulation-and-neural-action-potenti/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2020-improved-design-and-in-vivo-animal-tests-of-bone-guided-cochlear-implant-microsystem-with-monopolar-biphasic-multiple-stimulation-and-neural-action-potenti/analysis.md",
+    "paper_md_path": "papers/2020-improved-design-and-in-vivo-animal-tests-of-bone-guided-cochlear-implant-microsystem-with-monopolar-biphasic-multiple-stimulation-and-neural-action-potenti/paper.md",
+    "pdf_path": "papers/2020-improved-design-and-in-vivo-animal-tests-of-bone-guided-cochlear-implant-microsystem-with-monopolar-biphasic-multiple-stimulation-and-neural-action-potenti/paper.pdf"
   },
   {
     "slug": "2020-magni-a-magnetoelectrically-powered-and-controlled-wireless-neurostimulating-implant",
@@ -30294,6 +30450,175 @@
     "analysis_path": "papers/2020-magni-a-magnetoelectrically-powered-and-controlled-wireless-neurostimulating-implant/analysis.md",
     "paper_md_path": "papers/2020-magni-a-magnetoelectrically-powered-and-controlled-wireless-neurostimulating-implant/paper.md",
     "pdf_path": "papers/2020-magni-a-magnetoelectrically-powered-and-controlled-wireless-neurostimulating-implant/paper.pdf"
+  },
+  {
+    "slug": "2020-neural-signal-blocking-based-on-spike-trapping-principle-effect-of-electrode-and-pulse-parameters",
+    "title": "Neural Signal Blocking Based on Spike Trapping Principle: Effect of Electrode and Pulse Parameters",
+    "authors": "Jianjun Zhang¹, Yunhua Feng¹, Xiao-Ying Lü¹,³, and Zhigong Wang²,³ (Senior Member, IEEE)",
+    "affiliations": "¹ State Key Laboratory of Bioelectronics, Southeast University, Nanjing 210096, China; ² Institute of RF- & OE-ICs, Southeast University, Nanjing 210096, China; ³ Co-innovation Center of Neuroregeneration, Nantong University, Nantong 226001, China",
+    "publication": "IEEE Access",
+    "year": 2020,
+    "doi": "10.1109/ACCESS.2020.2983991",
+    "tldr": "- **Problem:** Prior electrical nerve block methods (DC and kilohertz-frequency AC) suffer from slow ramp-up requirements, irreversible nerve damage under prolonged DC, or undesired onset firing responses under KHFAC, while the newly proposed spike-trapping nerve block (STNB) lacked systematic characterization of electrode geometry, spacing, placement, and pulse-width parameters.\n- **Method:** Acute experiments on isolated bullfrog sciatic nerve–gastrocnemius muscle preparations ($n = 16$ per parameter group; $n = 8$ for nerve conductivity) using an inverted triangular cathodic blocking waveform and a High-Low-High threshold search protocol across (1) longitudinal tripolar platinum wire electrodes (spacing 1–7 mm, diameter 0.1–0.4 mm) and (2) transverse asymmetric bipolar electrodes (0.4 mm wire cathode vs. 0.1 mm thick platinum sheet anode of width 1–10 mm).\n- **Key Results:** For longitudinal tripolar electrodes, mean block threshold voltage decreased with larger spacing (5.17 V at 1 mm to 1.89 V at 7 mm) and larger wire diameter (2.01 V at 0.1 mm to 1.50 V at 0.4 mm), while minimum pulse width showed no statistically significant dependence (~64.4–83.8 ms). For transverse asymmetric bipolar electrodes, both block threshold and minimum pulse width exhibited a U-shaped dependence on anode width, reaching a minimum at 5 mm (1.65 V, 51.9 ms).\n- **Why It Matters:** Demonstrates that STNB can achieve instantaneous, onset-free nerve conduction block in both longitudinal tripolar and transverse asymmetric bipolar configurations, and establishes practical electrode design rules (spacing > 3 mm; transverse anode-to-cathode area asymmetry with optimal 5 mm anode width).",
+    "structured_digest": {
+      "problem": "Prior electrical nerve block methods (DC and kilohertz-frequency AC) suffer from slow ramp-up requirements, irreversible nerve damage under prolonged DC, or undesired onset firing responses under KHFAC, while the newly proposed spike-trapping nerve block (STNB) lacked systematic characterization of electrode geometry, spacing, placement, and pulse-width parameters.",
+      "method": "Acute experiments on isolated bullfrog sciatic nerve–gastrocnemius muscle preparations ($n = 16$ per parameter group; $n = 8$ for nerve conductivity) using an inverted triangular cathodic blocking waveform and a High-Low-High threshold search protocol across (1) longitudinal tripolar platinum wire electrodes (spacing 1–7 mm, diameter 0.1–0.4 mm) and (2) transverse asymmetric bipolar electrodes (0.4 mm wire cathode vs. 0.1 mm thick platinum sheet anode of width 1–10 mm).\n- **Key Results:** For longitudinal tripolar electrodes, mean block threshold voltage decreased with larger spacing (5.17 V at 1 mm to 1.89 V at 7 mm) and larger wire diameter (2.01 V at 0.1 mm to 1.50 V at 0.4 mm), while minimum pulse width showed no statistically significant dependence (~64.4–83.8 ms). For transverse asymmetric bipolar electrodes, both block threshold and minimum pulse width exhibited a U-shaped dependence on anode width, reaching a minimum at 5 mm (1.65 V, 51.9 ms).\n- **Why It Matters:** Demonstrates that STNB can achieve instantaneous, onset-free nerve conduction block in both longitudinal tripolar and transverse asymmetric bipolar configurations, and establishes practical electrode design rules (spacing > 3 mm; transverse anode-to-cathode area asymmetry with optimal 5 mm anode width).",
+      "result": "- **Verification of true local block (Fig. 6):** Proximal stimulation alone evoked muscle contraction; blocking signal alone caused zero contraction (no onset excitation); simultaneous proximal + blocking eliminated contraction; simultaneous proximal + blocking + distal stimulation still evoked contraction, proving conduction block occurs locally under the blocking electrode without damaging distal excitability.",
+      "significance": "- Quantified the effect of inter-electrode spacing ($1\\text{–}7\\text{ mm}$) and electrode diameter ($0.1\\text{–}0.4\\text{ mm}$) on STNB block threshold voltage and minimum pulse width in a longitudinal tripolar configuration ($n = 16$ per group)."
+    },
+    "archetype": {
+      "id": "ccs",
+      "name": "Current-Controlled Stimulator (CCS)",
+      "badge": "Current-Mode",
+      "color": "#3b82f6",
+      "description": "Current-DAC or current-source output stages delivering programmable biphasic/monophasic rectangular current pulses with active or passive charge balancing."
+    },
+    "technology": "CMOS (Integrated Circuit)",
+    "voltage_compliance": "Not reported",
+    "supply_voltage": "Not reported",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "In-Vivo Biological",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Schematic diagram of the experimental set-up, nerve–gastrocnemius muscle specimen placement, and connection ofthe equipment. In all experiments, bipolar configuration was used for proximal and distal stimulation elect...",
+        "image": "papers/2020-neural-signal-blocking-based-on-spike-trapping-principle-effect-of-electrode-and-pulse-parameters/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "The inverted triangle blocking waveform.",
+        "image": "papers/2020-neural-signal-blocking-based-on-spike-trapping-principle-effect-of-electrode-and-pulse-parameters/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Schematic diagram of tripolar electrode configuration forlongitudinal placement. The middle is the cathode and the sides are theanode. The distance from the cathode to the anode on one side is theelectrode spacing.",
+        "image": "papers/2020-neural-signal-blocking-based-on-spike-trapping-principle-effect-of-electrode-and-pulse-parameters/figures/figure_03.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Experimental flowchart.",
+        "image": "papers/2020-neural-signal-blocking-based-on-spike-trapping-principle-effect-of-electrode-and-pulse-parameters/figures/figure_05.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Schematic diagram of bipolar electrode configuration fortransverse placement. The anode is located below the nerve and thecathode is above the nerve.",
+        "image": "papers/2020-neural-signal-blocking-based-on-spike-trapping-principle-effect-of-electrode-and-pulse-parameters/figures/figure_04.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "Electrode impedances vary with electrode diameters.",
+        "image": "papers/2020-neural-signal-blocking-based-on-spike-trapping-principle-effect-of-electrode-and-pulse-parameters/figures/figure_08.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Contraction of gastrocnemius under different experimentalconditions.",
+        "image": "papers/2020-neural-signal-blocking-based-on-spike-trapping-principle-effect-of-electrode-and-pulse-parameters/figures/figure_06.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Results of the nerve conductivity experiments.",
+        "image": "papers/2020-neural-signal-blocking-based-on-spike-trapping-principle-effect-of-electrode-and-pulse-parameters/figures/figure_07.png"
+      },
+      {
+        "figure_number": "9",
+        "caption": "Relationship between electrode spacing and (A) block threshold and (B) minimum pulse widthfor longitudinal tripolar electrode configuration. Each dot represents an individual trial. Except for the groupof 1-mm electro...",
+        "image": "papers/2020-neural-signal-blocking-based-on-spike-trapping-principle-effect-of-electrode-and-pulse-parameters/figures/figure_09.png"
+      },
+      {
+        "figure_number": "10",
+        "caption": "Relationship between electrode diameter and (A) block threshold and (B) theminimum pulse width for longitudinal tripolar electrode configuration. Each dot represents anindividual trial. All group contained 16 trials....",
+        "image": "papers/2020-neural-signal-blocking-based-on-spike-trapping-principle-effect-of-electrode-and-pulse-parameters/figures/figure_10.png"
+      },
+      {
+        "figure_number": "11",
+        "caption": "Relationship between anode width and (A) block threshold and (B) the minimum pulsewidth, when the asymmetric bipolar electrode is placed across the nerve. Each dot represents anindividual trial. Except for the group o...",
+        "image": "papers/2020-neural-signal-blocking-based-on-spike-trapping-principle-effect-of-electrode-and-pulse-parameters/figures/figure_11.png"
+      },
+      {
+        "figure_number": "12",
+        "caption": "Schematic diagram of the polarization area under theelectrodes when the asymmetric bipolar electrode is placed across thenerve.",
+        "image": "papers/2020-neural-signal-blocking-based-on-spike-trapping-principle-effect-of-electrode-and-pulse-parameters/figures/figure_12.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2020-neural-signal-blocking-based-on-spike-trapping-principle-effect-of-electrode-and-pulse-parameters/analysis.md",
+    "paper_md_path": "papers/2020-neural-signal-blocking-based-on-spike-trapping-principle-effect-of-electrode-and-pulse-parameters/paper.md",
+    "pdf_path": "papers/2020-neural-signal-blocking-based-on-spike-trapping-principle-effect-of-electrode-and-pulse-parameters/paper.pdf"
+  },
+  {
+    "slug": "2020-prediction-of-ikr-blocker-channel-state-preference-based-on-voltage-clamp-simulations-using-machine-learning-techniques",
+    "title": "Prediction of IKr Blocker Channel State Preference Based on Voltage Clamp Simulations Using Machine Learning Techniques",
+    "authors": "Fernando Escobar¹, Julio Gomis-Tena¹, Javier Saiz¹, Lucía Romero¹",
+    "affiliations": "¹ Centro de Investigación e Innovación en Bioingeniería, Universitat Politècnica de València, Valencia, Spain",
+    "publication": "Computing in Cardiology (CinC)",
+    "year": 2020,
+    "doi": "10.22489/CinC.2020.274",
+    "tldr": "- **Problem:** Standard preclinical cardiotoxicity screening relies on static $\\mathrm{IC}_{50}$ measurements of hERG ($I_{\\mathrm{Kr}}$) blockade, which vary across voltage-clamp protocols and fail to distinguish proarrhythmic drugs from safe blockers (e.g., verapamil) that exhibit different conformational state-binding preferences.\n- **Method:** Simulated 2,600 virtual $I_{\\mathrm{Kr}}$ blockers across 13 state-preference classes (200 per class) using six variants of the Fink et al. Markov model under three state-enhancing voltage-clamp protocols (P40, P0, P-80), extracting 9 features per drug ($\\mathrm{IC}_{50}$, steady-state pulse count, and inhibition time constant per protocol).\n- **Classifier:** A two-step machine learning pipeline: two one-vs-all Support Vector Machines (SVMs) using only $-\\log([\\mathrm{IC}_{50}])$ values first partition the 13 classes into 3 coarse state-preference groups (4, 5, and 4 classes), followed by three group-specific shallow neural networks using all 9 features.\n- **Main Result:** The SVM stage achieves complete (100% visual/reported) separation of the three coarse state-preference groups, and the three neural networks achieve 90.83%, 88.66% (88.7% in Fig. 5B), and 89.16% overall test-set accuracy for the closed, open, and inactivated preference groups, respectively.",
+    "structured_digest": {
+      "problem": "Standard preclinical cardiotoxicity screening relies on static $\\mathrm{IC}_{50}$ measurements of hERG ($I_{\\mathrm{Kr}}$) blockade, which vary across voltage-clamp protocols and fail to distinguish proarrhythmic drugs from safe blockers (e.g., verapamil) that exhibit different conformational state-binding preferences.",
+      "method": "Simulated 2,600 virtual $I_{\\mathrm{Kr}}$ blockers across 13 state-preference classes (200 per class) using six variants of the Fink et al. Markov model under three state-enhancing voltage-clamp protocols (P40, P0, P-80), extracting 9 features per drug ($\\mathrm{IC}_{50}$, steady-state pulse count, and inhibition time constant per protocol).\n- **Classifier:** A two-step machine learning pipeline: two one-vs-all Support Vector Machines (SVMs) using only $-\\log([\\mathrm{IC}_{50}])$ values first partition the 13 classes into 3 coarse state-preference groups (4, 5, and 4 classes), followed by three group-specific shallow neural networks using all 9 features.",
+      "result": "The SVM stage achieves complete (100% visual/reported) separation of the three coarse state-preference groups, and the three neural networks achieve 90.83%, 88.66% (88.7% in Fig. 5B), and 89.16% overall test-set accuracy for the closed, open, and inactivated preference groups, respectively.",
+      "significance": "- Created a synthetic benchmark dataset of 2,600 virtual $I_{\\mathrm{Kr}}$ blockers spanning 13 conformational state-binding preference classes across six Fink et al. Markov model variants.\n- Demonstrated that $\\mathrm{IC}_{50}$ values from three standardized voltage-clamp protocols (P40, P0, P-80) are sufficient for linear/hyperplane SVM separation of blockers into closed, open, and inactivated preference super-groups."
+    },
+    "archetype": {
+      "id": "ccs",
+      "name": "Current-Controlled Stimulator (CCS)",
+      "badge": "Current-Mode",
+      "color": "#3b82f6",
+      "description": "Current-DAC or current-source output stages delivering programmable biphasic/monophasic rectangular current pulses with active or passive charge balancing."
+    },
+    "technology": "CMOS (Integrated Circuit)",
+    "voltage_compliance": "Not reported",
+    "supply_voltage": "Not reported",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "Bench Electrical",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Markov models with drug free (C3, C2, C1, O and I) and drug bound (C3d, C2d, C1d, O and I) states. D is the drug concentration, kC, ko and kI are multiplied by D to calculate the association rate constants in the clos...",
+        "image": "papers/2020-prediction-of-ikr-blocker-channel-state-preference-based-on-voltage-clamp-simulations-using-machine-learning-techniques/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Voltage clamp protocols used to simulate drug effects, namely P-80, P0 and P40.",
+        "image": "papers/2020-prediction-of-ikr-blocker-channel-state-preference-based-on-voltage-clamp-simulations-using-machine-learning-techniques/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "3D representation of the IC50 values of the 2600 virtual blockers. Axis represent the –log([IC50]) obtained with the three voltage clamp protocols (P40, P0 and P-80).",
+        "image": "papers/2020-prediction-of-ikr-blocker-channel-state-preference-based-on-voltage-clamp-simulations-using-machine-learning-techniques/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Hyperplanes created by the SVM to separate the drugs into three groups based on the IC50 values obtained with the protocols P-80, P0 y P40. (A) SVM used to separate the top (Closed state preference) group. (B) SVM use...",
+        "image": "papers/2020-prediction-of-ikr-blocker-channel-state-preference-based-on-voltage-clamp-simulations-using-machine-learning-techniques/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Confusion matrices of the test groups for the neural networks. The top number in the cells represents the absolute number of drugs and the bottom number the percentage. (A) Closed state preference group. (B) Open stat...",
+        "image": "papers/2020-prediction-of-ikr-blocker-channel-state-preference-based-on-voltage-clamp-simulations-using-machine-learning-techniques/figures/figure_05.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2020-prediction-of-ikr-blocker-channel-state-preference-based-on-voltage-clamp-simulations-using-machine-learning-techniques/analysis.md",
+    "paper_md_path": "papers/2020-prediction-of-ikr-blocker-channel-state-preference-based-on-voltage-clamp-simulations-using-machine-learning-techniques/paper.md",
+    "pdf_path": "papers/2020-prediction-of-ikr-blocker-channel-state-preference-based-on-voltage-clamp-simulations-using-machine-learning-techniques/paper.pdf"
   },
   {
     "slug": "2020-track-and-zoom-neural-analog-to-digital-converter-with-blind-stimulation-artifact-rejection",
