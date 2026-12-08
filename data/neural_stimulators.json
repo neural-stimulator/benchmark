@@ -35608,6 +35608,208 @@
     "pdf_path": "papers/2022-a-wide-dynamic-range-neural-recording-ic-with-automatic-gain-controlled-afe-and-ct-dynamic-zoom-adc-for-saturation-free-closed-loop-neural-interfaces/paper.pdf"
   },
   {
+    "slug": "2022-a-wireless-headstage-prototype-based-on-a-neurorecorder-ic",
+    "title": "A Wireless Headstage Prototype Based on a Neurorecorder IC",
+    "authors": "Markus Sporer, Stefan Reich, Holger Mandry, Joachim Becker and Maurits Ortmanns",
+    "affiliations": "Institute of Microelectronics, University of Ulm, Albert-Einstein-Allee 43, Ulm, Germany (`markus.sporer@uni-ulm.de`)",
+    "publication": "2022 IEEE Biomedical Circuits and Systems Conference (BioCAS)",
+    "year": 2022,
+    "doi": "10.1109/BioCAS54905.2022.9948554",
+    "tldr": "- Presents a lightweight (3.2 g with battery, 1.5 g without; 20 × 23 × 9 mm³) wireless neural recording headstage prototype built around a previously reported 32-channel neurorecorder ASIC [8] and an nRF52832 BLE microcontroller.\n- Currently configured to digitize and stream 8 local field potential (LFP) channels at 1 kSps/ch (1–400 Hz bandwidth) over Bluetooth Low Energy (BLE) with up to 1.4 Mbit/s throughput capability.\n- Uses the nRF52832 Programmable Peripheral Interconnect (PPI) and hardware timers to run multiplexed ADC readout without waking the CPU, keeping total system power to 12.6 mW (6 mW BLE, 5 mW AFE) and achieving 354 min (~5.9 h) battery life from a 45 mAh LIR1254 Li-Ion button cell.\n- Introduces Stimulation Event Synchronization (SES), broadcasting the headstage's 64-bit, 16 MHz master timer in 1 ms raw-radio timeslots at 4 Hz to a USB receiver, achieving < 5 µs timing error in 91% of 80,000 measurements (max 87 µs) at only 450 µW overhead.\n- Achieves 4.37 µVrms input-referred noise (1–400 Hz), 44.2 dB SNR, and -62.3 dB THD (at Vin,pp = 2 mV), validated on the benchtop and in-vitro in PBS solution with prerecorded mouse LFP signals.",
+    "structured_digest": {
+      "problem": "In-vivo electrophysiological studies in freely moving small rodents (such as mice) predominantly rely on tethered headstages (e.g., Intan RHD series), which require mechanical counterbalances or helium-filled balloons to keep the effective weight on the animal around 3 g or less (≈ 10% of mouse body weight). Existing wireless alternatives either exceed mouse weight limits, suffer from short battery life or distance-dependent noise when using analog transmission, or log data to onboard memory/SD cards for post-hoc download.",
+      "method": "- Battery charger IC (ADI LT4071): Prevents deep discharge by disconnecting the battery below 3.2 V and enables onboard charging via spring-loaded pogo-pin pads on a custom charging tray (also used for firmware programming/debugging).\n- LDO (ADI ADP150): Generates a regulated 3 V supply for the AFE and BLE module.\n- Dual charge pump (Maxim MAX865): Generates ±7 V to close the AFE's high-voltage (HV) input separation switches (inherited from [8]).\n- A second ADC channel monitors battery voltage and transmits it in the BLE payload.",
+      "result": "- Weight & size: 3.2 g with LIR1254 battery (1.5 g without battery); 20 × 23 × 9 mm³.\n- Power & battery life: 12.6 mW total during continuous 8-channel 1 kSps readout + BLE transmission (6 mW BLE module, 5 mW AFE, 450 µW SES overhead, ~1.15 mW remaining regulators/MCU). Idle BLE power (no transmission) drops to 1.8 mW. Continuous runtime is 354 minutes (~5.9 hours).\n- Noise & linearity (1–400 Hz): 4.37 µVrms input-referred noise (dominated by 1/f noise of the AFE IC [8]), 44.2 dB SNR, and -62.3 dB THD for Vin,pp = 2 mV.",
+      "significance": "- Demonstration of a compact (20 × 23 × 9 mm³), lightweight (3.2 g w/ battery) wireless BLE headstage prototype suitable for freely moving small rodents, built around a 32-channel neurorecorder ASIC [8].\n- Power-efficient multiplexed AFE readout architecture leveraging the nRF52832 PPI to sequence ADC conversions and mux stepping in hardware while keeping the CPU asleep, achieving 12.6 mW total power and 354 min battery life on a 45 mAh LIR1254 cell."
+    },
+    "archetype": {
+      "id": "ccs",
+      "name": "Current-Controlled Stimulator (CCS)",
+      "badge": "Current-Mode",
+      "color": "#3b82f6",
+      "description": "Current-DAC or current-source output stages delivering programmable biphasic/monophasic rectangular current pulses with active or passive charge balancing."
+    },
+    "technology": "Discrete / Board-Level PCB",
+    "voltage_compliance": "Bounded by supply (3 V)",
+    "supply_voltage": "3 V",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "8",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "12.6 mW",
+    "validation_model": "In-Vitro Saline / MEA",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Conceptual illustration of the neural recording systemworking on a rodent.",
+        "image": "papers/2022-a-wireless-headstage-prototype-based-on-a-neurorecorder-ic/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Block diagram of the headstage system.",
+        "image": "papers/2022-a-wireless-headstage-prototype-based-on-a-neurorecorder-ic/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Control signals for the analog readout scheme.",
+        "image": "papers/2022-a-wireless-headstage-prototype-based-on-a-neurorecorder-ic/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Flow chart of the ADC conversion.",
+        "image": "papers/2022-a-wireless-headstage-prototype-based-on-a-neurorecorder-ic/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Basic concept of the Stimulation Event Synchroniza-tion.",
+        "image": "papers/2022-a-wireless-headstage-prototype-based-on-a-neurorecorder-ic/figures/figure_05.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Photograph of the headstage (top) and the chargingtray (bottom).",
+        "image": "papers/2022-a-wireless-headstage-prototype-based-on-a-neurorecorder-ic/figures/figure_06.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Timing inaccuracy between both synchronized timerson the headstage and on the USB receiver for 80000 measure-ments.",
+        "image": "papers/2022-a-wireless-headstage-prototype-based-on-a-neurorecorder-ic/figures/figure_07.png"
+      },
+      {
+        "figure_number": "10",
+        "caption": "Experimentally recorded in-vitro data from pre-recorded LFP signals.",
+        "image": "papers/2022-a-wireless-headstage-prototype-based-on-a-neurorecorder-ic/figures/figure_10.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "Measured output spectrum.",
+        "image": "papers/2022-a-wireless-headstage-prototype-based-on-a-neurorecorder-ic/figures/figure_08.png"
+      },
+      {
+        "figure_number": "9",
+        "caption": "Photograph of the setup for experimental in-vitrovalidation.",
+        "image": "papers/2022-a-wireless-headstage-prototype-based-on-a-neurorecorder-ic/figures/figure_09.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2022-a-wireless-headstage-prototype-based-on-a-neurorecorder-ic/analysis.md",
+    "paper_md_path": "papers/2022-a-wireless-headstage-prototype-based-on-a-neurorecorder-ic/paper.md",
+    "pdf_path": "papers/2022-a-wireless-headstage-prototype-based-on-a-neurorecorder-ic/paper.pdf"
+  },
+  {
+    "slug": "2022-a-wireless-power-design-with-high-pce-and-fast-transient-response-over-a-large-loading-range-for-multi-channel-neural-stimulators",
+    "title": "A Wireless Power Design with High PCE and Fast Transient Response over a Large Loading Range for Multi-channel Neural Stimulators",
+    "authors": "Weisong Liang¹,², Xu Liu¹, Weijian Chen¹, Zeyu Lu¹, Peiyuan Wan¹, Zhijie Chen¹",
+    "affiliations": "¹ College of Microelectronics, Faculty of Information, Beijing University of Technology, Beijing, China; ² Department of Electrical and Computer Engineering, University of California San Diego, La Jolla, CA, USA (`liuxu16@bjut.edu.cn`)",
+    "publication": "2022 IEEE Asia Pacific Conference on Circuits and Systems (APCCAS)",
+    "year": 2022,
+    "doi": "10.1109/APCCAS55924.2022.10090269",
+    "tldr": "- **Problem:** Implantable multi-channel neural stimulators require a 13.56 MHz wireless power transfer (WPT) front-end that maintains high power conversion efficiency (PCE), low standby power, high high-frequency PSRR, and fast load transient recovery across a wide stimulation load range (0.1 mA to 10 mA).\n- **Method:** A 0.18 μm SMIC CMOS WPT IC combining a two-stage passive/cross-coupled CMOS rectifier using internal $V_{th}$ cancellation (IVC) and dynamic bulk modulation (DBM), a reverse nested Miller compensation (RNMC) LDO with pole-tracking CS stage, dynamic biasing (50,000:1 current sensing), and inverter-based overshoot detection, plus a high-PSRR folded-cascode bandgap reference (BGR).\n- **Main Result (Post-layout/Simulation):** Peak total WPT PCE reaches 55%, rectifier peak PCE is 76% (74.7% annotated in Fig. 9 plot), standby/stimulation power dissipation is 0.54 mW (0.55 mW in abstract) / 22.5 mW, LDO PSRR at 13.56 MHz ($I_{load} = 10\\text{ mA}$) is -44 dB, and 10 μA ↔ 100 mA (100 ns edge) transient overshoot/undershoot are 110 mV / 71 mV with 4.5 μs / 2.8 μs recovery times (0.12 mm² core area).\n- **Why it matters:** Demonstrates an area-compact (0.12 mm²) power management unit tailored to simultaneous multi-channel neural stimulation pulses without requiring complex active-comparator rectifiers or sacrificing 13.56 MHz supply rejection.",
+    "structured_digest": {
+      "problem": "Implantable multi-channel neural stimulators require a 13.56 MHz wireless power transfer (WPT) front-end that maintains high power conversion efficiency (PCE), low standby power, high high-frequency PSRR, and fast load transient recovery across a wide stimulation load range (0.1 mA to 10 mA).",
+      "method": "A 0.18 μm SMIC CMOS WPT IC combining a two-stage passive/cross-coupled CMOS rectifier using internal $V_{th}$ cancellation (IVC) and dynamic bulk modulation (DBM), a reverse nested Miller compensation (RNMC) LDO with pole-tracking CS stage, dynamic biasing (50,000:1 current sensing), and inverter-based overshoot detection, plus a high-PSRR folded-cascode bandgap reference (BGR).\n- **Main Result (Post-layout/Simulation):** Peak total WPT PCE reaches 55%, rectifier peak PCE is 76% (74.7% annotated in Fig. 9 plot), standby/stimulation power dissipation is 0.54 mW (0.55 mW in abstract) / 22.5 mW, LDO PSRR at 13.56 MHz ($I_{load} = 10\\text{ mA}$) is -44 dB, and 10 μA ↔ 100 mA (100 ns edge) transient overshoot/undershoot are 110 mV / 71 mV with 4.5 μs / 2.8 μs recovery times (0.12 mm² core area).\n- **Why it matters:** Demonstrates an area-compact (0.12 mm²) power management unit tailored to simultaneous multi-channel neural stimulation pulses without requiring complex active-comparator rectifiers or sacrificing 13.56 MHz supply rejection.",
+      "result": "- **Efficiency & Power:** Peak total WPT PCE is **55%**; rectifier peak PCE is **76%** at $I_{load} = 1.2\\text{ mA}$ in text/tables (Fig. 9 plot annotates **74.7% @ peak** and **PCE > 65%** for 1–10 mA, while text states >60% for $I_{load} > 0.15\\text{ mA}$ and Table I states >60% for $I_{load} > 1\\text{ mA}$). Power dissipation is **0.54 mW** in standby (0.55 mW in abstract) and **22.5 mW** under full stimulation load.\n- **LDO Load Transient:**",
+      "significance": "- Proposed a 13.56 MHz WPT IC for multi-channel neural stimulators achieving 55% peak total PCE and low power dissipation across a 0.1 mA–10 mA stimulation load range.\n- Combined IVC and DBM topologies in a two-stage CMOS rectifier to cancel PMOS $V_{th}$ drop and mitigate body effect without active-comparator complexity."
+    },
+    "archetype": {
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
+    },
+    "technology": "0.18 µm CMOS",
+    "voltage_compliance": "Bounded by supply (1.8 V)",
+    "supply_voltage": "1.8 V",
+    "max_current": "0.1~10 mA",
+    "efficiency": "PCEmax = 76%, PCE > 60% when Iload > 1 mA",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "0.4 mm × 0.3 mm",
+    "standby_power": "SB: 0.54 mW / ST: 22.5 mW",
+    "validation_model": "Bench Electrical (Dummy Load)",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "2",
+        "caption": "Functional blocks of the external/internal modules of an implantable biomedical device with multi-channel neural stimulators.",
+        "image": "papers/2022-a-wireless-power-design-with-high-pce-and-fast-transient-response-over-a-large-loading-range-for-multi-channel-neural-stimulators/figures/figure_02.png"
+      },
+      {
+        "figure_number": "1",
+        "caption": "Typical structure of a closed-loop BMI system.",
+        "image": "papers/2022-a-wireless-power-design-with-high-pce-and-fast-transient-response-over-a-large-loading-range-for-multi-channel-neural-stimulators/figures/figure_01.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "The system architecture of the proposed wireless power.",
+        "image": "papers/2022-a-wireless-power-design-with-high-pce-and-fast-transient-response-over-a-large-loading-range-for-multi-channel-neural-stimulators/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Schematic of the rectifier in the proposed wireless power.",
+        "image": "papers/2022-a-wireless-power-design-with-high-pce-and-fast-transient-response-over-a-large-loading-range-for-multi-channel-neural-stimulators/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Schematic of the LDO in the proposed wireless power.",
+        "image": "papers/2022-a-wireless-power-design-with-high-pce-and-fast-transient-response-over-a-large-loading-range-for-multi-channel-neural-stimulators/figures/figure_05.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Small-signal model of the proposed LDO (both the overshoot detection and the dynamic bias topologies do not disturb the LDO loop, they are temporarily neglected when we analyze the frequency response of the circuit);...",
+        "image": "papers/2022-a-wireless-power-design-with-high-pce-and-fast-transient-response-over-a-large-loading-range-for-multi-channel-neural-stimulators/figures/figure_06.png"
+      },
+      {
+        "figure_number": "9",
+        "caption": "Layout of the proposed wireless power.",
+        "image": "papers/2022-a-wireless-power-design-with-high-pce-and-fast-transient-response-over-a-large-loading-range-for-multi-channel-neural-stimulators/figures/figure_09.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Schematic of the high PSRR BGR.",
+        "image": "papers/2022-a-wireless-power-design-with-high-pce-and-fast-transient-response-over-a-large-loading-range-for-multi-channel-neural-stimulators/figures/figure_07.png"
+      },
+      {
+        "figure_number": "10",
+        "caption": "(a) Load transient response (10 μA to 100 mA) of the proposed LDO in comparison with the conventional works; (b) Load transient response (10 μA to 10 mA) of the proposed LDO.",
+        "image": "papers/2022-a-wireless-power-design-with-high-pce-and-fast-transient-response-over-a-large-loading-range-for-multi-channel-neural-stimulators/figures/figure_10.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "Layout of the proposed wireless power.",
+        "image": "papers/2022-a-wireless-power-design-with-high-pce-and-fast-transient-response-over-a-large-loading-range-for-multi-channel-neural-stimulators/figures/figure_08.png"
+      },
+      {
+        "figure_number": "11",
+        "caption": "PSRR performance of the LDO at different load conditions.",
+        "image": "papers/2022-a-wireless-power-design-with-high-pce-and-fast-transient-response-over-a-large-loading-range-for-multi-channel-neural-stimulators/figures/figure_11.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": "I",
+        "caption": "CHARACTERISTIC SUMMARY OF THIS WIRELESS POWER",
+        "image": "papers/2022-a-wireless-power-design-with-high-pce-and-fast-transient-response-over-a-large-loading-range-for-multi-channel-neural-stimulators/tables/table_01.png",
+        "md_file": "papers/2022-a-wireless-power-design-with-high-pce-and-fast-transient-response-over-a-large-loading-range-for-multi-channel-neural-stimulators/tables/table_01.md"
+      },
+      {
+        "table_number": "II",
+        "caption": "PERFORMANCES COMPARISON TO PRIOR WORKS",
+        "image": "papers/2022-a-wireless-power-design-with-high-pce-and-fast-transient-response-over-a-large-loading-range-for-multi-channel-neural-stimulators/tables/table_01.png",
+        "md_file": "papers/2022-a-wireless-power-design-with-high-pce-and-fast-transient-response-over-a-large-loading-range-for-multi-channel-neural-stimulators/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2022-a-wireless-power-design-with-high-pce-and-fast-transient-response-over-a-large-loading-range-for-multi-channel-neural-stimulators/analysis.md",
+    "paper_md_path": "papers/2022-a-wireless-power-design-with-high-pce-and-fast-transient-response-over-a-large-loading-range-for-multi-channel-neural-stimulators/paper.md",
+    "pdf_path": "papers/2022-a-wireless-power-design-with-high-pce-and-fast-transient-response-over-a-large-loading-range-for-multi-channel-neural-stimulators/paper.pdf"
+  },
+  {
     "slug": "2022-a-wireless-somatosensory-feedback-system-using-human-body-communication",
     "title": "A Wireless Somatosensory Feedback System Using Human Body Communication",
     "authors": "Han Hao, Hangxing Liu, Jan Van der Spiegel, Firooz Aflatouni",
@@ -35753,6 +35955,95 @@
     "analysis_path": "papers/2022-a-wireless-somatosensory-feedback-system-using-human-body-communication/analysis.md",
     "paper_md_path": "papers/2022-a-wireless-somatosensory-feedback-system-using-human-body-communication/paper.md",
     "pdf_path": "papers/2022-a-wireless-somatosensory-feedback-system-using-human-body-communication/paper.pdf"
+  },
+  {
+    "slug": "2022-an-11-v-tolerant-high-density-neurostimulator-using-time-domain-calibration-in-65-nm-cmos",
+    "title": "An 11 V-tolerant, high-density neurostimulator using time-domain calibration in 65 nm CMOS",
+    "authors": "Maxime Feyerick, Wim Dehaene",
+    "affiliations": "KU Leuven, ESAT-MICAS, Kasteelpark Arenberg 10, 3001 Leuven, Belgium",
+    "publication": "2022 IEEE Biomedical Circuits and Systems Conference (BioCAS)",
+    "year": 2022,
+    "doi": "10.1109/BioCAS54905.2022.9948626",
+    "tldr": "- **Problem:** High-resolution neurostimulators (e.g., visual cortical prostheses) require thousands of compact channels with high voltage compliance (> 10 V) for high-impedance microelectrodes, while keeping DC charge-imbalance error below the 100 nA safety limit.\n- **Method:** Relaxes analog current-mirror/DAC matching to shrink channel area and instead calibrates the duration of the non-stimulating counter-phase ($T_{\\phi 2}$) in 1 µs digital steps using a one-time, per-channel ADC characterization; achieves 11 V tolerance in standard 65 nm LV CMOS via a 4-transistor stacked IO output driver with dynamic biasing and a wide-swing regulated cascode mirror.\n- **Results:** A 16-channel 65 nm CMOS prototype achieves 0.0141 mm²/channel (145 µm × 97 µm), 10.4 V linear output swing (0.3 V headroom at both rails), 22.4 µW/channel static power (ADC off), and < 60 nA (58.6 nA max.) DC error current across all channels after calibration.\n- **Significance:** Demonstrates that shifting charge-balance precision from analog amplitude matching to digital time-domain calibration enables low-voltage CMOS stimulators to match the density of low-swing designs while delivering > 10 V compliance.",
+    "structured_digest": {
+      "problem": "High-resolution neurostimulators (e.g., visual cortical prostheses) require thousands of compact channels with high voltage compliance (> 10 V) for high-impedance microelectrodes, while keeping DC charge-imbalance error below the 100 nA safety limit.",
+      "method": "Relaxes analog current-mirror/DAC matching to shrink channel area and instead calibrates the duration of the non-stimulating counter-phase ($T_{\\phi 2}$) in 1 µs digital steps using a one-time, per-channel ADC characterization; achieves 11 V tolerance in standard 65 nm LV CMOS via a 4-transistor stacked IO output driver with dynamic biasing and a wide-swing regulated cascode mirror.",
+      "result": "A 16-channel 65 nm CMOS prototype achieves 0.0141 mm²/channel (145 µm × 97 µm), 10.4 V linear output swing (0.3 V headroom at both rails), 22.4 µW/channel static power (ADC off), and < 60 nA (58.6 nA max.) DC error current across all channels after calibration.",
+      "significance": "Demonstrates that shifting charge-balance precision from analog amplitude matching to digital time-domain calibration enables low-voltage CMOS stimulators to match the density of low-swing designs while delivering > 10 V compliance."
+    },
+    "archetype": {
+      "id": "hv_bcd",
+      "name": "High-Voltage BCD & Output Drivers",
+      "badge": "High-Voltage",
+      "color": "#f59e0b",
+      "description": "High-voltage BCD, DMOS, or stacked CMOS drivers providing >12V to 100V compliance for high-impedance microelectrodes and deep neural tissue."
+    },
+    "technology": "65 nm 1.2/3.3 V",
+    "voltage_compliance": "10 V",
+    "supply_voltage": "11 V",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "16",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": "58.6 nA",
+    "area_per_channel": "0.0141 mm²",
+    "standby_power": "22.4 µW/ch",
+    "validation_model": "In-Vivo Biological",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Principle of charge balancing in the time domain on a biphasic pulse.",
+        "image": "papers/2022-an-11-v-tolerant-high-density-neurostimulator-using-time-domain-calibration-in-65-nm-cmos/figures/figure_01.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "11 V-tolerant output driver by stacking 4 IO transistors with dynamicbiasing network. The 4th IO transistor of both branches is in the output mirror.",
+        "image": "papers/2022-an-11-v-tolerant-high-density-neurostimulator-using-time-domain-calibration-in-65-nm-cmos/figures/figure_03.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "System architecture with 16 fully independent channels",
+        "image": "papers/2022-an-11-v-tolerant-high-density-neurostimulator-using-time-domain-calibration-in-65-nm-cmos/figures/figure_02.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Wide-swing regulated NMOS cascode output mirror with dynamicbias currents for linear operation over two decades.",
+        "image": "papers/2022-an-11-v-tolerant-high-density-neurostimulator-using-time-domain-calibration-in-65-nm-cmos/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Die micrograph with inset showing layout of a stimulator channel.",
+        "image": "papers/2022-an-11-v-tolerant-high-density-neurostimulator-using-time-domain-calibration-in-65-nm-cmos/figures/figure_05.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Generated biphasic waveforms over a pseudo-electrode load of R =27 kΩand C = 220 nF in series.",
+        "image": "papers/2022-an-11-v-tolerant-high-density-neurostimulator-using-time-domain-calibration-in-65-nm-cmos/figures/figure_06.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Overlay of all 16 channels’ DC anodic and cathodic output currentsas a function of output voltage, for minimum, mid- and full-scale output.",
+        "image": "papers/2022-an-11-v-tolerant-high-density-neurostimulator-using-time-domain-calibration-in-65-nm-cmos/figures/figure_07.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "Mean and maximum of the absolute DC error current over all 16stimulator channels, both with and without time-based calibration.",
+        "image": "papers/2022-an-11-v-tolerant-high-density-neurostimulator-using-time-domain-calibration-in-65-nm-cmos/figures/figure_08.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": "I",
+        "caption": "COMPARISON TO NEURAL STIMULATOR DESIGNS IN LITERATURE",
+        "image": "papers/2022-an-11-v-tolerant-high-density-neurostimulator-using-time-domain-calibration-in-65-nm-cmos/tables/table_01.png",
+        "md_file": "papers/2022-an-11-v-tolerant-high-density-neurostimulator-using-time-domain-calibration-in-65-nm-cmos/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2022-an-11-v-tolerant-high-density-neurostimulator-using-time-domain-calibration-in-65-nm-cmos/analysis.md",
+    "paper_md_path": "papers/2022-an-11-v-tolerant-high-density-neurostimulator-using-time-domain-calibration-in-65-nm-cmos/paper.md",
+    "pdf_path": "papers/2022-an-11-v-tolerant-high-density-neurostimulator-using-time-domain-calibration-in-65-nm-cmos/paper.pdf"
   },
   {
     "slug": "2022-an-implantable-optogenetic-neuro-stimulator-soc-with-extended-optical-pulse-width-enabled-by-supply-variation-immune-cycled-light-toggling-stimulation",
@@ -35942,6 +36233,175 @@
     "analysis_path": "papers/2022-dynamic-range-enhancement-techniques-for-artifact-tolerant-biopotential-acquisition-ics/analysis.md",
     "paper_md_path": "papers/2022-dynamic-range-enhancement-techniques-for-artifact-tolerant-biopotential-acquisition-ics/paper.md",
     "pdf_path": "papers/2022-dynamic-range-enhancement-techniques-for-artifact-tolerant-biopotential-acquisition-ics/paper.pdf"
+  },
+  {
+    "slug": "2022-experimental-validation-of-a-high-voltage-compliant-neural-stimulator-implemented-in-a-standard-1-8v-3-3v-cmos-process",
+    "title": "Experimental Validation of a High-Voltage Compliant Neural Stimulator implemented in a Standard 1.8V/3.3V CMOS Process",
+    "authors": "David Palomeque-Mangut, Ángel Rodríguez-Vázquez, Manuel Delgado-Restituto",
+    "affiliations": "Instituto de Microelectrónica de Sevilla (IMSE-CNM), CSIC-Universidad de Sevilla (Spain)",
+    "publication": "2022 IEEE Biomedical Circuits and Systems Conference (BioCAS)",
+    "year": 2022,
+    "doi": "10.1109/BioCAS54905.2022.9948547",
+    "tldr": "- Presents the design and experimental validation of a high-voltage-compliant neural stimulator fabricated in a standard TSMC 180 nm 1.8 V / 3.3 V CMOS process without requiring high-voltage (HV) process options or external components.\n- Combines a programmable 4×4 on-chip switched-capacitor DC-DC converter ($V_{DDH} = 4.2\\text{–}13.2\\text{ V}$, 4-bit) with a 5-bit current-steering DAC, a 1:128 regulated cascode current mirror, and an H-bridge output stage using stacked-transistor high-compliance voltage cells.\n- Achieves up to $4 \\times V_{DD}$ compliance voltage ($12.5\\text{ V}$), programmable stimulation current up to $2.08\\text{ mA}$ ($I_{LSB} \\approx 65\\text{ \\mu A}$), DNL/INL of $0.22\\text{ LSB}$ / $-0.19\\text{ LSB}$, and $0.12\\%$ max charge residual ($Q_{res}/Q_{stim}$).\n- Experimentally validated on a $4.7\\text{ k\\Omega}$ resistive load and in a Phosphate-Buffered Saline (PBS) electrochemical cell using custom flexible polyimide $\\mu$electrode and $\\mu$electrode/$\\mu$LED arrays, achieving $48\\%$ peak power efficiency at $2\\text{ mA}, 11.6\\text{ V}$ and $>35\\%$ overall efficiency at higher stimulation currents.",
+    "structured_digest": {
+      "problem": "Neural stimulators must accommodate wide variations in Electrode-Tissue Interface (ETI) impedance—which depends on electrode geometry, materials, tissue physiology, and electrical contact—alongside stimulation currents spanning tens of $\\mu\\text{A}$ to several $\\text{mA}$. Consequently, the stimulation voltage $V_{stim}$ across the electrodes can range from a few volts up to over $10\\text{ V}$.",
+      "method": "- **On-chip programmable HV DC-DC converter (Section II-A, Fig. 3):**\n- A $4 \\times 4$ array of individually configurable charge-pump (CP) units with an output capacitor $C_{out}$ and a closed-loop regulation path (voltage divider, integrator, VCO, and 4-bit DAC) that adjusts pumping frequency $f_{clk}$.\n- Closed-loop output voltage $V_{DDH} \\approx 10 \\times V_{ref}$ for $V_{ref} \\in [0.42, 1.32]\\text{ V}$ (yielding $4.2\\text{–}13.2\\text{ V}$):",
+      "result": "- **Current range & linearity ($4.7\\text{ k\\Omega}$ load, $V_{DDH} \\approx 11\\text{ V}$):** Output current spans $69\\text{ \\mu A}$ to $2.08\\text{ mA}$ with $I_{LSB} \\approx 65\\text{ \\mu A}$; maximum DNL is $0.22\\text{ LSB}$ and maximum INL is $-0.19\\text{ LSB}$ (Fig. 7).",
+      "significance": "- Design and silicon fabrication of a $4 \\times V_{DD}$ ($12.5\\text{ V}$) high-voltage-compliant neural stimulator in a standard TSMC $0.18\\text{ \\mu m}$ $1.8\\text{ V}/3.3\\text{ V}$ CMOS process without external components.\n- Integration of a 4-bit programmable ($4.2\\text{–}13.2\\text{ V}$) $4 \\times 4$ switched-capacitor on-chip DC-DC converter that also supplies the bias voltages $V_{B,1-4}$ for the front-end stacked-transistor high-compliance cells."
+    },
+    "archetype": {
+      "id": "hv_bcd",
+      "name": "High-Voltage BCD & Output Drivers",
+      "badge": "High-Voltage",
+      "color": "#f59e0b",
+      "description": "High-voltage BCD, DMOS, or stacked CMOS drivers providing >12V to 100V compliance for high-impedance microelectrodes and deep neural tissue."
+    },
+    "technology": "0.18 µm 1.8V/3.3V",
+    "voltage_compliance": "12.5 V",
+    "supply_voltage": "1.8 V",
+    "max_current": "2.08 mA",
+    "efficiency": "48% (2 mA, 11.6 V)<br>36% (0.7 mA, 4.6 V)",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "0.15 mm²",
+    "standby_power": "Not reported",
+    "validation_model": "In-Vitro Saline / MEA",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Block diagram of a neuromodulation implant. Thiswork focuses on the neural stimulation circuitry.",
+        "image": "papers/2022-experimental-validation-of-a-high-voltage-compliant-neural-stimulator-implemented-in-a-standard-1-8v-3-3v-cmos-process/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Current and voltage waveforms resulting in current-controlled electrical stimulators. VDDH stands for the voltagesupply of the neurostimulator.",
+        "image": "papers/2022-experimental-validation-of-a-high-voltage-compliant-neural-stimulator-implemented-in-a-standard-1-8v-3-3v-cmos-process/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Block-level scheme of the on-chip DC-DC converterfor high-voltage generation.",
+        "image": "papers/2022-experimental-validation-of-a-high-voltage-compliant-neural-stimulator-implemented-in-a-standard-1-8v-3-3v-cmos-process/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Simplified schematic of the neural stimulator front-end.",
+        "image": "papers/2022-experimental-validation-of-a-high-voltage-compliant-neural-stimulator-implemented-in-a-standard-1-8v-3-3v-cmos-process/figures/figure_04.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Custom fabricated µelectrode arrays. Optical stimula-tion array with one µLED ON is zoomed, while the electricalstimulation array is displayed in a micro-photography.",
+        "image": "papers/2022-experimental-validation-of-a-high-voltage-compliant-neural-stimulator-implemented-in-a-standard-1-8v-3-3v-cmos-process/figures/figure_06.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "(a) Microphotograph of the fabricated chip. (b-c)Photography and block scheme of the test-bench.",
+        "image": "papers/2022-experimental-validation-of-a-high-voltage-compliant-neural-stimulator-implemented-in-a-standard-1-8v-3-3v-cmos-process/figures/figure_05.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Measured stimulation current for a 4.7 kΩload andVDDH=11 V. Maximum DNL and INL are 0.22 LSB and -0.19 LSB, respectively.",
+        "image": "papers/2022-experimental-validation-of-a-high-voltage-compliant-neural-stimulator-implemented-in-a-standard-1-8v-3-3v-cmos-process/figures/figure_07.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "Electrodes’ voltages when a 2 mA current is deliveredto a PBS solution. Tan=Tca=300 µs, Tint=250 µs.",
+        "image": "papers/2022-experimental-validation-of-a-high-voltage-compliant-neural-stimulator-implemented-in-a-standard-1-8v-3-3v-cmos-process/figures/figure_08.png"
+      },
+      {
+        "figure_number": "9",
+        "caption": "(a) Stimulation voltage Vstim and voltage supplyVDDH for different stimulation currents. (b) Overall efficiencyachieved by dynamically adjusting the voltage supply VDDH.",
+        "image": "papers/2022-experimental-validation-of-a-high-voltage-compliant-neural-stimulator-implemented-in-a-standard-1-8v-3-3v-cmos-process/figures/figure_09.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2022-experimental-validation-of-a-high-voltage-compliant-neural-stimulator-implemented-in-a-standard-1-8v-3-3v-cmos-process/analysis.md",
+    "paper_md_path": "papers/2022-experimental-validation-of-a-high-voltage-compliant-neural-stimulator-implemented-in-a-standard-1-8v-3-3v-cmos-process/paper.md",
+    "pdf_path": "papers/2022-experimental-validation-of-a-high-voltage-compliant-neural-stimulator-implemented-in-a-standard-1-8v-3-3v-cmos-process/paper.pdf"
+  },
+  {
+    "slug": "2022-high-pixel-density-960-540-flip-chip-algainp-red-microled-display",
+    "title": "High-Pixel-Density 960 × 540 Flip-Chip AlGaInP Red MicroLED Display",
+    "authors": "Meng-Chyi Wu, Zi-Liang Hsu, and Cheng-Yeu Wu",
+    "affiliations": "Meng-Chyi Wu, Zi-Liang Hsu: Institute of Electronics Engineering, National Tsing Hua University, Hsinchu 30013, Taiwan; Cheng-Yeu Wu: Division of Plastic and Reconstructive Surgery, Department of Surgery, Veterans General Hospital, Taichung 40705, Taiwan",
+    "publication": "IEEE Transactions on Electron Devices",
+    "year": 2022,
+    "doi": "10.1109/TED.2022.3209134",
+    "tldr": "- Demonstrates an active-matrix (AM) 630-nm red flip-chip 960 × 540 AlGaInP MicroLED display with 10-μm pixel diameter, 16-μm pixel pitch, and 1600 PPI in a 0.69-in diagonal form factor.\n- Proposes growing an n-side-up AlGaInP LED epitaxial stack (4.96-μm total active/cladding/contact thickness) on a p-GaAs substrate by MOCVD, followed by SiOx wafer bonding to sapphire and selective wet-etch removal of the opaque GaAs substrate to yield a p-side-up thin-film LED structure compatible with flip-chip bonding.\n- Single 10-μm pixels achieve a forward voltage of 1.96 V at 17.4 μA (22.2 A/cm²), an ultra-low reverse leakage current of 90 fA (9.7 × 10⁻⁸ A/cm²) at −10 V with PE-ALD Al₂O₃ sidewall passivation, 94 μW light output power (1.47 W/mm²) at 1 mA, and a peak EQE of 5.3% at 331 A/cm².\n- Flip-chip integration onto a Jasper Display JD 2702 / SP70 CMOS AM driver IC using 4.5-μm indium bumps yields 80.21% operability (415,808 lit pixels reported in Abstract; ~415,760 in Section III) and renders high-resolution graphics and video at 2.7 V bias, targeting AR/VR and optogenetic neural stimulation.",
+    "structured_digest": {
+      "problem": "High-pixel-density red (~630 nm) MicroLED displays face two fundamental material and integration bottlenecks. Red InGaN LEDs suffer from severe external quantum efficiency (EQE) degradation at high indium content due to low growth temperatures and large lattice mismatch, while AlGaInP LEDs—despite >90% internal quantum efficiency when lattice-matched on GaAs—are grown on opaque, electrically conductive GaAs substrates that prevent bottom-emission and addressable flip-chip integration.",
+      "method": "- Inverted epitaxial growth and wafer transfer: A 4-in n-side-up AlGaInP red LED stack is grown by MOCVD on a p-GaAs substrate (following [32] for controlled p-n junction and Zn outdiffusion). From bottom to top, the stack comprises a 0.4-μm InGaP etch-blocking layer, 0.2-μm p-GaAs ohmic contact, 2-μm p-AlGaInP electron cladding, 0.5-μm p-AlInP electron cladding, 0.41-μm MQW active region, 0.55-μm n-AlInP hole cladding, and 1.5-μm n-GaP ohmic contact. The active/cladding/contact thickness is reduced to 4.96 μm (vs. ~7 μm in [25]) to minimize electrode step height. The wafer is bonded to a transparent sapphire substrate via SiOx at 370 °C under 13,500 kg force for 90 min. The 430-μm p-GaAs substrate is removed using NH₄OH:H₂O₂, the InGaP blocking layer is etched with HCl:H₃PO₄, and the film is annealed at 200 °C in N₂ for 15 min followed by CMP planarization, yielding a p-side-up AlGaInP thin-film LED on sapphire.",
+      "result": "- Electrical performance (single 10-μm pixel): Forward voltage V_F = 1.96 V at 17.4 μA (22.2 A/cm²), ideality factor n = 1.85 (2–3 V), series resistance R_s = 2630 Ω (>3 V, attributed to small pixel size and grid-like n-electrode). Reverse leakage current at −10 V is 90 fA (9.7 × 10⁻⁸ A/cm²), orders of magnitude lower than prior MicroLEDs.\n- Spectral stability: EL peak wavelength shifts by only 4 nm (625.8 nm at 5 μA to 629.8 nm at 1 mA) and FWHM broadens by 4.6 nm (14.5/14.8 nm at 5 μA to 19.1 nm at 1 mA) across 8–1600 A/cm².",
+      "significance": "- First demonstration of an active-matrix 960 × 540 (16:9 aspect ratio) red AlGaInP MicroLED display with 10-μm pixel size, 16-μm pixel pitch, and 1600 PPI in a 0.69-in diagonal.\n- Proposal and fabrication of an n-side-up AlGaInP epitaxial structure on p-GaAs transferred via wafer bonding and selective wet etching onto sapphire to form a p-side-up thin-film LED stack compatible with common-cathode AM CMOS flip-chip bonding."
+    },
+    "archetype": {
+      "id": "ccs",
+      "name": "Current-Controlled Stimulator (CCS)",
+      "badge": "Current-Mode",
+      "color": "#3b82f6",
+      "description": "Current-DAC or current-source output stages delivering programmable biphasic/monophasic rectangular current pulses with active or passive charge balancing."
+    },
+    "technology": "CMOS (Integrated Circuit)",
+    "voltage_compliance": "Not reported",
+    "supply_voltage": "Not reported",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "Bench Electrical",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "2",
+        "caption": "(a) Schematic of ﬂip-chip bonding. (b) Cross section of ﬂip-chipbonding via FE-SEM.",
+        "image": "papers/2022-high-pixel-density-960-540-flip-chip-algainp-red-microled-display/figures/figure_02.png"
+      },
+      {
+        "figure_number": "1",
+        "caption": "Cross sections and photomicrographs of the AlGaInP redMicroLED array illustrating the fabrication process and correspondingimages at a 45◦viewing angle via SEM. (a) Mesa etching. (b) n-electrodedeposition. (c) p-elect...",
+        "image": "papers/2022-high-pixel-density-960-540-flip-chip-algainp-red-microled-display/figures/figure_01.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Linear current–voltage (I–V) characteristics for a single pixelwith a 10-µm size for the 960 × 540 AlGaInP red MicroLEDs. Logarithmcurrent versus voltage plot for a single pixel of red MicroLEDs (inset).",
+        "image": "papers/2022-high-pixel-density-960-540-flip-chip-algainp-red-microled-display/figures/figure_03.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Plot of luminous ﬂux, light output power, and brightness as afunction of injection current for a single pixel of MicroLED.",
+        "image": "papers/2022-high-pixel-density-960-540-flip-chip-algainp-red-microled-display/figures/figure_05.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Peak wavelength and FWHM as a function of injection currentfor a typical single pixel of the MicroLED. EL spectra at various forwardcurrents from 5 µA to 1 mA (inset).",
+        "image": "papers/2022-high-pixel-density-960-540-flip-chip-algainp-red-microled-display/figures/figure_04.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Plot of EQE and WPE as a function of current density in semilogscale for a single pixel of the 960 × 540 red AlGaInP MicroLEDs. Linearcharacteristics of EQE and WPE versus logarithmic current for a singlepixel (inset).",
+        "image": "papers/2022-high-pixel-density-960-540-flip-chip-algainp-red-microled-display/figures/figure_06.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "(a) and (c) Original images of the National Tsing Hua University(NTHU) school badge and a leopard, respectively. (b) and (d) Corre-sponding images of (a) and (c) on the red MicroLED display biased at avoltage of 2.7 V...",
+        "image": "papers/2022-high-pixel-density-960-540-flip-chip-algainp-red-microled-display/figures/figure_08.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "(a) and (b) shows the practical image of ﬂip-chipbonding measurement in full-light mode and the photographof grayscale in 8 bits for the 960 × 540 red MicroLED displayafter ﬂip-chip bonding with IC, respectively. The...",
+        "image": "papers/2022-high-pixel-density-960-540-flip-chip-algainp-red-microled-display/figures/figure_07.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2022-high-pixel-density-960-540-flip-chip-algainp-red-microled-display/analysis.md",
+    "paper_md_path": "papers/2022-high-pixel-density-960-540-flip-chip-algainp-red-microled-display/paper.md",
+    "pdf_path": "papers/2022-high-pixel-density-960-540-flip-chip-algainp-red-microled-display/paper.pdf"
   },
   {
     "slug": "2023-a-128-channel-neural-stimulation-and-recording-asic-for-scalable-cortical-visual-prosthesis",
