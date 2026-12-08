@@ -17517,6 +17517,422 @@
     "pdf_path": "papers/2015-development-of-mountable-pulse-type-hardware-neuron-model-integrated-circuit-on-mems-microrobot/paper.pdf"
   },
   {
+    "slug": "2015-direct-feedback-topology-for-reducing-residual-voltage-in-functional-electrical-stimulation",
+    "title": "Direct Feedback Topology for Reducing Residual Voltage in Functional Electrical Stimulation",
+    "authors": "Lucas Teixeira, Cesar Rodrigues, César Prior",
+    "affiliations": "Graduate Program in Informatics (L. Teixeira); Dept. of Electronics and Computing - CT (C. Rodrigues, C. Prior), Federal University of Santa Maria, Brazil",
+    "publication": "28th Symposium on Integrated Circuits and Systems Design (SBCCI '15), Salvador, Brazil",
+    "year": 2015,
+    "doi": "10.1145/2800986.2801006",
+    "tldr": "- **Problem:** Even charge-balanced biphasic stimulation accumulates residual electrode voltage due to Faradaic currents during interphase delays, causing irreversible tissue/electrode damage; existing passive (blocking capacitors, electrode shorting) and active (ADC/instrumentation + PID) solutions are bulky or unsuitable for high-density multisite implants.\n- **Method:** A passive direct-feedback topology in 130 nm CMOS that senses electrode residual voltage through low-voltage intermediate nodes ($N_{SN0}$, $N_{SN1}$) of a stacked-MOS H-bridge and precharges a 6-bit charge-redistribution DAC (CR-DAC) before each stimulation cycle, forming a proportional-only analog control loop without active sensing amplifiers or ADCs.\n- **Main result:** Cadence Spectre schematic simulations with a $20\\,\\mu\\text{m}$ platinum microelectrode model ($R_S = 10\\,\\text{k}\\Omega$, $C_W = 100\\,\\text{nF}$, $R_W = 10\\,\\text{M}\\Omega$) at $500\\,\\mu\\text{A}$, $500\\,\\mu\\text{s}$ pulses show open-loop residual voltage reaching $+310\\text{ mV}$ / $-290\\text{ mV}$ at $1\\text{ s}$, reduced by feedback to $+7.5\\text{ mV}$ / $-6.5\\text{ mV}$ (monophasic-order first-phase) and $+28\\text{ mV}$ / $-26\\text{ mV}$ (alternating phases), with tissue DC current between $14\\text{ nA}$ and $40\\text{ nA}$.\n- **Why it matters:** Eliminates active residual-voltage measurement and electrode shorting, requiring only small low-voltage transmission-gate switches—making per-channel charge balancing feasible for high-channel-count implants such as retinal prostheses.",
+    "structured_digest": {
+      "problem": "Even charge-balanced biphasic stimulation accumulates residual electrode voltage due to Faradaic currents during interphase delays, causing irreversible tissue/electrode damage; existing passive (blocking capacitors, electrode shorting) and active (ADC/instrumentation + PID) solutions are bulky or unsuitable for high-density multisite implants.",
+      "method": "A passive direct-feedback topology in 130 nm CMOS that senses electrode residual voltage through low-voltage intermediate nodes ($N_{SN0}$, $N_{SN1}$) of a stacked-MOS H-bridge and precharges a 6-bit charge-redistribution DAC (CR-DAC) before each stimulation cycle, forming a proportional-only analog control loop without active sensing amplifiers or ADCs.",
+      "result": "Cadence Spectre schematic simulations with a $20\\,\\mu\\text{m}$ platinum microelectrode model ($R_S = 10\\,\\text{k}\\Omega$, $C_W = 100\\,\\text{nF}$, $R_W = 10\\,\\text{M}\\Omega$) at $500\\,\\mu\\text{A}$, $500\\,\\mu\\text{s}$ pulses show open-loop residual voltage reaching $+310\\text{ mV}$ / $-290\\text{ mV}$ at $1\\text{ s}$, reduced by feedback to $+7.5\\text{ mV}$ / $-6.5\\text{ mV}$ (monophasic-order first-phase) and $+28\\text{ mV}$ / $-26\\text{ mV}$ (alternating phases), with tissue DC current between $14\\text{ nA}$ and $40\\text{ nA}$.\n- **Why it matters:** Eliminates active residual-voltage measurement and electrode shorting, requiring only small low-voltage transmission-gate switches—making per-channel charge balancing feasible for high-channel-count implants such as retinal prostheses.",
+      "significance": "- Proposed a passive direct-feedback topology that senses electrode residual voltage and adjusts stimulation pulse amplitude by precharging a 6-bit CR-DAC, eliminating active measurement and decision circuits.\n- Extracted the residual-voltage signal from low-voltage intermediate nodes ($N_{SN0}$, $N_{SN1}$) of a stacked-MOS high-voltage H-bridge, enabling the use of small low-voltage transmission-gate switches in the feedback path."
+    },
+    "archetype": {
+      "id": "vcs",
+      "name": "Voltage-Controlled Stimulator (VCS)",
+      "badge": "Voltage-Mode",
+      "color": "#8b5cf6",
+      "description": "Direct voltage-pulse stimulation, active pulse-clamp discharge, or H-bridge switched stimulus drivers."
+    },
+    "technology": "130 nm CMOS",
+    "voltage_compliance": "Not reported",
+    "supply_voltage": "Not reported",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": "28 mV offset",
+    "residual_dc_current_error_after_charge_balancing": "14 nA",
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "Simulation Only",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Topology diagram",
+        "image": "papers/2015-direct-feedback-topology-for-reducing-residual-voltage-in-functional-electrical-stimulation/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Signals from charge balancing dynamics.",
+        "image": "papers/2015-direct-feedback-topology-for-reducing-residual-voltage-in-functional-electrical-stimulation/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Load equivalent circuit simulated",
+        "image": "papers/2015-direct-feedback-topology-for-reducing-residual-voltage-in-functional-electrical-stimulation/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Eﬀects of compensation and phase alter-nation on residual voltage.",
+        "image": "papers/2015-direct-feedback-topology-for-reducing-residual-voltage-in-functional-electrical-stimulation/figures/figure_04.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2015-direct-feedback-topology-for-reducing-residual-voltage-in-functional-electrical-stimulation/analysis.md",
+    "paper_md_path": "papers/2015-direct-feedback-topology-for-reducing-residual-voltage-in-functional-electrical-stimulation/paper.md",
+    "pdf_path": "papers/2015-direct-feedback-topology-for-reducing-residual-voltage-in-functional-electrical-stimulation/paper.pdf"
+  },
+  {
+    "slug": "2015-dynamically-adjusted-scalable-electrical-stimulator-for-exciteable-tissue",
+    "title": "Dynamically Adjusted, Scalable Electrical Stimulator for Exciteable Tissue",
+    "authors": "Soheil Mottaghi, Ulrich G Hofmann",
+    "affiliations": "Section for Neuro-Electronic Systems (NES), Department of Neurosurgery, University Medical Center of Freiburg, 79108 Freiburg, Germany",
+    "publication": "7th Annual International IEEE EMBS Conference on Neural Engineering (NER), Montpellier, France, 22–24 April 2015",
+    "year": 2015,
+    "doi": "",
+    "tldr": "- Problem: Neural stimulation modalities such as deep brain stimulation (DBS, ±2 mA) and functional electrical stimulation (FES, ±15 mA) require vastly different current ranges, typically forcing labs to maintain separate stimulator hardware.\n- Method: A 2-channel, computer-controlled current stimulator combining a 10-bit DAC (Mbed LPC1768, 0–3.3 V), an op-amp subtractor (mapping 0–3.3 V to ±1.65 V without an H-bridge), an improved Howland current pump with MCU-controlled switch pairs (S1–S2, S3–S4) for dynamic range scaling, and a bias current regulation feedback loop.\n- Main result: Demonstrates dynamic mid-pulse switching between FES (±15 mA) and DBS (±2 mA) ranges within 200 µs, and compares high-speed (LM7171, fast rise time with ringing) vs. high-voltage/high-power (OPA445, slower rise time, wider output swing for high-impedance microelectrodes) op-amp implementations.\n- Why it matters: Enables simultaneous multi-channel DBS/FES experiments and electrical field steering on a single, SPI-scalable hardware platform with an interactive GUI.",
+    "structured_digest": {
+      "problem": "Neural stimulation modalities such as deep brain stimulation (DBS, ±2 mA) and functional electrical stimulation (FES, ±15 mA) require vastly different current ranges, typically forcing labs to maintain separate stimulator hardware.",
+      "method": "A 2-channel, computer-controlled current stimulator combining a 10-bit DAC (Mbed LPC1768, 0–3.3 V), an op-amp subtractor (mapping 0–3.3 V to ±1.65 V without an H-bridge), an improved Howland current pump with MCU-controlled switch pairs (S1–S2, S3–S4) for dynamic range scaling, and a bias current regulation feedback loop.",
+      "result": "Demonstrates dynamic mid-pulse switching between FES (±15 mA) and DBS (±2 mA) ranges within 200 µs, and compares high-speed (LM7171, fast rise time with ringing) vs. high-voltage/high-power (OPA445, slower rise time, wider output swing for high-impedance microelectrodes) op-amp implementations.\n- Why it matters: Enables simultaneous multi-channel DBS/FES experiments and electrical field steering on a single, SPI-scalable hardware platform with an interactive GUI.",
+      "significance": "- Design and implementation of a 2-channel, computer-controlled, dynamically adjustable scalable electrical stimulator covering both DBS (±2 mA) and FES (±15 mA) ranges in a single hardware unit.\n- Elimination of H-bridge output stages (and their associated component-mismatch charge unbalancing) by combining a 1.65 V-referenced op-amp subtractor with an improved Howland current source."
+    },
+    "archetype": {
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
+    },
+    "technology": "CMOS (Integrated Circuit)",
+    "voltage_compliance": "Not reported",
+    "supply_voltage": "Not reported",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "2",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "Bench Electrical (Dummy Load)",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "0-3.3V DAC’s output is subtracted from a 1.65 V voltagereference providing a bi-phasic output voltage.",
+        "image": "papers/2015-dynamically-adjusted-scalable-electrical-stimulator-for-exciteable-tissue/figures/figure_01.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "GUIs illustration of arbitrarily placed electrodes on a forearmschematics.",
+        "image": "papers/2015-dynamically-adjusted-scalable-electrical-stimulator-for-exciteable-tissue/figures/figure_03.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "S1-S2 and S3-S4 are pairs of switches changing theHowland current source’s output range.",
+        "image": "papers/2015-dynamically-adjusted-scalable-electrical-stimulator-for-exciteable-tissue/figures/figure_02.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "GUI screenshot depicting the settings to generate a squarewaveform. The oscilloscope shows the generated output current.",
+        "image": "papers/2015-dynamically-adjusted-scalable-electrical-stimulator-for-exciteable-tissue/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Top: square wave in the high current regime followed 200us laterby a low current one. Bottom: circuit to choose two ranges. High currentis produced by bypassing resistors R8-R10 (red circles). Low current isproduced b...",
+        "image": "papers/2015-dynamically-adjusted-scalable-electrical-stimulator-for-exciteable-tissue/figures/figure_05.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Two different implementations of the electronics. Top:OPA445 is utilized. Bottom: LM7171 is used. Note the differencein ringing and rising edge slopes.",
+        "image": "papers/2015-dynamically-adjusted-scalable-electrical-stimulator-for-exciteable-tissue/figures/figure_06.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": "I",
+        "caption": "LIST OF THE RESISTOR VALUES",
+        "image": "papers/2015-dynamically-adjusted-scalable-electrical-stimulator-for-exciteable-tissue/tables/table_01.png",
+        "md_file": "papers/2015-dynamically-adjusted-scalable-electrical-stimulator-for-exciteable-tissue/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2015-dynamically-adjusted-scalable-electrical-stimulator-for-exciteable-tissue/analysis.md",
+    "paper_md_path": "papers/2015-dynamically-adjusted-scalable-electrical-stimulator-for-exciteable-tissue/paper.md",
+    "pdf_path": "papers/2015-dynamically-adjusted-scalable-electrical-stimulator-for-exciteable-tissue/paper.pdf"
+  },
+  {
+    "slug": "2015-effects-of-different-configurations-of-multi-contact-cuff-electrode-on-recruitment-characteristics-of-nerve-stimulation",
+    "title": "Effects of Different Configurations of Multi-contact Cuff Electrode on Recruitment Characteristics of Nerve Stimulation",
+    "authors": "Wanjun Tao, Zhigong Wang, Xiaoying Lü, Yujie Gao",
+    "affiliations": "Institute of RF- & OE-ICs, Southeast University, Nanjing 210096, China (W. Tao, Z. Wang); State Key Laboratory of Bioelectronics, Southeast University, Nanjing 210096, China (X. Lü, Y. Gao)",
+    "publication": "7th Annual International IEEE EMBS Conference on Neural Engineering (NER 2015), Montpellier, France, 22–24 April 2015",
+    "year": 2015,
+    "doi": "",
+    "tldr": "- Problem: While neural stimulator circuits and multi-contact nerve-cuff electrodes have advanced, the quantitative trade-offs among different contact configurations (monopolar vs. longitudinal/transverse bipolar and tripolar) on muscle recruitment characteristics remain insufficiently understood.\n- Method: Acute in-vivo stimulation of sciatic nerves in 10 spinal toads using a 24-contact polyimide cuff electrode (0.9 mm inner diameter, 8 longitudinal tripoles at 45° intervals) across five configurations, quantifying gastrocnemius compound muscle action potential (CMAP) recruitment via Boltzmann curve fitting and a geometric latency algorithm.\n- Main result: Longitudinal tripolar stimulation achieved the lowest threshold current and highest maximum CMAP amplitude (p < 0.05 vs. most configurations; p = 0.072 vs. monopolar threshold), whereas transverse bipolar/tripolar configurations exhibited gentler slopes and wider dynamic ranges (threshold currents ~6.2× and ~19× higher than monopolar, respectively).\n- Why it matters: Neither longitudinal nor transverse configurations alone satisfy both low-power/low-threshold operation and fine muscle force control, motivating hybrid or novel multi-contact cuff electrode configurations.",
+    "structured_digest": {
+      "problem": "While neural stimulator circuits and multi-contact nerve-cuff electrodes have advanced, the quantitative trade-offs among different contact configurations (monopolar vs. longitudinal/transverse bipolar and tripolar) on muscle recruitment characteristics remain insufficiently understood.",
+      "method": "Acute in-vivo stimulation of sciatic nerves in 10 spinal toads using a 24-contact polyimide cuff electrode (0.9 mm inner diameter, 8 longitudinal tripoles at 45° intervals) across five configurations, quantifying gastrocnemius compound muscle action potential (CMAP) recruitment via Boltzmann curve fitting and a geometric latency algorithm.",
+      "result": "Longitudinal tripolar stimulation achieved the lowest threshold current and highest maximum CMAP amplitude (p < 0.05 vs. most configurations; p = 0.072 vs. monopolar threshold), whereas transverse bipolar/tripolar configurations exhibited gentler slopes and wider dynamic ranges (threshold currents ~6.2× and ~19× higher than monopolar, respectively).\n- Why it matters: Neither longitudinal nor transverse configurations alone satisfy both low-power/low-threshold operation and fine muscle force control, motivating hybrid or novel multi-contact cuff electrode configurations.",
+      "significance": "- Quantitative, EMG-based in-vivo comparison of five standard multi-contact cuff electrode configurations (monopolar, longitudinal bipolar, transverse bipolar, longitudinal tripolar, transverse tripolar) using the same cathode on toad sciatic nerves.\n- Extraction and statistical comparison (one-way repeated measures ANOVA) of six recruitment metrics: maximum amplitude, threshold current, slope, 50% level, dynamic range, and a geometric CMAP onset latency metric."
+    },
+    "archetype": {
+      "id": "ccs",
+      "name": "Current-Controlled Stimulator (CCS)",
+      "badge": "Current-Mode",
+      "color": "#3b82f6",
+      "description": "Current-DAC or current-source output stages delivering programmable biphasic/monophasic rectangular current pulses with active or passive charge balancing."
+    },
+    "technology": "CMOS (Integrated Circuit)",
+    "voltage_compliance": "Not reported",
+    "supply_voltage": "Not reported",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "In-Vivo Biological",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "A stimulating multi-contact electrode was used in this experiment. The illustration enlarged is the cuff part of electrode.",
+        "image": "papers/2015-effects-of-different-configurations-of-multi-contact-cuff-electrode-on-recruitment-characteristics-of-nerve-stimulation/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "The diagram of latency measurement algorithm.",
+        "image": "papers/2015-effects-of-different-configurations-of-multi-contact-cuff-electrode-on-recruitment-characteristics-of-nerve-stimulation/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "(a) to (e) shows the typical recruitment curves obtained from gastrocnemius by monopolar, longitudinal bipolar, transverse bipolar, longitudinal tripolar and transverse tripolar stimulation, respectively.",
+        "image": "papers/2015-effects-of-different-configurations-of-multi-contact-cuff-electrode-on-recruitment-characteristics-of-nerve-stimulation/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "The stimulus-response curves of the CMAP amplitude (mean±SD) recorded in gastrocnemius in response to (a) monopolar, (b) longitudinal bipolar, (c) transverse bipolar, (d) longitudinal tripolar and (e) transverse tripo...",
+        "image": "papers/2015-effects-of-different-configurations-of-multi-contact-cuff-electrode-on-recruitment-characteristics-of-nerve-stimulation/figures/figure_04.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": "I",
+        "caption": "Significant p-values of the differences in six recruitment characteristics between different electrode configurations",
+        "image": "papers/2015-effects-of-different-configurations-of-multi-contact-cuff-electrode-on-recruitment-characteristics-of-nerve-stimulation/tables/table_01.png",
+        "md_file": "papers/2015-effects-of-different-configurations-of-multi-contact-cuff-electrode-on-recruitment-characteristics-of-nerve-stimulation/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2015-effects-of-different-configurations-of-multi-contact-cuff-electrode-on-recruitment-characteristics-of-nerve-stimulation/analysis.md",
+    "paper_md_path": "papers/2015-effects-of-different-configurations-of-multi-contact-cuff-electrode-on-recruitment-characteristics-of-nerve-stimulation/paper.md",
+    "pdf_path": "papers/2015-effects-of-different-configurations-of-multi-contact-cuff-electrode-on-recruitment-characteristics-of-nerve-stimulation/paper.pdf"
+  },
+  {
+    "slug": "2015-inductively-powered-arbitrary-waveform-adaptive-supply-electro-optical-neurostimulator",
+    "title": "Inductively Powered Arbitrary-Waveform Adaptive-Supply Electro-Optical Neurostimulator",
+    "authors": "Hossein Kassiri¹, M. Tariqus Salam², Fu Der Chen¹, Behraz Vatankhahghadim¹, Nima Soltani¹, Michael Chang², Peter Carlen², Taufik A. Valiante², Roman Genov¹",
+    "affiliations": "¹ Department of Electrical & Computer Engineering, University of Toronto, Canada; ² Toronto Western Research Institute and the Department of Physiology, University of Toronto, Toronto, ON, Canada",
+    "publication": "2015 IEEE Biomedical Circuits and Systems Conference (BioCAS)",
+    "year": 2015,
+    "doi": "",
+    "tldr": "- **Hybrid electro-optical neurostimulator:** Integrates a 16-channel arbitrary-waveform charge-balanced current-mode electrical stimulator (0.05 mA–10 mA) and an 8-channel optogenetic LED driver (up to 25 mA) in a compact $3 \\times 2.5 \\times 1\\text{ cm}^3$ wirelessly powered implant stack.\n- **Zero-headroom-overhead adaptive supply:** An 8-bit ADC samples the DC voltage across the active electrode, and a low-power Actel IGLOO FPGA dynamically adjusts a boost converter (3.3 V to 24 V) and reference electrode voltage ($V_{\\text{MID}}$) to minimize power waste across varying stimulation currents and tissue impedances.\n- **Custom dual-layer \"opcog\" array:** LEDs are sandwiched between two $100\\text{ }\\mu\\text{m}$ polyimide ECoG layers with $800\\text{ nm}$ gold routing, enabling $300\\text{ }\\mu\\text{m}$ spatial optical stimulation resolution alongside simultaneous ECoG recording.\n- **Wireless power & command link:** Powered by a 32-layer flexible inductive coil from a cellular rodent cage floor (up to 30 mW at 15 cm) with ASK command decoding and a 470 mF supercapacitor buffer supporting up to 2 minutes of continuous maximum-amplitude pulse trains.\n- **In vivo validation:** Demonstrated both chronic electrical stimulation of a Wistar rat hippocampus (with brainstem/cortex icEEG propagation) and acute optical stimulation of a ChR2-expressing transgenic mouse cortex (showing ~1 mm spatiotemporal spike propagation).",
+    "structured_digest": {
+      "problem": "Current-controlled electrical neurostimulators (CCS) offer superior control over injected charge and pulse shape compared to voltage-controlled (VCS) and switched-capacitor (SCS) topologies, which suffer from poor charge control (risking tissue damage) and limited pulse-shape flexibility, respectively.",
+      "method": "- **Wireless Power & Command Link:**\n- A cellular inductive powering cage floor ($26\\text{ cm} \\times 45\\text{ cm}$) transmits up to 30 mW at a maximum distance of 15 cm.\n- An amplitude-shift-keyed (ASK) power carrier simultaneously delivers configuration commands (mode, channel selection, amplitude, frequency, waveform) to an ASK receiver and command decoder on the communication board.",
+      "result": "- **Arbitrary waveform generation:** Demonstrated 4 simultaneously active, independently programmed waveforms with 50 $\\mu$A amplitude resolution (0.05–10 mA range) and 100 $\\mu$s pulse-width resolution (Fig. 5).\n- **Adaptive supply tracking:** For a 2 mA stimulation current across $100\\text{ }\\Omega$–$5\\text{ k}\\Omega$ load steps, $V_{\\text{CC}}$ tracked the optimal headroom voltage up to 24 V with a maximum delay of $1\\text{ ms/V}$, while $V_{\\text{MID}}$ tracked $V_{\\text{CC}}$ variations with $< 1\\text{ ms}$ delay (Fig. 6).",
+      "significance": "- Presented a miniature ($3 \\times 2.5 \\times 1\\text{ cm}^3$), inductively powered hybrid 16-channel electrical and 8-channel optogenetic neurostimulator with 10-bit arbitrary-waveform capability on all channels.\n- Designed an ADC-based impedance monitoring feedback loop controlled by a low-power Actel IGLOO FPGA that dynamically scales a 3.3 V–24 V boost converter and $V_{\\text{MID}}$ reference with zero stimulation headroom overhead."
+    },
+    "archetype": {
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
+    },
+    "technology": "Discrete / Board-Level PCB",
+    "voltage_compliance": "Bounded by supply (3.3 V)",
+    "supply_voltage": "3.3 V",
+    "max_current": "25 mA",
+    "efficiency": "Not reported",
+    "num_channels": "16",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "In-Vivo Biological",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Envisioned implantation conﬁguration of the wirelesselectro-optical neurostimulator and its three main components.",
+        "image": "papers/2015-inductively-powered-arbitrary-waveform-adaptive-supply-electro-optical-neurostimulator/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Simpliﬁed block diagram and physical view of theinductively-powered electro-optical stimulating system.",
+        "image": "papers/2015-inductively-powered-arbitrary-waveform-adaptive-supply-electro-optical-neurostimulator/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Simpliﬁed block diagram of the power-adaptive high-voltage electro-optical stimulator board.",
+        "image": "papers/2015-inductively-powered-arbitrary-waveform-adaptive-supply-electro-optical-neurostimulator/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "ECoG grid: (a) Layers of ECoG (not to scale), (b)fabricated ECoG electrode array, and (c) LEDs assembledwithin the dual-layer ECoG electrode array (opcog) and bluelight passing through the opcog from LED 1.",
+        "image": "papers/2015-inductively-powered-arbitrary-waveform-adaptive-supply-electro-optical-neurostimulator/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Four experimentally-measured arbitrary waveformsgenerated simultaneously by the neurostimulator.",
+        "image": "papers/2015-inductively-powered-arbitrary-waveform-adaptive-supply-electro-optical-neurostimulator/figures/figure_05.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "Electrical stimulation of the hippocampus and icEEGrecordings in the hippocampus, cortex and brainstem.",
+        "image": "papers/2015-inductively-powered-arbitrary-waveform-adaptive-supply-electro-optical-neurostimulator/figures/figure_08.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Experimentally-measured voltage waveforms of theadaptive supply and reference voltage. The system keeps thesupply voltage at the optimum value for a 2mA stimulationcurrent while load impedance varies.",
+        "image": "papers/2015-inductively-powered-arbitrary-waveform-adaptive-supply-electro-optical-neurostimulator/figures/figure_06.png"
+      },
+      {
+        "figure_number": "9",
+        "caption": "A brief (30 ms) optical stimulation using LED1 andspatiotemporal propagation of neuronal excitation in a ChR2-expressing mouse.REFERENCES",
+        "image": "papers/2015-inductively-powered-arbitrary-waveform-adaptive-supply-electro-optical-neurostimulator/figures/figure_09.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Experimentally-measured stimulation current for dif-ferent values of a digitally-controlled potentiometer.",
+        "image": "papers/2015-inductively-powered-arbitrary-waveform-adaptive-supply-electro-optical-neurostimulator/figures/figure_07.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2015-inductively-powered-arbitrary-waveform-adaptive-supply-electro-optical-neurostimulator/analysis.md",
+    "paper_md_path": "papers/2015-inductively-powered-arbitrary-waveform-adaptive-supply-electro-optical-neurostimulator/paper.md",
+    "pdf_path": "papers/2015-inductively-powered-arbitrary-waveform-adaptive-supply-electro-optical-neurostimulator/paper.pdf"
+  },
+  {
+    "slug": "2015-light-controlled-biphasic-current-stimulator-ic-using-cmos-image-sensors-for-high-resolution-retinal-prosthesis-and-in-vitro-experimental-results-with-rd1",
+    "title": "Light-Controlled Biphasic Current Stimulator IC Using CMOS Image Sensors for High-Resolution Retinal Prosthesis and In Vitro Experimental Results With rd1 Mouse",
+    "authors": "Sungjin Oh, Jae-Hyun Ahn, Sangmin Lee, Hyoungho Ko, Jong Mo Seo, Yong-Sook Goo, and Dong-il “Dan” Cho",
+    "affiliations": "Dept. of Electrical and Computer Engineering, Interuniversity Semiconductor Research Center, Automation and Systems Research Institute, and Dept. of Ophthalmology, Seoul National University (Oh, Ahn, Lee, Seo, Cho); Samsung Advanced Institute of Technology (Lee, current); Dept. of Electronics Engineering, Chungnam National University (Ko); Dept. of Physiology, College of Medicine, Chungbuk National University (Goo)",
+    "publication": "IEEE Transactions on Biomedical Engineering",
+    "year": 2015,
+    "doi": "10.1109/TBME.2014.2336799",
+    "tldr": "- Problem: Subretinal prostheses require >1000 stimulator pixels within a ~5 mm × 5 mm macular area for functional reading/face recognition, but prior integrated photosensing pixels with differential amplifiers and current mirrors are too large.\n- Method: A miniaturized 50 μm × 55 μm stimulator pixel in a 0.35-μm 2-poly/4-metal BCDMOS process combining a 3-transistor (3T) CMOS image sensor (5 V), a single-transistor source-degenerated VCCS, and a 4-switch H-bridge biphasic current generator (12 V).\n- Result: Generates charge-balanced biphasic currents of 0–300 μA at 12 V (9.6 μW/pixel at 20 nC, 20 Hz), with digitally adjustable gain via the `CHRG` pulse duration (1–250 μs) and validated in vitro on rd1 mouse retinas (5× spike increase from 900 to 1300 lux; 1.5× spike increase from 10 to 20 μs `CHRG`).\n- Significance: Achieves a 43.9% pixel area reduction over the prior state-of-the-art [14] (and 8.3% over 4T CIS), enabling >5000 pixels in 5 mm × 5 mm (or 1024 pixels in a 2.4 mm diameter) without thermal overload (<49.6 mW eye safety limit).",
+    "structured_digest": {
+      "problem": "Subretinal prostheses require >1000 stimulator pixels within a ~5 mm × 5 mm macular area for functional reading/face recognition, but prior integrated photosensing pixels with differential amplifiers and current mirrors are too large.",
+      "method": "A miniaturized 50 μm × 55 μm stimulator pixel in a 0.35-μm 2-poly/4-metal BCDMOS process combining a 3-transistor (3T) CMOS image sensor (5 V), a single-transistor source-degenerated VCCS, and a 4-switch H-bridge biphasic current generator (12 V).",
+      "result": "Generates charge-balanced biphasic currents of 0–300 μA at 12 V (9.6 μW/pixel at 20 nC, 20 Hz), with digitally adjustable gain via the `CHRG` pulse duration (1–250 μs) and validated in vitro on rd1 mouse retinas (5× spike increase from 900 to 1300 lux; 1.5× spike increase from 10 to 20 μs `CHRG`).",
+      "significance": "Achieves a 43.9% pixel area reduction over the prior state-of-the-art [14] (and 8.3% over 4T CIS), enabling >5000 pixels in 5 mm × 5 mm (or 1024 pixels in a 2.4 mm diameter) without thermal overload (<49.6 mW eye safety limit)."
+    },
+    "archetype": {
+      "id": "vcs",
+      "name": "Voltage-Controlled Stimulator (VCS)",
+      "badge": "Voltage-Mode",
+      "color": "#8b5cf6",
+      "description": "Direct voltage-pulse stimulation, active pulse-clamp discharge, or H-bridge switched stimulus drivers."
+    },
+    "technology": "0.35 µm BCDMOS with 3T CMOS",
+    "voltage_compliance": "Bounded by supply (5 V)",
+    "supply_voltage": "5 V",
+    "max_current": "300 µA",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "50 µm × 55 µm",
+    "standby_power": "9.6 µW",
+    "validation_model": "In-Vitro Saline / MEA",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "System architecture of the proposed biphasic current stimulator ICusing the CMOS image sensors composed of three transistors.",
+        "image": "papers/2015-light-controlled-biphasic-current-stimulator-ic-using-cmos-image-sensors-for-high-resolution-retinal-prosthesis-and-in-vitro-experimental-results-with-rd1/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Schematic of the stimulator pixel. The pixel circuit consists of threeparts: The photosensing part using the CMOS image sensors composed of threetransistors, the VCCS, and the biphasic current generator.",
+        "image": "papers/2015-light-controlled-biphasic-current-stimulator-ic-using-cmos-image-sensors-for-high-resolution-retinal-prosthesis-and-in-vitro-experimental-results-with-rd1/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Timing diagram of the control signals and generated biphasic stimu-lation current.",
+        "image": "papers/2015-light-controlled-biphasic-current-stimulator-ic-using-cmos-image-sensors-for-high-resolution-retinal-prosthesis-and-in-vitro-experimental-results-with-rd1/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Layout of the test stimulator IC and the stimulator pixel for the exper-iment to determine the most appropriate structure of the photodiode. Four typesof photodiodes are used in the test stimulator pixel array.",
+        "image": "papers/2015-light-controlled-biphasic-current-stimulator-ic-using-cmos-image-sensors-for-high-resolution-retinal-prosthesis-and-in-vitro-experimental-results-with-rd1/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Three-element circuit model connected to the electrode pads in thestimulator pixel. The capacitance of 1 nF represents the double-layer capac-itance. The resistances of 10 MΩ and 10 kΩ represents the Faradaic chargetr...",
+        "image": "papers/2015-light-controlled-biphasic-current-stimulator-ic-using-cmos-image-sensors-for-high-resolution-retinal-prosthesis-and-in-vitro-experimental-results-with-rd1/figures/figure_05.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Layout of the stimulator IC and the stimulator pixel. The stimulatorIC consists of a 16 × 8 pixel array in an area of 2.5 mm × 1.2 mm. Eachstimulator pixel occupies 50 μm × 55 μm. A MEA can be fabricated directlyon th...",
+        "image": "papers/2015-light-controlled-biphasic-current-stimulator-ic-using-cmos-image-sensors-for-high-resolution-retinal-prosthesis-and-in-vitro-experimental-results-with-rd1/figures/figure_07.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Variations of the stimulation current as a function of the incident lightintensities. Of the four types of photodiodes, the ﬁrst type, PD 1, has the widestperceptible range of the light intensity and the highest maxim...",
+        "image": "papers/2015-light-controlled-biphasic-current-stimulator-ic-using-cmos-image-sensors-for-high-resolution-retinal-prosthesis-and-in-vitro-experimental-results-with-rd1/figures/figure_06.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "Results of the preexperiment on the test board to measure variations of the stimulation current as a function of the incident light intensities.",
+        "image": "papers/2015-light-controlled-biphasic-current-stimulator-ic-using-cmos-image-sensors-for-high-resolution-retinal-prosthesis-and-in-vitro-experimental-results-with-rd1/figures/figure_08.png"
+      },
+      {
+        "figure_number": "10",
+        "caption": "Two-dimensional Au circle-shaped MEA is fabricated for the in vitroexperiment. (a) Picture of the fabricated MEA (two circled large electrodes arefor stimulation, and 57 other electrodes are for recording.). (b) Cross...",
+        "image": "papers/2015-light-controlled-biphasic-current-stimulator-ic-using-cmos-image-sensors-for-high-resolution-retinal-prosthesis-and-in-vitro-experimental-results-with-rd1/figures/figure_10.png"
+      },
+      {
+        "figure_number": "9",
+        "caption": "Results of the preexperiment on the test board to measure variationsof the stimulation current as a function of the signal ampliﬁcation using theduration of the CHRG signal.",
+        "image": "papers/2015-light-controlled-biphasic-current-stimulator-ic-using-cmos-image-sensors-for-high-resolution-retinal-prosthesis-and-in-vitro-experimental-results-with-rd1/figures/figure_09.png"
+      },
+      {
+        "figure_number": "12",
+        "caption": "(a) shows the results of the ﬁrst in vitro experimentwhen the incident light intensity is changed. In the graph, theaverage number of evoked spikes is increased approximatelyﬁve times as the illuminating light intensi...",
+        "image": "papers/2015-light-controlled-biphasic-current-stimulator-ic-using-cmos-image-sensors-for-high-resolution-retinal-prosthesis-and-in-vitro-experimental-results-with-rd1/figures/figure_12.png"
+      },
+      {
+        "figure_number": "11",
+        "caption": "PSTHs of the RGCs that react strongly to the stimulation. (a) Moreneural spikes are evoked as the brighter light illuminates the stimulator IC.(b) More neural spikes are evoked as the longer CHRG signal is applied.",
+        "image": "papers/2015-light-controlled-biphasic-current-stimulator-ic-using-cmos-image-sensors-for-high-resolution-retinal-prosthesis-and-in-vitro-experimental-results-with-rd1/figures/figure_11.png"
+      },
+      {
+        "figure_number": "13",
+        "caption": "Relation between the average number of evoked spikes per stimulation current pulse and the estimated amplitude of the stimulation current. (a) Amplitudeof the stimulation current is estimated from the incident light i...",
+        "image": "papers/2015-light-controlled-biphasic-current-stimulator-ic-using-cmos-image-sensors-for-high-resolution-retinal-prosthesis-and-in-vitro-experimental-results-with-rd1/figures/figure_13.png"
+      },
+      {
+        "figure_number": "14",
+        "caption": "Design to integrate the 1550-μm2-sized 2-D TiN channel electrodein the stimulator pixel, using a post-CMOS micromachining technology.",
+        "image": "papers/2015-light-controlled-biphasic-current-stimulator-ic-using-cmos-image-sensors-for-high-resolution-retinal-prosthesis-and-in-vitro-experimental-results-with-rd1/figures/figure_14.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": "I",
+        "caption": "CHARACTERISTICS OF THE FOUR TYPES OF PHOTODIODES",
+        "image": "papers/2015-light-controlled-biphasic-current-stimulator-ic-using-cmos-image-sensors-for-high-resolution-retinal-prosthesis-and-in-vitro-experimental-results-with-rd1/tables/table_01.png",
+        "md_file": "papers/2015-light-controlled-biphasic-current-stimulator-ic-using-cmos-image-sensors-for-high-resolution-retinal-prosthesis-and-in-vitro-experimental-results-with-rd1/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2015-light-controlled-biphasic-current-stimulator-ic-using-cmos-image-sensors-for-high-resolution-retinal-prosthesis-and-in-vitro-experimental-results-with-rd1/analysis.md",
+    "paper_md_path": "papers/2015-light-controlled-biphasic-current-stimulator-ic-using-cmos-image-sensors-for-high-resolution-retinal-prosthesis-and-in-vitro-experimental-results-with-rd1/paper.md",
+    "pdf_path": "papers/2015-light-controlled-biphasic-current-stimulator-ic-using-cmos-image-sensors-for-high-resolution-retinal-prosthesis-and-in-vitro-experimental-results-with-rd1/paper.pdf"
+  },
+  {
     "slug": "2016-22-2-a-176-channel-0-5cm3-0-7g-wireless-implant-for-motor-function-recovery-after-spinal-cord-injury",
     "title": "A 176-Channel 0.5cm3 0.7g Wireless Implant for Motor Function Recovery after Spinal Cord Injury",
     "authors": "Yi-Kai Lo, Chih-Wei Chang, Yen-Cheng Kuan, Stanislav Culaclii, Brian Kim, Kuanfu Chen, Parag Gad, V. Reggie Edgerton, and Wentai Liu",

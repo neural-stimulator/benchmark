@@ -1,5 +1,5 @@
 {
-  "total_circuits": 375,
+  "total_circuits": 380,
   "archetypes": [
     {
       "id": "ccs",
@@ -52,12 +52,12 @@
     }
   ],
   "counts": {
-    "ccs": 94,
+    "ccs": 95,
     "dvs": 18,
     "hv_bcd": 66,
-    "vcs": 8,
+    "vcs": 10,
     "qcs": 11,
     "modular": 8,
-    "closed_loop": 170
+    "closed_loop": 172
   }
 }
