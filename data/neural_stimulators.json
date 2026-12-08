@@ -24516,6 +24516,259 @@
     "pdf_path": "papers/2018-a-3-9-w-81-3db-sndr-dc-coupled-time-based-neural-recording-ic-with-degeneration-r-dac-for-bidirectional-neural-interface-in-180nm-cmos/paper.pdf"
   },
   {
+    "slug": "2018-a-battery-powered-opto-electrophysiology-neural-interface-with-artifact-preventing-optical-pulse-shaping",
+    "title": "A Battery-Powered Opto-Electrophysiology Neural Interface with Artifact-Preventing Optical Pulse Shaping",
+    "authors": "Adam E. Mendrela, Sung-Yun Park, Mihály Vöröslakos, Michael P. Flynn, and Euisik Yoon",
+    "affiliations": "University of Michigan, Ann Arbor, MI, USA (`mendrela@umich.edu`)",
+    "publication": "2018 IEEE Symposium on VLSI Circuits Digest of Technical Papers",
+    "year": 2018,
+    "doi": "",
+    "tldr": "- **Problem:** Wireless opto-electrophysiology platforms for freely-moving animals suffer from large mass, low channel count, high power consumption, and optical stimulation artifacts (from inter-channel capacitive coupling and photoelectric effects) caused by sharp PWM current edges.\n- **Method:** A 0.18-µm CMOS neural interface IC integrating 32 wideband (1 Hz–15 kHz) recording channels, 12 high-resolution (10-bit, 0–1 mA) LED drivers with arbitrary waveform pulse shaping (1st-order digital $\\Sigma\\Delta$-dithered 2.5-bit sub-mux + 2-pole RC LPF + V-I converter), channel-specific inductor-less 1:2 switched-capacitor (SC) step-up regulators, and 3 on-chip LDOs powered from a 3.7-V Li-polymer battery.\n- **Key results:** Occupies $7.35\\text{ mm}^2$ in 0.18-µm CMOS; recording front-end achieves 50 dB mid-band gain, $5.7\\ \\mu\\text{V}$ IRN (1–15.6 kHz), $0.012\\text{ mm}^2$/ch, and $23.6\\ \\mu\\text{W}$/ch; LED driver occupies $0.089\\text{ mm}^2$, consumes $31\\ \\mu\\text{W}$ quiescent power at 3.7 V, achieves 50% peak efficiency, and eliminates stimulation-onset artifacts *in-vivo* in anesthetized mouse hippocampus using Gaussian-like shaped pulses.\n- **Significance:** Demonstrates the highest single-chip opto-electrophysiology system integration at the time (32 rec / 12 stim + PMU) and validates *in-vivo* that optical current pulse shaping suppresses stimulation artifacts without altering evoked neural spiking rates.",
+    "structured_digest": {
+      "problem": "Wireless opto-electrophysiology platforms for freely-moving animals suffer from large mass, low channel count, high power consumption, and optical stimulation artifacts (from inter-channel capacitive coupling and photoelectric effects) caused by sharp PWM current edges.",
+      "method": "A 0.18-µm CMOS neural interface IC integrating 32 wideband (1 Hz–15 kHz) recording channels, 12 high-resolution (10-bit, 0–1 mA) LED drivers with arbitrary waveform pulse shaping (1st-order digital $\\Sigma\\Delta$-dithered 2.5-bit sub-mux + 2-pole RC LPF + V-I converter), channel-specific inductor-less 1:2 switched-capacitor (SC) step-up regulators, and 3 on-chip LDOs powered from a 3.7-V Li-polymer battery.\n- **Key results:** Occupies $7.35\\text{ mm}^2$ in 0.18-µm CMOS; recording front-end achieves 50 dB mid-band gain, $5.7\\ \\mu\\text{V}$ IRN (1–15.6 kHz), $0.012\\text{ mm}^2$/ch, and $23.6\\ \\mu\\text{W}$/ch; LED driver occupies $0.089\\text{ mm}^2$, consumes $31\\ \\mu\\text{W}$ quiescent power at 3.7 V, achieves 50% peak efficiency, and eliminates stimulation-onset artifacts *in-vivo* in anesthetized mouse hippocampus using Gaussian-like shaped pulses.",
+      "significance": "Demonstrates the highest single-chip opto-electrophysiology system integration at the time (32 rec / 12 stim + PMU) and validates *in-vivo* that optical current pulse shaping suppresses stimulation artifacts without altering evoked neural spiking rates.",
+      "result": "- **Recording front-end:** Mid-band gain = 50 dB, bandwidth = 1 Hz–15 kHz (32 kS/s, 10-bit SAR), integrated input-referred noise $\\overline{\\text{IRN}}(1\\text{–}15.6\\text{ kHz}) = 5.7\\ \\mu\\text{V}$, power = $23.6\\ \\mu\\text{W}$/ch."
+    },
+    "archetype": {
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
+    },
+    "technology": "0.18 µm CMOS",
+    "voltage_compliance": "Bounded by supply (3.7 V)",
+    "supply_voltage": "3.7 V",
+    "max_current": "Not reported",
+    "efficiency": "50% peak efficiency",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "0.012 mm²/ch",
+    "standby_power": "23.6 µW/ch",
+    "validation_model": "In-Vivo Biological",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Proposed interface IC (red) as part of a wireless opto-electrophysiology system.",
+        "image": "papers/2018-a-battery-powered-opto-electrophysiology-neural-interface-with-artifact-preventing-optical-pulse-shaping/figures/figure_01.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Circuit schematics of voltage DAC, V-I converter, and the level-shifting current mirror. Shown below is a simulated Gaussian-like pulse generated by high-resolution DAC in pulse-shaping mode.",
+        "image": "papers/2018-a-battery-powered-opto-electrophysiology-neural-interface-with-artifact-preventing-optical-pulse-shaping/figures/figure_03.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Proposed chip architecture block diagram. Blocks in grey utilize thick-oxide transistors for high voltage operation.",
+        "image": "papers/2018-a-battery-powered-opto-electrophysiology-neural-interface-with-artifact-preventing-optical-pulse-shaping/figures/figure_02.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Measured (a) recording circuit gain and input-referred noise, (b) LED driver PWM mode DNL/INL, sine output spectrum in pulse-shaping mode, and power efficiency, and (c) total power consumption.",
+        "image": "papers/2018-a-battery-powered-opto-electrophysiology-neural-interface-with-artifact-preventing-optical-pulse-shaping/figures/figure_06.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Integrated SC voltage regulator circuit diagram.",
+        "image": "papers/2018-a-battery-powered-opto-electrophysiology-neural-interface-with-artifact-preventing-optical-pulse-shaping/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Die photo.",
+        "image": "papers/2018-a-battery-powered-opto-electrophysiology-neural-interface-with-artifact-preventing-optical-pulse-shaping/figures/figure_05.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "LED current driven by a sharp square pulse (PWM mode) and Gaussian-shaped pulse (pulse shaping mode).",
+        "image": "papers/2018-a-battery-powered-opto-electrophysiology-neural-interface-with-artifact-preventing-optical-pulse-shaping/figures/figure_07.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "In-vivo recordings show same neural response for both PWM and Gaussian pulse shapes while the artifacts are absent.",
+        "image": "papers/2018-a-battery-powered-opto-electrophysiology-neural-interface-with-artifact-preventing-optical-pulse-shaping/figures/figure_08.png"
+      },
+      {
+        "figure_number": "9",
+        "caption": "Summary and comparison table.",
+        "image": "papers/2018-a-battery-powered-opto-electrophysiology-neural-interface-with-artifact-preventing-optical-pulse-shaping/figures/figure_09.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2018-a-battery-powered-opto-electrophysiology-neural-interface-with-artifact-preventing-optical-pulse-shaping/analysis.md",
+    "paper_md_path": "papers/2018-a-battery-powered-opto-electrophysiology-neural-interface-with-artifact-preventing-optical-pulse-shaping/paper.md",
+    "pdf_path": "papers/2018-a-battery-powered-opto-electrophysiology-neural-interface-with-artifact-preventing-optical-pulse-shaping/paper.pdf"
+  },
+  {
+    "slug": "2018-a-bio-impedance-measurement-ic-for-neural-interface-applications",
+    "title": "A Bio-Impedance Measurement IC for Neural Interface Applications",
+    "authors": "Ajinkya Munge, Varsha Sankar, Mohammad S.E. Sendi, Maysam Ghovanloo, and Ulkuhan Guler",
+    "affiliations": "Ajinkya Munge, Varsha Sankar, Mohammad S.E. Sendi, Maysam Ghovanloo: GT-Bionics Lab, School of Electrical and Computer Engineering, Georgia Institute of Technology, Atlanta, GA 30308, USA; Ulkuhan Guler: was with GT-Bionics Lab, Georgia Institute of Technology, now with Department of Electrical and Computer Engineering, Worcester Polytechnic Institute, Worcester, MA 01609, USA",
+    "publication": "2018 IEEE Biomedical Circuits and Systems Conference (BioCAS)",
+    "year": 2018,
+    "doi": "10.1109/BIOCAS.2018.8584750",
+    "tldr": "- Problem: Existing cardiac bio-impedance ICs target narrow, low-impedance ranges (50 Ω–3.3 kΩ) and often occupy large silicon area (up to 10 mm²) or require dual transimpedance (TI) instrumentation amplifier (IA) stages and sinusoidal current generators, making them poorly suited for high-impedance, area-constrained neural interfaces.\n- Method: A continuous-time four-electrode bio-impedance measurement IC in TSMC 0.35-µm CMOS that injects a 1-kHz, 2-µA peak-to-peak differential square-wave current and sequentially measures real (in-phase) and imaginary (quadrature) tissue impedance through a single-TI-stage current-feedback IA, quadrature chopper demodulator, and active low-pass filters (LPFs).\n- Results: In post-layout simulation, the IC measures impedances from 1 kΩ to 100 kΩ with 68-Ω resolution across a 700 Hz–15 kHz operating frequency band, consuming 55 µW from a 1.8 V supply and occupying 0.055 mm² core area (0.513 × 0.503 mm² with pad frame).\n- Significance: Demonstrates an ultra-compact (0.055 mm² core) complex bio-impedance frontend tailored for neural recording/stimulation probes, while quantifying measurement degradation under electrode-tissue contact impedance asymmetry.",
+    "structured_digest": {
+      "problem": "Existing cardiac bio-impedance ICs target narrow, low-impedance ranges (50 Ω–3.3 kΩ) and often occupy large silicon area (up to 10 mm²) or require dual transimpedance (TI) instrumentation amplifier (IA) stages and sinusoidal current generators, making them poorly suited for high-impedance, area-constrained neural interfaces.",
+      "method": "A continuous-time four-electrode bio-impedance measurement IC in TSMC 0.35-µm CMOS that injects a 1-kHz, 2-µA peak-to-peak differential square-wave current and sequentially measures real (in-phase) and imaginary (quadrature) tissue impedance through a single-TI-stage current-feedback IA, quadrature chopper demodulator, and active low-pass filters (LPFs).",
+      "result": "In post-layout simulation, the IC measures impedances from 1 kΩ to 100 kΩ with 68-Ω resolution across a 700 Hz–15 kHz operating frequency band, consuming 55 µW from a 1.8 V supply and occupying 0.055 mm² core area (0.513 × 0.503 mm² with pad frame).",
+      "significance": "Demonstrates an ultra-compact (0.055 mm² core) complex bio-impedance frontend tailored for neural recording/stimulation probes, while quantifying measurement degradation under electrode-tissue contact impedance asymmetry."
+    },
+    "archetype": {
+      "id": "ccs",
+      "name": "Current-Controlled Stimulator (CCS)",
+      "badge": "Current-Mode",
+      "color": "#3b82f6",
+      "description": "Current-DAC or current-source output stages delivering programmable biphasic/monophasic rectangular current pulses with active or passive charge balancing."
+    },
+    "technology": "350 nm",
+    "voltage_compliance": "Bounded by supply (1.8 V)",
+    "supply_voltage": "1.8 V",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "4",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "0.055 mm²",
+    "standby_power": "Not reported",
+    "validation_model": "Bench Electrical (Dummy Load)",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "(a) Electrode-tissue model. (b) Tissue model with four-electrode setup. (c) Overview of impedance measurement system.",
+        "image": "papers/2018-a-bio-impedance-measurement-ic-for-neural-interface-applications/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "System overview.",
+        "image": "papers/2018-a-bio-impedance-measurement-ic-for-neural-interface-applications/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Tissue test bench.",
+        "image": "papers/2018-a-bio-impedance-measurement-ic-for-neural-interface-applications/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "(a) Simplified schematic diagram of the impedance measurement IC. (b) Transient signals showing the operation of various sub-blocks.",
+        "image": "papers/2018-a-bio-impedance-measurement-ic-for-neural-interface-applications/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Characterization of bio-impedance measurement IC for an actual realtissue impedance.",
+        "image": "papers/2018-a-bio-impedance-measurement-ic-for-neural-interface-applications/figures/figure_05.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Characterization of bio-impedance measurement IC for an actual imaginary tissue impedance.",
+        "image": "papers/2018-a-bio-impedance-measurement-ic-for-neural-interface-applications/figures/figure_06.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Deviation from tissue impedance value by varying contact impedance.",
+        "image": "papers/2018-a-bio-impedance-measurement-ic-for-neural-interface-applications/figures/figure_07.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "Chip photo.",
+        "image": "papers/2018-a-bio-impedance-measurement-ic-for-neural-interface-applications/figures/figure_08.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": "I",
+        "caption": "BENCHMARKING TABLE FOR DIFFERENT BIO-IMPEDANCE MEASUREMENT SYSTEMS IN LITERATURE",
+        "image": "papers/2018-a-bio-impedance-measurement-ic-for-neural-interface-applications/tables/table_01.png",
+        "md_file": "papers/2018-a-bio-impedance-measurement-ic-for-neural-interface-applications/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2018-a-bio-impedance-measurement-ic-for-neural-interface-applications/analysis.md",
+    "paper_md_path": "papers/2018-a-bio-impedance-measurement-ic-for-neural-interface-applications/paper.md",
+    "pdf_path": "papers/2018-a-bio-impedance-measurement-ic-for-neural-interface-applications/paper.pdf"
+  },
+  {
+    "slug": "2018-a-charge-balanced-neural-stimulator-with-3-3-v-to-49-v-supply-compliance-and-arbitrary-programmable-current-pulse-shapes",
+    "title": "A Charge Balanced Neural Stimulator with 3.3 V to 49 V Supply Compliance and Arbitrary Programmable Current Pulse Shapes",
+    "authors": "Armin Taschwer, Natalie Butz, Manuel Köhler, Daniel Rossbach, Yiannos Manoli",
+    "affiliations": "1: Hahn-Schickard, Villingen-Schwenningen, Germany; 2: University of Freiburg - IMTEK, Freiburg, Germany",
+    "publication": "IEEE Biomedical Circuits and Systems Conference (BioCAS)",
+    "year": 2018,
+    "doi": "",
+    "tldr": "- Problem: Implantable closed-loop functional electrical stimulation (FES/FNS) systems (e.g., for Type 2 Diabetes Mellitus metabolic control) face wide electrode impedance variations and diverse stimulus requirements, yet prior current-controlled stimulators lack either high-voltage (HV) compliance, wide dynamic current range, arbitrary waveform capability, or low static power for low-duty-cycle operation.\n- Method: A 6-channel biphasic current-controlled stimulator in 0.35 µm HV CMOS uses two 3.3 V floating/fixed supply domains (`VDDHV–VSSHV` and `VDDLV–VSS`) to achieve 3.3 V to 49 V supply compliance, 9-bit cathodic/anodic current DACs (`2 µA` to `10 mA`) driven by 128×9-bit 10T SRAM + state machines, AC-coupled capacitive level shifters with zero static power, passive HV-switch charge balancing (CB) on all channels, and PI-controlled active CB on channels 01 and 05.\n- Main result: Measured `90 mV` voltage headroom at `1 mA`, `0.8 µs` current settling time constant (`2 mA` range), minimum static power of `20.8 µW`/ch (`41 µW`/ch with active CB at `3.3 V`), and in-vitro PBS validation with platinum electrodes demonstrating arbitrary waveforms and `±20 mV` residual electrode voltage accuracy under a 30% induced cathodic mismatch.\n- Why it matters: Combines 49 V compliance, 11.9-bit dynamic current range (`2 µA`–`10 mA`), arbitrary pulse shaping (supporting HF block and exponential waveforms), and ultra-low static power in a single multi-channel ASIC.",
+    "structured_digest": {
+      "problem": "Implantable closed-loop functional electrical stimulation (FES/FNS) systems (e.g., for Type 2 Diabetes Mellitus metabolic control) face wide electrode impedance variations and diverse stimulus requirements, yet prior current-controlled stimulators lack either high-voltage (HV) compliance, wide dynamic current range, arbitrary waveform capability, or low static power for low-duty-cycle operation.",
+      "method": "A 6-channel biphasic current-controlled stimulator in 0.35 µm HV CMOS uses two 3.3 V floating/fixed supply domains (`VDDHV–VSSHV` and `VDDLV–VSS`) to achieve 3.3 V to 49 V supply compliance, 9-bit cathodic/anodic current DACs (`2 µA` to `10 mA`) driven by 128×9-bit 10T SRAM + state machines, AC-coupled capacitive level shifters with zero static power, passive HV-switch charge balancing (CB) on all channels, and PI-controlled active CB on channels 01 and 05.",
+      "result": "Measured `90 mV` voltage headroom at `1 mA`, `0.8 µs` current settling time constant (`2 mA` range), minimum static power of `20.8 µW`/ch (`41 µW`/ch with active CB at `3.3 V`), and in-vitro PBS validation with platinum electrodes demonstrating arbitrary waveforms and `±20 mV` residual electrode voltage accuracy under a 30% induced cathodic mismatch.\n- Why it matters: Combines 49 V compliance, 11.9-bit dynamic current range (`2 µA`–`10 mA`), arbitrary pulse shaping (supporting HF block and exponential waveforms), and ultra-low static power in a single multi-channel ASIC.",
+      "significance": "- Six-channel biphasic current-controlled neural stimulator ASIC in `0.35 µm` HV CMOS achieving `3.3 V` to `49 V` supply voltage compliance.\n- Wide programmable output current range (`2 µA` to `10 mA`, `~11.9-bit` dynamic range) with `9-bit` per-DAC amplitude resolution and `90 mV` headroom at `1 mA`.\n- Arbitrary programmable pulse-shape generation (rectangular, ramp, exponential, modulated sinusoidal bursts) via per-channel `128 × 9-bit` 10T SRAM and TSM/CSM digital control."
+    },
+    "archetype": {
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
+    },
+    "technology": "0.35 µm",
+    "voltage_compliance": "49 V",
+    "supply_voltage": "49 V",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "6",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": "≤ 40 nA",
+    "area_per_channel": "Not reported",
+    "standby_power": "20.8 µW/ch",
+    "validation_model": "In-Vitro Saline / MEA",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "The current-controlled stimulator (highlighted) used in an implantablecontrol loop application for Type 2 Diabetis Mellitus treatment. The powermanagement provides the two voltage domains VDDHV and VDDLV.",
+        "image": "papers/2018-a-charge-balanced-neural-stimulator-with-3-3-v-to-49-v-supply-compliance-and-arbitrary-programmable-current-pulse-shapes/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Chip organization of the biphasic six channel current stimulator.",
+        "image": "papers/2018-a-charge-balanced-neural-stimulator-with-3-3-v-to-49-v-supply-compliance-and-arbitrary-programmable-current-pulse-shapes/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "(left) shows the digital implementation to controlthe stimulus pulse generation. The conﬁguration state machinedecodes incoming data from the internal SPI bus that is drivenby an external microcontroller and stores th...",
+        "image": "papers/2018-a-charge-balanced-neural-stimulator-with-3-3-v-to-49-v-supply-compliance-and-arbitrary-programmable-current-pulse-shapes/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Overview of a current-controlled stimulation channel, includingpassive and active CB, and the tissue interface. Modiﬁed from [6].",
+        "image": "papers/2018-a-charge-balanced-neural-stimulator-with-3-3-v-to-49-v-supply-compliance-and-arbitrary-programmable-current-pulse-shapes/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "(A,B): Maximum voltage headroom visualized for NMOS IDAC,c andPMOS IDAC,a current sources. (C,D): Static performance measurement ofDNL and INL. Table on the right: Overview of the static current consumptionin the HV a...",
+        "image": "papers/2018-a-charge-balanced-neural-stimulator-with-3-3-v-to-49-v-supply-compliance-and-arbitrary-programmable-current-pulse-shapes/figures/figure_05.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Arbitrary waveform generation measured across a 1.8 kΩresistance fora rectangular pulse shape with cathodic ﬁrst stimulus and inter-pulse delay(A), a ramp function (B), an asymmetric signal burst (C), and amplitude-mo...",
+        "image": "papers/2018-a-charge-balanced-neural-stimulator-with-3-3-v-to-49-v-supply-compliance-and-arbitrary-programmable-current-pulse-shapes/figures/figure_06.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "In-vitro measurement results for an exponentially decaying stimulusvia electrode 9 is shown in (A), and for a rectangular stimulus with induced30% cathodic mismatch via electrode 20 in (B and C). (B) compensatesremain...",
+        "image": "papers/2018-a-charge-balanced-neural-stimulator-with-3-3-v-to-49-v-supply-compliance-and-arbitrary-programmable-current-pulse-shapes/figures/figure_07.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2018-a-charge-balanced-neural-stimulator-with-3-3-v-to-49-v-supply-compliance-and-arbitrary-programmable-current-pulse-shapes/analysis.md",
+    "paper_md_path": "papers/2018-a-charge-balanced-neural-stimulator-with-3-3-v-to-49-v-supply-compliance-and-arbitrary-programmable-current-pulse-shapes/paper.md",
+    "pdf_path": "papers/2018-a-charge-balanced-neural-stimulator-with-3-3-v-to-49-v-supply-compliance-and-arbitrary-programmable-current-pulse-shapes/paper.pdf"
+  },
+  {
     "slug": "2018-a-cmos-based-bidirectional-brain-machine-interface-system-with-integrated-fdnirs-and-tdcs-for-closed-loop-brain-stimulation",
     "title": "A CMOS-Based Bidirectional Brain Machine Interface System With Integrated fdNIRS and tDCS for Closed-Loop Brain Stimulation",
     "authors": "Yun Miao and Valencia Joyner Koomson",
@@ -24645,6 +24898,90 @@
     "analysis_path": "papers/2018-a-cmos-based-bidirectional-brain-machine-interface-system-with-integrated-fdnirs-and-tdcs-for-closed-loop-brain-stimulation/analysis.md",
     "paper_md_path": "papers/2018-a-cmos-based-bidirectional-brain-machine-interface-system-with-integrated-fdnirs-and-tdcs-for-closed-loop-brain-stimulation/paper.md",
     "pdf_path": "papers/2018-a-cmos-based-bidirectional-brain-machine-interface-system-with-integrated-fdnirs-and-tdcs-for-closed-loop-brain-stimulation/paper.pdf"
+  },
+  {
+    "slug": "2018-a-fully-fail-safe-capacitive-based-charge-metering-method-for-active-charge-balancing-in-deep-brain-stimulation",
+    "title": "A Fully Fail-Safe Capacitive-Based Charge Metering Method for Active Charge Balancing in Deep Brain Stimulation",
+    "authors": "Reza Ranjandish, Omid Shoaei, and Alexandre Schmid",
+    "affiliations": "1,3 Microelectronic Systems Laboratory, Swiss Federal Institute of Technology (EPFL), Switzerland; 2 Nano-Electronic Center of Excellence, School of Electrical and Computer Engineering, University of Tehran, Tehran, Iran",
+    "publication": "2018 14th Conference on Ph.D. Research in Microelectronics and Electronics (PRIME), Prague, Czech Republic (Session: Sensing and Biomedical Circuits II, Paper P46)",
+    "year": 2018,
+    "doi": "",
+    "tldr": "- **Problem:** Prior capacitive-based and resistor-based charge-metering neural stimulators require fast, high-precision comparators (or pre-amplifiers) to limit error charge and omit a post-anodic electrode shorting phase, leaving residual charge on leaky electrode–electrolyte interfaces.\n- **Method:** A series sensing capacitor ($C_{sense}$) + blocking capacitor ($C_{bc}$) architecture with a zero-crossing comparator, AND/XOR gating, and an automatic electrode-shorting phase ($\\phi_{SC}$) that supports both constant-current stimulation (CCS) and constant-voltage stimulation (CVS).\n- **Key mechanism:** Comparator delay and input offset manifest as a constant residual charge $Q_{ex}$ on $C_{sense}$ after the first cycle, which is automatically compensated in all subsequent cycles—enabling ultra-low-power, slow/hysteretic comparators without error amplifiers.\n- **Results:** Validated on discrete two-sided PCBs with a Medtronic Model 3391 DBS lead in $0.9\\%$ NaCl saline at $250\\ \\text{Hz}$, achieving an average remaining voltage of $6.6\\ \\text{mV}$ ($\\sigma = 1.46\\ \\text{mV}$ over $1200$ samples at $1\\ \\text{mA}$ symmetric CCS) and automatic pulse-width adaptation for asymmetric CCS and CVS waveforms.",
+    "structured_digest": {
+      "problem": "Prior capacitive-based and resistor-based charge-metering neural stimulators require fast, high-precision comparators (or pre-amplifiers) to limit error charge and omit a post-anodic electrode shorting phase, leaving residual charge on leaky electrode–electrolyte interfaces.",
+      "method": "A series sensing capacitor ($C_{sense}$) + blocking capacitor ($C_{bc}$) architecture with a zero-crossing comparator, AND/XOR gating, and an automatic electrode-shorting phase ($\\phi_{SC}$) that supports both constant-current stimulation (CCS) and constant-voltage stimulation (CVS).\n- **Key mechanism:** Comparator delay and input offset manifest as a constant residual charge $Q_{ex}$ on $C_{sense}$ after the first cycle, which is automatically compensated in all subsequent cycles—enabling ultra-low-power, slow/hysteretic comparators without error amplifiers.",
+      "result": "Validated on discrete two-sided PCBs with a Medtronic Model 3391 DBS lead in $0.9\\%$ NaCl saline at $250\\ \\text{Hz}$, achieving an average remaining voltage of $6.6\\ \\text{mV}$ ($\\sigma = 1.46\\ \\text{mV}$ over $1200$ samples at $1\\ \\text{mA}$ symmetric CCS) and automatic pulse-width adaptation for asymmetric CCS and CVS waveforms.",
+      "significance": "- Proposed a fail-safe capacitive-based charge-metering active charge balancer using series $C_{sense}$ and $C_{bc}$ that supports both voltage-mode (CVS) and current-mode (CCS) stimulation with arbitrary waveforms.\n- Demonstrated analytically (using the linearized leaky electrode–electrolyte model) that an electrode-shorting phase is mandatory for charge-metering stimulators regardless of circuit precision."
+    },
+    "archetype": {
+      "id": "qcs",
+      "name": "Charge-Controlled & Switched-Capacitor",
+      "badge": "Charge-Metering",
+      "color": "#06b6d4",
+      "description": "Flying-capacitor charge redistribution, charge-metering packets, and multi-phase capacitive pumps ensuring inherent charge neutrality."
+    },
+    "technology": "Discrete / Board-Level PCB",
+    "voltage_compliance": "Not reported",
+    "supply_voltage": "Not reported",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Charge-metering",
+    "residual_charge_after_charge_balancing": "1.46 mV offset",
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "In-Vitro Saline / MEA",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Schematic drawing of Medtronic’s DBS lead model 3391 [4]. A DBSlead contains four electrodes (lead contacts).",
+        "image": "papers/2018-a-fully-fail-safe-capacitive-based-charge-metering-method-for-active-charge-balancing-in-deep-brain-stimulation/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Electrical model between electrode and electrolyte: (a) comprehensivemodel and (b) linearized model.",
+        "image": "papers/2018-a-fully-fail-safe-capacitive-based-charge-metering-method-for-active-charge-balancing-in-deep-brain-stimulation/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Effect of a leaky electrode interface on well-matched anodic andcathodic phases.",
+        "image": "papers/2018-a-fully-fail-safe-capacitive-based-charge-metering-method-for-active-charge-balancing-in-deep-brain-stimulation/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Schematic of the proposed charge balancing working in (a) voltagemode stimulation and (b) current mode stimulation.",
+        "image": "papers/2018-a-fully-fail-safe-capacitive-based-charge-metering-method-for-active-charge-balancing-in-deep-brain-stimulation/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Stimulation charge transfer digram in a charge balanced current mode stimulation by the proposed charge balancer",
+        "image": "papers/2018-a-fully-fail-safe-capacitive-based-charge-metering-method-for-active-charge-balancing-in-deep-brain-stimulation/figures/figure_05.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Implemented two-sided PCBs for testing the proposed charge balancer.(a) Top side of the current mode and, (b) top side of the voltage modestimulators.",
+        "image": "papers/2018-a-fully-fail-safe-capacitive-based-charge-metering-method-for-active-charge-balancing-in-deep-brain-stimulation/figures/figure_06.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Experimental results for stimulation frequency of 250 Hz. (a)Electrode voltage for a symmetric current mode stimulation (1 mA for bothcathodic and anodic currents). (b) Electrode voltage for an asymmetric currentmode...",
+        "image": "papers/2018-a-fully-fail-safe-capacitive-based-charge-metering-method-for-active-charge-balancing-in-deep-brain-stimulation/figures/figure_07.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": "I",
+        "caption": "OPERATING VALUES FOR THE STIMULATORS",
+        "image": "papers/2018-a-fully-fail-safe-capacitive-based-charge-metering-method-for-active-charge-balancing-in-deep-brain-stimulation/tables/table_01.png",
+        "md_file": "papers/2018-a-fully-fail-safe-capacitive-based-charge-metering-method-for-active-charge-balancing-in-deep-brain-stimulation/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2018-a-fully-fail-safe-capacitive-based-charge-metering-method-for-active-charge-balancing-in-deep-brain-stimulation/analysis.md",
+    "paper_md_path": "papers/2018-a-fully-fail-safe-capacitive-based-charge-metering-method-for-active-charge-balancing-in-deep-brain-stimulation/paper.md",
+    "pdf_path": "papers/2018-a-fully-fail-safe-capacitive-based-charge-metering-method-for-active-charge-balancing-in-deep-brain-stimulation/paper.pdf"
   },
   {
     "slug": "2018-a-fully-integrated-16-channel-closed-loop-neural-prosthetic-cmos-soc-with-wireless-power-and-bidirectional-data-telemetry-for-real-time-efficient-human-epi",
