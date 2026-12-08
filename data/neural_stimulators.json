@@ -17085,6 +17085,438 @@
     "pdf_path": "papers/2015-an-hv-cmos-integrated-circuit-for-neural-stimulation-in-prosthetic-applications/paper.pdf"
   },
   {
+    "slug": "2015-an-implantable-high-voltage-cortical-stimulator-for-post-stroke-rehabilitation-enhancement-with-high-current-driving-capacity",
+    "title": "An Implantable High-Voltage Cortical Stimulator for Post-stroke Rehabilitation Enhancement with High-Current Driving Capacity",
+    "authors": "Mustafa Kilic, Alexandre Schmid",
+    "affiliations": "Microelectronic Systems Laboratory, Swiss Federal Institute of Technology, Lausanne (EPFL), CH-1015 Lausanne, Switzerland",
+    "publication": "2015 IEEE International Symposium on Circuits and Systems (ISCAS)",
+    "year": 2015,
+    "doi": "",
+    "tldr": "- Problem: Post-stroke epidural motor-cortex stimulation requires stimulating a large cortical area with larger electrodes and higher current amplitudes than cochlear or epi-retinal implants, while keeping positive/negative biphasic current mismatch low enough to avoid tissue damage.\n- Method: An 8-channel implantable cortical stimulator IC fabricated in AMS 0.18 µm HV CMOS (20 V HV supply, 1.8 V LV supply, 5 mm² die area) uses a single NMOS HV current-steering DAC per channel inside a thick-oxide H-bridge switch network so both anodic and cathodic phases share the same current source.\n- Main result: Measured biphasic current pulses up to 8 mA (7.8 mA measured at full scale, 2.5% process variation) achieve 2.4 µA (0.03%) positive/negative current mismatch on a 1 kΩ load, and lowering the HV supply from 20 V to 8 V reduces capacitive turn-on current spikes from 17.5 mA to 6.4 mA at 4 mA stimulation.\n- Why it matters: Sharing a single current-steering DAC across an H-bridge eliminates PMOS/NMOS current-source mismatch, demonstrating that passive blocking capacitors do not alter the 0.03% mismatch and motivating adaptive-supply regulation to suppress capacitive current overshoot.",
+    "structured_digest": {
+      "problem": "Post-stroke epidural motor-cortex stimulation requires stimulating a large cortical area with larger electrodes and higher current amplitudes than cochlear or epi-retinal implants, while keeping positive/negative biphasic current mismatch low enough to avoid tissue damage.",
+      "method": "An 8-channel implantable cortical stimulator IC fabricated in AMS 0.18 µm HV CMOS (20 V HV supply, 1.8 V LV supply, 5 mm² die area) uses a single NMOS HV current-steering DAC per channel inside a thick-oxide H-bridge switch network so both anodic and cathodic phases share the same current source.",
+      "result": "Measured biphasic current pulses up to 8 mA (7.8 mA measured at full scale, 2.5% process variation) achieve 2.4 µA (0.03%) positive/negative current mismatch on a 1 kΩ load, and lowering the HV supply from 20 V to 8 V reduces capacitive turn-on current spikes from 17.5 mA to 6.4 mA at 4 mA stimulation.\n- Why it matters: Sharing a single current-steering DAC across an H-bridge eliminates PMOS/NMOS current-source mismatch, demonstrating that passive blocking capacitors do not alter the 0.03% mismatch and motivating adaptive-supply regulation to suppress capacitive current overshoot.",
+      "significance": "- Design and fabrication of an 8-channel, 20 V high-voltage implantable cortical stimulator IC in AMS 0.18 µm HV CMOS ($5\\text{ mm}^2$ die area) capable of driving up to 8 mA biphasic constant-current pulses for post-stroke motor-cortex rehabilitation.\n- H-bridge switching topology driven by a single NMOS HV current-steering DAC per channel, eliminating PMOS/NMOS current-source mismatch and achieving 0.03% (2.4 µA at 7.8 mA) positive/negative current mismatch."
+    },
+    "archetype": {
+      "id": "hv_bcd",
+      "name": "High-Voltage BCD & Output Drivers",
+      "badge": "High-Voltage",
+      "color": "#f59e0b",
+      "description": "High-voltage BCD, DMOS, or stacked CMOS drivers providing >12V to 100V compliance for high-impedance microelectrodes and deep neural tissue."
+    },
+    "technology": "0.18 µm HV CMOS",
+    "voltage_compliance": "Bounded by supply (20 V)",
+    "supply_voltage": "20 V",
+    "max_current": "8 mA",
+    "efficiency": "Not reported",
+    "num_channels": "8",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": "0.03 % mismatch",
+    "area_per_channel": "1.725×2.9",
+    "standby_power": "Not reported",
+    "validation_model": "In-Vivo Biological",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Constant current biphasic pulses waveform.",
+        "image": "papers/2015-an-implantable-high-voltage-cortical-stimulator-for-post-stroke-rehabilitation-enhancement-with-high-current-driving-capacity/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Architecture of the high-voltage high-current neural stimulator.",
+        "image": "papers/2015-an-implantable-high-voltage-cortical-stimulator-for-post-stroke-rehabilitation-enhancement-with-high-current-driving-capacity/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "High voltage current steering DAC.",
+        "image": "papers/2015-an-implantable-high-voltage-cortical-stimulator-for-post-stroke-rehabilitation-enhancement-with-high-current-driving-capacity/figures/figure_03.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Stimulation waveforms for different parameters.",
+        "image": "papers/2015-an-implantable-high-voltage-cortical-stimulator-for-post-stroke-rehabilitation-enhancement-with-high-current-driving-capacity/figures/figure_05.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Tesbench realization for biphasic pulse measurements.",
+        "image": "papers/2015-an-implantable-high-voltage-cortical-stimulator-for-post-stroke-rehabilitation-enhancement-with-high-current-driving-capacity/figures/figure_04.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Current spikes at the beginning of the pulse. Inlet: current overshootwith respect to the nominal supply voltage.",
+        "image": "papers/2015-an-implantable-high-voltage-cortical-stimulator-for-post-stroke-rehabilitation-enhancement-with-high-current-driving-capacity/figures/figure_06.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "Micrograph of the HV integrated circuit, presenting the majorfunctional blocks.",
+        "image": "papers/2015-an-implantable-high-voltage-cortical-stimulator-for-post-stroke-rehabilitation-enhancement-with-high-current-driving-capacity/figures/figure_08.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Picture of the testbench setup with the NI board, the stimulator, the20V supply and the oscilloscope (Labview interface is not presented).",
+        "image": "papers/2015-an-implantable-high-voltage-cortical-stimulator-for-post-stroke-rehabilitation-enhancement-with-high-current-driving-capacity/figures/figure_07.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2015-an-implantable-high-voltage-cortical-stimulator-for-post-stroke-rehabilitation-enhancement-with-high-current-driving-capacity/analysis.md",
+    "paper_md_path": "papers/2015-an-implantable-high-voltage-cortical-stimulator-for-post-stroke-rehabilitation-enhancement-with-high-current-driving-capacity/paper.md",
+    "pdf_path": "papers/2015-an-implantable-high-voltage-cortical-stimulator-for-post-stroke-rehabilitation-enhancement-with-high-current-driving-capacity/paper.pdf"
+  },
+  {
+    "slug": "2015-cortical-control-of-intraspinal-microstimulation-toward-a-new-approach-for-restoration-of-function-after-spinal-cord-injury",
+    "title": "Cortical Control of Intraspinal Microstimulation: Toward a New Approach for Restoration of Function after Spinal Cord Injury",
+    "authors": "Shahab Shahdoost, Shawn Frost, Caleb Dunham, Stacey DeJong, Scott Barbay, Randolph Nudo, and Pedram Mohseni",
+    "affiliations": "Case Western Reserve University (Cleveland, OH, USA); Advanced Platform Technology (APT) Center – VA Research Center of Excellence (Cleveland, OH, USA); University of Kansas Medical Center (Kansas City, KS, USA); University of Iowa (Iowa City, IA, USA)",
+    "publication": "2015 37th Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC)",
+    "year": 2015,
+    "doi": "10.1109/EMBC.2015.7318817",
+    "tldr": "- **Problem:** Spinal cord injury (SCI) severs descending corticospinal axons while leaving cortical and spinal circuits above and below the lesion largely intact, motivating a real-time closed-loop bridge to restore motor function and promote neuroplasticity.\n- **Method:** A first-generation (Gen-1) brain-machine-spinal cord interface (BMSI) combining a custom 0.35-µm CMOS corticospinal interface IC (2 recording channels + 4 stimulating channels) with a reconfigurable FPGA platform implementing digital highpass filtering, thresholding + two-window time-amplitude spike discrimination, and multi-channel trigger generation.\n- **Main result:** *In vivo* proof-of-concept in healthy, anesthetized rats demonstrated real-time cortically controlled sequential (20 ms delay, $D_2 = 100\\text{ ms}$, $35\\ \\mu\\text{A}$) and simultaneous (10 ms delay, $15\\ \\mu\\text{A}$) multichannel intraspinal microstimulation (ISMS), eliciting selective hindlimb EMG activation (gluteus medius and lateral gastrocnemius activated; vastus lateralis inactive).\n- **Significance:** Establishes hardware-in-the-loop feasibility of cortically driven multichannel ISMS for bridging damaged corticospinal pathways, with an FPGA architecture explicitly parameterized for future ASIC integration.",
+    "structured_digest": {
+      "problem": "Spinal cord injury (SCI) severs descending corticospinal axons while leaving cortical and spinal circuits above and below the lesion largely intact, motivating a real-time closed-loop bridge to restore motor function and promote neuroplasticity.",
+      "method": "A first-generation (Gen-1) brain-machine-spinal cord interface (BMSI) combining a custom 0.35-µm CMOS corticospinal interface IC (2 recording channels + 4 stimulating channels) with a reconfigurable FPGA platform implementing digital highpass filtering, thresholding + two-window time-amplitude spike discrimination, and multi-channel trigger generation.",
+      "result": "*In vivo* proof-of-concept in healthy, anesthetized rats demonstrated real-time cortically controlled sequential (20 ms delay, $D_2 = 100\\text{ ms}$, $35\\ \\mu\\text{A}$) and simultaneous (10 ms delay, $15\\ \\mu\\text{A}$) multichannel intraspinal microstimulation (ISMS), eliciting selective hindlimb EMG activation (gluteus medius and lateral gastrocnemius activated; vastus lateralis inactive).",
+      "significance": "Establishes hardware-in-the-loop feasibility of cortically driven multichannel ISMS for bridging damaged corticospinal pathways, with an FPGA architecture explicitly parameterized for future ASIC integration."
+    },
+    "archetype": {
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
+    },
+    "technology": "AMS 0.35 µm 2P/4M CMOS",
+    "voltage_compliance": "Bounded by supply (1.5 V)",
+    "supply_voltage": "1.5 V",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "4",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "In-Vivo Biological",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Conceptual illustration of the strategy for ISMS trigger generation based on intracortical neural spike activity discriminated via thresholding and two time-amplitude windows.",
+        "image": "papers/2015-cortical-control-of-intraspinal-microstimulation-toward-a-new-approach-for-restoration-of-function-after-spinal-cord-injury/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "System architecture of the Gen-1 BMSI, incorporating a multichannel corticospinal interface IC and a reconfigurable FPGA platform for real-time ISMS trigger generation.",
+        "image": "papers/2015-cortical-control-of-intraspinal-microstimulation-toward-a-new-approach-for-restoration-of-function-after-spinal-cord-injury/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Die micrograph of the corticospinal interface IC.",
+        "image": "papers/2015-cortical-control-of-intraspinal-microstimulation-toward-a-new-approach-for-restoration-of-function-after-spinal-cord-injury/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Top – Trigger generation for sequential, multichannel ISMS in the rat based on real-time discrimination of intracortical neural spikes from the rat’s cerebral cortex. Bottom – Recorded EMG signals from 3 hindlimb musc...",
+        "image": "papers/2015-cortical-control-of-intraspinal-microstimulation-toward-a-new-approach-for-restoration-of-function-after-spinal-cord-injury/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Top – Trigger generation for simultaneous, multichannel ISMS in the rat based on real-time discrimination of intracortical neural spikes from the rat’s cerebral cortex. Bottom – Recorded EMG signals from 3 hindlimb mu...",
+        "image": "papers/2015-cortical-control-of-intraspinal-microstimulation-toward-a-new-approach-for-restoration-of-function-after-spinal-cord-injury/figures/figure_05.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2015-cortical-control-of-intraspinal-microstimulation-toward-a-new-approach-for-restoration-of-function-after-spinal-cord-injury/analysis.md",
+    "paper_md_path": "papers/2015-cortical-control-of-intraspinal-microstimulation-toward-a-new-approach-for-restoration-of-function-after-spinal-cord-injury/paper.md",
+    "pdf_path": "papers/2015-cortical-control-of-intraspinal-microstimulation-toward-a-new-approach-for-restoration-of-function-after-spinal-cord-injury/paper.pdf"
+  },
+  {
+    "slug": "2015-design-for-the-testability-of-the-multichannel-neural-recording-and-stimulating-integrated-circuit",
+    "title": "Design for the Testability of the Multichannel Neural Recording and Stimulating Integrated Circuit",
+    "authors": "Piotr Kmon, Piotr Otfinowski, Pawel Grybos, Robert Szczygiel, Miroslaw Zoladz, Agnieszka Lisicka",
+    "affiliations": "AGH University of Science and Technology, Krakow, Poland",
+    "publication": "Proceedings of the 22nd International Conference \"Mixed Design of Integrated Circuits and Systems\" (MIXDES), June 25–27, 2015, Toruń, Poland",
+    "year": 2015,
+    "doi": "",
+    "tldr": "- Presents a design-for-testability (DfT) architecture for a 100-channel (10×10 pixel matrix, 400 μm pitch, 5×5 mm² die) bidirectional neural recording and stimulation IC fabricated in 180 nm CMOS.\n- Separates test/monitor pads into high- and low-priority interposed groups so most characterization can proceed without bonding all pads, while dedicating separate supply/decoupling pads per block.\n- Integrates per-pixel and block-level test hooks: a shared `IN_T` analog test input gated by `VT_C`, a common `MUX_STIM_OUT` current-monitoring bus, a 100:1 programmable analog/digital multiplexer with `muxSkip<n>` channel skipping, individual ADC buffer/core bypass switches (`VIN_SEL`, `VIN_EN`, `VREF_EN`), and pad-accessible biasing voltages.\n- Demonstrates preliminary bench measurements using an NI-USB 6351 card and LabVIEW: verified RAM read/write, bandpass recording channel gain (~385 V/V midband across ~10 Hz–5 kHz), and linear 31-step stimulator current up to ~720 μA.",
+    "structured_digest": {
+      "problem": "Modern neurobiological recording and stimulation ASICs integrate large 2D electrode/pixel arrays (100+ channels) alongside mixed-signal peripherals such as local/global RAM, ADCs, bandgap references, analog multiplexers, and programmable current-biasing blocks. As channel count and functional integration scale up, verifying individual analog and digital blocks—and calibrating safety-critical stimulation parameters such as positive/negative charge balance—becomes severely constrained by limited I/O pad count, dense wire-bonding pitch, and intern...",
+      "method": "- Critical test points are routed to I/O pads either directly or via on-chip multiplexers.\n- To avoid dense wire-bonding issues, monitored signals are partitioned into high-priority pads (unfilled in Fig. 1) and low-priority pads (solid black in Fig. 1) interposed between high-priority pads, so standard tests only require bonding the high-priority subset.",
+      "result": "- **Digital control:** Global and Local RAM read and write operations were successfully verified on silicon.\n- **Recording channel (Fig. 7):** Using the `IN_T` test input, the measured voltage gain characteristic $K_V$ shows a clean bandpass response with a flat midband gain of approximately 385 V/V (~51.7 dB) from ~20 Hz to ~2 kHz, rolling off below ~10 Hz and above ~5 kHz (measured from 1 Hz to ~20 kHz).",
+      "significance": "- Designed and fabricated a 100-channel (10×10 pixel) bidirectional neural recording and stimulation IC in 180 nm CMOS where both recording and stimulation blocks are individually digitally controlled in each pixel.\n- Implemented a prioritized pad-ring scheme (interposed high- and low-priority monitor pads) and per-block isolated supply/decoupling pads to simplify wire bonding without sacrificing diagnostic coverage."
+    },
+    "archetype": {
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
+    },
+    "technology": "180 nm CMOS",
+    "voltage_compliance": "Not reported",
+    "supply_voltage": "Not reported",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "100",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "Bench Electrical (Dummy Load)",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Simplified IC’s structure with its main blocks allocation.",
+        "image": "papers/2015-design-for-the-testability-of-the-multichannel-neural-recording-and-stimulating-integrated-circuit/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Architecture of the single pixel.",
+        "image": "papers/2015-design-for-the-testability-of-the-multichannel-neural-recording-and-stimulating-integrated-circuit/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Simplified schematic idea of the IC’s multiplexer.",
+        "image": "papers/2015-design-for-the-testability-of-the-multichannel-neural-recording-and-stimulating-integrated-circuit/figures/figure_03.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Simplified schematic idea of the Biasing Block.",
+        "image": "papers/2015-design-for-the-testability-of-the-multichannel-neural-recording-and-stimulating-integrated-circuit/figures/figure_05.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Simplified schematic idea of the ADC.",
+        "image": "papers/2015-design-for-the-testability-of-the-multichannel-neural-recording-and-stimulating-integrated-circuit/figures/figure_04.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Photo of the test bench.",
+        "image": "papers/2015-design-for-the-testability-of-the-multichannel-neural-recording-and-stimulating-integrated-circuit/figures/figure_06.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Measurement results of voltage gain characteristics for exemplary recording channels’ setting.",
+        "image": "papers/2015-design-for-the-testability-of-the-multichannel-neural-recording-and-stimulating-integrated-circuit/figures/figure_07.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "Stimulator’s current measurement results for one of its settings.",
+        "image": "papers/2015-design-for-the-testability-of-the-multichannel-neural-recording-and-stimulating-integrated-circuit/figures/figure_08.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2015-design-for-the-testability-of-the-multichannel-neural-recording-and-stimulating-integrated-circuit/analysis.md",
+    "paper_md_path": "papers/2015-design-for-the-testability-of-the-multichannel-neural-recording-and-stimulating-integrated-circuit/paper.md",
+    "pdf_path": "papers/2015-design-for-the-testability-of-the-multichannel-neural-recording-and-stimulating-integrated-circuit/paper.pdf"
+  },
+  {
+    "slug": "2015-design-of-dpsk-modulator-demodulator-and-power-telemetry-for-epi-retinal-and-neural-prostheses",
+    "title": "Design of DPSK Modulator, Demodulator and Power Telemetry for Epi-Retinal and Neural Prostheses",
+    "authors": "D. Jackuline Moni, Saju George",
+    "affiliations": "Department of ECE, Karunya University, Coimbatore, India (`saju.george619@gmail.com`)",
+    "publication": "IEEE Sponsored 2nd International Conference on Electronics and Communication System (ICECS 2015)",
+    "year": 2015,
+    "doi": "",
+    "tldr": "- Problem: Epi-retinal and neural prostheses with high electrode counts (256 parallel channels) require simultaneous wireless data and multi-voltage power telemetry that rejects large power-carrier interference while minimizing chip area and power dissipation.\n- Method: Designs and simulates (in 180 nm CMOS using Cadence Virtuoso ADE) a 22 MHz DPSK transmitter/modulator, a non-coherent DPSK receiver/demodulator using a 1.8 V / 20 μA folded-cascode OTA (`20 MHz` carrier, `2 Mbps` data, `8 MHz` sampling clock), and a quad-level power telemetry block generating `±1.8 V` and `±12 V` DC supplies without BJT bandgap references.\n- Results: The folded-cascode OTA achieves `52 dB` gain (text) / `~79.1 dB` (Fig. 10 plot) and `180°` phase shift; the power telemetry rectifies `>13 V`, `>3.6 V`, `<-13 V`, `<-3.6 V` and regulates to `+12 V`, `+1.8 V`, `-12 V`, `-1.8 V`. Reported power is `93.7 μW` (Abstract) / `93.7 mW` (Section IV & Table II) for the DPSK TX, `98.3 μW` (Abstract) for the DPSK RX, and `8.554 μW` (Abstract) / `8.554 mW` (Section IV & Table II) for power telemetry, with layout areas of `0.00113 mm²` (`1130 μm²`) and `0.000648 mm²` (`648 μm²`), respectively.\n- Why it matters: Demonstrates an integrated, BJT-free CMOS front-end telemetry architecture (DPSK data + quad-level power) targeting 256-channel retinal stimulator SoCs, while highlighting unit/documentation inconsistencies that require careful verification before silicon tape-out.",
+    "structured_digest": {
+      "problem": "Epi-retinal and neural prostheses with high electrode counts (256 parallel channels) require simultaneous wireless data and multi-voltage power telemetry that rejects large power-carrier interference while minimizing chip area and power dissipation.",
+      "method": "Designs and simulates (in 180 nm CMOS using Cadence Virtuoso ADE) a 22 MHz DPSK transmitter/modulator, a non-coherent DPSK receiver/demodulator using a 1.8 V / 20 μA folded-cascode OTA (`20 MHz` carrier, `2 Mbps` data, `8 MHz` sampling clock), and a quad-level power telemetry block generating `±1.8 V` and `±12 V` DC supplies without BJT bandgap references.",
+      "result": "The folded-cascode OTA achieves `52 dB` gain (text) / `~79.1 dB` (Fig. 10 plot) and `180°` phase shift; the power telemetry rectifies `>13 V`, `>3.6 V`, `<-13 V`, `<-3.6 V` and regulates to `+12 V`, `+1.8 V`, `-12 V`, `-1.8 V`. Reported power is `93.7 μW` (Abstract) / `93.7 mW` (Section IV & Table II) for the DPSK TX, `98.3 μW` (Abstract) for the DPSK RX, and `8.554 μW` (Abstract) / `8.554 mW` (Section IV & Table II) for power telemetry, with layout areas of `0.00113 mm²` (`1130 μm²`) and `0.000648 mm²` (`648 μm²`), respectively.\n- Why it matters: Demonstrates an integrated, BJT-free CMOS front-end telemetry architecture (DPSK data + quad-level power) targeting 256-channel retinal stimulator SoCs, while highlighting unit/documentation inconsistencies that require careful verification before silicon tape-out.",
+      "significance": "- Design and Cadence Virtuoso (`180 nm` CMOS) implementation/layout of a `22 MHz` / `20 MHz` DPSK transmitter and non-coherent DPSK receiver with a `1.8 V`, `20 μA` folded-cascode OTA for interference-resilient wireless data telemetry in epi-retinal prostheses.\n- Design and layout of an integrated quad-level power telemetry circuit (`±1.8 V` and `±12 V`) using a BJT-free, `10 μA` self-biasing threshold reference generator (`V_r1`–`V_r4`), avoiding off-chip discrete diodes and BJT bandgap references."
+    },
+    "archetype": {
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
+    },
+    "technology": "180 nm CMOS",
+    "voltage_compliance": "Bounded by supply (±1.8 V)",
+    "supply_voltage": "±1.8 V` and `±12 V`",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "256",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "93.7 µW",
+    "validation_model": "Bench Electrical",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "3",
+        "caption": "Folded cascade OTA",
+        "image": "papers/2015-design-of-dpsk-modulator-demodulator-and-power-telemetry-for-epi-retinal-and-neural-prostheses/figures/figure_03.png"
+      },
+      {
+        "figure_number": "1",
+        "caption": "Block diagram of the SoC",
+        "image": "papers/2015-design-of-dpsk-modulator-demodulator-and-power-telemetry-for-epi-retinal-and-neural-prostheses/figures/figure_01.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "DPSK receiverC. Quad level power telemetryIn order to reduce the number of discrete components, such as separate power IC’s or off chip diodes integrated power telemetry circuit is designed. It provides the mixed volt...",
+        "image": "papers/2015-design-of-dpsk-modulator-demodulator-and-power-telemetry-for-epi-retinal-and-neural-prostheses/figures/figure_04.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Schematic of DPSK transmitter.",
+        "image": "papers/2015-design-of-dpsk-modulator-demodulator-and-power-telemetry-for-epi-retinal-and-neural-prostheses/figures/figure_02.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Reference circuit",
+        "image": "papers/2015-design-of-dpsk-modulator-demodulator-and-power-telemetry-for-epi-retinal-and-neural-prostheses/figures/figure_05.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Schematic of Regulator",
+        "image": "papers/2015-design-of-dpsk-modulator-demodulator-and-power-telemetry-for-epi-retinal-and-neural-prostheses/figures/figure_06.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "output waveform of DPSK transmitter",
+        "image": "papers/2015-design-of-dpsk-modulator-demodulator-and-power-telemetry-for-epi-retinal-and-neural-prostheses/figures/figure_08.png"
+      },
+      {
+        "figure_number": "9",
+        "caption": "Layout of DPSK transmitter",
+        "image": "papers/2015-design-of-dpsk-modulator-demodulator-and-power-telemetry-for-epi-retinal-and-neural-prostheses/figures/figure_09.png"
+      },
+      {
+        "figure_number": "10",
+        "caption": "Gain and phase response of OTA.Thus the final output for the DPSK receiver for 22 MHz input frequency from the transmitter is shown in figure 11.",
+        "image": "papers/2015-design-of-dpsk-modulator-demodulator-and-power-telemetry-for-epi-retinal-and-neural-prostheses/figures/figure_10.png"
+      },
+      {
+        "figure_number": "13",
+        "caption": "Layout of power telemetry.",
+        "image": "papers/2015-design-of-dpsk-modulator-demodulator-and-power-telemetry-for-epi-retinal-and-neural-prostheses/figures/figure_13.png"
+      },
+      {
+        "figure_number": "11",
+        "caption": "Output of DPSK receiver.A 20 MHz carrier is modulated with 2 Mbps data while 8 MHz clock is used to sample the receiving signal at the DPSK receiver.",
+        "image": "papers/2015-design-of-dpsk-modulator-demodulator-and-power-telemetry-for-epi-retinal-and-neural-prostheses/figures/figure_11.png"
+      },
+      {
+        "figure_number": "12",
+        "caption": "Output of power telemetry",
+        "image": "papers/2015-design-of-dpsk-modulator-demodulator-and-power-telemetry-for-epi-retinal-and-neural-prostheses/figures/figure_12.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": "I",
+        "caption": "COMPONENT VALUES AND VOLTAGE LEVELSTABLE II AREA AND POWER ANALYSIS",
+        "image": "papers/2015-design-of-dpsk-modulator-demodulator-and-power-telemetry-for-epi-retinal-and-neural-prostheses/tables/table_01.png",
+        "md_file": "papers/2015-design-of-dpsk-modulator-demodulator-and-power-telemetry-for-epi-retinal-and-neural-prostheses/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2015-design-of-dpsk-modulator-demodulator-and-power-telemetry-for-epi-retinal-and-neural-prostheses/analysis.md",
+    "paper_md_path": "papers/2015-design-of-dpsk-modulator-demodulator-and-power-telemetry-for-epi-retinal-and-neural-prostheses/paper.md",
+    "pdf_path": "papers/2015-design-of-dpsk-modulator-demodulator-and-power-telemetry-for-epi-retinal-and-neural-prostheses/paper.pdf"
+  },
+  {
+    "slug": "2015-development-of-mountable-pulse-type-hardware-neuron-model-integrated-circuit-on-mems-microrobot",
+    "title": "Development of Mountable Pulse-Type Hardware Neuron Model Integrated Circuit on MEMS Microrobot",
+    "authors": "M. Takato¹, Y. Naito¹, K. Maezumi¹, Y. Ishihara¹, Y. Okane¹, H. Oku¹, M. Tatani¹, K. Saito², and F. Uchikoba²",
+    "affiliations": "¹ Precision Machinery Engineering, Graduate School of Science and Technology, Nihon University, Funabashi, Chiba, Japan; ² Department of Precision Machinery Engineering, College of Science and Technology, Nihon University, Funabashi, Chiba, Japan",
+    "publication": "ICEP-IAAC 2015 Proceedings (International Conference on Electronics Packaging and iMAPS All Asia Conference)",
+    "year": 2015,
+    "doi": "",
+    "tldr": "- Proposes and fabricates a bare-chip CMOS pulse-type hardware neuron model (P-HNM) integrated circuit (IC) paired with a current-mirror amplifier to drive an insect-type MEMS microrobot.\n- Implemented in a four-metal double-poly 0.35 µm CMOS process with a 2.54 mm × 2.54 mm die size, wire-bonded onto an FR4 peripheral board with a 130 Ω load resistor to form a 2.9 mm × 4.7 mm, 26.3 mg driving circuit.\n- The P-HNM cell-body circuit produces continuous biological-like firing pulses (measured oscillation frequency of 17 kHz, ~2.0 V peak in Fig. 8) to actuate a multilayer ceramic piezoelectric impact-type rotary actuator.\n- Mounted onto a 4.0 mm × 4.6 mm × 3.6 mm (41 mg) single-crystal silicon hexapod MEMS microrobot, yielding a combined robot of 4.6 mm × 4.0 mm × 4.8 mm and 67.3 mg.",
+    "structured_digest": {
+      "problem": "Conventional robot controllers rely on preprogrammed digital microprocessors and software, which perform well in structured environments but struggle to respond adaptively to unexpected events. Software-based artificial neural networks (e.g., Hodgkin-Huxley models) require substantial computational and temporal resources, making them impractical to mount on millimeter-scale microrobots.",
+      "method": "- **Cell body model circuit (P-HNM, Fig. 2):** A single cell body model reproduces biological firing thresholds and refractory periods to generate continuous single voltage pulses without external clocking. It is composed of a voltage-controlled negative resistance circuit, an equivalent inductance circuit, membrane capacitor $C_M$, and gate capacitor $C_G$, powered by a single supply $V_A$ (with node $V_C$ at the output). Capacitors $C_M$ and $C_G$ set the output oscillation frequency.",
+      "result": "- Bare-chip IC and driving circuit (Figs. 7, 9): Successfully fabricated the 2.54 mm × 2.54 mm CMOS P-HNM bare chip and assembled the 2.9 mm × 4.7 mm, 26.3 mg FR4 driving circuit via wire bonding.",
+      "significance": "- Proposed and fabricated a bare-chip 0.35 µm CMOS pulse-type hardware neuron model (P-HNM) IC integrating a single cell body oscillation circuit and a 20-branch current-mirror amplifier on a 2.54 mm × 2.54 mm die.\n- Developed a compact wire-bonded FR4 driving circuit (2.9 mm × 4.7 mm, 26.3 mg) achieving a mountable size for a millimeter-scale insect-type MEMS microrobot."
+    },
+    "archetype": {
+      "id": "ccs",
+      "name": "Current-Controlled Stimulator (CCS)",
+      "badge": "Current-Mode",
+      "color": "#3b82f6",
+      "description": "Current-DAC or current-source output stages delivering programmable biphasic/monophasic rectangular current pulses with active or passive charge balancing."
+    },
+    "technology": "0.35 µm CMOS",
+    "voltage_compliance": "Not reported",
+    "supply_voltage": "Not reported",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "Bench Electrical (Dummy Load)",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Schematic illustration of the neuron model of living organisms.",
+        "image": "papers/2015-development-of-mountable-pulse-type-hardware-neuron-model-integrated-circuit-on-mems-microrobot/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Circuit diagram of the cell body model circuit.",
+        "image": "papers/2015-development-of-mountable-pulse-type-hardware-neuron-model-integrated-circuit-on-mems-microrobot/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Circuit diagram of the amplifire circuit and pheripheral circuit.",
+        "image": "papers/2015-development-of-mountable-pulse-type-hardware-neuron-model-integrated-circuit-on-mems-microrobot/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Layout pattern of the P-HNM circuit.",
+        "image": "papers/2015-development-of-mountable-pulse-type-hardware-neuron-model-integrated-circuit-on-mems-microrobot/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Schematic illustration of the driving circuit with the P-HNM circuit and peripheral circuit.",
+        "image": "papers/2015-development-of-mountable-pulse-type-hardware-neuron-model-integrated-circuit-on-mems-microrobot/figures/figure_05.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Design of the insect-type MEMS microrobot. (a) Mechanical design. (b) Design of the top frame of the microrobot.",
+        "image": "papers/2015-development-of-mountable-pulse-type-hardware-neuron-model-integrated-circuit-on-mems-microrobot/figures/figure_06.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Developed bare chip P-HNM IC.",
+        "image": "papers/2015-development-of-mountable-pulse-type-hardware-neuron-model-integrated-circuit-on-mems-microrobot/figures/figure_07.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "Comparison of the pulse wave between the simulation result and the measurement result.",
+        "image": "papers/2015-development-of-mountable-pulse-type-hardware-neuron-model-integrated-circuit-on-mems-microrobot/figures/figure_08.png"
+      },
+      {
+        "figure_number": "9",
+        "caption": "Fabricated driving circuit with the bare chip P-HNM IC.",
+        "image": "papers/2015-development-of-mountable-pulse-type-hardware-neuron-model-integrated-circuit-on-mems-microrobot/figures/figure_09.png"
+      },
+      {
+        "figure_number": "10",
+        "caption": "Fabricated insect-type MEMS microrobot. (a) Microrobot. (b) Microrobot with the driving circuit.",
+        "image": "papers/2015-development-of-mountable-pulse-type-hardware-neuron-model-integrated-circuit-on-mems-microrobot/figures/figure_10.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2015-development-of-mountable-pulse-type-hardware-neuron-model-integrated-circuit-on-mems-microrobot/analysis.md",
+    "paper_md_path": "papers/2015-development-of-mountable-pulse-type-hardware-neuron-model-integrated-circuit-on-mems-microrobot/paper.md",
+    "pdf_path": "papers/2015-development-of-mountable-pulse-type-hardware-neuron-model-integrated-circuit-on-mems-microrobot/paper.pdf"
+  },
+  {
     "slug": "2016-22-2-a-176-channel-0-5cm3-0-7g-wireless-implant-for-motor-function-recovery-after-spinal-cord-injury",
     "title": "A 176-Channel 0.5cm3 0.7g Wireless Implant for Motor Function Recovery after Spinal Cord Injury",
     "authors": "Yi-Kai Lo, Chih-Wei Chang, Yen-Cheng Kuan, Stanislav Culaclii, Brian Kim, Kuanfu Chen, Parag Gad, V. Reggie Edgerton, and Wentai Liu",
