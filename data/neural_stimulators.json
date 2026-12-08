@@ -19524,6 +19524,95 @@
     "pdf_path": "papers/2016-a-mixed-signal-vlsi-system-for-producing-temporally-adapting-intraspinal-microstimulation-patterns-for-locomotion/paper.pdf"
   },
   {
+    "slug": "2016-a-new-charge-balancing-scheme-for-electrical-microstimulators-based-on-modulated-anodic-stimulation-pulse-width",
+    "title": "A New Charge Balancing Scheme for Electrical Microstimulators Based on Modulated Anodic Stimulation Pulse Width",
+    "authors": "E. Maghsoudloo, M. Rezaei, M. Sawan, and B. Gosselin",
+    "affiliations": "E. Maghsoudloo, M. Rezaei, B. Gosselin: Dept. of Electrical and Computer Engineering, Université Laval, Quebec, QC G1V 0A6, Canada; M. Sawan: Polystim Neurotechnologies Laboratory, Dept. of Electrical Engineering, Polytechnique Montréal, Montréal, QC H3C 3A7, Canada",
+    "publication": "2016 IEEE International Symposium on Circuits and Systems (ISCAS) (inferred from IEEE ISBN 978-1-4799-5341-7/16 and pages 2443–2446)",
+    "year": 2016,
+    "doi": "",
+    "tldr": "- Problem: Current-mode biphasic neural stimulators suffer 1%–5% charge mismatch between cathodic and anodic phases due to CMOS process variation and DAC mismatch, risking residual electrode charge, electrolysis, and tissue damage without area-hungry off-chip blocking capacitors.\n- Method: A sample-and-hold (S/H) and dynamic window comparator monitor the resting electrode voltage against a ±50 mV safe window around `VCM`, driving a fully digital pulse-width controller based on high-level pulse shrinking (HLPS) and low-level pulse shrinking (LLPS) elements to shrink or expand the anodic pulse width.\n- Results: Simulated in 0.18-µm 1P6M CMOS at a 35 kHz clock with a 105 µA / 100 µA anodic/cathodic DAC mismatch, the scheme shrinks the anodic pulse when electrode voltage reaches 45–46 mV and restores it to 8 mV, with a reported charge-balancing power of 4.2 µW (total system power including DACs is 78.6 µW).\n- Significance: Eliminates off-chip blocking capacitors and analog bias/calibration loops for pulse-width control, offering a compact, low-power digital active charge-balancing path for multichannel implantable microstimulators.",
+    "structured_digest": {
+      "problem": "Current-mode biphasic neural stimulators suffer 1%–5% charge mismatch between cathodic and anodic phases due to CMOS process variation and DAC mismatch, risking residual electrode charge, electrolysis, and tissue damage without area-hungry off-chip blocking capacitors.",
+      "method": "A sample-and-hold (S/H) and dynamic window comparator monitor the resting electrode voltage against a ±50 mV safe window around `VCM`, driving a fully digital pulse-width controller based on high-level pulse shrinking (HLPS) and low-level pulse shrinking (LLPS) elements to shrink or expand the anodic pulse width.",
+      "result": "Simulated in 0.18-µm 1P6M CMOS at a 35 kHz clock with a 105 µA / 100 µA anodic/cathodic DAC mismatch, the scheme shrinks the anodic pulse when electrode voltage reaches 45–46 mV and restores it to 8 mV, with a reported charge-balancing power of 4.2 µW (total system power including DACs is 78.6 µW).",
+      "significance": "Eliminates off-chip blocking capacitors and analog bias/calibration loops for pulse-width control, offering a compact, low-power digital active charge-balancing path for multichannel implantable microstimulators."
+    },
+    "archetype": {
+      "id": "modular",
+      "name": "High-Density & Distributed Modular",
+      "badge": "High-Density",
+      "color": "#ec4899",
+      "description": "Pad-pitch matched output stages (<0.05 mm²/ch), wireless micro-implants (ultrasound/RF/optical), and scalable 64-1024+ channel stimulators."
+    },
+    "technology": "0.18 µm 1P6M CMOS",
+    "voltage_compliance": "Not reported",
+    "supply_voltage": "Not reported",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Active (Active)",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": "5% mismatch",
+    "area_per_channel": "Not reported",
+    "standby_power": "4.2",
+    "validation_model": "Bench Electrical (Dummy Load)",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "A typical biphasic stimulation current waveform",
+        "image": "papers/2016-a-new-charge-balancing-scheme-for-electrical-microstimulators-based-on-modulated-anodic-stimulation-pulse-width/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Proposed stimulator block diagram",
+        "image": "papers/2016-a-new-charge-balancing-scheme-for-electrical-microstimulators-based-on-modulated-anodic-stimulation-pulse-width/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Circuit schematic of the 8-Bit current PDAC and NDAC",
+        "image": "papers/2016-a-new-charge-balancing-scheme-for-electrical-microstimulators-based-on-modulated-anodic-stimulation-pulse-width/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "(a) The comparator circuit (b) schematic of the windows comparator",
+        "image": "papers/2016-a-new-charge-balancing-scheme-for-electrical-microstimulators-based-on-modulated-anodic-stimulation-pulse-width/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "HLPS and LLPS sub-blocks",
+        "image": "papers/2016-a-new-charge-balancing-scheme-for-electrical-microstimulators-based-on-modulated-anodic-stimulation-pulse-width/figures/figure_05.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Output waveforms of the window comparator (A) input voltage and references (B) upper comparator output (C) lower comparator output.",
+        "image": "papers/2016-a-new-charge-balancing-scheme-for-electrical-microstimulators-based-on-modulated-anodic-stimulation-pulse-width/figures/figure_06.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "a) Stimulation current pulses, b) electrode voltage",
+        "image": "papers/2016-a-new-charge-balancing-scheme-for-electrical-microstimulators-based-on-modulated-anodic-stimulation-pulse-width/figures/figure_07.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "Power consumption for each building block of the system.",
+        "image": "papers/2016-a-new-charge-balancing-scheme-for-electrical-microstimulators-based-on-modulated-anodic-stimulation-pulse-width/figures/figure_08.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": "I",
+        "caption": "Power Consume Comparison with the Other Method",
+        "image": "papers/2016-a-new-charge-balancing-scheme-for-electrical-microstimulators-based-on-modulated-anodic-stimulation-pulse-width/tables/table_01.png",
+        "md_file": "papers/2016-a-new-charge-balancing-scheme-for-electrical-microstimulators-based-on-modulated-anodic-stimulation-pulse-width/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2016-a-new-charge-balancing-scheme-for-electrical-microstimulators-based-on-modulated-anodic-stimulation-pulse-width/analysis.md",
+    "paper_md_path": "papers/2016-a-new-charge-balancing-scheme-for-electrical-microstimulators-based-on-modulated-anodic-stimulation-pulse-width/paper.md",
+    "pdf_path": "papers/2016-a-new-charge-balancing-scheme-for-electrical-microstimulators-based-on-modulated-anodic-stimulation-pulse-width/paper.pdf"
+  },
+  {
     "slug": "2016-a-power-efficient-multichannel-neural-stimulator-using-high-frequency-pulsed-excitation-from-an-unfiltered-dynamic-supply",
     "title": "A Power-Efficient Multichannel Neural Stimulator Using High-Frequency Pulsed Excitation From an Unfiltered Dynamic Supply",
     "authors": "Martijn N. van Dongen and Wouter A. Serdijn",
@@ -19673,6 +19762,418 @@
     "analysis_path": "papers/2016-a-power-efficient-multichannel-neural-stimulator-using-high-frequency-pulsed-excitation-from-an-unfiltered-dynamic-supply/analysis.md",
     "paper_md_path": "papers/2016-a-power-efficient-multichannel-neural-stimulator-using-high-frequency-pulsed-excitation-from-an-unfiltered-dynamic-supply/paper.md",
     "pdf_path": "papers/2016-a-power-efficient-multichannel-neural-stimulator-using-high-frequency-pulsed-excitation-from-an-unfiltered-dynamic-supply/paper.pdf"
+  },
+  {
+    "slug": "2016-a-programmable-fully-integrated-microstimulator-for-neural-implants-and-instrumentation",
+    "title": "A Programmable Fully-Integrated Microstimulator for Neural Implants and Instrumentation",
+    "authors": "Anh Tuan Nguyen, Jian Xu, Wing-kin Tam, Wenfeng Zhao, Tong Wu, and Zhi Yang",
+    "affiliations": "Department of Biomedical Engineering, University of Minnesota, Minneapolis, MN, USA",
+    "publication": "2016 IEEE Biomedical Circuits and Systems Conference (BioCAS)",
+    "year": 2016,
+    "doi": "",
+    "tldr": "- Presents a programmable, fully-integrated current-mode neural microstimulator chip fabricated in a 0.18 µm high-voltage (HV) CMOS process supporting up to 20 V (±10 V) supply and 19 V (±9.5 V) output voltage compliance.\n- Generates flexible stimulation waveforms (symmetrical/asymmetrical, biphasic/monophasic, and pulse trains) with programmable current amplitude (0.5 µA to 2 mA), pulse width (100 µs to 4 ms, 1 µs step), and rate (0.1 Hz to 200 Hz).\n- Integrates both passive (ground-shorting switch $M_5$) and active (4-bit calibration sub-driver + 1 µs pulse-duration tuning via comparator feedback) charge-balancing schemes to eliminate residual electrode voltage (>140 mV reduced to unobservable levels in benchtop tests).\n- Achieves simulated output impedances >1 TΩ at 10 µA and >1 GΩ at 1 mA, 16 channels/mm² channel density, and 300 µW/channel active power (<1 µW/channel sleep).\n- Validated in vitro on E18 rat cortical neuronal cultures on 252-channel MEAs, demonstrating spike triggering and reversible modulation of firing rates (e.g., 10 Hz baseline to 25 Hz during 16 µA stimulation).",
+    "structured_digest": {
+      "problem": "Closed-loop electrical microstimulation requires implantable stimulators that can simultaneously deliver precisely controlled charge while enabling neural recording without saturating or corrupting the recording front-end. Residual voltage accumulation and stimulation artifacts at the electrode–tissue interface—caused by process variations, circuit parasitics, and nonlinear electrode impedance—pose safety hazards for chronic implants and degrade neuro-feedback quality.",
+      "method": "- **Passive charge balancing**: Shorts the stimulation electrode to the ground electrode through HV transistor $M_5$ (switch $C_P$).\n- **Active charge balancing**: A comparator monitors residual electrode voltage $V_{res}$ after each stimulus. Digital logic adjusts subsequent stimulus net charge in the background by tuning pulse duration (1 µs precision via internal clock generator) and calibration current:",
+      "result": "- **Simulated Output Impedance & Compliance (Fig. 3)**: Anodic output impedance ranges from $0.68\\text{ G}\\Omega$ at $1\\text{ mA}$ ($125\\text{ G}\\Omega$ at $128\\text{ µA}$) to $3.6\\text{ T}\\Omega$ at $8\\text{ µA}$; cathodic output impedance ranges from $47.3\\text{ G}\\Omega$ at $-1\\text{ mA}$ ($2.8\\text{ T}\\Omega$ at $-128\\text{ µA}$) to $82.3\\text{ T}\\Omega$ at $-8\\text{ µA}$. Voltage compliance reaches $\\approx 9.5\\text{ V}$ per polarity ($19\\text{ V}$ total at $20\\text{ V}$ supply).",
+      "significance": "- A fully-integrated, 0.18 µm HV CMOS current-mode microstimulator supporting up to 20 V supply and 19 V output voltage compliance with high output impedance (>1 TΩ at 10 µA, >1 GΩ at 1 mA).\n- Dual-mode (low/high current) sub-driver architecture with an 8-bit shared current-DAC per 4-channel cluster, covering 0.5 µA to 2 mA and supporting symmetrical/asymmetrical, biphasic/monophasic, and pulse-train waveforms."
+    },
+    "archetype": {
+      "id": "hv_bcd",
+      "name": "High-Voltage BCD & Output Drivers",
+      "badge": "High-Voltage",
+      "color": "#f59e0b",
+      "description": "High-voltage BCD, DMOS, or stacked CMOS drivers providing >12V to 100V compliance for high-impedance microelectrodes and deep neural tissue."
+    },
+    "technology": "0.18 µm HV CMOS",
+    "voltage_compliance": "9.5 V",
+    "supply_voltage": "10 V/20 V",
+    "max_current": "Low Current Mode: 0.5 µA – 256 µA; High Current Mode: 4 µA – 2 mA",
+    "efficiency": "Not reported",
+    "num_channels": "16",
+    "charge_balancing": "Active (Passive and Active)",
+    "residual_charge_after_charge_balancing": ">140 mV offset",
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Active: 300 µW/Channel; Sleep: <1 µW/Channel",
+    "validation_model": "In-Vivo Biological",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "(a) Illustration of combined electrical microstimulation and recording.(b) Simpliﬁed functional diagram of one stimulation channel. (c) Examples ofstimulation waveforms and patterns used in experiments.",
+        "image": "papers/2016-a-programmable-fully-integrated-microstimulator-for-neural-implants-and-instrumentation/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "(a) Circuit schematics of the proposed microstimulator. (b) Schematics of P-type and N-type ampliﬁers. (c) Micrograph of the prototype chip.",
+        "image": "papers/2016-a-programmable-fully-integrated-microstimulator-for-neural-implants-and-instrumentation/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Simulated output current and output impedance at multiple loadingconditions. A stimulator with a high output impedance and high voltagecompliance is preferred in experiments.",
+        "image": "papers/2016-a-programmable-fully-integrated-microstimulator-for-neural-implants-and-instrumentation/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "System operation.",
+        "image": "papers/2016-a-programmable-fully-integrated-microstimulator-for-neural-implants-and-instrumentation/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Benchtop measurement results with a simple electrode model.Measured (a) output current and (b) electrode voltage with different loadingconditions. (c) Electrode voltage when supplied with a train of stimuli. Withoutac...",
+        "image": "papers/2016-a-programmable-fully-integrated-microstimulator-for-neural-implants-and-instrumentation/figures/figure_05.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Microelectrode arrays (MEA) used in experiments.",
+        "image": "papers/2016-a-programmable-fully-integrated-microstimulator-for-neural-implants-and-instrumentation/figures/figure_06.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "(a) Sorted spike clusters from one experiment session. (b) Estimatedﬁring rate of a spike cluster. (c, d) Average ﬁring rates of two distinct clustersbefore, during, and after stimulation.",
+        "image": "papers/2016-a-programmable-fully-integrated-microstimulator-for-neural-implants-and-instrumentation/figures/figure_08.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "(a) Recorded neural signals under electrical microstimulation. (b) Azoom-in view that shows a stimulation artifact and neural spikes superimposedin the same data sequence.",
+        "image": "papers/2016-a-programmable-fully-integrated-microstimulator-for-neural-implants-and-instrumentation/figures/figure_07.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": "I",
+        "caption": "SPECIFICATIONS SUMMARY",
+        "image": "papers/2016-a-programmable-fully-integrated-microstimulator-for-neural-implants-and-instrumentation/tables/table_01.png",
+        "md_file": "papers/2016-a-programmable-fully-integrated-microstimulator-for-neural-implants-and-instrumentation/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2016-a-programmable-fully-integrated-microstimulator-for-neural-implants-and-instrumentation/analysis.md",
+    "paper_md_path": "papers/2016-a-programmable-fully-integrated-microstimulator-for-neural-implants-and-instrumentation/paper.md",
+    "pdf_path": "papers/2016-a-programmable-fully-integrated-microstimulator-for-neural-implants-and-instrumentation/paper.pdf"
+  },
+  {
+    "slug": "2016-an-implantable-stimulator-with-safety-sensors-in-standard-cmos-process-for-active-books",
+    "title": "An Implantable Stimulator With Safety Sensors in Standard CMOS Process for Active Books",
+    "authors": "Xiao Liu, Virgilio Valente, Zhulin Zong, Dai Jiang, Nick Donaldson, Andreas Demosthenous",
+    "affiliations": "Dept. of Electronic and Electrical Engineering, University College London (UCL), London WC1E 7JE, U.K. (X. Liu, V. Valente, D. Jiang, A. Demosthenous); University of Electronic Science and Technology of China (UESTC), Chengdu 611731, China (Z. Zong); Dept. of Medical Physics and Bioengineering, UCL, London WC1E 6BT, U.K. (N. Donaldson)",
+    "publication": "IEEE Sensors Journal",
+    "year": 2016,
+    "doi": "10.1109/JSEN.2016.2577688",
+    "tldr": "- Second-generation implantable neural stimulator IC for the *Active Books* microsystem (interfacing with cauda equina nerve roots for lower-limb restoration in paraplegics), integrating three on-chip safety sensors—humidity, temperature, and peak electrode voltage—without any post-processing steps.\n- Fabricated in XFAB 0.6-μm HV CMOS (`XC06`, `6.2 mm × 4 mm` die, `7.5–18 V` supply), generating `1 mA`, `4 mA`, or `8 mA` cathode stimulus currents (`2 μs–1.07 ms` pulse width) across 4 tripoles over a 5-wire cable.\n- The capacitive humidity sensor uses Metal 3 interdigitated electrodes placed directly on top of the digital circuits (`2 × 2 mm²` overlapping `1.9 × 1.9 mm²` logic, zero extra die area), achieving `5 Hz/%RH` (`0.04%/%RH` normalized) over `20–90%RH` and `<0.1%` frequency drift over 14 days at `32%RH` / `37 °C`.\n- The temperature sensor subtracts a temperature-independent current ($I_{\\text{stable}}$) from a PTAT current ($I_{\\text{ptat}}$) to span the full ADC dynamic range, achieving `0.12 °C` resolution (`0.4%` nonlinearity) over `20–90 °C`.\n- A 3-bit flash ADC with bubble boundary detector samples any of the 8 anodes or $V_{\\text{DDA}}$ during the last `2 μs` of stimulation, enabling closed-loop $V_{\\text{DDA}}$ adjustment at the central hub to minimize heat dissipation and detect electrode saturation.",
+    "structured_digest": {
+      "problem": "Implantable neural stimulators operate inside corrosive biological fluid and close to sensitive neural tissue, creating three critical safety failure modes: (1) hermetic package leaks allow moisture ingress and condensation, causing electrolytic corrosion and short-circuits; (2) high-voltage current-mode stimulation output stages convert excess voltage headroom into heat inside the chip, risking irreversible thermal damage if local tissue rises more than a few degrees above `37 °C`; and (3) mechanical or electrical faults (cable insulation fail...",
+      "method": "The chip connects to an implanted central hub via a 5-wire cable (`VDDA`, `VSS`, `INOUT`, `CLOCK`, `ENABLE`), where `INOUT` is chip-specific and carries bidirectional addressing and modulated sensor data. Up to four *Active Books* (16 tripoles total) are supervised by one hub. After a wake-up sequence, pulse-train commands (`X17`–`X21` pulses on `CLOCK`, Table I) program cathode current (`0, 1, 4, 8 mA`), per-slot anode current ratio (`±20%` in `2%` steps to null impedance-mismatch crosstalk), or sensor readouts.",
+      "result": "- **Stimulation & Crosstalk Nulling:** Verified programmable cathode currents (`0, 1, 4, 8 mA`) and pulse widths (`2 μs–1.07 ms`). On an unbalanced tripolar electrode in saline, programming `Ianode2 = 1.14 × Ianode1` (`+14%`) nulled the anode voltage mismatch and suppressed adjacent-slot fringing crosstalk (Figs. 11–12).",
+      "significance": "- First implantable neural stimulator IC (to the authors' knowledge) that integrates on-chip humidity, temperature, and peak electrode voltage safety sensors alongside multi-channel stimulation circuits in a standard CMOS process.\n- Zero-area-overhead, post-processing-free capacitive humidity sensor implemented by placing Metal 3 interdigitated electrodes directly over Metal 1/2 digital logic and using standard foundry polyimide over unetched passivation."
+    },
+    "archetype": {
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
+    },
+    "technology": "`0.6 µm` HV CMOS",
+    "voltage_compliance": "Bounded by supply (7.5 V)",
+    "supply_voltage": "`7.5 V – 18 V`",
+    "max_current": "`1 mA`, `4 mA` or `8 mA`",
+    "efficiency": "Not reported",
+    "num_channels": "4",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "`6.2 × 4 mm²`",
+    "standby_power": "`245 µW`",
+    "validation_model": "In-Vitro Saline / MEA",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Concept diagram of the Active Book (cross-sectional view) with itsembedded stimulator chip featuring humidity, temperature and voltage sensors.The diagram is not to be scaled.",
+        "image": "papers/2016-an-implantable-stimulator-with-safety-sensors-in-standard-cmos-process-for-active-books/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Functional block diagram of the stimulator chip for Active Books with the sensors highlighted.",
+        "image": "papers/2016-an-implantable-stimulator-with-safety-sensors-in-standard-cmos-process-for-active-books/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Integrated capacitive humidity sensor topologies [cross-section view (ﬁrst row) and top view (second row)] with the sensing layer placed in(a) and (b) between parallel-plate electrodes [22], [25], (c) between lateral...",
+        "image": "papers/2016-an-implantable-stimulator-with-safety-sensors-in-standard-cmos-process-for-active-books/figures/figure_03.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Temperature sensor circuit.",
+        "image": "papers/2016-an-implantable-stimulator-with-safety-sensors-in-standard-cmos-process-for-active-books/figures/figure_05.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Normalized currents Iptat and Ical vs. temperature.",
+        "image": "papers/2016-an-implantable-stimulator-with-safety-sensors-in-standard-cmos-process-for-active-books/figures/figure_06.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Voltage sensor block diagram.",
+        "image": "papers/2016-an-implantable-stimulator-with-safety-sensors-in-standard-cmos-process-for-active-books/figures/figure_07.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "Die photo of the stimulator chip. The marked areas show;1: temperature sensor, 2: voltage sensor, 3: humidity sensor, 4: digital circuits.",
+        "image": "papers/2016-an-implantable-stimulator-with-safety-sensors-in-standard-cmos-process-for-active-books/figures/figure_08.png"
+      },
+      {
+        "figure_number": "10",
+        "caption": "Oscillogram showing change of stimulus current after receivingdigital programming commands (INOUT, CLOCK and ENABLE lines).",
+        "image": "papers/2016-an-implantable-stimulator-with-safety-sensors-in-standard-cmos-process-for-active-books/figures/figure_10.png"
+      },
+      {
+        "figure_number": "9",
+        "caption": "Scanning electron microscope (SEM) image of the stimulator chipin the vicinity of the humidity sensor.",
+        "image": "papers/2016-an-implantable-stimulator-with-safety-sensors-in-standard-cmos-process-for-active-books/figures/figure_09.png"
+      },
+      {
+        "figure_number": "11",
+        "caption": "Measured anode currents (Ianode1, Ianode2) and the correspondingelectrode voltages when driving an unbalanced tripolar book electrode with:(a) Ianode2 = Ianode1 = 0.5 mA and (b) Ianode2 = 1.14Ianode1.",
+        "image": "papers/2016-an-implantable-stimulator-with-safety-sensors-in-standard-cmos-process-for-active-books/figures/figure_11.png"
+      },
+      {
+        "figure_number": "12",
+        "caption": "Stimulation crosstalk caused by electrode impedance mismatch.",
+        "image": "papers/2016-an-implantable-stimulator-with-safety-sensors-in-standard-cmos-process-for-active-books/figures/figure_12.png"
+      },
+      {
+        "figure_number": "14",
+        "caption": "Programming procedure for temperature measurement.",
+        "image": "papers/2016-an-implantable-stimulator-with-safety-sensors-in-standard-cmos-process-for-active-books/figures/figure_14.png"
+      },
+      {
+        "figure_number": "13",
+        "caption": "Meaured temperature sensor signals Iptat, Istable, Ical and Vptat(see Fig. 5) versus temperature.",
+        "image": "papers/2016-an-implantable-stimulator-with-safety-sensors-in-standard-cmos-process-for-active-books/figures/figure_13.png"
+      },
+      {
+        "figure_number": "15",
+        "caption": "Measured temperature sensor performance of ﬁve chips, normalizedgiving zero output at 37 °C.",
+        "image": "papers/2016-an-implantable-stimulator-with-safety-sensors-in-standard-cmos-process-for-active-books/figures/figure_15.png"
+      },
+      {
+        "figure_number": "17",
+        "caption": "Measured stability of humidity sensor output frequency over time(lower plot) at a constant climate chamber humidity and temperature of32%RH and 37°C, respectively (upper lot).",
+        "image": "papers/2016-an-implantable-stimulator-with-safety-sensors-in-standard-cmos-process-for-active-books/figures/figure_17.png"
+      },
+      {
+        "figure_number": "16",
+        "caption": "Measured humidity sensor performance of ﬁve chips, normalizedgiving zero output at 20%RH.",
+        "image": "papers/2016-an-implantable-stimulator-with-safety-sensors-in-standard-cmos-process-for-active-books/figures/figure_16.png"
+      },
+      {
+        "figure_number": "18",
+        "caption": "Programming procedure for humidity measurement.",
+        "image": "papers/2016-an-implantable-stimulator-with-safety-sensors-in-standard-cmos-process-for-active-books/figures/figure_18.png"
+      },
+      {
+        "figure_number": "19",
+        "caption": "Programming procedure for electrode voltage measurement.",
+        "image": "papers/2016-an-implantable-stimulator-with-safety-sensors-in-standard-cmos-process-for-active-books/figures/figure_19.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": "I",
+        "caption": "Summary",
+        "image": "papers/2016-an-implantable-stimulator-with-safety-sensors-in-standard-cmos-process-for-active-books/tables/table_01.png",
+        "md_file": "papers/2016-an-implantable-stimulator-with-safety-sensors-in-standard-cmos-process-for-active-books/tables/table_01.md"
+      },
+      {
+        "table_number": "II",
+        "caption": "Summary",
+        "image": "papers/2016-an-implantable-stimulator-with-safety-sensors-in-standard-cmos-process-for-active-books/tables/table_01.png",
+        "md_file": "papers/2016-an-implantable-stimulator-with-safety-sensors-in-standard-cmos-process-for-active-books/tables/table_01.md"
+      },
+      {
+        "table_number": "III",
+        "caption": "Summary",
+        "image": "papers/2016-an-implantable-stimulator-with-safety-sensors-in-standard-cmos-process-for-active-books/tables/table_01.png",
+        "md_file": "papers/2016-an-implantable-stimulator-with-safety-sensors-in-standard-cmos-process-for-active-books/tables/table_01.md"
+      },
+      {
+        "table_number": "IV",
+        "caption": "STIMULATOR CHIP FEATURES AND MEASURED PERFORMANCE SUMMARY",
+        "image": "papers/2016-an-implantable-stimulator-with-safety-sensors-in-standard-cmos-process-for-active-books/tables/table_01.png",
+        "md_file": "papers/2016-an-implantable-stimulator-with-safety-sensors-in-standard-cmos-process-for-active-books/tables/table_01.md"
+      },
+      {
+        "table_number": "V",
+        "caption": "Summary",
+        "image": "papers/2016-an-implantable-stimulator-with-safety-sensors-in-standard-cmos-process-for-active-books/tables/table_01.png",
+        "md_file": "papers/2016-an-implantable-stimulator-with-safety-sensors-in-standard-cmos-process-for-active-books/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2016-an-implantable-stimulator-with-safety-sensors-in-standard-cmos-process-for-active-books/analysis.md",
+    "paper_md_path": "papers/2016-an-implantable-stimulator-with-safety-sensors-in-standard-cmos-process-for-active-books/paper.md",
+    "pdf_path": "papers/2016-an-implantable-stimulator-with-safety-sensors-in-standard-cmos-process-for-active-books/paper.pdf"
+  },
+  {
+    "slug": "2016-an-integrated-wireless-power-management-and-data-telemetry-ic-for-high-compliance-voltage-electrical-stimulation-applications",
+    "title": "An Integrated Wireless Power Management and Data Telemetry IC for High-Compliance-Voltage Electrical Stimulation Applications",
+    "authors": "Jianming Zhao, Lei Yao, Rui-Feng Xue, Peng Li, Minkyu Je, and Yong Ping Xu",
+    "affiliations": "Institute of Microelectronics (IME), ASTAR, Singapore; National University of Singapore (NUS), Singapore; Philips Research China, Shanghai, China; Inspur Group Company Ltd., Shandong, China; Daegu Gyeongbuk Institute of Science and Technology (DGIST), Daegu, Korea",
+    "publication": "IEEE Transactions on Biomedical Circuits and Systems (TBCAS)",
+    "year": 2016,
+    "doi": "10.1109/TBCAS.2015.2404038",
+    "tldr": "- **Problem:** Wireless high-compliance-voltage neural/muscle stimulators need both a high-voltage (20 V) output-stage supply and low-voltage (1.8 V / 3.3 V) digital/analog supplies without wasting power in LDO headroom, corrupting ASK forward data during rectifier mode switching, or suffering large PFM charge-pump output ripple.\n- **Method:** A 13.56-MHz wireless power management and bidirectional data telemetry IC in 0.18-µm 24-V HV LDMOS CMOS featuring (1) a 2-stage time-division 3-output rectifier using an \"unbalance resonating\" DC-shifting capacitor $C_{\\mathrm{DC}}$, (2) a 4-stage PFM HV charge pump with a 2-clock ($CLKL$ / $CLKH$) ripple-reduction scheme driven by a current-reuse V-to-F converter, and (3) a CDR (Schmitt-trigger clock + ASK envelope detector with watchdog), LSK back-telemetry, and 2-bit power monitor.\n- **Results:** Measured 49% total power efficiency (77% rectifier PE, 82% charge pump PE at 600 µA), 40% charge-pump ripple reduction below 600 µA load, 61.5 kbps forward ASK and 33.3 kbps backward LSK data rates, and verified closed-loop power control across a 5-mm coil link in ~3.5 mm² core area.\n- **Why it matters:** Demonstrates a complete single-chip wireless power + bidirectional telemetry + closed-loop power-control front-end that generates 1.8 V, 3.3 V, and 20 V simultaneously from one secondary coil.",
+    "structured_digest": {
+      "problem": "Wireless high-compliance-voltage neural/muscle stimulators need both a high-voltage (20 V) output-stage supply and low-voltage (1.8 V / 3.3 V) digital/analog supplies without wasting power in LDO headroom, corrupting ASK forward data during rectifier mode switching, or suffering large PFM charge-pump output ripple.",
+      "method": "A 13.56-MHz wireless power management and bidirectional data telemetry IC in 0.18-µm 24-V HV LDMOS CMOS featuring (1) a 2-stage time-division 3-output rectifier using an \"unbalance resonating\" DC-shifting capacitor $C_{\\mathrm{DC}}$, (2) a 4-stage PFM HV charge pump with a 2-clock ($CLKL$ / $CLKH$) ripple-reduction scheme driven by a current-reuse V-to-F converter, and (3) a CDR (Schmitt-trigger clock + ASK envelope detector with watchdog), LSK back-telemetry, and 2-bit power monitor.",
+      "result": "Measured 49% total power efficiency (77% rectifier PE, 82% charge pump PE at 600 µA), 40% charge-pump ripple reduction below 600 µA load, 61.5 kbps forward ASK and 33.3 kbps backward LSK data rates, and verified closed-loop power control across a 5-mm coil link in ~3.5 mm² core area.\n- **Why it matters:** Demonstrates a complete single-chip wireless power + bidirectional telemetry + closed-loop power-control front-end that generates 1.8 V, 3.3 V, and 20 V simultaneously from one secondary coil.",
+      "significance": "- Proposed a 2-stage time-division 3-output rectifier with an unbalance-resonating DC-shifting capacitor $C_{\\mathrm{DC}}$ that supplies 2.3 V, 3.6–3.8 V, and 4.6 V simultaneously while keeping ASK forward telemetry uncorrupted.\n- Proposed a 2-clock PFM ripple-reduction technique for a 4-stage 20-V charge pump using a current-reuse V-to-F converter, reducing output ripple by ~40% below 600 µA without degrading efficiency."
+    },
+    "archetype": {
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
+    },
+    "technology": "0.18 µm CMOS",
+    "voltage_compliance": "Bounded by supply (20 V)",
+    "supply_voltage": "20 V, 3.3 V, 1.8 V",
+    "max_current": "Not reported",
+    "efficiency": "49 %",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "~ 3.5 mm²",
+    "standby_power": "Not reported",
+    "validation_model": "Bench Electrical (Dummy Load)",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Diagram of a wireless implantable stimulator.",
+        "image": "papers/2016-an-integrated-wireless-power-management-and-data-telemetry-ic-for-high-compliance-voltage-electrical-stimulation-applications/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Illustration of power management system architectures to generate bothhigh and low voltage supplies through coupling coils. (a) Architecture in [4], [5].(b) Architecture in [6] and (c) architecture in [7]–[10].",
+        "image": "papers/2016-an-integrated-wireless-power-management-and-data-telemetry-ic-for-high-compliance-voltage-electrical-stimulation-applications/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Functional blocks of the power/data recovery system.",
+        "image": "papers/2016-an-integrated-wireless-power-management-and-data-telemetry-ic-for-high-compliance-voltage-electrical-stimulation-applications/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "(a) Conventional 2-stage rectiﬁer. (b) A 2-stage 3-outputs rectiﬁer based on time division technique. (c) The proposed 2-stage 3-outputs rectiﬁer.(d) Waveforms of the proposed rectiﬁer.",
+        "image": "papers/2016-an-integrated-wireless-power-management-and-data-telemetry-ic-for-high-compliance-voltage-electrical-stimulation-applications/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Illustration of the proposed charge pump ripple reduction method.(a) Conventional single clock. (b) The proposed 2-clocks work principle.",
+        "image": "papers/2016-an-integrated-wireless-power-management-and-data-telemetry-ic-for-high-compliance-voltage-electrical-stimulation-applications/figures/figure_05.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Schematic of the 2-stage rectiﬁer.",
+        "image": "papers/2016-an-integrated-wireless-power-management-and-data-telemetry-ic-for-high-compliance-voltage-electrical-stimulation-applications/figures/figure_06.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Simulation results of the proposed rectiﬁer. (a) Waveforms ofVDC2/VDC3 in the proposed rectiﬁer and Waveform of VDCT in theconventional rectiﬁer. (b) Power comparison of the proposed rectiﬁerwith the conventional one....",
+        "image": "papers/2016-an-integrated-wireless-power-management-and-data-telemetry-ic-for-high-compliance-voltage-electrical-stimulation-applications/figures/figure_07.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "Block diagram of the HV charge pump.",
+        "image": "papers/2016-an-integrated-wireless-power-management-and-data-telemetry-ic-for-high-compliance-voltage-electrical-stimulation-applications/figures/figure_08.png"
+      },
+      {
+        "figure_number": "10",
+        "caption": "Schematic of the current-reuse V-to-F converter.",
+        "image": "papers/2016-an-integrated-wireless-power-management-and-data-telemetry-ic-for-high-compliance-voltage-electrical-stimulation-applications/figures/figure_10.png"
+      },
+      {
+        "figure_number": "9",
+        "caption": "Core circuit of the 20 V charge pump.",
+        "image": "papers/2016-an-integrated-wireless-power-management-and-data-telemetry-ic-for-high-compliance-voltage-electrical-stimulation-applications/figures/figure_09.png"
+      },
+      {
+        "figure_number": "14",
+        "caption": "(a) Die photo of the power/data recovery module. (b) Measurementsetup.",
+        "image": "papers/2016-an-integrated-wireless-power-management-and-data-telemetry-ic-for-high-compliance-voltage-electrical-stimulation-applications/figures/figure_14.png"
+      },
+      {
+        "figure_number": "11",
+        "caption": "Simulation results of the charge pump 2-clocks ripple reduction.",
+        "image": "papers/2016-an-integrated-wireless-power-management-and-data-telemetry-ic-for-high-compliance-voltage-electrical-stimulation-applications/figures/figure_11.png"
+      },
+      {
+        "figure_number": "12",
+        "caption": "Schematic of the LDOs.",
+        "image": "papers/2016-an-integrated-wireless-power-management-and-data-telemetry-ic-for-high-compliance-voltage-electrical-stimulation-applications/figures/figure_12.png"
+      },
+      {
+        "figure_number": "13",
+        "caption": "Schematic of CDR. (a) Clock recovery circuit. (b) ASK data recoverycircuit.",
+        "image": "papers/2016-an-integrated-wireless-power-management-and-data-telemetry-ic-for-high-compliance-voltage-electrical-stimulation-applications/figures/figure_13.png"
+      },
+      {
+        "figure_number": "16",
+        "caption": "Measurement results of the proposed rectiﬁer: SYS NEW andSYS CON are the overall power efﬁciencies, from signal generator to theoutput of the proposed and the conventional rectiﬁers, respectively. WLT NEWand WLT CON a...",
+        "image": "papers/2016-an-integrated-wireless-power-management-and-data-telemetry-ic-for-high-compliance-voltage-electrical-stimulation-applications/figures/figure_16.png"
+      },
+      {
+        "figure_number": "15",
+        "caption": "Measured waveforms at inputs and outputs of the proposed 2-stagerectiﬁer in different modes. (a) Inputs to the rectiﬁer. (b) Inputandoutputs (VDC2 and VDC3) of the rectiﬁer.",
+        "image": "papers/2016-an-integrated-wireless-power-management-and-data-telemetry-ic-for-high-compliance-voltage-electrical-stimulation-applications/figures/figure_15.png"
+      },
+      {
+        "figure_number": "17",
+        "caption": "Measurement results of the 20 V charge pump. (a) With high frequencyclock for ripple reduction. (b) Without high frequency clock for ripple reduction.",
+        "image": "papers/2016-an-integrated-wireless-power-management-and-data-telemetry-ic-for-high-compliance-voltage-electrical-stimulation-applications/figures/figure_17.png"
+      },
+      {
+        "figure_number": "20",
+        "caption": "Measurement results of the bidirectional data link. (a) Forward datalink, DATA is the data recovered by CDR. (b) Zoomed-in view of (a). (c) Furtherzoomed-in view of (b). (d) Backward data link. DATA in is the data fee...",
+        "image": "papers/2016-an-integrated-wireless-power-management-and-data-telemetry-ic-for-high-compliance-voltage-electrical-stimulation-applications/figures/figure_20.png"
+      },
+      {
+        "figure_number": "18",
+        "caption": "Measurement results of (a) charge pump output ripple and (b) thecharge pump power efﬁciency versus load current.",
+        "image": "papers/2016-an-integrated-wireless-power-management-and-data-telemetry-ic-for-high-compliance-voltage-electrical-stimulation-applications/figures/figure_18.png"
+      },
+      {
+        "figure_number": "21",
+        "caption": "Measurement results of the closed-loop power control. POW contrcontrols supply voltage of external class-E ampliﬁer. DATA in and DATA recare the data fed into LSK modulator and the data recovered by an external datare...",
+        "image": "papers/2016-an-integrated-wireless-power-management-and-data-telemetry-ic-for-high-compliance-voltage-electrical-stimulation-applications/figures/figure_21.png"
+      },
+      {
+        "figure_number": "19",
+        "caption": "Measurement results of startup of the power unit and power monitor.(a) Waveforms of the power unit startup. (b) Waveforms of the power monitormeasurement.",
+        "image": "papers/2016-an-integrated-wireless-power-management-and-data-telemetry-ic-for-high-compliance-voltage-electrical-stimulation-applications/figures/figure_19.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": "I",
+        "caption": "SYSTEM PARAMETERS",
+        "image": "papers/2016-an-integrated-wireless-power-management-and-data-telemetry-ic-for-high-compliance-voltage-electrical-stimulation-applications/tables/table_01.png",
+        "md_file": "papers/2016-an-integrated-wireless-power-management-and-data-telemetry-ic-for-high-compliance-voltage-electrical-stimulation-applications/tables/table_01.md"
+      },
+      {
+        "table_number": "II",
+        "caption": "COMPARISON WITH PREVIOUS WORKS",
+        "image": "papers/2016-an-integrated-wireless-power-management-and-data-telemetry-ic-for-high-compliance-voltage-electrical-stimulation-applications/tables/table_01.png",
+        "md_file": "papers/2016-an-integrated-wireless-power-management-and-data-telemetry-ic-for-high-compliance-voltage-electrical-stimulation-applications/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2016-an-integrated-wireless-power-management-and-data-telemetry-ic-for-high-compliance-voltage-electrical-stimulation-applications/analysis.md",
+    "paper_md_path": "papers/2016-an-integrated-wireless-power-management-and-data-telemetry-ic-for-high-compliance-voltage-electrical-stimulation-applications/paper.md",
+    "pdf_path": "papers/2016-an-integrated-wireless-power-management-and-data-telemetry-ic-for-high-compliance-voltage-electrical-stimulation-applications/paper.pdf"
   },
   {
     "slug": "2016-battery-less-tri-band-radio-neuro-monitor-and-responsive-neurostimulator-for-diagnostics-and-treatment-of-neurological-disorders",
