@@ -555,6 +555,20 @@ function renderUnifiedFomCell(c) {
   return `<span title="Lower is better (tier: ${res.tier})">${valStr}</span> <span class="tag-neo ${badgeColor}" style="font-size:0.62rem; padding:1px 4px;">${res.tier}</span>`;
 }
 
+function getNsBenchArchColor(archId) {
+  switch (archId) {
+    case 'ccs': return '#ffc83e';
+    case 'dvs': return '#b7df69';
+    case 'hv_bcd': return '#f38469';
+    case 'vcs': return '#3b82f6';
+    case 'qcs': return '#8275e8';
+    case 'modular':
+    case 'high_density': return '#a855f7';
+    case 'closed_loop': return '#2563eb';
+    default: return '#ffc83e';
+  }
+}
+
 function renderFomTrendChart() {
   const el = document.getElementById('fom-trend-chart');
   const statsEl = document.getElementById('fom-trend-stats');
@@ -567,31 +581,150 @@ function renderFomTrendChart() {
       pts.push({ y, score: f.score, tier: f.tier, arch: c.archetype ? c.archetype.id : 'ccs' });
     }
   });
-  if (statsEl) statsEl.textContent = `${pts.length} circuits scored (NS/SDS/ED)`;
-  if (pts.length === 0) { el.innerHTML = ''; return; }
+  if (statsEl) statsEl.textContent = `${pts.length} FoM-scored | ${allData.length} total circuits`;
+  if (pts.length > 0) {
+    const W = 460, H = 165, padL = 46, padR = 12, padT = 12, padB = 24;
+    const minY = 2005, maxY = 2026;
+    const logs = pts.map(p => Math.log10(p.score));
+    const minL = Math.floor(Math.min(...logs)) - 0.3;
+    const maxL = Math.ceil(Math.max(...logs)) + 0.3;
+    const xOf = y => padL + ((y - minY) / (maxY - minY)) * (W - padL - padR);
+    const yOf = l => padT + ((maxL - l) / (maxL - minL)) * (H - padT - padB);
 
-  const W = 820, H = 170, padL = 52, padR = 16, padT = 14, padB = 26;
-  const minY = 2005, maxY = 2026;
-  const logs = pts.map(p => Math.log10(p.score));
-  const minL = Math.floor(Math.min(...logs)) - 0.3;
-  const maxL = Math.ceil(Math.max(...logs)) + 0.3;
-  const xOf = y => padL + ((y - minY) / (maxY - minY)) * (W - padL - padR);
-  const yOf = l => padT + ((maxL - l) / (maxL - minL)) * (H - padT - padB);
+    let svg = `<svg viewBox="0 0 ${W} ${H}" style="width:100%; height:auto; display:block;">`;
+    for (let l = Math.ceil(minL); l <= Math.floor(maxL); l += 2) {
+      const yy = yOf(l);
+      svg += `<line x1="${padL}" y1="${yy}" x2="${W - padR}" y2="${yy}" stroke="#e2e8f0" stroke-dasharray="3,3"/>`;
+      svg += `<text x="${padL - 5}" y="${yy + 3}" text-anchor="end" font-size="8.5" fill="#151b20">1e${l}</text>`;
+    }
+    for (let y = 2005; y <= 2025; y += 5) {
+      svg += `<text x="${xOf(y)}" y="${H - 7}" text-anchor="middle" font-size="8.5" fill="#151b20">${y}</text>`;
+    }
+    pts.forEach(p => {
+      const cx = xOf(p.y).toFixed(1), cy = yOf(Math.log10(p.score)).toFixed(1);
+      svg += `<circle cx="${cx}" cy="${cy}" r="3.2" fill="${getNsBenchArchColor(p.arch)}" fill-opacity="0.82" stroke="#151b20" stroke-width="0.6"/>`;
+    });
+    svg += `</svg>`;
+    el.innerHTML = svg;
+  }
+  renderTechScalingChart();
+  renderEffCompChart();
+  renderChAreaChart();
+}
 
-  let svg = `<svg viewBox="0 0 ${W} ${H}" style="width:100%; max-width:${W}px; height:auto; display:block;">`;
-  for (let l = Math.ceil(minL); l <= Math.floor(maxL); l += 2) {
-    const yy = yOf(l);
+function renderTechScalingChart() {
+  const el = document.getElementById('tech-scaling-chart');
+  if (!el) return;
+  const eras = [
+    { label: '2005-10', min: 2005, max: 2010 },
+    { label: '2011-15', min: 2011, max: 2015 },
+    { label: '2016-20', min: 2016, max: 2020 },
+    { label: '2021-26', min: 2021, max: 2026 }
+  ];
+  const cats = [
+    { key: 'disc', label: 'Discrete', color: '#94a3b8' },
+    { key: 'mat', label: '>=350nm', color: '#ffc83e' },
+    { key: 'std', label: '90-180nm', color: '#3b82f6' },
+    { key: 'adv', label: '<=65nm', color: '#b7df69' },
+    { key: 'hv', label: 'HV BCD', color: '#f38469' }
+  ];
+  const counts = eras.map(() => ({ disc: 0, mat: 0, std: 0, adv: 0, hv: 0, tot: 0 }));
+  allData.forEach(c => {
+    const y = parseInt(c.year, 10);
+    const ei = eras.findIndex(er => y >= er.min && y <= er.max);
+    if (ei < 0) return;
+    const s = String(c.technology || '').toLowerCase();
+    let k = 'mat';
+    if (/discrete|pcb|fpga|board/.test(s)) k = 'disc';
+    else if (/bcd|hv|high-voltage|dmos|ldmos|soi/.test(s)) k = 'hv';
+    else if (/22\s*nm|28\s*nm|40\s*nm|45\s*nm|55\s*nm|65\s*nm/.test(s)) k = 'adv';
+    else if (/90\s*nm|130\s*nm|180\s*nm|0\.13|0\.18/.test(s)) k = 'std';
+    counts[ei][k] += 1;
+    counts[ei].tot += 1;
+  });
+
+  const W = 460, H = 165, padL = 36, padR = 12, padT = 16, padB = 26;
+  const plotW = W - padL - padR, plotH = H - padT - padB;
+  let svg = `<svg viewBox="0 0 ${W} ${H}" style="width:100%; height:auto; display:block;">`;
+  eras.forEach((er, i) => {
+    const bw = 48, cx = padL + (i + 0.5) * (plotW / eras.length), x0 = cx - bw / 2;
+    let yCur = padT + plotH;
+    const tot = Math.max(counts[i].tot, 1);
+    cats.forEach(cat => {
+      const pct = (counts[i][cat.key] / tot) * 100;
+      const bh = (pct / 100) * plotH;
+      if (bh > 0.5) {
+        yCur -= bh;
+        svg += `<rect x="${x0}" y="${yCur.toFixed(1)}" width="${bw}" height="${bh.toFixed(1)}" fill="${cat.color}" stroke="#151b20" stroke-width="0.7"/>`;
+        if (pct >= 12) {
+          svg += `<text x="${cx}" y="${(yCur + bh / 2 + 3).toFixed(1)}" text-anchor="middle" font-size="8" font-weight="bold" fill="#151b20">${pct.toFixed(0)}%</text>`;
+        }
+      }
+    });
+    svg += `<text x="${cx}" y="${padT - 4}" text-anchor="middle" font-size="7.5" fill="#5a6672">n=${counts[i].tot}</text>`;
+    svg += `<text x="${cx}" y="${H - 8}" text-anchor="middle" font-size="8.5" fill="#151b20">${er.label}</text>`;
+  });
+  svg += `</svg>`;
+  el.innerHTML = svg;
+}
+
+function renderEffCompChart() {
+  const el = document.getElementById('eff-comp-chart');
+  if (!el) return;
+  const pts = [];
+  allData.forEach(c => {
+    const eff = parseEfficiencyFrac(c);
+    const vc = parseComplianceV(c);
+    if (eff && vc && vc >= 0.5 && vc <= 120) {
+      pts.push({ vc, eff: eff * 100, arch: c.archetype ? c.archetype.id : 'ccs' });
+    }
+  });
+  const W = 460, H = 165, padL = 38, padR = 12, padT = 12, padB = 24;
+  const xOf = v => padL + ((Math.log10(v) - Math.log10(0.5)) / (Math.log10(120) - Math.log10(0.5))) * (W - padL - padR);
+  const yOf = e => padT + ((100 - e) / 100) * (H - padT - padB);
+  let svg = `<svg viewBox="0 0 ${W} ${H}" style="width:100%; height:auto; display:block;">`;
+  [25, 50, 75, 100].forEach(e => {
+    const yy = yOf(e);
     svg += `<line x1="${padL}" y1="${yy}" x2="${W - padR}" y2="${yy}" stroke="#e2e8f0" stroke-dasharray="3,3"/>`;
-    svg += `<text x="${padL - 6}" y="${yy + 3}" text-anchor="end" font-size="9" fill="#64748b">1e${l}</text>`;
-  }
-  for (let y = 2005; y <= 2025; y += 5) {
-    const xx = xOf(y);
-    svg += `<text x="${xx}" y="${H - 8}" text-anchor="middle" font-size="9" fill="#64748b">${y}</text>`;
-  }
+    svg += `<text x="${padL - 5}" y="${yy + 3}" text-anchor="end" font-size="8.5" fill="#151b20">${e}%</text>`;
+  });
+  [1, 3, 10, 30, 100].forEach(v => {
+    svg += `<text x="${xOf(v).toFixed(1)}" y="${H - 7}" text-anchor="middle" font-size="8.5" fill="#151b20">${v}V</text>`;
+  });
   pts.forEach(p => {
-    const cx = xOf(p.y).toFixed(1), cy = yOf(Math.log10(p.score)).toFixed(1);
-    const col = p.tier === 'NS' ? '#059669' : (p.tier === 'SDS' ? '#0891b2' : '#2563eb');
-    svg += `<circle cx="${cx}" cy="${cy}" r="3.2" fill="${col}" fill-opacity="0.72" stroke="#fff" stroke-width="0.6"/>`;
+    svg += `<circle cx="${xOf(p.vc).toFixed(1)}" cy="${yOf(p.eff).toFixed(1)}" r="3.2" fill="${getNsBenchArchColor(p.arch)}" fill-opacity="0.82" stroke="#151b20" stroke-width="0.6"/>`;
+  });
+  svg += `</svg>`;
+  el.innerHTML = svg;
+}
+
+function renderChAreaChart() {
+  const el = document.getElementById('ch-area-chart');
+  if (!el) return;
+  const pts = [];
+  allData.forEach(c => {
+    const n = parseChannelsForSort(c);
+    const a = parseAreaMm2(c);
+    if (n >= 1 && a && a >= 1e-4 && a <= 100) {
+      pts.push({ a, n, arch: c.archetype ? c.archetype.id : 'ccs' });
+    }
+  });
+  const W = 460, H = 165, padL = 38, padR = 12, padT = 12, padB = 24;
+  const xOf = a => padL + ((Math.log10(a) + 4) / 6) * (W - padL - padR);
+  const yOf = n => padT + ((3.2 - Math.log10(n)) / 3.2) * (H - padT - padB);
+  let svg = `<svg viewBox="0 0 ${W} ${H}" style="width:100%; height:auto; display:block;">`;
+  [1, 10, 100, 1000].forEach(n => {
+    const yy = yOf(n);
+    svg += `<line x1="${padL}" y1="${yy}" x2="${W - padR}" y2="${yy}" stroke="#e2e8f0" stroke-dasharray="3,3"/>`;
+    svg += `<text x="${padL - 5}" y="${yy + 3}" text-anchor="end" font-size="8.5" fill="#151b20">${n}</text>`;
+  });
+  const xRef = xOf(0.05).toFixed(1);
+  svg += `<line x1="${xRef}" y1="${padT}" x2="${xRef}" y2="${H - padB}" stroke="#8275e8" stroke-dasharray="4,3" stroke-width="1.2"/>`;
+  [1e-3, 0.05, 1, 10].forEach(a => {
+    svg += `<text x="${xOf(a).toFixed(1)}" y="${H - 7}" text-anchor="middle" font-size="8.5" fill="#151b20">${a}</text>`;
+  });
+  pts.forEach(p => {
+    svg += `<circle cx="${xOf(p.a).toFixed(1)}" cy="${yOf(p.n).toFixed(1)}" r="3.0" fill="${getNsBenchArchColor(p.arch)}" fill-opacity="0.82" stroke="#151b20" stroke-width="0.6"/>`;
   });
   svg += `</svg>`;
   el.innerHTML = svg;
