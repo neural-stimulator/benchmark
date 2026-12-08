@@ -32345,6 +32345,180 @@
     "pdf_path": "papers/2021-a-power-efficient-time-to-current-stimulator-for-vagal-cardiac-connection-after-heart-transplantation/paper.pdf"
   },
   {
+    "slug": "2021-a-programmable-multichannel-miniature-stimulator-for-electrotactile-feedback-of-neural-hand-prostheses",
+    "title": "A programmable, multichannel, miniature stimulator for electrotactile feedback of neural hand prostheses",
+    "authors": "Han Wang (Student Member, IEEE), Guohong Chai (Member, IEEE), Xinjun Sheng (Member, IEEE), Xiangyang Zhu (Member, IEEE, corresponding author)",
+    "affiliations": "State Key Laboratory of Mechanical System and Vibration, School of Mechanical Engineering, Shanghai Jiao Tong University, 800 Dongchuan Road, Minhang District, Shanghai, 200240, China",
+    "publication": "2021 10th International IEEE/EMBS Conference on Neural Engineering (NER), Virtual Conference, May 4–6, 2021",
+    "year": 2021,
+    "doi": "10.1109/NER49283.2021.9441192",
+    "tldr": "- Problem: Commercial multichannel electrical stimulators are either too bulky to fit inside a prosthetic hand socket (e.g., Master-9, STG400x) or lack fine parameter resolution, high compliance voltage, and sufficient channel count (e.g., RehaMovePro at 0.5 mA resolution, StimJim with 2 channels).\n- Method: A stacked two-board miniature stimulator (35 × 35 × 22 mm³ bare PCBs, 22 g; 40 × 42 × 26 mm³ with shell, 42 g) combining a two-stage boost converter (5 V → 12 V → 80 V), an STM32RCT6 MCU with DMA-driven 12-bit DACs and CAN 2.0B interface, a MOSFET/op-amp voltage-controlled current source (VCCS) in an H-bridge, and 8 photoMOS relays for 6-channel time-division multiplexing (TDM).\n- Results: Delivers 0 to ±10 mA (0.1 mA resolution, <1.5% error on 1 kΩ and 5 kΩ loads) at 80 V compliance, 10 μs time resolution, 50–450 μs pulse width, 1–1000 Hz single-channel (1–160 Hz 6-channel) frequency, and 5 kHz DMA arbitrary waveforms; achieved 87.2% (range 80.0%–93.3%) average discrimination accuracy across 4 electrotactile sensations in 6 healthy subjects.\n- Why it matters: Provides a compact, socket-integrable, and wearable closed-loop electrotactile feedback hardware platform compatible with prosthetic CAN buses and offline armband operation.",
+    "structured_digest": {
+      "problem": "Commercial multichannel electrical stimulators are either too bulky to fit inside a prosthetic hand socket (e.g., Master-9, STG400x) or lack fine parameter resolution, high compliance voltage, and sufficient channel count (e.g., RehaMovePro at 0.5 mA resolution, StimJim with 2 channels).",
+      "method": "A stacked two-board miniature stimulator (35 × 35 × 22 mm³ bare PCBs, 22 g; 40 × 42 × 26 mm³ with shell, 42 g) combining a two-stage boost converter (5 V → 12 V → 80 V), an STM32RCT6 MCU with DMA-driven 12-bit DACs and CAN 2.0B interface, a MOSFET/op-amp voltage-controlled current source (VCCS) in an H-bridge, and 8 photoMOS relays for 6-channel time-division multiplexing (TDM).",
+      "result": "Delivers 0 to ±10 mA (0.1 mA resolution, <1.5% error on 1 kΩ and 5 kΩ loads) at 80 V compliance, 10 μs time resolution, 50–450 μs pulse width, 1–1000 Hz single-channel (1–160 Hz 6-channel) frequency, and 5 kHz DMA arbitrary waveforms; achieved 87.2% (range 80.0%–93.3%) average discrimination accuracy across 4 electrotactile sensations in 6 healthy subjects.\n- Why it matters: Provides a compact, socket-integrable, and wearable closed-loop electrotactile feedback hardware platform compatible with prosthetic CAN buses and offline armband operation.",
+      "significance": "- Designed and fabricated a miniature (35 × 35 × 22 mm³, 22 g bare; 40 × 42 × 26 mm³, 42 g with shell), battery/5 V-powered, 6-channel programmable electrotactile stimulator suitable for prosthetic socket integration and wearable armband use.\n- Implemented a modular two-board hardware architecture combining a 5 V-to-80 V two-stage boost converter, an STM32+DMA+CAN controller, an H-bridge VCCS, and photoMOS TDM multiplexing to achieve ±10 mA (0.1 mA step), 80 V compliance, 10 μs time resolution, and arbitrary single-channel waveforms."
+    },
+    "archetype": {
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
+    },
+    "technology": "Discrete / Board-Level PCB",
+    "voltage_compliance": "80 V",
+    "supply_voltage": "Not reported",
+    "max_current": "550 mA",
+    "efficiency": "Not reported",
+    "num_channels": "2",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "Bench Electrical (Dummy Load)",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "System block diagram of the stimulator.",
+        "image": "papers/2021-a-programmable-multichannel-miniature-stimulator-for-electrotactile-feedback-of-neural-hand-prostheses/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "(a) Voltage controlled current source circuit. (b) H-bridge for generating biphasic current output.",
+        "image": "papers/2021-a-programmable-multichannel-miniature-stimulator-for-electrotactile-feedback-of-neural-hand-prostheses/figures/figure_02.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "(a) Size of upper (left) and lower (right) circuit board. (b) Integrated prototype of the system working at offline mode. (c) 6-channel stimulator armband with button-style self-adhesive electrodes (bottom left corner...",
+        "image": "papers/2021-a-programmable-multichannel-miniature-stimulator-for-electrotactile-feedback-of-neural-hand-prostheses/figures/figure_04.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Example sequence diagram for 2-channel time-division multiplexing (T is pulse period).",
+        "image": "papers/2021-a-programmable-multichannel-miniature-stimulator-for-electrotactile-feedback-of-neural-hand-prostheses/figures/figure_03.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "(a) Target current amplitude versus measured current amplitude (test under load resistor of 1 kΩ). (b) Target current amplitude versus measured current amplitude (test under load resistor of 5 kΩ). (c) Example wavefor...",
+        "image": "papers/2021-a-programmable-multichannel-miniature-stimulator-for-electrotactile-feedback-of-neural-hand-prostheses/figures/figure_05.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Overall discrimination accuracy of 4 types of electrotactile sensations on 6 able-bodied subjects. Numbers 1 to 4 represent different electrotactile sensations, respectively.",
+        "image": "papers/2021-a-programmable-multichannel-miniature-stimulator-for-electrotactile-feedback-of-neural-hand-prostheses/figures/figure_06.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": "I",
+        "caption": "PERFORMANCE COMPARISON WITH OTHER STIMULATORS",
+        "image": "papers/2021-a-programmable-multichannel-miniature-stimulator-for-electrotactile-feedback-of-neural-hand-prostheses/tables/table_01.png",
+        "md_file": "papers/2021-a-programmable-multichannel-miniature-stimulator-for-electrotactile-feedback-of-neural-hand-prostheses/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2021-a-programmable-multichannel-miniature-stimulator-for-electrotactile-feedback-of-neural-hand-prostheses/analysis.md",
+    "paper_md_path": "papers/2021-a-programmable-multichannel-miniature-stimulator-for-electrotactile-feedback-of-neural-hand-prostheses/paper.md",
+    "pdf_path": "papers/2021-a-programmable-multichannel-miniature-stimulator-for-electrotactile-feedback-of-neural-hand-prostheses/paper.pdf"
+  },
+  {
+    "slug": "2021-a-robust-multioutput-self-regulated-rectifier-for-wirelessly-powered-biomedical-applications",
+    "title": "A Robust Multioutput Self-Regulated Rectifier for Wirelessly Powered Biomedical Applications",
+    "authors": "Najam ul Hassan, Sung-Wan Hong, and Byunghun Lee (Member, IEEE)",
+    "affiliations": "Najam ul Hassan, Byunghun Lee: Department of Electrical Engineering, Incheon National University, Incheon 22012, South Korea; Sung-Wan Hong: Department of Electronics Engineering, Sookmyung Women's University, Seoul 04310, South Korea",
+    "publication": "IEEE Transactions on Industrial Electronics",
+    "year": 2021,
+    "doi": "10.1109/TIE.2020.2988226",
+    "tldr": "- **Problem:** Wirelessly powered implantable neural stimulators need dual high-voltage (HV) rails ($\\pm 14\\text{ V}$) for charge-balanced biphasic stimulation and a low-voltage (LV) rail ($2.1\\text{ V}$) for readout/digital circuits, but prior multioutput WPT systems rely on switching DC/DC converters, Zener/shunt clamps, or closed-loop data telemetry that add switching noise, lower efficiency, or require custom ASICs.\n- **Method:** A switching-free, self-regulated multioutput rectifier using a single resonant capacitor $C_{RX}$ shared across a series-resonant full-wave LV rectifier ($2.1\\text{ V}$) and two parallel-resonant half-wave HV rectifiers ($\\pm 14\\text{ V}$), regulated via MOSFET threshold voltages ($V_{\\text{th}}$) and resistor dividers ($R_1$–$R_6$).\n- **Key results:** Implemented entirely with COTS components ($273\\text{ mm}^2$ PCB area, $6.78\\text{ MHz}$ carrier), achieving $\\le 1\\%$ LV variation ($R_L = 50\\text{–}200\\ \\Omega$), $\\le 3.5\\%$ HV variation ($R_{L1} = 1\\text{–}7.5\\text{ k}\\Omega$), zero LV/HV cross-regulation, $61.7\\%$ rectifier PCE, and stable regulation across coupling $k = 8.4\\%\\text{–}12.1\\%$.\n- **Significance:** First reported switching-free, telemetry-free WPT rectifier to simultaneously self-regulate three independent outputs ($+14\\text{ V}$, $-14\\text{ V}$, and $2.1\\text{ V}$) from a single secondary coil and single resonant capacitor.",
+    "structured_digest": {
+      "problem": "Wirelessly powered implantable neural stimulators need dual high-voltage (HV) rails ($\\pm 14\\text{ V}$) for charge-balanced biphasic stimulation and a low-voltage (LV) rail ($2.1\\text{ V}$) for readout/digital circuits, but prior multioutput WPT systems rely on switching DC/DC converters, Zener/shunt clamps, or closed-loop data telemetry that add switching noise, lower efficiency, or require custom ASICs.",
+      "method": "A switching-free, self-regulated multioutput rectifier using a single resonant capacitor $C_{RX}$ shared across a series-resonant full-wave LV rectifier ($2.1\\text{ V}$) and two parallel-resonant half-wave HV rectifiers ($\\pm 14\\text{ V}$), regulated via MOSFET threshold voltages ($V_{\\text{th}}$) and resistor dividers ($R_1$–$R_6$).\n- **Key results:** Implemented entirely with COTS components ($273\\text{ mm}^2$ PCB area, $6.78\\text{ MHz}$ carrier), achieving $\\le 1\\%$ LV variation ($R_L = 50\\text{–}200\\ \\Omega$), $\\le 3.5\\%$ HV variation ($R_{L1} = 1\\text{–}7.5\\text{ k}\\Omega$), zero LV/HV cross-regulation, $61.7\\%$ rectifier PCE, and stable regulation across coupling $k = 8.4\\%\\text{–}12.1\\%$.",
+      "significance": "First reported switching-free, telemetry-free WPT rectifier to simultaneously self-regulate three independent outputs ($+14\\text{ V}$, $-14\\text{ V}$, and $2.1\\text{ V}$) from a single secondary coil and single resonant capacitor.",
+      "result": "- **Voltage regulation under load variation:** Across $R_{L1} = 1\\text{–}7.5\\text{ k}\\Omega$, $V_{\\text{High}+\\text{ve}}$ and $V_{\\text{High}-\\text{ve}}$ stay within $3.5\\%$ of $\\pm 14\\text{ V}$ (slight rise above $6\\text{ k}\\Omega$ under constant input power), while $V_{\\text{Low}}$ remains constant with **zero cross-regulation**. Under an abrupt LV load step ($200\\ \\Omega \\to 50\\ \\Omega$, $I_{RL}$ jumping $10\\text{ mA} \\to 40\\text{ mA}$), $V_{\\text{Low}}$ varies by only $1\\%$ from $2.1\\text{ V}$."
+    },
+    "archetype": {
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
+    },
+    "technology": "0.35 µm CMOS",
+    "voltage_compliance": "Bounded by supply (2.1 V)",
+    "supply_voltage": "2.1 V/+14 V/-14 V",
+    "max_current": "Not reported",
+    "efficiency": "61 %",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "Bench Electrical (Dummy Load)",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Biphasic stimulation patterns in IMDs.",
+        "image": "papers/2021-a-robust-multioutput-self-regulated-rectifier-for-wirelessly-powered-biomedical-applications/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Examples of wireless power system to generate multiple volt-ages using (a) HV rectiﬁer + dc/dc converter [12], (b) HV and LV recti-ﬁers + LDOs [13], and (c) multistage rectiﬁers and charge pump [15].",
+        "image": "papers/2021-a-robust-multioutput-self-regulated-rectifier-for-wirelessly-powered-biomedical-applications/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Schematic diagram of the proposed WPT system.",
+        "image": "papers/2021-a-robust-multioutput-self-regulated-rectifier-for-wirelessly-powered-biomedical-applications/figures/figure_03.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Equivalentcircuitsofthreeoperationalstages(1–3).(a) Stage 1. (b) Stage 2. (c) Stage 3.",
+        "image": "papers/2021-a-robust-multioutput-self-regulated-rectifier-for-wirelessly-powered-biomedical-applications/figures/figure_05.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Conceptual waveforms of the proposed circuit.",
+        "image": "papers/2021-a-robust-multioutput-self-regulated-rectifier-for-wirelessly-powered-biomedical-applications/figures/figure_04.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "(a) Load and (b) coupling coefﬁcient variations.",
+        "image": "papers/2021-a-robust-multioutput-self-regulated-rectifier-for-wirelessly-powered-biomedical-applications/figures/figure_06.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "Power loss with different load and different coupling coefﬁcient.(a) Load variations. (b) Coupling coefﬁcient variations.",
+        "image": "papers/2021-a-robust-multioutput-self-regulated-rectifier-for-wirelessly-powered-biomedical-applications/figures/figure_08.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Load transient waveforms for (a) RL = 200–50 Ω and (b) RL1= 3–5.1 kΩ.",
+        "image": "papers/2021-a-robust-multioutput-self-regulated-rectifier-for-wirelessly-powered-biomedical-applications/figures/figure_07.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": "I",
+        "caption": "KEY COMPONENTS LIST",
+        "image": "papers/2021-a-robust-multioutput-self-regulated-rectifier-for-wirelessly-powered-biomedical-applications/tables/table_01.png",
+        "md_file": "papers/2021-a-robust-multioutput-self-regulated-rectifier-for-wirelessly-powered-biomedical-applications/tables/table_01.md"
+      },
+      {
+        "table_number": "II",
+        "caption": "COMPARISON WITH PREVIOUS WORKS",
+        "image": "papers/2021-a-robust-multioutput-self-regulated-rectifier-for-wirelessly-powered-biomedical-applications/tables/table_01.png",
+        "md_file": "papers/2021-a-robust-multioutput-self-regulated-rectifier-for-wirelessly-powered-biomedical-applications/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2021-a-robust-multioutput-self-regulated-rectifier-for-wirelessly-powered-biomedical-applications/analysis.md",
+    "paper_md_path": "papers/2021-a-robust-multioutput-self-regulated-rectifier-for-wirelessly-powered-biomedical-applications/paper.md",
+    "pdf_path": "papers/2021-a-robust-multioutput-self-regulated-rectifier-for-wirelessly-powered-biomedical-applications/paper.pdf"
+  },
+  {
     "slug": "2021-a-somatosensory-feedback-system-in-180nm-cmos",
     "title": "A Somatosensory Feedback System in 180nm CMOS",
     "authors": "Han Hao, Hangxing Liu, Jan Van der Spiegel, Firooz Aflatouni",
@@ -32427,6 +32601,215 @@
     "analysis_path": "papers/2021-a-somatosensory-feedback-system-in-180nm-cmos/analysis.md",
     "paper_md_path": "papers/2021-a-somatosensory-feedback-system-in-180nm-cmos/paper.md",
     "pdf_path": "papers/2021-a-somatosensory-feedback-system-in-180nm-cmos/paper.pdf"
+  },
+  {
+    "slug": "2021-a-temperature-aware-fully-wireless-mm-scale-optically-enhanced-optogenetic-neuro-stimulator",
+    "title": "A Temperature-Aware Fully-Wireless mm-Scale Optically-Enhanced Optogenetic Neuro-Stimulator",
+    "authors": "Tayebeh Yousefi, Ksenia Timonina, Georg Zoidl, Hossein Kassiri",
+    "affiliations": "1. Department of Electrical Engineering and Computer Science, York University, Canada (T. Yousefi, H. Kassiri); 2. Department of Biology, York University, Canada (K. Timonina, G. Zoidl)",
+    "publication": "2021 IEEE Biomedical Circuits and Systems Conference (BioCAS)",
+    "year": 2021,
+    "doi": "10.1109/BIOCAS49922.2021.9644947",
+    "tldr": "- Problem: Fully-implantable mm-scale optogenetic stimulators suffer from (1) high power consumption and tissue heating due to large LED supply headroom and divergent µLED emission, and (2) severe LED current nonlinearity when powered by a discharging storage capacitor over a weakly-coupled inductive link.\n- Method: Presents a 130 nm CMOS 6 mm² (2 mm × 3 mm) inductively-powered SoC integrating 4 optical stimulation channels with a dual-OTA current amplifier (150 mV headroom, constant 850 A/A gain across 0.1–10 mA), inkjet-printed InkEpo µlenses (30× irradiance improvement), an off-chip thermistor temperature readout (0.1 °C resolution, 1 ms conversion), 1 LFP recording channel (8-bit SAR ADC), and ASK/LSK bidirectional wireless telemetry.\n- Main result: Maintains constant LED current down to triode operation under 3.3 V supply droop, achieves <0.12 °C temperature readout error over 0–50 °C, demonstrates 20 kbps LSK uplink and ASK downlink, and validates simultaneous optical stimulation, LFP recording, and calcium imaging in vitro in hChR2(H134R)-mCherry transfected mouse Neuro2a cells.\n- Why it matters: Enables safe, closed-loop, freely-distributed mm-scale wireless optogenetic implants at a 3.3 V LED supply (vs. 5 V in prior inductive implants) with thermal shutoff protection.",
+    "structured_digest": {
+      "problem": "Fully-implantable mm-scale optogenetic stimulators suffer from (1) high power consumption and tissue heating due to large LED supply headroom and divergent µLED emission, and (2) severe LED current nonlinearity when powered by a discharging storage capacitor over a weakly-coupled inductive link.",
+      "method": "Presents a 130 nm CMOS 6 mm² (2 mm × 3 mm) inductively-powered SoC integrating 4 optical stimulation channels with a dual-OTA current amplifier (150 mV headroom, constant 850 A/A gain across 0.1–10 mA), inkjet-printed InkEpo µlenses (30× irradiance improvement), an off-chip thermistor temperature readout (0.1 °C resolution, 1 ms conversion), 1 LFP recording channel (8-bit SAR ADC), and ASK/LSK bidirectional wireless telemetry.",
+      "result": "Maintains constant LED current down to triode operation under 3.3 V supply droop, achieves <0.12 °C temperature readout error over 0–50 °C, demonstrates 20 kbps LSK uplink and ASK downlink, and validates simultaneous optical stimulation, LFP recording, and calcium imaging in vitro in hChR2(H134R)-mCherry transfected mouse Neuro2a cells.\n- Why it matters: Enables safe, closed-loop, freely-distributed mm-scale wireless optogenetic implants at a 3.3 V LED supply (vs. 5 V in prior inductive implants) with thermal shutoff protection.",
+      "significance": "- Inductively-powered 4-channel optogenetic neuro-stimulator SoC in 130 nm CMOS ($6\\ \\text{mm}^2$) integrating optical stimulation, LFP recording, temperature monitoring, DSP, and bidirectional ASK/LSK telemetry.\n- Novel dual-OTA µLED current amplifier requiring 150 mV headroom (smallest reported in literature) and maintaining a constant 850 A/A gain across 0.1–10 mA despite storage-capacitor $V_{\\text{DD}}$ droop."
+    },
+    "archetype": {
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
+    },
+    "technology": "0.13µm",
+    "voltage_compliance": "Bounded by supply (3.3 V)",
+    "supply_voltage": "3.3 V",
+    "max_current": "15 mA",
+    "efficiency": "Not reported",
+    "num_channels": "4",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "6mm²",
+    "standby_power": "Not reported",
+    "validation_model": "In-Vitro Saline / MEA",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Envisaged implantation and top-level block diagram ofthe developed mm-scale implantable SoC.",
+        "image": "papers/2021-a-temperature-aware-fully-wireless-mm-scale-optically-enhanced-optogenetic-neuro-stimulator/figures/figure_01.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "proposed integrated temperature sensor readout circuitinterfaced with the off-chip thermistor.",
+        "image": "papers/2021-a-temperature-aware-fully-wireless-mm-scale-optically-enhanced-optogenetic-neuro-stimulator/figures/figure_03.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "The proposed highly-linear µLED driver circuit com-pared with the conventional wide-swing current ampliﬁer interms of required voltage headroom and sensitivity to supplyvoltage variations.",
+        "image": "papers/2021-a-temperature-aware-fully-wireless-mm-scale-optically-enhanced-optogenetic-neuro-stimulator/figures/figure_02.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Experimental measurement results showing the accu-racy of the integrated temperature sensor readout circuit.",
+        "image": "papers/2021-a-temperature-aware-fully-wireless-mm-scale-optically-enhanced-optogenetic-neuro-stimulator/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Experimental measurement results of (a) the downlinkASK transmitter, and (b) uplink LSK receiver.",
+        "image": "papers/2021-a-temperature-aware-fully-wireless-mm-scale-optically-enhanced-optogenetic-neuro-stimulator/figures/figure_05.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "The annotated chip micrograph and performance summary table.",
+        "image": "papers/2021-a-temperature-aware-fully-wireless-mm-scale-optically-enhanced-optogenetic-neuro-stimulator/figures/figure_06.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "In-vitro measurement results for optical stimula-tion and calcium imaging. (Mann-Whitney U signiﬁcance,****p<0.0001, ***p<0.001, **p<0.01, *p<0.05, NS=notsigniﬁcant.)",
+        "image": "papers/2021-a-temperature-aware-fully-wireless-mm-scale-optically-enhanced-optogenetic-neuro-stimulator/figures/figure_07.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "In-vitro measurement results for simultaneous electricalrecording and optical stimulation.",
+        "image": "papers/2021-a-temperature-aware-fully-wireless-mm-scale-optically-enhanced-optogenetic-neuro-stimulator/figures/figure_08.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2021-a-temperature-aware-fully-wireless-mm-scale-optically-enhanced-optogenetic-neuro-stimulator/analysis.md",
+    "paper_md_path": "papers/2021-a-temperature-aware-fully-wireless-mm-scale-optically-enhanced-optogenetic-neuro-stimulator/paper.md",
+    "pdf_path": "papers/2021-a-temperature-aware-fully-wireless-mm-scale-optically-enhanced-optogenetic-neuro-stimulator/paper.pdf"
+  },
+  {
+    "slug": "2021-a-thresholding-free-state-detection-approach-for-home-appliance-control-using-p300-based-bci",
+    "title": "A Thresholding-Free State Detection Approach for Home Appliance Control Using P300-Based BCI",
+    "authors": "Praveen Kumar Shukla, Rahul Kumar Chaurasiya, Shrish Verma, and G. R. Sinha",
+    "affiliations": "Praveen Kumar Shukla, Shrish Verma: Electronics and Communication Engineering Department, National Institute of Technology Raipur, Raipur 492010, India; Rahul Kumar Chaurasiya: Department of Electronics and Communication Engineering, Maulana Azad National Institute of Technology, Bhopal 462003, India; G. R. Sinha: Department of Electronics and Communication Engineering, Myanmar Institute of Information Technology, Mandalay 05053, Myanmar",
+    "publication": "IEEE Sensors Journal",
+    "year": 2021,
+    "doi": "10.1109/JSEN.2021.3078512",
+    "tldr": "- **Problem:** Asynchronous P300-based brain–computer interfaces (BCIs) must distinguish intentional control (IC) from non-control (NC) states, yet most existing methods rely on manually tuned thresholds that are time-consuming to calibrate and degrade over time due to EEG non-stationarity.\n- **Method:** Proposes a thresholding-free two-stage Step-Wise Linear Discriminant Analysis (`SWLDA1` + `SWLDA2`) cascade on a $2 \\times 3$ row–column paradigm (RCP) home-appliance speller (TV, mobile, door, fan, light bulb, electric heater), coupled with an Arduino UNO + HC-05 Bluetooth relay module for real-time ON/OFF appliance control.\n- **Results:** Evaluated on 14 healthy and 9 paralyzed participants: synchronous mode achieved 92.44% (healthy) and 89.33% (paralyzed) accuracy; asynchronous mode achieved 94.28% (healthy, FAR = 0.15/min, RT = 4.01 s) and 92.11% (paralyzed, FAR = 0.162/min, RT = 3.80 s); online hardware control achieved 85.57% (healthy) and 82.44% (paralyzed) accuracy.\n- **Significance:** Demonstrates that cascading two SWLDA classifiers eliminates threshold tuning while outperforming single-classifier SVM, KNN, and ANN baselines (Friedman test $p = 0.01564$) in both healthy and motor-impaired cohorts.",
+    "structured_digest": {
+      "problem": "Asynchronous P300-based brain–computer interfaces (BCIs) must distinguish intentional control (IC) from non-control (NC) states, yet most existing methods rely on manually tuned thresholds that are time-consuming to calibrate and degrade over time due to EEG non-stationarity.",
+      "method": "Proposes a thresholding-free two-stage Step-Wise Linear Discriminant Analysis (`SWLDA1` + `SWLDA2`) cascade on a $2 \\times 3$ row–column paradigm (RCP) home-appliance speller (TV, mobile, door, fan, light bulb, electric heater), coupled with an Arduino UNO + HC-05 Bluetooth relay module for real-time ON/OFF appliance control.",
+      "result": "Evaluated on 14 healthy and 9 paralyzed participants: synchronous mode achieved 92.44% (healthy) and 89.33% (paralyzed) accuracy; asynchronous mode achieved 94.28% (healthy, FAR = 0.15/min, RT = 4.01 s) and 92.11% (paralyzed, FAR = 0.162/min, RT = 3.80 s); online hardware control achieved 85.57% (healthy) and 82.44% (paralyzed) accuracy.",
+      "significance": "Demonstrates that cascading two SWLDA classifiers eliminates threshold tuning while outperforming single-classifier SVM, KNN, and ANN baselines (Friedman test $p = 0.01564$) in both healthy and motor-impaired cohorts."
+    },
+    "archetype": {
+      "id": "ccs",
+      "name": "Current-Controlled Stimulator (CCS)",
+      "badge": "Current-Mode",
+      "color": "#3b82f6",
+      "description": "Current-DAC or current-source output stages delivering programmable biphasic/monophasic rectangular current pulses with active or passive charge balancing."
+    },
+    "technology": "Discrete / Board-Level PCB",
+    "voltage_compliance": "Not reported",
+    "supply_voltage": "Not reported",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "Bench Electrical",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "2",
+        "caption": "Proposed RCP.",
+        "image": "papers/2021-a-thresholding-free-state-detection-approach-for-home-appliance-control-using-p300-based-bci/figures/figure_02.png"
+      },
+      {
+        "figure_number": "1",
+        "caption": "Block diagram of the P300-based Asynchronous–BCI system.",
+        "image": "papers/2021-a-thresholding-free-state-detection-approach-for-home-appliance-control-using-p300-based-bci/figures/figure_01.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Photograph captured during synchronous mode data recording.",
+        "image": "papers/2021-a-thresholding-free-state-detection-approach-for-home-appliance-control-using-p300-based-bci/figures/figure_03.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Pictorial representation of the asynchronous paradigms.",
+        "image": "papers/2021-a-thresholding-free-state-detection-approach-for-home-appliance-control-using-p300-based-bci/figures/figure_05.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Summary of the synchronous mode session.",
+        "image": "papers/2021-a-thresholding-free-state-detection-approach-for-home-appliance-control-using-p300-based-bci/figures/figure_04.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Summary of asynchronous mode session.",
+        "image": "papers/2021-a-thresholding-free-state-detection-approach-for-home-appliance-control-using-p300-based-bci/figures/figure_06.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Flowchart of the thresholding–free approach.",
+        "image": "papers/2021-a-thresholding-free-state-detection-approach-for-home-appliance-control-using-p300-based-bci/figures/figure_07.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "Result for healthy participants in a synchronous mode.",
+        "image": "papers/2021-a-thresholding-free-state-detection-approach-for-home-appliance-control-using-p300-based-bci/figures/figure_08.png"
+      },
+      {
+        "figure_number": "9",
+        "caption": "Results for paralyzed participants in synchronous mode.",
+        "image": "papers/2021-a-thresholding-free-state-detection-approach-for-home-appliance-control-using-p300-based-bci/figures/figure_09.png"
+      },
+      {
+        "figure_number": "10",
+        "caption": "Asynchronous mode result for healthy people.",
+        "image": "papers/2021-a-thresholding-free-state-detection-approach-for-home-appliance-control-using-p300-based-bci/figures/figure_10.png"
+      },
+      {
+        "figure_number": "11",
+        "caption": "Asynchronous mode result for paralyzed participants.",
+        "image": "papers/2021-a-thresholding-free-state-detection-approach-for-home-appliance-control-using-p300-based-bci/figures/figure_11.png"
+      },
+      {
+        "figure_number": "12",
+        "caption": "Perception of Nemenyi post-hoc test for different classiﬁers.",
+        "image": "papers/2021-a-thresholding-free-state-detection-approach-for-home-appliance-control-using-p300-based-bci/figures/figure_12.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": "I",
+        "caption": "SUMMARY OF RELATED RESEARCH ON STATE DETECTION",
+        "image": "papers/2021-a-thresholding-free-state-detection-approach-for-home-appliance-control-using-p300-based-bci/tables/table_01.png",
+        "md_file": "papers/2021-a-thresholding-free-state-detection-approach-for-home-appliance-control-using-p300-based-bci/tables/table_01.md"
+      },
+      {
+        "table_number": "II",
+        "caption": "PERFORMANCE METRICS",
+        "image": "papers/2021-a-thresholding-free-state-detection-approach-for-home-appliance-control-using-p300-based-bci/tables/table_01.png",
+        "md_file": "papers/2021-a-thresholding-free-state-detection-approach-for-home-appliance-control-using-p300-based-bci/tables/table_01.md"
+      },
+      {
+        "table_number": "III",
+        "caption": "ACCURACY OBTAINED BY DIFFERENT CLASSIFIERS",
+        "image": "papers/2021-a-thresholding-free-state-detection-approach-for-home-appliance-control-using-p300-based-bci/tables/table_01.png",
+        "md_file": "papers/2021-a-thresholding-free-state-detection-approach-for-home-appliance-control-using-p300-based-bci/tables/table_01.md"
+      },
+      {
+        "table_number": "IV",
+        "caption": "COMPARISION TABLE FOR STATE DETECTION",
+        "image": "papers/2021-a-thresholding-free-state-detection-approach-for-home-appliance-control-using-p300-based-bci/tables/table_01.png",
+        "md_file": "papers/2021-a-thresholding-free-state-detection-approach-for-home-appliance-control-using-p300-based-bci/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2021-a-thresholding-free-state-detection-approach-for-home-appliance-control-using-p300-based-bci/analysis.md",
+    "paper_md_path": "papers/2021-a-thresholding-free-state-detection-approach-for-home-appliance-control-using-p300-based-bci/paper.md",
+    "pdf_path": "papers/2021-a-thresholding-free-state-detection-approach-for-home-appliance-control-using-p300-based-bci/paper.pdf"
   },
   {
     "slug": "2021-a-wearable-ultrasonic-neurostimulator-part-ii-a-2d-cmut-phased-array-system-with-a-flip-chip-bonded-asic",
@@ -32599,6 +32982,175 @@
     "analysis_path": "papers/2021-a-wearable-ultrasonic-neurostimulator-part-ii-a-2d-cmut-phased-array-system-with-a-flip-chip-bonded-asic/analysis.md",
     "paper_md_path": "papers/2021-a-wearable-ultrasonic-neurostimulator-part-ii-a-2d-cmut-phased-array-system-with-a-flip-chip-bonded-asic/paper.md",
     "pdf_path": "papers/2021-a-wearable-ultrasonic-neurostimulator-part-ii-a-2d-cmut-phased-array-system-with-a-flip-chip-bonded-asic/paper.pdf"
+  },
+  {
+    "slug": "2021-a-wireless-power-and-data-transfer-ic-for-neural-prostheses-using-a-single-inductive-link-with-frequency-splitting-characteristic",
+    "title": "A Wireless Power and Data Transfer IC for Neural Prostheses Using a Single Inductive Link With Frequency-Splitting Characteristic",
+    "authors": "Yechan Park, Seok-Tae Koh, Jeongeun Lee, Hongkyun Kim, Jaesuk Choi, Sohmyung Ha, Chul Kim, and Minkyu Je",
+    "affiliations": "School of Electrical Engineering, KAIST, Daejeon, South Korea (Y. Park, S.-T. Koh, J. Lee, J. Choi, M. Je); Samsung Electronics Co., Ltd., Hwaseong, South Korea (J. Lee, current); Department of Bio and Brain Engineering, KAIST, Daejeon, South Korea (H. Kim, C. Kim); KAIST Institute for Health Science and Technology (KIHST), KAIST, Daejeon, South Korea (C. Kim); New York University Abu Dhabi, Abu Dhabi, UAE (S. Ha)",
+    "publication": "IEEE Transactions on Biomedical Circuits and Systems (TBCAS)",
+    "year": 2021,
+    "doi": "10.1109/TBCAS.2021.3135843",
+    "tldr": "- **Problem:** Next-generation optogenetic and hybrid cochlear implants require >100 mW of power delivered to the load (PDL) and >1 Mb/s forward data rate (DR) over a compact single inductive link, whereas conventional OOK/ASK and narrowband FSK/PSK schemes suffer from severe trade-offs among PDL, DR, and power transfer efficiency (PTE).\n- **Method:** The authors propose a frequency-splitting-based wireless power and data transfer (FS-WPDT) IC in 180-nm BCD that uses flat-region FSK (FR-FSK) at 6.5 MHz and 7.5 MHz over a strongly coupled ($k > k_c$) single inductive link, paired with a 2-phase injection-locked ring oscillator (ILRO) frequency-to-amplitude converter (FAC), an envelope-based ASK demodulator (ASKD), and a single-loop reference-less Hogge-PD clock and data recovery (CDR) circuit.\n- **Main Result:** At a 5-mm coil distance with 30-mm 2-turn AWG18 coils, the IC delivers up to 115 mW PDL at 2.5 Mb/s downlink DR with BER $< 10^{-6}$ (4 × 10⁻⁷ reported in Table I; error-free over 10⁷ bits below 110 mW), achieving 89.6% PTE and 56.7% DC-to-DC efficiency in air (88.8% PTE and 52.9% DC-to-DC efficiency in an *ex vivo* porcine head).\n- **Why It Matters:** Compared to prior single-link SWPDT systems, this work improves the data transmission figure of merit ($\\text{FoM}_1$) by 2× (33.3%) and the power delivery figure of merit ($\\text{FoM}_2$) by 38.7× (20.94 mΩ⁻¹), breaking the PDL–DR–PTE compromise without needing a bulky two-link coil assembly.",
+    "structured_digest": {
+      "problem": "Next-generation optogenetic and hybrid cochlear implants require >100 mW of power delivered to the load (PDL) and >1 Mb/s forward data rate (DR) over a compact single inductive link, whereas conventional OOK/ASK and narrowband FSK/PSK schemes suffer from severe trade-offs among PDL, DR, and power transfer efficiency (PTE).",
+      "method": "The authors propose a frequency-splitting-based wireless power and data transfer (FS-WPDT) IC in 180-nm BCD that uses flat-region FSK (FR-FSK) at 6.5 MHz and 7.5 MHz over a strongly coupled ($k > k_c$) single inductive link, paired with a 2-phase injection-locked ring oscillator (ILRO) frequency-to-amplitude converter (FAC), an envelope-based ASK demodulator (ASKD), and a single-loop reference-less Hogge-PD clock and data recovery (CDR) circuit.",
+      "result": "At a 5-mm coil distance with 30-mm 2-turn AWG18 coils, the IC delivers up to 115 mW PDL at 2.5 Mb/s downlink DR with BER $< 10^{-6}$ (4 × 10⁻⁷ reported in Table I; error-free over 10⁷ bits below 110 mW), achieving 89.6% PTE and 56.7% DC-to-DC efficiency in air (88.8% PTE and 52.9% DC-to-DC efficiency in an *ex vivo* porcine head).\n- **Why It Matters:** Compared to prior single-link SWPDT systems, this work improves the data transmission figure of merit ($\\text{FoM}_1$) by 2× (33.3%) and the power delivery figure of merit ($\\text{FoM}_2$) by 38.7× (20.94 mΩ⁻¹), breaking the PDL–DR–PTE compromise without needing a bulky two-link coil assembly.",
+      "significance": "- Proposed the flat-region FSK (FR-FSK) modulation scheme over a frequency-split single inductive link to simultaneously achieve large PDL, high PTE, and high DR without two-link form-factor penalties.\n- Designed and analyzed an optimized 30-mm 2-turn AWG18 inductive link with primary capacitive reactance compensation for strong-coupling series-parallel operation."
+    },
+    "archetype": {
+      "id": "ccs",
+      "name": "Current-Controlled Stimulator (CCS)",
+      "badge": "Current-Mode",
+      "color": "#3b82f6",
+      "description": "Current-DAC or current-source output stages delivering programmable biphasic/monophasic rectangular current pulses with active or passive charge balancing."
+    },
+    "technology": "180 nm BCD",
+    "voltage_compliance": "Not reported",
+    "supply_voltage": "Not reported",
+    "max_current": "Not reported",
+    "efficiency": "56.7 %",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "Bench Electrical (Dummy Load)",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Next-generation optogenetic CIs requiring a large power transmissionand high data rate to support high-channel-count optogenetic stimulators forimproved spatial resolution.",
+        "image": "papers/2021-a-wireless-power-and-data-transfer-ic-for-neural-prostheses-using-a-single-inductive-link-with-frequency-splitting-characteristic/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Fundamental trade-offs in existing data modulation techniques.(a) PDL vs. DR in OOK. (b) PTE vs. DR in OOK. (c) PDL vs. DR in FSKor PSK. (d) PTE vs. DR in FSK or PSK.",
+        "image": "papers/2021-a-wireless-power-and-data-transfer-ic-for-neural-prostheses-using-a-single-inductive-link-with-frequency-splitting-characteristic/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Frequency-splitting phenomenon: peak-link-gain frequency and cou-pling coefﬁcient simulated as a function of the distance between coupled coils.",
+        "image": "papers/2021-a-wireless-power-and-data-transfer-ic-for-neural-prostheses-using-a-single-inductive-link-with-frequency-splitting-characteristic/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "(a) Link voltage gain and (b) PTE at RL = 100 Ω simulated withvarying the carrier frequency for different coil distances (Ds). The solid anddashed lines denote results with and without compensation (See Appendix).",
+        "image": "papers/2021-a-wireless-power-and-data-transfer-ic-for-neural-prostheses-using-a-single-inductive-link-with-frequency-splitting-characteristic/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "(a) Link voltage gain and (b) PTE at a 5-mm distance simulated withvarying the carrier frequency for different loads. The solid and dashed linesdenote results with and without compensation (See Appendix).",
+        "image": "papers/2021-a-wireless-power-and-data-transfer-ic-for-neural-prostheses-using-a-single-inductive-link-with-frequency-splitting-characteristic/figures/figure_05.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Overall architecture of the FS-WPDT system.",
+        "image": "papers/2021-a-wireless-power-and-data-transfer-ic-for-neural-prostheses-using-a-single-inductive-link-with-frequency-splitting-characteristic/figures/figure_06.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Circuit structure of the full-wave passive rectiﬁer.",
+        "image": "papers/2021-a-wireless-power-and-data-transfer-ic-for-neural-prostheses-using-a-single-inductive-link-with-frequency-splitting-characteristic/figures/figure_07.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "Conceptual description of the frequency-to-amplitude conversion pro-cess in an ILO.",
+        "image": "papers/2021-a-wireless-power-and-data-transfer-ic-for-neural-prostheses-using-a-single-inductive-link-with-frequency-splitting-characteristic/figures/figure_08.png"
+      },
+      {
+        "figure_number": "9",
+        "caption": "Simpliﬁed circuit structure and operation of the data demodulator:(a) FAC and (b) ASKD circuits.",
+        "image": "papers/2021-a-wireless-power-and-data-transfer-ic-for-neural-prostheses-using-a-single-inductive-link-with-frequency-splitting-characteristic/figures/figure_09.png"
+      },
+      {
+        "figure_number": "10",
+        "caption": "Simpliﬁed CDR circuit structures: (a) Conventional and (b) single-loop reference-less CDR circuits.",
+        "image": "papers/2021-a-wireless-power-and-data-transfer-ic-for-neural-prostheses-using-a-single-inductive-link-with-frequency-splitting-characteristic/figures/figure_10.png"
+      },
+      {
+        "figure_number": "11",
+        "caption": "Full-rate linear PD. (a) Circuit diagram. (b) Operation of phase detection.",
+        "image": "papers/2021-a-wireless-power-and-data-transfer-ic-for-neural-prostheses-using-a-single-inductive-link-with-frequency-splitting-characteristic/figures/figure_11.png"
+      },
+      {
+        "figure_number": "12",
+        "caption": "One-sided frequency detection capability of the full-rate linear PD, eliminating the need for FLL.",
+        "image": "papers/2021-a-wireless-power-and-data-transfer-ic-for-neural-prostheses-using-a-single-inductive-link-with-frequency-splitting-characteristic/figures/figure_12.png"
+      },
+      {
+        "figure_number": "13",
+        "caption": "Chip micrograph of the FS-WPDT IC, including circuits for theexternal TX and implantable RX.",
+        "image": "papers/2021-a-wireless-power-and-data-transfer-ic-for-neural-prostheses-using-a-single-inductive-link-with-frequency-splitting-characteristic/figures/figure_13.png"
+      },
+      {
+        "figure_number": "15",
+        "caption": "PTE vs. frequency characteristics measured with different loads,showing the operation frequency ranges of PP-FSK and FR-FSK schemes.",
+        "image": "papers/2021-a-wireless-power-and-data-transfer-ic-for-neural-prostheses-using-a-single-inductive-link-with-frequency-splitting-characteristic/figures/figure_15.png"
+      },
+      {
+        "figure_number": "16",
+        "caption": "Setup for ex vivo experiment using a porcine head, which mimics theenvironment of actual application.",
+        "image": "papers/2021-a-wireless-power-and-data-transfer-ic-for-neural-prostheses-using-a-single-inductive-link-with-frequency-splitting-characteristic/figures/figure_16.png"
+      },
+      {
+        "figure_number": "14",
+        "caption": "PTE measurement methods for inductive links. (a) Method using Zparameters with both coils tuned at fres and RL,eq connected. (b) Method usingZ parameters and impedance transformation. (c) Method using H parametersfor...",
+        "image": "papers/2021-a-wireless-power-and-data-transfer-ic-for-neural-prostheses-using-a-single-inductive-link-with-frequency-splitting-characteristic/figures/figure_14.png"
+      },
+      {
+        "figure_number": "17",
+        "caption": "Measured transient waveforms verifying the operation of (a) the FAC circuit followed by ASKD and (b) the CDR circuit at a data rate of 2.5 Mb/s.",
+        "image": "papers/2021-a-wireless-power-and-data-transfer-ic-for-neural-prostheses-using-a-single-inductive-link-with-frequency-splitting-characteristic/figures/figure_17.png"
+      },
+      {
+        "figure_number": "18",
+        "caption": "Measured frequency-to-amplitude conversion characteristic, showinga 500-mV difference between VENV values at 6.5 MHz (= fflat,low) and7.5 MHz (= fflat,high).",
+        "image": "papers/2021-a-wireless-power-and-data-transfer-ic-for-neural-prostheses-using-a-single-inductive-link-with-frequency-splitting-characteristic/figures/figure_18.png"
+      },
+      {
+        "figure_number": "19",
+        "caption": "Link voltage gain measured as a function of frequency with dif-ferent loads; Rectiﬁer output voltage measured with varying the frequency atRL = 300 Ω.",
+        "image": "papers/2021-a-wireless-power-and-data-transfer-ic-for-neural-prostheses-using-a-single-inductive-link-with-frequency-splitting-characteristic/figures/figure_19.png"
+      },
+      {
+        "figure_number": "22",
+        "caption": "FoM1 fordatatransmissionplottedforSWPDTsystemsusingasingleinductive link.",
+        "image": "papers/2021-a-wireless-power-and-data-transfer-ic-for-neural-prostheses-using-a-single-inductive-link-with-frequency-splitting-characteristic/figures/figure_22.png"
+      },
+      {
+        "figure_number": "20",
+        "caption": "Measured full-link characteristics. (a) DC-to-DC efﬁciency and PDLas a function of frequency. (b) DC-to-DC efﬁciency and PTE as a function ofload resistance.",
+        "image": "papers/2021-a-wireless-power-and-data-transfer-ic-for-neural-prostheses-using-a-single-inductive-link-with-frequency-splitting-characteristic/figures/figure_20.png"
+      },
+      {
+        "figure_number": "23",
+        "caption": "FoM2 for power delivery plotted for SWPDT systems using a singleinductive link.",
+        "image": "papers/2021-a-wireless-power-and-data-transfer-ic-for-neural-prostheses-using-a-single-inductive-link-with-frequency-splitting-characteristic/figures/figure_23.png"
+      },
+      {
+        "figure_number": "21",
+        "caption": "BER performance measured with varying PDL.",
+        "image": "papers/2021-a-wireless-power-and-data-transfer-ic-for-neural-prostheses-using-a-single-inductive-link-with-frequency-splitting-characteristic/figures/figure_21.png"
+      },
+      {
+        "figure_number": "24",
+        "caption": "Effect of the reactance reﬂected from the parallel secondary LCtank and its compensation. (a) Series-series link with no reﬂected reactance.(b) Series-parallel link experiencing a peak-gain difference due to the reﬂec...",
+        "image": "papers/2021-a-wireless-power-and-data-transfer-ic-for-neural-prostheses-using-a-single-inductive-link-with-frequency-splitting-characteristic/figures/figure_24.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": "I",
+        "caption": "PERFORMANCE SUMMARY AND COMPARISON",
+        "image": "papers/2021-a-wireless-power-and-data-transfer-ic-for-neural-prostheses-using-a-single-inductive-link-with-frequency-splitting-characteristic/tables/table_01.png",
+        "md_file": "papers/2021-a-wireless-power-and-data-transfer-ic-for-neural-prostheses-using-a-single-inductive-link-with-frequency-splitting-characteristic/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2021-a-wireless-power-and-data-transfer-ic-for-neural-prostheses-using-a-single-inductive-link-with-frequency-splitting-characteristic/analysis.md",
+    "paper_md_path": "papers/2021-a-wireless-power-and-data-transfer-ic-for-neural-prostheses-using-a-single-inductive-link-with-frequency-splitting-characteristic/paper.md",
+    "pdf_path": "papers/2021-a-wireless-power-and-data-transfer-ic-for-neural-prostheses-using-a-single-inductive-link-with-frequency-splitting-characteristic/paper.pdf"
   },
   {
     "slug": "2021-active-charge-balancer-with-adaptive-3-3-v-to-38-v-supply-compliance-for-neural-stimulators",
