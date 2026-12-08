@@ -3540,7 +3540,7 @@
     "residual_charge_after_charge_balancing": null,
     "residual_dc_current_error_after_charge_balancing": null,
     "area_per_channel": "2.82 mm × 2.00 mm (6 identical channels integrated on one die)",
-    "standby_power": "Not reported",
+    "standby_power": "< 50 mW (DC chip total)",
     "validation_model": "In-Vivo Biological",
     "artifact_tolerance": "N/A (Stimulator Only)",
     "figures": [
@@ -11479,7 +11479,7 @@
     "charge_balancing": "Passive Shorting",
     "residual_charge_after_charge_balancing": null,
     "residual_dc_current_error_after_charge_balancing": null,
-    "area_per_channel": "Not reported",
+    "area_per_channel": "9.18 mm² (3.4 × 2.7 mm total)",
     "standby_power": "2.3 mW",
     "validation_model": "In-Vivo Biological",
     "artifact_tolerance": "N/A (Stimulator Only)",
@@ -13989,7 +13989,7 @@
     "charge_balancing": "Active charge balancing",
     "residual_charge_after_charge_balancing": null,
     "residual_dc_current_error_after_charge_balancing": null,
-    "area_per_channel": "Not reported",
+    "area_per_channel": "4.0 mm² (2 × 2 mm active)",
     "standby_power": "Not reported",
     "validation_model": "Bench Electrical (Dummy Load)",
     "artifact_tolerance": "N/A (Stimulator Only)",
@@ -14759,9 +14759,9 @@
       "description": "High-voltage BCD, DMOS, or stacked CMOS drivers providing >12V to 100V compliance for high-impedance microelectrodes and deep neural tissue."
     },
     "technology": "0.25 µm",
-    "voltage_compliance": "Not reported",
+    "voltage_compliance": "Bounded by supply (40 V)",
     "supply_voltage": "40 V",
-    "max_current": "Not reported",
+    "max_current": "±100 µA",
     "efficiency": "Not reported",
     "num_channels": "20",
     "charge_balancing": "Passive Shorting",
@@ -16609,7 +16609,7 @@
     "charge_balancing": "Passive Shorting",
     "residual_charge_after_charge_balancing": null,
     "residual_dc_current_error_after_charge_balancing": null,
-    "area_per_channel": "Not reported",
+    "area_per_channel": "3.36 mm² (active) / 12.96 mm² (total)",
     "standby_power": "572 µW",
     "validation_model": "In-Vivo Biological",
     "artifact_tolerance": "N/A (Stimulator Only)",
@@ -18389,7 +18389,7 @@
     },
     "technology": "0.35 µm",
     "voltage_compliance": "120 V",
-    "supply_voltage": "Not reported",
+    "supply_voltage": "< 90 V (HV VDD)",
     "max_current": "200 µA",
     "efficiency": "Not reported",
     "num_channels": "8",
@@ -19315,7 +19315,7 @@
     "charge_balancing": "Passive Shorting",
     "residual_charge_after_charge_balancing": "22 nC",
     "residual_dc_current_error_after_charge_balancing": "2 µA",
-    "area_per_channel": "Not reported",
+    "area_per_channel": "≈ 2 mm² (active)",
     "standby_power": "9.33 mW",
     "validation_model": "In-Vivo Biological",
     "artifact_tolerance": "N/A (Stimulator Only)",
@@ -22308,7 +22308,7 @@
     "charge_balancing": "Passive Shorting",
     "residual_charge_after_charge_balancing": null,
     "residual_dc_current_error_after_charge_balancing": null,
-    "area_per_channel": "Not reported",
+    "area_per_channel": "4.0 mm² (2 × 2 mm total)",
     "standby_power": "75.2 µW",
     "validation_model": "In-Vivo Biological",
     "artifact_tolerance": "RTPPS",
@@ -22556,7 +22556,7 @@
     "residual_charge_after_charge_balancing": "< 15 mV offset",
     "residual_dc_current_error_after_charge_balancing": null,
     "area_per_channel": "0.035 mm²",
-    "standby_power": "Not reported",
+    "standby_power": "3 µW (peripheral)",
     "validation_model": "In-Vivo Biological",
     "artifact_tolerance": "N/A (Stimulator Only)",
     "figures": [
@@ -24634,7 +24634,7 @@
     "residual_charge_after_charge_balancing": null,
     "residual_dc_current_error_after_charge_balancing": null,
     "area_per_channel": "0.055 mm²",
-    "standby_power": "Not reported",
+    "standby_power": "55 µW (total)",
     "validation_model": "Bench Electrical (Dummy Load)",
     "artifact_tolerance": "N/A (Stimulator Only)",
     "figures": [
@@ -25550,6 +25550,528 @@
     "analysis_path": "papers/2018-a-neuromodulator-frontend-with-reconfigurable-class-b-current-and-voltage-controlled-stimulator/analysis.md",
     "paper_md_path": "papers/2018-a-neuromodulator-frontend-with-reconfigurable-class-b-current-and-voltage-controlled-stimulator/paper.md",
     "pdf_path": "papers/2018-a-neuromodulator-frontend-with-reconfigurable-class-b-current-and-voltage-controlled-stimulator/paper.pdf"
+  },
+  {
+    "slug": "2018-active-charge-balancer-with-6-6-to-40-v-quad-rail-power-supply-compliance-for-neural-stimulators",
+    "title": "Active Charge Balancer with 6.6 to 40 V Quad-Rail Power Supply Compliance for Neural Stimulators",
+    "authors": "Natalie Butz^1, Utpal Kalita^1, Matthias Kuhl^1, Yiannos Manoli^{1,2}",
+    "affiliations": "^1University of Freiburg – IMTEK, Freiburg, Germany; ^2Hahn-Schickard, Villingen-Schwenningen, Germany",
+    "publication": "2018 IEEE International Symposium on Circuits and Systems (ISCAS)",
+    "year": 2018,
+    "doi": "",
+    "tldr": "- **Problem:** Prior consequence-based active charge balancers such as the Inter Pulse Charge Control (IPCC) [5] were limited to a fixed 22 V supply due to transistor breakdown and bulk-source voltage constraints in 0.35 μm CMOS, restricting adaptability across neural stimulation applications requiring 6.6–40 V compliance.\n- **Method:** The authors propose an adaptive **quad-rail** architecture that divides a variable 6.6 V to 40 V high-voltage (HV) supply ($\\Sigma V_{\\mathrm{HV}}$) into two fixed 3.3 V low-voltage (LV) domains ($\\Delta V_{\\mathrm{LV}}$) separated by an adaptive gap ($\\Delta V_{\\mathrm{gap}} = 0\\text{–}33.4\\text{ V}$), protecting all active devices in a standard 0.35 μm HV CMOS process.\n- **Circuit:** A four-stage open-loop fully differential operational transconductance amplifier (FDOTA) monitors electrode voltage $V_{\\mathrm{E}}$ vs. $V_{\\mathrm{CM}}$ (gain 20–50) and drives a split-biased class-B current driver ($T_1$–$T_4$) with switchable linear resistances ($R_{\\mathrm{lin1,2}}$) for $\\pm 200/\\pm 300/\\pm 500\\text{ }\\mu\\text{A}$ current limiting and switchable input $gm_{\\mathrm{in}}$ for $\\pm 50/\\pm 100\\text{ mV}$ safety limits.\n- **Results:** In layout-extracted and 300-run worst-case Monte Carlo simulations in 0.35 μm CMOS, the balancer achieves identical charge-balancing efficacy across 6.6–40 V, consumes 19.6 μW at 40 V (6.5 μW at 6.6 V), and occupies 0.21 mm².",
+    "structured_digest": {
+      "problem": "Prior consequence-based active charge balancers such as the Inter Pulse Charge Control (IPCC) [5] were limited to a fixed 22 V supply due to transistor breakdown and bulk-source voltage constraints in 0.35 μm CMOS, restricting adaptability across neural stimulation applications requiring 6.6–40 V compliance.",
+      "method": "The authors propose an adaptive **quad-rail** architecture that divides a variable 6.6 V to 40 V high-voltage (HV) supply ($\\Sigma V_{\\mathrm{HV}}$) into two fixed 3.3 V low-voltage (LV) domains ($\\Delta V_{\\mathrm{LV}}$) separated by an adaptive gap ($\\Delta V_{\\mathrm{gap}} = 0\\text{–}33.4\\text{ V}$), protecting all active devices in a standard 0.35 μm HV CMOS process.\n- **Circuit:** A four-stage open-loop fully differential operational transconductance amplifier (FDOTA) monitors electrode voltage $V_{\\mathrm{E}}$ vs. $V_{\\mathrm{CM}}$ (gain 20–50) and drives a split-biased class-B current driver ($T_1$–$T_4$) with switchable linear resistances ($R_{\\mathrm{lin1,2}}$) for $\\pm 200/\\pm 300/\\pm 500\\text{ }\\mu\\text{A}$ current limiting and switchable input $gm_{\\mathrm{in}}$ for $\\pm 50/\\pm 100\\text{ mV}$ safety limits.",
+      "result": "In layout-extracted and 300-run worst-case Monte Carlo simulations in 0.35 μm CMOS, the balancer achieves identical charge-balancing efficacy across 6.6–40 V, consumes 19.6 μW at 40 V (6.5 μW at 6.6 V), and occupies 0.21 mm².",
+      "significance": "- Adaptive quad-rail supply architecture dividing a variable 6.6–40 V HV supply into two fixed 3.3 V LV domains, extending active charge-balancer compliance to 40 V (highest reported among [1, 3–5]) in 0.35 μm CMOS.\n- Open-loop four-stage FDOTA providing high input impedance (DC decoupling from tissue) and programmable $\\pm 50\\text{ mV} / \\pm 100\\text{ mV}$ safety limits via switchable $gm_{\\mathrm{in}}$."
+    },
+    "archetype": {
+      "id": "hv_bcd",
+      "name": "High-Voltage BCD & Output Drivers",
+      "badge": "High-Voltage",
+      "color": "#f59e0b",
+      "description": "High-voltage BCD, DMOS, or stacked CMOS drivers providing >12V to 100V compliance for high-impedance microelectrodes and deep neural tissue."
+    },
+    "technology": "0.35 µm CMOS",
+    "voltage_compliance": "40 V",
+    "supply_voltage": "6.6 V to 40 V",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "0.21 mm²",
+    "standby_power": "19.6 µW",
+    "validation_model": "Bench Electrical (Dummy Load)",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "System overview of a biphasic current controlled neural stimulatorwith stimulation current IStim, active charge balancing and tissue interface.",
+        "image": "papers/2018-active-charge-balancer-with-6-6-to-40-v-quad-rail-power-supply-compliance-for-neural-stimulators/figures/figure_01.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Adaptive quad-rail system at (a) minimum possible supply range and(b) maximum possible supply range.",
+        "image": "papers/2018-active-charge-balancer-with-6-6-to-40-v-quad-rail-power-supply-compliance-for-neural-stimulators/figures/figure_03.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Theory of consequence-based CB for monophasic and imbalancedbiphasic current pulses IStim (left) and corresponding electrode voltage VE(right).",
+        "image": "papers/2018-active-charge-balancer-with-6-6-to-40-v-quad-rail-power-supply-compliance-for-neural-stimulators/figures/figure_02.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Working principle of the FDOTA and the current driver with variableresistances for maximum current amplitude selection.",
+        "image": "papers/2018-active-charge-balancer-with-6-6-to-40-v-quad-rail-power-supply-compliance-for-neural-stimulators/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Simulated transconductance of the FDOTAS’s differential input stage.",
+        "image": "papers/2018-active-charge-balancer-with-6-6-to-40-v-quad-rail-power-supply-compliance-for-neural-stimulators/figures/figure_05.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Simulated layout-extracted output characteristic of the FDOTA withrespect to changes in VE for a) ±50 mV and b) ±100 mV safety limit.",
+        "image": "papers/2018-active-charge-balancer-with-6-6-to-40-v-quad-rail-power-supply-compliance-for-neural-stimulators/figures/figure_06.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Compensation current characteristic at different Rlin1,2. The solid linesare for a safety limit setting of ±100 mV, the dashed ones for ±50 mV.",
+        "image": "papers/2018-active-charge-balancer-with-6-6-to-40-v-quad-rail-power-supply-compliance-for-neural-stimulators/figures/figure_07.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "Simulated layout-extracted charge balancing results for a safety limitof ±100 mV with a supply of a) 6.6 V, and b) 40 V.",
+        "image": "papers/2018-active-charge-balancer-with-6-6-to-40-v-quad-rail-power-supply-compliance-for-neural-stimulators/figures/figure_08.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2018-active-charge-balancer-with-6-6-to-40-v-quad-rail-power-supply-compliance-for-neural-stimulators/analysis.md",
+    "paper_md_path": "papers/2018-active-charge-balancer-with-6-6-to-40-v-quad-rail-power-supply-compliance-for-neural-stimulators/paper.md",
+    "pdf_path": "papers/2018-active-charge-balancer-with-6-6-to-40-v-quad-rail-power-supply-compliance-for-neural-stimulators/paper.pdf"
+  },
+  {
+    "slug": "2018-an-energy-efficient-programmable-neuro-mimicking-stimulator-ic-for-implantable-electroceutical-systems",
+    "title": "An Energy Efficient Programmable Neuro-Mimicking Stimulator IC for Implantable Electroceutical Systems",
+    "authors": "Hyungwoo Lee, Sang Joon Kim (Member, IEEE)",
+    "affiliations": "Multimedia Processing Lab, Micro Bio Processor Project, Samsung Advanced Institute of Technology (SAIT), Suwon, Korea",
+    "publication": "2018 40th Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC)",
+    "year": 2018,
+    "doi": "",
+    "tldr": "- **Problem:** Conventional implantable electroceutical stimulator ICs only output simple bi-phasic rectangular pulses with fixed or loosely controlled high-voltage compliance supplies ($V_{\\text{COMP}}$), failing to support clinically proven complex burst/resting therapy schedules or biologically realistic neural spike waveforms at ultra-low power.\n- **Method:** Proposes an ASIC in TSMC 180 nm HV BCD CMOS integrating three blocks: (1) a Complex Waveform Programmer (CWP) using hierarchical pulse/train/cluster generators with independent dead-time slots, (2) a Bi-phasic Stimulation Driver (BS-DRV) with an on-chip $V_{\\text{COMP}}$ decision-loop that estimates electrode $R$ and $C$ to minimize compliance headroom, and (3) a Neuro-mimicking Stimulation Driver (NS-DRV) built around an Izhikevich-based Silicon Neuron Cell (SNC).\n- **Results:** Fabricated $1.5\\,\\text{mm} \\times 1.5\\,\\text{mm}$ IC delivers $31.25\\,\\mu\\text{A}$–$8\\,\\text{mA}$ bi-phasic stimulation (2 channels) with $>90\\%$ efficiency at $170\\,\\mu\\text{W}$ active power ($<60\\,\\text{nW}$ standby) and up to 24-hour therapy period, while NS-DRV (1 channel) synthesizes 4 cortical neuron spike types (RS, IB, CH, FS) at $10\\,\\mu\\text{W}$ active power ($<1\\,\\text{nW}$ standby).\n- **Significance:** Unifies long-horizon programmable clinical pulse-train therapies and low-power biomimetic analog spike generation in a single implantable stimulator IC.",
+    "structured_digest": {
+      "problem": "Conventional implantable electroceutical stimulator ICs only output simple bi-phasic rectangular pulses with fixed or loosely controlled high-voltage compliance supplies ($V_{\\text{COMP}}$), failing to support clinically proven complex burst/resting therapy schedules or biologically realistic neural spike waveforms at ultra-low power.",
+      "method": "Proposes an ASIC in TSMC 180 nm HV BCD CMOS integrating three blocks: (1) a Complex Waveform Programmer (CWP) using hierarchical pulse/train/cluster generators with independent dead-time slots, (2) a Bi-phasic Stimulation Driver (BS-DRV) with an on-chip $V_{\\text{COMP}}$ decision-loop that estimates electrode $R$ and $C$ to minimize compliance headroom, and (3) a Neuro-mimicking Stimulation Driver (NS-DRV) built around an Izhikevich-based Silicon Neuron Cell (SNC).",
+      "result": "Fabricated $1.5\\,\\text{mm} \\times 1.5\\,\\text{mm}$ IC delivers $31.25\\,\\mu\\text{A}$–$8\\,\\text{mA}$ bi-phasic stimulation (2 channels) with $>90\\%$ efficiency at $170\\,\\mu\\text{W}$ active power ($<60\\,\\text{nW}$ standby) and up to 24-hour therapy period, while NS-DRV (1 channel) synthesizes 4 cortical neuron spike types (RS, IB, CH, FS) at $10\\,\\mu\\text{W}$ active power ($<1\\,\\text{nW}$ standby).",
+      "significance": "Unifies long-horizon programmable clinical pulse-train therapies and low-power biomimetic analog spike generation in a single implantable stimulator IC."
+    },
+    "archetype": {
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
+    },
+    "technology": "TSMC 180nm High Voltage BCD",
+    "voltage_compliance": "20 V (2 ISTIM Z_E for 10 mA, 1 kΩ)",
+    "supply_voltage": "Not reported",
+    "max_current": "31.25 µA",
+    "efficiency": "> 90%",
+    "num_channels": "2",
+    "charge_balancing": "Active charge balancing",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": "400 nA",
+    "area_per_channel": "1.5mm x 1.5mm",
+    "standby_power": "< 60 nW",
+    "validation_model": "In-Vivo Biological",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "The proposed concept of a programmable neuro-mimicking stimulator for implantable electroceutical systems",
+        "image": "papers/2018-an-energy-efficient-programmable-neuro-mimicking-stimulator-ic-for-implantable-electroceutical-systems/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Clinically-proved waveforms (a) LFS, (b) HFS, (c) cTBS and (d) iTBS, (a)(c) – inhibition, (b)(d) – facilitation, [5]",
+        "image": "papers/2018-an-energy-efficient-programmable-neuro-mimicking-stimulator-ic-for-implantable-electroceutical-systems/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Experimentally classified neuron spikes (a) RS, (b) IB, (c) CH and (d) FS [6]",
+        "image": "papers/2018-an-energy-efficient-programmable-neuro-mimicking-stimulator-ic-for-implantable-electroceutical-systems/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Overall architecture of the proposed energy efficient programmable neuro-mimicking stimulator IC",
+        "image": "papers/2018-an-energy-efficient-programmable-neuro-mimicking-stimulator-ic-for-implantable-electroceutical-systems/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "The operation of CWP – (a) Timing Diagram and (b) Flow Chart",
+        "image": "papers/2018-an-energy-efficient-programmable-neuro-mimicking-stimulator-ic-for-implantable-electroceutical-systems/figures/figure_05.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "The operation of VCOMP decision-loop",
+        "image": "papers/2018-an-energy-efficient-programmable-neuro-mimicking-stimulator-ic-for-implantable-electroceutical-systems/figures/figure_07.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "The circuit diagram of ISTIM driver in BS-DRV",
+        "image": "papers/2018-an-energy-efficient-programmable-neuro-mimicking-stimulator-ic-for-implantable-electroceutical-systems/figures/figure_06.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "The circuit diagram and the timing diagram of SNC [7]",
+        "image": "papers/2018-an-energy-efficient-programmable-neuro-mimicking-stimulator-ic-for-implantable-electroceutical-systems/figures/figure_08.png"
+      },
+      {
+        "figure_number": "11",
+        "caption": "Chip micro-photograph and specification table",
+        "image": "papers/2018-an-energy-efficient-programmable-neuro-mimicking-stimulator-ic-for-implantable-electroceutical-systems/figures/figure_11.png"
+      },
+      {
+        "figure_number": "9",
+        "caption": "Measurement result of the complex waveform programmer (CWP)",
+        "image": "papers/2018-an-energy-efficient-programmable-neuro-mimicking-stimulator-ic-for-implantable-electroceutical-systems/figures/figure_09.png"
+      },
+      {
+        "figure_number": "10",
+        "caption": "Simulation and measurement results of the silicon neuron cell (SNC)",
+        "image": "papers/2018-an-energy-efficient-programmable-neuro-mimicking-stimulator-ic-for-implantable-electroceutical-systems/figures/figure_10.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2018-an-energy-efficient-programmable-neuro-mimicking-stimulator-ic-for-implantable-electroceutical-systems/analysis.md",
+    "paper_md_path": "papers/2018-an-energy-efficient-programmable-neuro-mimicking-stimulator-ic-for-implantable-electroceutical-systems/paper.md",
+    "pdf_path": "papers/2018-an-energy-efficient-programmable-neuro-mimicking-stimulator-ic-for-implantable-electroceutical-systems/paper.pdf"
+  },
+  {
+    "slug": "2018-an-exponential-current-generation-circuit-using-the-taylor-series-approximation-for-neural-stimulators",
+    "title": "An Exponential Current Generation Circuit Using the Taylor Series Approximation for Neural Stimulators",
+    "authors": "Zuya Wu¹, Xu Liu¹, Milin Zhang², Wensi Wang¹",
+    "affiliations": "¹ Faculty of Information Technology, Beijing University of Technology, China; ² Department of Electronic Engineering, Tsinghua University, China",
+    "publication": "2018 IEEE International Conference on Integrated Circuits, Technologies and Applications (ICTA)",
+    "year": 2018,
+    "doi": "",
+    "tldr": "- **Problem:** Existing exponential current generators for neural stimulators either operate in weak inversion (subthreshold)—suffering from nanoampere-level current limits, slow charging/discharging, narrow bandwidth (26.66 kHz), and strong PVT sensitivity—or use saturation-region current squarers with many current-mirror branches that consume excessive static power for implantable devices.\n- **Method:** The authors propose a 3-transistor (M1–M3) saturation-region exponential current generator based on a second-order Taylor series approximation ($e^{-x} \\approx \\frac{1}{2}[1 + (1-x)^2]$), where M2 holds a constant reference current $I_0$ via gate-capacitor transistor M3 while M1's gate is linearly discharged by a slope generator ($I_{\\text{leak}}$ and $C$).\n- **Key results:** Simulated in 180-nm CMOS under a 1.8-V supply over a 200-μs pulse width, the circuit achieves an adjustable output current range of 1.16–75.36 μA (via $V_{\\text{GS}}(0) = 0.6\\text{–}1.8\\text{ V}$), a worst-case exponential approximation error below 2.34% (0.74% at $V_{\\text{GS}}(0)=1.8\\text{ V}$), and 111.6 MHz bandwidth driving a 7-kΩ || 0.2-pF load.\n- **Why it matters:** Eliminates multi-branch current-mirror overhead while keeping all transistors in saturation, delivering higher speed, wider dynamic range, and lower approximation error than subthreshold [2] and current-squarer [3] baselines.",
+    "structured_digest": {
+      "problem": "Existing exponential current generators for neural stimulators either operate in weak inversion (subthreshold)—suffering from nanoampere-level current limits, slow charging/discharging, narrow bandwidth (26.66 kHz), and strong PVT sensitivity—or use saturation-region current squarers with many current-mirror branches that consume excessive static power for implantable devices.",
+      "method": "The authors propose a 3-transistor (M1–M3) saturation-region exponential current generator based on a second-order Taylor series approximation ($e^{-x} \\approx \\frac{1}{2}[1 + (1-x)^2]$), where M2 holds a constant reference current $I_0$ via gate-capacitor transistor M3 while M1's gate is linearly discharged by a slope generator ($I_{\\text{leak}}$ and $C$).\n- **Key results:** Simulated in 180-nm CMOS under a 1.8-V supply over a 200-μs pulse width, the circuit achieves an adjustable output current range of 1.16–75.36 μA (via $V_{\\text{GS}}(0) = 0.6\\text{–}1.8\\text{ V}$), a worst-case exponential approximation error below 2.34% (0.74% at $V_{\\text{GS}}(0)=1.8\\text{ V}$), and 111.6 MHz bandwidth driving a 7-kΩ || 0.2-pF load.\n- **Why it matters:** Eliminates multi-branch current-mirror overhead while keeping all transistors in saturation, delivering higher speed, wider dynamic range, and lower approximation error than subthreshold [2] and current-squarer [3] baselines.",
+      "result": "- **Output current range & programmability:** Across $V_{\\text{GS}}(0) = 0.6\\text{–}1.8\\text{ V}$ ($I_{\\text{leak}} = 1.04\\text{–}9.35\\text{ nA}$), the proposed circuit generates exponential currents spanning **1.16–75.36 μA** (Table 2, Fig. 3), roughly 500× larger than the subthreshold baseline (14.14–147.2 nA) and wider than the current-squarer baseline (4.916–59.16 μA).",
+      "significance": "- Proposed a compact saturation-region exponential current generation circuit using Taylor series approximation ($M_1$, $M_2$, $M_3$, $C$, and $I_{\\text{leak}}$) with no extra current-mirror branches, reducing static power overhead compared to current-squarer designs.\n- Demonstrated adjustable output current amplitude (1.16–75.36 μA) via $V_{\\text{GS}}(0)$ and $I_{\\text{leak}}$ tuning over a 200-μs neural stimulation pulse in 180-nm CMOS."
+    },
+    "archetype": {
+      "id": "ccs",
+      "name": "Current-Controlled Stimulator (CCS)",
+      "badge": "Current-Mode",
+      "color": "#3b82f6",
+      "description": "Current-DAC or current-source output stages delivering programmable biphasic/monophasic rectangular current pulses with active or passive charge balancing."
+    },
+    "technology": "180 nm CMOS",
+    "voltage_compliance": "Bounded by supply (1.8 V)",
+    "supply_voltage": "1.8 V",
+    "max_current": "1.16–75.3 µA",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "Bench Electrical (Dummy Load)",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "2",
+        "caption": "Proposed exponential waveform generation circuit.",
+        "image": "papers/2018-an-exponential-current-generation-circuit-using-the-taylor-series-approximation-for-neural-stimulators/figures/figure_02.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "The output results of the current squarer-based circuit in Fig.1(b)",
+        "image": "papers/2018-an-exponential-current-generation-circuit-using-the-taylor-series-approximation-for-neural-stimulators/figures/figure_05.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "The results with different amplitude of the proposed circuit.",
+        "image": "papers/2018-an-exponential-current-generation-circuit-using-the-taylor-series-approximation-for-neural-stimulators/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "The output results of the subthreshold circuit in Fig.1 (a). Fig.5 shows the stimulation result of the circuit in Fig.1 (b) as a comparison group. The output ranges from 4.916 μA to 59.16 μA, and the deviation of this...",
+        "image": "papers/2018-an-exponential-current-generation-circuit-using-the-taylor-series-approximation-for-neural-stimulators/figures/figure_04.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2018-an-exponential-current-generation-circuit-using-the-taylor-series-approximation-for-neural-stimulators/analysis.md",
+    "paper_md_path": "papers/2018-an-exponential-current-generation-circuit-using-the-taylor-series-approximation-for-neural-stimulators/paper.md",
+    "pdf_path": "papers/2018-an-exponential-current-generation-circuit-using-the-taylor-series-approximation-for-neural-stimulators/paper.pdf"
+  },
+  {
+    "slug": "2018-design-of-multi-channel-monopolar-biphasic-stimulator-for-implantable-biomedical-applications",
+    "title": "Design of Multi-Channel Monopolar Biphasic Stimulator for Implantable Biomedical Applications",
+    "authors": "Chia-Chi Hsieh and Ming-Dou Ker",
+    "affiliations": "Institute of Electronics, National Chiao-Tung University, Hsinchu, Taiwan (mdker@ieee.org)",
+    "publication": "IEEE 61st International Midwest Symposium on Circuits and Systems (MWSCAS)",
+    "year": 2018,
+    "doi": "",
+    "tldr": "- Presents a 4-channel monopolar biphasic voltage stimulator fabricated in a 0.25-μm 2.5-V/5-V/12-V CMOS process with a die area of 2.57 mm² (1.952 mm × 1.317 mm).\n- Delivers 4-bit programmable stimulus amplitudes from ±0.5 V to ±8 V (0.5 V step, up to 16 mA into a 500 Ω series tissue load) under a 20-V compliance (±10 V supplies, full-scale ±8 V maintained down to ±8.5 V supplies) with <2.5% cathodic/anodic voltage mismatch.\n- Handles negative supply/output voltages on a grounded p-type substrate (0 V) without p-n junction forward-leakage or device overstress by using deep N-well/HVPW/HVNW biasing, a negative NMOS thermometer-code DAC (−3 V), negative high-side level shifters, and 0-V-biased stacked cascode devices (`Mp3`, `Mn3`).\n- Verified in an in-vivo guinea pig cochlear stimulation experiment (4 V stimulus), evoking Wave IV of the auditory brainstem response (EABR) comparable to commercial stimulation equipment.",
+    "structured_digest": {
+      "problem": "Implantable neural stimulators must deliver charge-balanced biphasic (cathodic/anodic) pulses across electrode-tissue interfaces whose impedance varies with electrode size, position, and surrounding tissue fluid. In current-mode stimulators, elevated loading impedance causes the required output voltage ($I_{\\text{stim}} \\times Z_{\\text{load}}$) to exceed the output driver's voltage headroom, limiting the delivered stimulus current.",
+      "method": "- **Control Circuit**: Takes 1.8-V digital inputs—channel select `C[1:0]`, cathodic (`CAT`), anodic (`ANO`), discharge (`DIS`), and enable (`ST_EN`)—to configure pulse order, pulse width, frequency, and channel selection, and generates `AMP_DIS` for the DACs.\n- **Voltage Reference DAC (Fig. 4)**: A 4-bit amplitude input (`AMP[3:0]`) is decoded into a 16-bit thermometer code `T[15:0]` to reduce glitch current and improve device matching.",
+      "result": "- **Output Range & Linearity**: Successfully generates programmable biphasic pulses from ±0.5 V to ±8 V in 0.5 V steps across the $R_S = 500\\text{ }\\Omega$ tissue model (up to 16 mA peak current), maintaining linear output across all 16 codes (Fig. 8(a)–(b)).\n- **Charge/Voltage Balance**: Cathodic-to-anodic voltage mismatch is <2.5% across the full ±0.5 V to ±8 V range (Fig. 8(b)).\n- **Supply Headroom**: Full-scale ±8 V output is maintained as long as ±VCC exceeds ±8.5 V (500 mV dropout headroom).",
+      "significance": "- Design and silicon implementation of a 4-channel monopolar biphasic voltage stimulator in a 0.25-μm 2.5-V/5-V/12-V CMOS process achieving ±0.5 V to ±8 V output (20-V compliance) in a 2.57 mm² die area.\n- Negative-voltage circuit operation on a grounded (0 V) p-type substrate without p-n junction forward-leakage or device overstress using deep N-well NMOS DACs, negative high-side level shifters, and 0-V-biased stacked cascode transistors (`Mp3`, `Mn3`)."
+    },
+    "archetype": {
+      "id": "hv_bcd",
+      "name": "High-Voltage BCD & Output Drivers",
+      "badge": "High-Voltage",
+      "color": "#f59e0b",
+      "description": "High-voltage BCD, DMOS, or stacked CMOS drivers providing >12V to 100V compliance for high-impedance microelectrodes and deep neural tissue."
+    },
+    "technology": "0.25 µm",
+    "voltage_compliance": "20 V",
+    "supply_voltage": "±10 V",
+    "max_current": "16 mA",
+    "efficiency": "Not reported",
+    "num_channels": "4",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "2.57 mm²",
+    "standby_power": "Not reported",
+    "validation_model": "In-Vivo Biological",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Biphasic stimulus pulses.",
+        "image": "papers/2018-design-of-multi-channel-monopolar-biphasic-stimulator-for-implantable-biomedical-applications/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "A brief structure of monopolar configuation with equivalent circuit model of electrode-tissue impedance load.",
+        "image": "papers/2018-design-of-multi-channel-monopolar-biphasic-stimulator-for-implantable-biomedical-applications/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Block diagram of the proposed stimulator with 4 channels.",
+        "image": "papers/2018-design-of-multi-channel-monopolar-biphasic-stimulator-for-implantable-biomedical-applications/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Voltage reference DAC circuit including the positive voltage DAC (upper part) and the negative voltage DAC (lower part).",
+        "image": "papers/2018-design-of-multi-channel-monopolar-biphasic-stimulator-for-implantable-biomedical-applications/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Circuit implement of one-channel stimulus driver.",
+        "image": "papers/2018-design-of-multi-channel-monopolar-biphasic-stimulator-for-implantable-biomedical-applications/figures/figure_05.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Control signals used in driver circuit control with (a) digital input 1.8V shifted to +VCC as logic high, and (b) digital input 1.8V shifted to -VCC as logic low.",
+        "image": "papers/2018-design-of-multi-channel-monopolar-biphasic-stimulator-for-implantable-biomedical-applications/figures/figure_06.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Microphotograph of the 4-channel stimulator chip with a die size of 2.57mm2, which was fabricted in a 0.25-μm 2.5-V/5-V/12-V CMOS process.",
+        "image": "papers/2018-design-of-multi-channel-monopolar-biphasic-stimulator-for-implantable-biomedical-applications/figures/figure_07.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "Output performance of stimulator. (a) Biphasic stimulus voltage under the load (Rs) of 500 ohm. (b) Comparison of voltage mismatch between cathodic/anodic voltage pulse at each output amplitude.",
+        "image": "papers/2018-design-of-multi-channel-monopolar-biphasic-stimulator-for-implantable-biomedical-applications/figures/figure_08.png"
+      },
+      {
+        "figure_number": "9",
+        "caption": "Measured volatge waveforsms to demonstrate the changing opertaion among different output channels of the stimulator.",
+        "image": "papers/2018-design-of-multi-channel-monopolar-biphasic-stimulator-for-implantable-biomedical-applications/figures/figure_09.png"
+      },
+      {
+        "figure_number": "10",
+        "caption": "(a) Experimental setup of in-vivo animal test with guinea pig. (b) The placement of plate electrodes on the cochlear of guinea pig.",
+        "image": "papers/2018-design-of-multi-channel-monopolar-biphasic-stimulator-for-implantable-biomedical-applications/figures/figure_10.png"
+      },
+      {
+        "figure_number": "11",
+        "caption": "The evoked Wave IV of EABR waveforms on guinea pig induced by the commercial stimulator and the proposed stimulator silicon chip.",
+        "image": "papers/2018-design-of-multi-channel-monopolar-biphasic-stimulator-for-implantable-biomedical-applications/figures/figure_11.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2018-design-of-multi-channel-monopolar-biphasic-stimulator-for-implantable-biomedical-applications/analysis.md",
+    "paper_md_path": "papers/2018-design-of-multi-channel-monopolar-biphasic-stimulator-for-implantable-biomedical-applications/paper.md",
+    "pdf_path": "papers/2018-design-of-multi-channel-monopolar-biphasic-stimulator-for-implantable-biomedical-applications/paper.pdf"
+  },
+  {
+    "slug": "2018-efficient-implementation-and-stability-analysis-of-a-hv-cmos-current-voltage-mode-stimulator",
+    "title": "Efficient implementation and stability analysis of a HV-CMOS current/voltage mode stimulator",
+    "authors": "Michael Haas and Maurits Ortmanns",
+    "affiliations": "Institute of Microelectronics, University of Ulm, Ulm, Germany",
+    "publication": "2018 IEEE Biomedical Circuits and Systems Conference (BioCAS)",
+    "year": 2018,
+    "doi": "",
+    "tldr": "- **Problem:** Prior reconfigurable current/voltage-mode neural stimulators (e.g., [6]) required a dedicated 7-bit low-voltage (LV) voltage DAC (V-DAC) and rail-to-rail comparator preamplifier in the semi-digital feedback loop, adding quiescent power and area overhead.\n- **Method:** Replace the fixed-gain capacitive level shifter (LS) and 7-bit V-DAC with a 6-bit binary-scaled, variable-gain capacitive sampling level shifter ($f_S = 1\\,\\text{MHz}$, $C_1 = 180\\,\\text{fF}$) compared against a fixed $V_{\\text{ref}} = 500\\,\\text{mV}$, reusing the biphasic $\\pm 9\\,\\text{V}$ HV current-mode output stage in class-B operation.\n- **Stability Analysis:** Model the mixed continuous-time/discrete-time semi-digital CVS loop as a 2nd-order $\\Delta\\Sigma$ modulator (DSM) in CIFF structure and derive root-locus stability bounds across solution resistance $R_S$ and double-layer capacitance $C_{DL}$.\n- **Main Results:** Eliminating the V-DAC reduces quiescent power by 26% (saving $32\\,\\mu\\text{W}$ from the $3\\,\\text{V}$ supply) and reduces CVS overhead area by 22% (to $33,800\\,\\mu\\text{m}^2$, 8.4% of the $402,600\\,\\mu\\text{m}^2$ bidirectional channel in $180\\,\\text{nm}$ HV CMOS), while achieving $-8\\,\\text{V}$ to $+7.75\\,\\text{V}$ (6-bit, $250\\,\\text{mV}$ LSB) voltage stimulation and $\\pm 10.2\\,\\text{mA}$ biphasic current stimulation.",
+    "structured_digest": {
+      "problem": "Prior reconfigurable current/voltage-mode neural stimulators (e.g., [6]) required a dedicated 7-bit low-voltage (LV) voltage DAC (V-DAC) and rail-to-rail comparator preamplifier in the semi-digital feedback loop, adding quiescent power and area overhead.",
+      "method": "Replace the fixed-gain capacitive level shifter (LS) and 7-bit V-DAC with a 6-bit binary-scaled, variable-gain capacitive sampling level shifter ($f_S = 1\\,\\text{MHz}$, $C_1 = 180\\,\\text{fF}$) compared against a fixed $V_{\\text{ref}} = 500\\,\\text{mV}$, reusing the biphasic $\\pm 9\\,\\text{V}$ HV current-mode output stage in class-B operation.\n- **Stability Analysis:** Model the mixed continuous-time/discrete-time semi-digital CVS loop as a 2nd-order $\\Delta\\Sigma$ modulator (DSM) in CIFF structure and derive root-locus stability bounds across solution resistance $R_S$ and double-layer capacitance $C_{DL}$.",
+      "result": "Eliminating the V-DAC reduces quiescent power by 26% (saving $32\\,\\mu\\text{W}$ from the $3\\,\\text{V}$ supply) and reduces CVS overhead area by 22% (to $33,800\\,\\mu\\text{m}^2$, 8.4% of the $402,600\\,\\mu\\text{m}^2$ bidirectional channel in $180\\,\\text{nm}$ HV CMOS), while achieving $-8\\,\\text{V}$ to $+7.75\\,\\text{V}$ (6-bit, $250\\,\\text{mV}$ LSB) voltage stimulation and $\\pm 10.2\\,\\text{mA}$ biphasic current stimulation.",
+      "significance": "- Replaced the 7-bit LV reference V-DAC and fixed-gain LS of [6] with a 6-bit binary-scaled, variable-gain capacitive sampling LS and a fixed $500\\,\\text{mV}$ comparator reference, cutting quiescent power by 26% ($32\\,\\mu\\text{W}$ at $3\\,\\text{V}$) and CVS area overhead by 22%.\n- Enabled a simpler pMOS-input comparator preamplifier (replacing the rail-to-rail preamplifier in [6]), reducing bias-dependent parasitic capacitance variation at $V_{Out}$ and improving accuracy across the full output range."
+    },
+    "archetype": {
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
+    },
+    "technology": "180 nm HV CMOS",
+    "voltage_compliance": "Bounded by supply (± 9 V)",
+    "supply_voltage": "± 9 V HV supply (VDDH/VSSL); 0 V/3 V LV domain (VDDL); fixed comparator reference Vref = 500 mV; 1 V",
+    "max_current": "10.2 mA",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "402,600",
+    "standby_power": "Not reported",
+    "validation_model": "Bench Electrical",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Implanted, brain machine interface, featuring a reconﬁgurable constantcurrent (CCS) constant voltage (CVS) stimulator and a low noise recorder.",
+        "image": "papers/2018-efficient-implementation-and-stability-analysis-of-a-hv-cmos-current-voltage-mode-stimulator/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Reconﬁgurable current-/voltage-mode stimulator.",
+        "image": "papers/2018-efficient-implementation-and-stability-analysis-of-a-hv-cmos-current-voltage-mode-stimulator/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Variable gain level shifter.",
+        "image": "papers/2018-efficient-implementation-and-stability-analysis-of-a-hv-cmos-current-voltage-mode-stimulator/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Block level diagram of the semi-digital CVS control loop.",
+        "image": "papers/2018-efficient-implementation-and-stability-analysis-of-a-hv-cmos-current-voltage-mode-stimulator/figures/figure_04.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "RLP for k3 = 10−4 . . . 104 with different electrode values.",
+        "image": "papers/2018-efficient-implementation-and-stability-analysis-of-a-hv-cmos-current-voltage-mode-stimulator/figures/figure_06.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "RLP for varying electrode parameters.",
+        "image": "papers/2018-efficient-implementation-and-stability-analysis-of-a-hv-cmos-current-voltage-mode-stimulator/figures/figure_07.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Linearized discrete time model of the CVS.",
+        "image": "papers/2018-efficient-implementation-and-stability-analysis-of-a-hv-cmos-current-voltage-mode-stimulator/figures/figure_05.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "Layout of the bidirectional channel in 180 nm HV CMOS.",
+        "image": "papers/2018-efficient-implementation-and-stability-analysis-of-a-hv-cmos-current-voltage-mode-stimulator/figures/figure_08.png"
+      },
+      {
+        "figure_number": "10",
+        "caption": "Simulated current and voltage stimulation.",
+        "image": "papers/2018-efficient-implementation-and-stability-analysis-of-a-hv-cmos-current-voltage-mode-stimulator/figures/figure_10.png"
+      },
+      {
+        "figure_number": "9",
+        "caption": "Simulated output range of the voltage stimulator.",
+        "image": "papers/2018-efficient-implementation-and-stability-analysis-of-a-hv-cmos-current-voltage-mode-stimulator/figures/figure_09.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2018-efficient-implementation-and-stability-analysis-of-a-hv-cmos-current-voltage-mode-stimulator/analysis.md",
+    "paper_md_path": "papers/2018-efficient-implementation-and-stability-analysis-of-a-hv-cmos-current-voltage-mode-stimulator/paper.md",
+    "pdf_path": "papers/2018-efficient-implementation-and-stability-analysis-of-a-hv-cmos-current-voltage-mode-stimulator/paper.pdf"
+  },
+  {
+    "slug": "2018-energy-efficient-bio-feedback-stimulation-system-with-adaptive-parameters-optimization-closed-loop",
+    "title": "Energy Efficient Bio-Feedback Stimulation System with Adaptive Parameters Optimization Closed Loop",
+    "authors": "Hyungwoo Lee and Sang Joon Kim",
+    "affiliations": "Multimedia Processing Lab, Micro Bio Processor, Samsung Advanced Institute of Technology (SAIT), Suwon, Korea",
+    "publication": "2018 IEEE International Symposium on Circuits and Systems (ISCAS) (inferred from IEEE catalog/ISBN `978-1-5386-4881-0/18/31.00 ©2018 IEEE`)",
+    "year": 2018,
+    "doi": "",
+    "tldr": "- **Problem:** Conventional open-loop implantable electrical stimulators (ES) cannot sense neural responses or electrode-tissue impedance, forcing conservative over-stimulation and fixed high supply voltages ($V_{\\text{DDH}}$) that waste $>99\\%$ of battery energy in the stimulation driver ($E_{\\text{STIM}}$).\n- **Method:** Proposes an Adaptive Parameters Optimization (APO) closed-loop stimulation ASIC in TSMC 180 nm HV BCD that sweeps amplitude ($\\text{AMP}$), pulse width ($\\text{PW}$), and frequency ($\\text{FREQ}$) against a target neuron's rheobase current ($I_{\\text{Rh}}$), chronaxie time ($T_{\\text{Ch}}$), and refractory period ($T_{\\text{Refractory}}$), while estimating electrode-tissue $R$-$C$ impedance to scale $V_{\\text{DDH}}$ ($3\\text{–}12\\text{ V}$).\n- **Main Result:** Closed-loop optimization reduces $(\\text{AMP}, \\text{PW}, \\text{FREQ}, V_{\\text{DDH}})$ from $(2\\text{ mA}, 2\\text{ ms}, 500\\text{ Hz}, 9\\text{ V})$ to $(0.5\\text{ mA}, 400\\ \\mu\\text{s}, 200\\text{ Hz}, 3\\text{ V})$, cutting $E_{\\text{STIM}}$ to $0.67\\%$ ($<1\\%$) and projecting $>100\\times$ battery lifetime extension.\n- **Why It Matters:** Demonstrates joint biological-threshold tracking and compliance-voltage scaling rather than $V_{\\text{DDH}}$ reduction alone, unlocking order-of-magnitude energy savings in implantable neuromodulation.",
+    "structured_digest": {
+      "problem": "Conventional open-loop implantable electrical stimulators (ES) cannot sense neural responses or electrode-tissue impedance, forcing conservative over-stimulation and fixed high supply voltages ($V_{\\text{DDH}}$) that waste $>99\\%$ of battery energy in the stimulation driver ($E_{\\text{STIM}}$).",
+      "method": "Proposes an Adaptive Parameters Optimization (APO) closed-loop stimulation ASIC in TSMC 180 nm HV BCD that sweeps amplitude ($\\text{AMP}$), pulse width ($\\text{PW}$), and frequency ($\\text{FREQ}$) against a target neuron's rheobase current ($I_{\\text{Rh}}$), chronaxie time ($T_{\\text{Ch}}$), and refractory period ($T_{\\text{Refractory}}$), while estimating electrode-tissue $R$-$C$ impedance to scale $V_{\\text{DDH}}$ ($3\\text{–}12\\text{ V}$).",
+      "result": "Closed-loop optimization reduces $(\\text{AMP}, \\text{PW}, \\text{FREQ}, V_{\\text{DDH}})$ from $(2\\text{ mA}, 2\\text{ ms}, 500\\text{ Hz}, 9\\text{ V})$ to $(0.5\\text{ mA}, 400\\ \\mu\\text{s}, 200\\text{ Hz}, 3\\text{ V})$, cutting $E_{\\text{STIM}}$ to $0.67\\%$ ($<1\\%$) and projecting $>100\\times$ battery lifetime extension.\n- **Why It Matters:** Demonstrates joint biological-threshold tracking and compliance-voltage scaling rather than $V_{\\text{DDH}}$ reduction alone, unlocking order-of-magnitude energy savings in implantable neuromodulation.",
+      "significance": "- Proposes a bio-feedback Adaptive Parameters Optimization (APO) closed-loop stimulation system that jointly optimizes $\\text{AMP}$, $\\text{PW}$, $\\text{FREQ}$, and $V_{\\text{DDH}}$ using a neuron's biological characteristics ($I_{\\text{Rh}}$, $T_{\\text{Ch}}$, $T_{\\text{Refractory}}$)."
+    },
+    "archetype": {
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
+    },
+    "technology": "TSMC 180nm High Voltage BCD",
+    "voltage_compliance": "Not reported",
+    "supply_voltage": "Not reported",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": "± 50 mV offset",
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "2 mm × 2.3 mm",
+    "standby_power": "Not reported",
+    "validation_model": "Bench Electrical (Dummy Load)",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Proposed concept of the APO closed loop (a) Conventional ES device and (b) Proposed ES device with the APO closed loop",
+        "image": "papers/2018-energy-efficient-bio-feedback-stimulation-system-with-adaptive-parameters-optimization-closed-loop/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "The key mechanism of APO closed loop (a) SD curve to find optimum AMP, PW and (b) Refractory period to find optimum FREQ",
+        "image": "papers/2018-energy-efficient-bio-feedback-stimulation-system-with-adaptive-parameters-optimization-closed-loop/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Overall architecture of the proposed bio-feedback stimulator system",
+        "image": "papers/2018-energy-efficient-bio-feedback-stimulation-system-with-adaptive-parameters-optimization-closed-loop/figures/figure_03.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "The circuit diagram of programmable ISTIM driver",
+        "image": "papers/2018-energy-efficient-bio-feedback-stimulation-system-with-adaptive-parameters-optimization-closed-loop/figures/figure_05.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "The operation of the APO algorithm – Timing Diagram",
+        "image": "papers/2018-energy-efficient-bio-feedback-stimulation-system-with-adaptive-parameters-optimization-closed-loop/figures/figure_04.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "The operation of the impedance estimator",
+        "image": "papers/2018-energy-efficient-bio-feedback-stimulation-system-with-adaptive-parameters-optimization-closed-loop/figures/figure_06.png"
+      },
+      {
+        "figure_number": "9",
+        "caption": "Measurement Results – before and after the APO closed loop control",
+        "image": "papers/2018-energy-efficient-bio-feedback-stimulation-system-with-adaptive-parameters-optimization-closed-loop/figures/figure_09.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Expected VDDH with an energy saving margin (a) without and (b) with APO closed loop algorithm",
+        "image": "papers/2018-energy-efficient-bio-feedback-stimulation-system-with-adaptive-parameters-optimization-closed-loop/figures/figure_07.png"
+      },
+      {
+        "figure_number": "10",
+        "caption": "Chip Photo and Specification Table Fig. 10 shows the bio-feedback stimulator chip micrograph. The proposed IC is fabricated in 180nm HV BCD process, and it occupies 2mm x 2.3mm chip area. The performance of the stimul...",
+        "image": "papers/2018-energy-efficient-bio-feedback-stimulation-system-with-adaptive-parameters-optimization-closed-loop/figures/figure_10.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "The comparison of the power consumption and a bias power budget Fig.8 shows the power consumption of both a conventional ES device and the proposed ES device with the APO algorithm. According to the figure, the main d...",
+        "image": "papers/2018-energy-efficient-bio-feedback-stimulation-system-with-adaptive-parameters-optimization-closed-loop/figures/figure_08.png"
+      }
+    ],
+    "tables": [],
+    "analysis_path": "papers/2018-energy-efficient-bio-feedback-stimulation-system-with-adaptive-parameters-optimization-closed-loop/analysis.md",
+    "paper_md_path": "papers/2018-energy-efficient-bio-feedback-stimulation-system-with-adaptive-parameters-optimization-closed-loop/paper.md",
+    "pdf_path": "papers/2018-energy-efficient-bio-feedback-stimulation-system-with-adaptive-parameters-optimization-closed-loop/paper.pdf"
   },
   {
     "slug": "2018-the-microbead-a-highly-miniaturized-wirelessly-powered-implantable-neural-stimulating-system",
@@ -39925,7 +40447,7 @@
     "technology": "180 nm",
     "voltage_compliance": "Bounded by supply (1.8 V)",
     "supply_voltage": "1.8 V",
-    "max_current": "Not reported",
+    "max_current": "3.81 mA",
     "efficiency": "Not reported",
     "num_channels": "32",
     "charge_balancing": "Passive Shorting",
@@ -40325,7 +40847,7 @@
     "residual_charge_after_charge_balancing": "± 20 mV offset",
     "residual_dc_current_error_after_charge_balancing": null,
     "area_per_channel": "0.005 mm²",
-    "standby_power": "Not reported",
+    "standby_power": "506 µW/ch (active)",
     "validation_model": "In-Vivo Biological",
     "artifact_tolerance": "N/A (Stimulator Only)",
     "figures": [
@@ -41565,7 +42087,7 @@
     "residual_charge_after_charge_balancing": null,
     "residual_dc_current_error_after_charge_balancing": null,
     "area_per_channel": "Not reported",
-    "standby_power": "Not reported",
+    "standby_power": "25 µW (static)",
     "validation_model": "In-Vivo Biological",
     "artifact_tolerance": "Push-pull stimulation (stimulation side)",
     "figures": [

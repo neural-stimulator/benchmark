@@ -508,5 +508,44 @@
   },
   "2025-design-of-a-retinal-prosthesis-circuit-with-in-pixel-edge-detection-capability": {
     "standby_power": "1.18 nW/pixel (sensor)"
+  },
+  "2008-ic-for-neural-signal-regeneration": {
+    "standby_power": "< 50 mW (DC chip total)"
+  },
+  "2012-virtual-electrode-stimulation-in-a-multi-channel-stimulation-system": {
+    "area_per_channel": "9.18 mm² (3.4 × 2.7 mm total)"
+  },
+  "2014-a-20v-compliance-implantable-neural-stimulator-ic-with-closed-loop-power-control-active-charge-balancing-and-electrode-impedance-check": {
+    "area_per_channel": "4.0 mm² (2 × 2 mm active)"
+  },
+  "2014-a-multichannel-current-stimulator-chip-for-spatiotemporal-pattern-stimulation-of-neural-tissues": {
+    "max_current": "±100 µA"
+  },
+  "2015-a-fully-implantable-cochlear-implant-soc-with-piezoelectric-middle-ear-sensor-and-arbitrary-waveform-neural-stimulation": {
+    "area_per_channel": "3.36 mm² (active) / 12.96 mm² (total)"
+  },
+  "2016-8-channel-neural-stimulation-asic-for-epidural-visual-cortex-stimulation-with-on-board-90-ppm-c-current-reference": {
+    "supply_voltage": "< 90 V (HV VDD)"
+  },
+  "2016-a-high-voltage-compliant-electrode-invariant-neural-stimulator-front-end-in-65nm-bulk-cmos": {
+    "area_per_channel": "≈ 2 mm² (active)"
+  },
+  "2017-an-artifact-suppressed-stimulator-for-simultaneous-neural-recording-and-stimulation-systems": {
+    "area_per_channel": "4.0 mm² (2 × 2 mm total)"
+  },
+  "2017-compact-energy-efficient-high-frequency-switched-capacitor-neural-stimulator-with-active-charge-balancing": {
+    "standby_power": "3 µW (peripheral)"
+  },
+  "2018-a-bio-impedance-measurement-ic-for-neural-interface-applications": {
+    "standby_power": "55 µW (total)"
+  },
+  "2026-a-bi-directional-neural-interface-chip-with-32-channel-83-db-dr-ctdsm-based-recording-using-firdac-with-pre-emptive-eld-compensation": {
+    "max_current": "3.81 mA"
+  },
+  "2026-a-flexible-128-channel-neural-stimulator-with-dynamic-voltage-scaling-and-synchronous-charge-balancing-for-visual-cortical-prosthesis": {
+    "standby_power": "506 µW/ch (active)"
+  },
+  "2026-an-artifact-suppressing-neural-stimulator-using-differential-push-pull-architecture": {
+    "standby_power": "25 µW (static)"
   }
 }
