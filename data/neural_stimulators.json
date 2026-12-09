@@ -39025,6 +39025,601 @@
     "pdf_path": "papers/2023-fascicle-selective-bidirectional-peripheral-nerve-interface-ic-with-173db-fom-noise-shaping-sar-adcs-and-1-38pj-b-frequency-multiplying-current-ripple-radi/paper.pdf"
   },
   {
+    "slug": "2023-fascicle-selective-ultrasound-powered-bidirectional-wireless-peripheral-nerve-interface-ic",
+    "title": "Fascicle-Selective Ultrasound-Powered Bidirectional Wireless Peripheral Nerve Interface IC",
+    "authors": "Jianxiong Xu, José Sales Filho, Sudip Nag, Liam Long, Eugene Hwang, Camilo Tejeiro, Gerard O’Leary, Yu Huang, Mustafa Kanchwala, Mohammad Abdolrazzaghi, Chenxi Tang, Patty Liu, Yuan Sui, Hao You, Xilin Liu, José Zariffa, and Roman Genov",
+    "affiliations": "Department of Electrical and Computer Engineering, University of Toronto, Toronto, ON M5S 3G4, Canada; Institute of Biomedical Engineering, University of Toronto, Toronto, ON M5S 3G9, Canada",
+    "publication": "IEEE Transactions on Biomedical Circuits and Systems (TBCAS)",
+    "year": 2023,
+    "doi": "10.1109/TBCAS.2023.3332258",
+    "tldr": "- Presents a battery-free, ultrasound-powered, bidirectional 64-channel peripheral nervous system (PNS) neural interface SoC in 65 nm CMOS ($2.6 \\times 2.6\\text{ mm}^2$ die, $5.00\\text{ mm}^2$ active area, $480\\,\\mu\\text{W}$ nominal power) paired with a wearable interrogator running a compressed CNN neural pathway classifier.\n- Achieves extraneural deep-fascicle selectivity without nerve penetration or compression by combining a 64-channel pseudo-differential CDSA + 1st-order noise-shaping SAR ADC array ($2.2\\,\\mu\\text{V}_{\\text{rms}}$ IRN, 14-bit ENOB, 84.2 dB SNDR, 173.4 dB Schreier FoM, 3.93 NEF with ADC) and 64 8-bit current-mode stimulators executing temporal interference stimulation (TIS).\n- Introduces a 5-stage frequency-multiplying current-ripple OOK RF transmitter (FMIR-TX) operating at 915 MHz (from a 183 MHz ring oscillator) that achieves 20 Mbps at $27.63\\,\\mu\\text{W}$ ($1.38\\text{ pJ/bit}$), alongside an ultrasonic power/ASK-data receiver achieving 70% power conversion efficiency at $480\\,\\mu\\text{W}$ load.\n- Demonstrates in vivo rat sciatic nerve recording (86.7% accuracy, 85.6% F1-score across 3 hind-paw stimuli using a $420\\times$ smaller fully convolutional ESCAPE-NET variant) and TIS-based fascicle-selective hind-paw and digit movement elicitation ($2.4\\text{ mA}$ at $2\\text{ kHz}$ and $2.005\\text{ kHz}$, $\\Delta f = 5\\text{ Hz}$).",
+    "structured_digest": {
+      "problem": "Implantable peripheral nervous system (PNS) interfaces for neuroprosthetics, spinal cord injury (SCI), and bioelectronic medicine (e.g., drug-resistant epilepsy, chronic pain, migraine) must selectively record from and stimulate individual nerve fascicles deep within a nerve trunk.",
+      "method": "- **Pseudo-Differential AFE + 1st-Order NS-SAR ADC (64 channels):**\n- Uses a unipolar pseudo-differential topology ($N+1$ electrodes for $N=64$ channels) with an extra matched preamplifier for the reference electrode ($V_{\\text{REF}}$), balancing input impedance ($Z_{\\text{IN}} > 1\\text{ G}\\Omega$, 69 dB CMRR) without doubling electrode count.\n- Each preamplifier is a source-follower-buffered, inverter-based switched-capacitor correlated-double-sampling amplifier (CDSA) using a self-biased near-cutoff inverter instead of a conventional OTA.",
+      "result": "- **AFE & ADC:** $2.2\\,\\mu\\text{V}_{\\text{rms}}$ input-referred noise over $2.5\\text{ kHz}$ bandwidth, $5.2\\,\\mu\\text{W}/\\text{ch}$, $0.02\\text{ mm}^2/\\text{ch}$, $>1\\text{ G}\\Omega$ $Z_{\\text{IN}}$, 69 dB CMRR, $50\\text{ mV}_{\\text{pp}}$ dynamic range, 84.2 dB SNDR, 14-bit ENOB, 173.4 dB Schreier FoM (stated in text/abstract as 173 / 173.4 dB), NEF of 2.55 (without ADC) and 3.93 (with ADC).",
+      "significance": "- A battery-free, wireless, 64-channel bidirectional PNS neural interface IC in 65 nm CMOS ($480\\,\\mu\\text{W}$ nominal power) on a rigid-flex cuff substrate with ultrasonic power/command harvesting and RF data uplink.\n- A pseudo-differential CDSA + 1st-order noise-shaping SAR ADC array achieving $2.2\\,\\mu\\text{V}_{\\text{rms}}$ IRN, 14-bit ENOB, 84.2 dB SNDR, 173.4 dB Schreier FoM, and 3.93 NEF (with ADC)."
+    },
+    "archetype": {
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
+    },
+    "technology": "65 nm CMOS",
+    "voltage_compliance": "3.3 V",
+    "supply_voltage": "0.4 V - 2.5 V",
+    "max_current": "2 mA",
+    "efficiency": "70%",
+    "num_channels": "64",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "0.02 mm²",
+    "standby_power": "480 µW",
+    "validation_model": "In-Vivo Biological",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "(a) Illustration of a connection between the central nervous system andthe peripheral nervous system, (b) Cross-sectional representation of a peripheralnerve, showcasing its internal structure.",
+        "image": "papers/2023-fascicle-selective-ultrasound-powered-bidirectional-wireless-peripheral-nerve-interface-ic/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Comparative analysis of peripheral nerve electrical interfaces. (a-d) Interface with a peripheral nerve trunk by means of: (a) passive tripolar cuff electrode,(b) passive high-density cuff electrode, (c) inductively p...",
+        "image": "papers/2023-fascicle-selective-ultrasound-powered-bidirectional-wireless-peripheral-nerve-interface-ic/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Block diagram of the presented: (a) PNS neural interface integratedcircuit architecture, and (b) its wearable interrogator.",
+        "image": "papers/2023-fascicle-selective-ultrasound-powered-bidirectional-wireless-peripheral-nerve-interface-ic/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Electrode connection conﬁgurations: (a) bipolar differential; (b) unipo-lar differential; and (c) unipolar pseudo-differential. The presented unipolarpseudo-differential analog front-end implementation: (d) noise-shap...",
+        "image": "papers/2023-fascicle-selective-ultrasound-powered-bidirectional-wireless-peripheral-nerve-interface-ic/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Temporal interference stimulation (TIS) for peripheral nerves: (a) operating principle using a high-density cuff electrode array; (b) circuit analysis of TIS with lumped component models, and (c) finite-element numerical simulation demonstrating selective stimulation capability.",
+        "image": "papers/2023-fascicle-selective-ultrasound-powered-bidirectional-wireless-peripheral-nerve-interface-ic/figures/figure_05.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Schematic of the proposed current neural stimulator.",
+        "image": "papers/2023-fascicle-selective-ultrasound-powered-bidirectional-wireless-peripheral-nerve-interface-ic/figures/figure_06.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "(a) Schematic representation of the frequency-multiplying current-ripple data transmitter (TX) utilizing a VCO-PA current re-use stacked TX solu-tion,consistingofanedge-combiningringoscillator(RO),apowermodulatorforOO...",
+        "image": "papers/2023-fascicle-selective-ultrasound-powered-bidirectional-wireless-peripheral-nerve-interface-ic/figures/figure_07.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "(f) illustrates the spectrum of the pseudo-random bi-nary sequence on-off keying (PRBS-OOK) modulated signal,highlighting the FMIR-TX’s ability to produce an accuratemodulated output at a data rate of 20 Mbps. Further...",
+        "image": "papers/2023-fascicle-selective-ultrasound-powered-bidirectional-wireless-peripheral-nerve-interface-ic/figures/figure_08.png"
+      },
+      {
+        "figure_number": "10",
+        "caption": "Performance comparison of three in-the-loop CNN inference engine candidates. (a) Three compared CNN architectures: the original ESCAPE-NET (green) [25], a network with a dropout layer (blue), and the reduced network proposed here (yellow). (b) Distribution of neurons across various layers in the three CNN architectures illustrating the reduced neuron count requirements for the proposed network. (c) F1-score performance curves for the three architectures, highlighting the reduction in the number of filter parameters in the proposed architecture while maintaining comparable performance. This work (yellow) reduces the number of parameters by a factor of 420x compared to [25] (green) while lowering F1-score by only 0.029.",
+        "image": "papers/2023-fascicle-selective-ultrasound-powered-bidirectional-wireless-peripheral-nerve-interface-ic/figures/figure_10.png"
+      },
+      {
+        "figure_number": "9",
+        "caption": "Illustrations of electrode outputs reorganization (top) and measuredspatiotemporal signature representations (bottom) for the cases of: (a) spatialemphasis, and (b) temporal emphasis. Each signature consists of 64 ele...",
+        "image": "papers/2023-fascicle-selective-ultrasound-powered-bidirectional-wireless-peripheral-nerve-interface-ic/figures/figure_09.png"
+      },
+      {
+        "figure_number": "12",
+        "caption": "(a) Data receiver demodulating a 1.2 MHz PRBS-modulated ASKpower waveform with a 5% modulation index. (b) Power conversion efﬁciencyversus output power for rectiﬁer and LDO circuits. (c) Power delivered ex vivoto vary...",
+        "image": "papers/2023-fascicle-selective-ultrasound-powered-bidirectional-wireless-peripheral-nerve-interface-ic/figures/figure_12.png"
+      },
+      {
+        "figure_number": "11",
+        "caption": "ThePNSneuralinterfacewirelesspowerexperimentalmeasurements.(a) Power RX architecture. (b) Wireless power measurement setup components.(c) Experimental setup of ultrasound wireless power transfer through bovinemuscle.",
+        "image": "papers/2023-fascicle-selective-ultrasound-powered-bidirectional-wireless-peripheral-nerve-interface-ic/figures/figure_11.png"
+      },
+      {
+        "figure_number": "13",
+        "caption": "(a-c) In vivo rat sciatic nerve recordings experimental results showcasing naturally evoked compound action potentials nCAPs resulted from threedistinct hind paw stimuli: (a) dorsiﬂexion, (b) plantarﬂexion, and (c) he...",
+        "image": "papers/2023-fascicle-selective-ultrasound-powered-bidirectional-wireless-peripheral-nerve-interface-ic/figures/figure_13.png"
+      },
+      {
+        "figure_number": "14",
+        "caption": "Experimental in vivo validation of fascicle-selective stimulation in a rat using TIS, demonstrating the capability of the system to activate distinct neuralpathways by choosing speciﬁc electrode pairs. This ﬁgure depi...",
+        "image": "papers/2023-fascicle-selective-ultrasound-powered-bidirectional-wireless-peripheral-nerve-interface-ic/figures/figure_14.png"
+      },
+      {
+        "figure_number": "15",
+        "caption": "(a) Die micrograph of the 65 nm CMOS chip (2.6x2.6 mm2). (b-c)PNS interface microsystem form factor illustration: (b) top view showing arigid-ﬂex PCB with wire-bonded die, an energy storage capacitor, and 64-contactel...",
+        "image": "papers/2023-fascicle-selective-ultrasound-powered-bidirectional-wireless-peripheral-nerve-interface-ic/figures/figure_15.png"
+      },
+      {
+        "figure_number": "16",
+        "caption": "Experimental setup during in vivo recording and stimulation.",
+        "image": "papers/2023-fascicle-selective-ultrasound-powered-bidirectional-wireless-peripheral-nerve-interface-ic/figures/figure_16.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": "I",
+        "caption": "TABLE OF COMPARISON",
+        "image": "papers/2023-fascicle-selective-ultrasound-powered-bidirectional-wireless-peripheral-nerve-interface-ic/tables/table_01.png",
+        "md_file": "papers/2023-fascicle-selective-ultrasound-powered-bidirectional-wireless-peripheral-nerve-interface-ic/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2023-fascicle-selective-ultrasound-powered-bidirectional-wireless-peripheral-nerve-interface-ic/analysis.md",
+    "paper_md_path": "papers/2023-fascicle-selective-ultrasound-powered-bidirectional-wireless-peripheral-nerve-interface-ic/paper.md",
+    "pdf_path": "papers/2023-fascicle-selective-ultrasound-powered-bidirectional-wireless-peripheral-nerve-interface-ic/paper.pdf"
+  },
+  {
+    "slug": "2023-low-power-cmos-lna-for-wireless-implantable-neural-stimulators",
+    "title": "Low Power CMOS LNA For Wireless Implantable Neural Stimulators",
+    "authors": "Ashwani Shankar Dubey, Abhijeet Yadav, Aman Sonkar, Aditya Alok, Gaurav Mehra",
+    "affiliations": "Deptt of ECE, GCET, Knowledge Park, U.P., India",
+    "publication": "2023 International Conference on Sustainable Emerging Innovations in Engineering and Technology (ICSEIET)",
+    "year": 2023,
+    "doi": "10.1109/ICSEIET58677.2023.10303529",
+    "tldr": "- Proposes a 2.4 GHz, sub-milliwatt (805 µW) low-noise amplifier (LNA) in 180 nm CMOS operating at a 0.75 V supply for wireless implantable neural stimulators.\n- Combines a source-degenerated cascode input stage ($M_1$–$M_2$) with inductive interstage matching ($L_4$), a third-order LC input matching network ($L_1 C_1$–$L_3 C_3$), a second-order LC stability/coupling network ($L_8, C_4, L_9, C_5$), an order-3 band-rejection filter to suppress high-power ultra-wideband transmitter leakage, and a common-gate output stage ($M_3$).\n- Achieves simulated gain ($S_{21}$) of 12.71 dB (12.715 dB at marker `m3`), noise figure ($NF$) of 0.413 dB (`< 0.45 dB`), input return loss ($S_{11}$) of -11.151 dB, output return loss ($S_{22}$) of -10.833 dB, reverse isolation ($S_{12}$) of -16.671 dB, and stability factor ($K$) of 1.003 in ADS 2020.\n- Demonstrates lower power consumption (0.805 mW) and lower simulated noise figure (0.41 dB) than compared 180 nm CMOS prior art ([1], [7], [17], [18]), while operating at 0.75 V $V_{dd}$.",
+    "structured_digest": {
+      "problem": "Wireless implantable neural stimulators (such as spinal cord stimulators and deep brain stimulators) require an ultra-low-power, low-voltage RF front-end receiver to capture wireless control and monitoring signals reliably in vivo. Designing a narrow-band 2.4 GHz CMOS LNA for this role faces competing constraints: minimizing DC power dissipation and supply voltage for long-term implantable operation while maintaining adequate gain, low noise figure, good input/output impedance matching, unconditional stability, and protection against high-power...",
+      "method": "- **Input matching network**: Third-order LC ladder ($L_1 C_1$, $L_2 C_2$, $L_3 C_3$) at the input port to match the 50 Ω source impedance and minimize mismatch loss.\n- **Cascode & subthreshold biasing ($M_1, M_2$)**: $M_2$ (source-degenerated via $R_1$, gate biased via $R_2$) is stacked with $M_1$ (load $R_3, L_5$ to $V_{dd}$), enabling $M_1$ to operate in the subthreshold region at 0.75 V supply for low power consumption.",
+      "result": "- **Power consumption**: 805 µW (0.805 mW) at 0.75 V supply — 17.9% lower than [1] (0.98 mW at 0.75 V) and over 13× lower than [7], [17], [18].\n- **Noise figure**: 0.413 dB (`nf(2)=0.413` at marker `m5`; reported as 0.41 dB in Table I and `< 0.45 dB` in Abstract/Conclusion), the lowest among all compared 180 nm designs.\n- **Gain ($S_{21}$)**: 12.715 dB at marker `m3` (reported as 12.71 dB in Abstract/Table I/Conclusion, 12.7 dB in Section IV), with sharp narrowband selectivity (dropping below -18 dB at 2.2 GHz and 2.6 GHz).",
+      "significance": "- Proposed a 0.75 V, sub-milliwatt (805 µW) 180 nm CMOS LNA topology tailored for wireless implantable neural stimulators at 2.4 GHz.\n- Integrated an order-3 band-rejection filter at the drain of the cascode transistor ($M_2$) and an LC circuit at $M_3$'s source to suppress high-power UWB transmitter leakage while avoiding input-port NF and matching degradation."
+    },
+    "archetype": {
+      "id": "ccs",
+      "name": "Current-Controlled Stimulator (CCS)",
+      "badge": "Current-Mode",
+      "color": "#3b82f6",
+      "description": "Current-DAC or current-source output stages delivering programmable biphasic/monophasic rectangular current pulses with active or passive charge balancing."
+    },
+    "technology": "180 nm CMOS",
+    "voltage_compliance": "Bounded by supply (0.75 V)",
+    "supply_voltage": "0.75 V",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "805 µW",
+    "validation_model": "Bench Electrical (Dummy Load)",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Proposed LNA Circuit",
+        "image": "papers/2023-low-power-cmos-lna-for-wireless-implantable-neural-stimulators/figures/figure_01.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Reverse Isolation of LNA",
+        "image": "papers/2023-low-power-cmos-lna-for-wireless-implantable-neural-stimulators/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "(a) Input Reflection Coefficient",
+        "image": "papers/2023-low-power-cmos-lna-for-wireless-implantable-neural-stimulators/figures/figure_04.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "LNA Gain",
+        "image": "papers/2023-low-power-cmos-lna-for-wireless-implantable-neural-stimulators/figures/figure_02.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Noise Figure of proposed LNA",
+        "image": "papers/2023-low-power-cmos-lna-for-wireless-implantable-neural-stimulators/figures/figure_05.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Stability Factor",
+        "image": "papers/2023-low-power-cmos-lna-for-wireless-implantable-neural-stimulators/figures/figure_06.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": "I",
+        "caption": "PERFORMANCE COMPARISON OF PROPOSED LNA",
+        "image": "papers/2023-low-power-cmos-lna-for-wireless-implantable-neural-stimulators/tables/table_01.png",
+        "md_file": "papers/2023-low-power-cmos-lna-for-wireless-implantable-neural-stimulators/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2023-low-power-cmos-lna-for-wireless-implantable-neural-stimulators/analysis.md",
+    "paper_md_path": "papers/2023-low-power-cmos-lna-for-wireless-implantable-neural-stimulators/paper.md",
+    "pdf_path": "papers/2023-low-power-cmos-lna-for-wireless-implantable-neural-stimulators/paper.pdf"
+  },
+  {
+    "slug": "2023-multichannel-electrophysiological-recording-with-spike-detection-and-sorting-in-a-duty-cycled-wireless-optogenetic-headstage",
+    "title": "Multichannel Electrophysiological Recording With Spike Detection and Sorting in a Duty-Cycled Wireless Optogenetic Headstage",
+    "authors": "Nishat T. Tasneem, Dipon K. Biswas, Sakib Reza, April Becker, and Ifana Mahbub",
+    "affiliations": "Dept. of Electrical Engineering, University of North Texas, Denton, TX, USA (N. T. Tasneem, D. K. Biswas); Dept. of Electrical and Computer Engineering, The University of Texas at Dallas, Richardson, TX, USA (S. Reza, I. Mahbub); Dept. of Behavior Analysis, University of North Texas, Denton, TX, USA (A. Becker)",
+    "publication": "IEEE Sensors Journal",
+    "year": 2023,
+    "doi": "10.1109/JSEN.2023.3313520",
+    "tldr": "- **Problem:** Existing wireless optogenetic headstages often suffer from bulky form factors, high power consumption, lack of duty-cycled optical stimulation control, or lack of integrated unsupervised spike detection and sorting.\n- **Method:** The authors build a 4-g, 21.3 × 13.5 × 11.5 mm³ commercial off-the-shelf (COTS) wireless headstage combining a 16-channel Intan RHD2132 neural recording front-end, a TI CC430F5137 (MSP430 + CC1101) 868-MHz transceiver, a TPS746-Q1 LDO + MIC1555 RC oscillator driving an OSRAM LBQH9G µLED (10–50 Hz, 20%–50% duty cycle), and a 16-channel shape memory polymer (SMP) intracortical probe, paired with offline LabVIEW CWT spike detection and PCA + $k$-means spike sorting.\n- **Main Result:** The recording front end achieves 45.7 dB gain (192 V/V), 2.4 µVrms input-referred noise, 160–480 kSamples/s aggregate sampling rate (10–30 kSamples/s/ch), and 23 mW total system power (~1.5 h from a 3.7-V 45-mAh coin cell); synthetic spike validation yields 32 dB SNR, 89% probability of detection ($P_D$), and 22% false alarm ($P_{FA}$), and in vivo wireless recording from the ventral tegmental area (VTA) of a freely moving Long–Evans rat demonstrates 4-cluster spike sorting.\n- **Significance:** Demonstrates an accessible, low-power, COTS-based wireless optogenetic headstage and LabVIEW processing pipeline validated in vivo, laying groundwork toward closed-loop neuromodulation.",
+    "structured_digest": {
+      "problem": "Existing wireless optogenetic headstages often suffer from bulky form factors, high power consumption, lack of duty-cycled optical stimulation control, or lack of integrated unsupervised spike detection and sorting.",
+      "method": "The authors build a 4-g, 21.3 × 13.5 × 11.5 mm³ commercial off-the-shelf (COTS) wireless headstage combining a 16-channel Intan RHD2132 neural recording front-end, a TI CC430F5137 (MSP430 + CC1101) 868-MHz transceiver, a TPS746-Q1 LDO + MIC1555 RC oscillator driving an OSRAM LBQH9G µLED (10–50 Hz, 20%–50% duty cycle), and a 16-channel shape memory polymer (SMP) intracortical probe, paired with offline LabVIEW CWT spike detection and PCA + $k$-means spike sorting.",
+      "result": "The recording front end achieves 45.7 dB gain (192 V/V), 2.4 µVrms input-referred noise, 160–480 kSamples/s aggregate sampling rate (10–30 kSamples/s/ch), and 23 mW total system power (~1.5 h from a 3.7-V 45-mAh coin cell); synthetic spike validation yields 32 dB SNR, 89% probability of detection ($P_D$), and 22% false alarm ($P_{FA}$), and in vivo wireless recording from the ventral tegmental area (VTA) of a freely moving Long–Evans rat demonstrates 4-cluster spike sorting.",
+      "significance": "Demonstrates an accessible, low-power, COTS-based wireless optogenetic headstage and LabVIEW processing pipeline validated in vivo, laying groundwork toward closed-loop neuromodulation."
+    },
+    "archetype": {
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
+    },
+    "technology": "Discrete / Board-Level PCB",
+    "voltage_compliance": "Bounded by supply (3.3 V)",
+    "supply_voltage": "3.3 V",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "16",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "23 mW",
+    "validation_model": "In-Vivo Biological",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "(a) Schematic of the TPS746-Q1 LDO. (b) Schematic of theoscillator circuit for duty cycling the turning on/off of the stimulating LED.",
+        "image": "papers/2023-multichannel-electrophysiological-recording-with-spike-detection-and-sorting-in-a-duty-cycled-wireless-optogenetic-headstage/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "(a) 3-D-printed headstage architecture designed in AutodeskFusion 360. (b) Fabricated 3-D-printed headstage using Creality Ender 33-D printer.",
+        "image": "papers/2023-multichannel-electrophysiological-recording-with-spike-detection-and-sorting-in-a-duty-cycled-wireless-optogenetic-headstage/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Block diagram of the spike detection using CWT in LabVIEW.",
+        "image": "papers/2023-multichannel-electrophysiological-recording-with-spike-detection-and-sorting-in-a-duty-cycled-wireless-optogenetic-headstage/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "(a) Top layer of the recording board. (b) Bottom layer of the board. (c) Neural probe with implantable shank. (d) Full headstage with therecording and the stimulation circuit. (e) Top layer of the stimulation board. (...",
+        "image": "papers/2023-multichannel-electrophysiological-recording-with-spike-detection-and-sorting-in-a-duty-cycled-wireless-optogenetic-headstage/figures/figure_04.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "(a) Stimulation frequency variation of the stimulation for varyingfeedback resistor. (b) Output pulse signal of 20 Hz from the MIC1555oscillator.",
+        "image": "papers/2023-multichannel-electrophysiological-recording-with-spike-detection-and-sorting-in-a-duty-cycled-wireless-optogenetic-headstage/figures/figure_06.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "Output voltage and current of the TPS746-Q1 LDO with respectto the varying input dc voltages.",
+        "image": "papers/2023-multichannel-electrophysiological-recording-with-spike-detection-and-sorting-in-a-duty-cycled-wireless-optogenetic-headstage/figures/figure_05.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "LED stimulation pattern and the filtered spike waveform causedby the stimulation.",
+        "image": "papers/2023-multichannel-electrophysiological-recording-with-spike-detection-and-sorting-in-a-duty-cycled-wireless-optogenetic-headstage/figures/figure_07.png"
+      },
+      {
+        "figure_number": "10",
+        "caption": "Flowchart of the spike sorting process using k-meansalgorithm.",
+        "image": "papers/2023-multichannel-electrophysiological-recording-with-spike-detection-and-sorting-in-a-duty-cycled-wireless-optogenetic-headstage/figures/figure_10.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "Electrical characterization of neural probes inside the PBSsolution.",
+        "image": "papers/2023-multichannel-electrophysiological-recording-with-spike-detection-and-sorting-in-a-duty-cycled-wireless-optogenetic-headstage/figures/figure_08.png"
+      },
+      {
+        "figure_number": "9",
+        "caption": "(a) Reconstructed neural signal. (b) Zoomed-in view of the spike.(c) Filtered spike signal.",
+        "image": "papers/2023-multichannel-electrophysiological-recording-with-spike-detection-and-sorting-in-a-duty-cycled-wireless-optogenetic-headstage/figures/figure_09.png"
+      },
+      {
+        "figure_number": "11",
+        "caption": "(a) In vivo experimental setup: freely moving rat with theheadstage mounted on its head; headstage includes both the µLED andthe neural probe. (b) Wirelessly recorded spontaneous neural activity.",
+        "image": "papers/2023-multichannel-electrophysiological-recording-with-spike-detection-and-sorting-in-a-duty-cycled-wireless-optogenetic-headstage/figures/figure_11.png"
+      },
+      {
+        "figure_number": "12",
+        "caption": "(a) Aligned detected spikes from the recorded data. (b) illus-tration of the feature space using PCA and k-means algorithm.",
+        "image": "papers/2023-multichannel-electrophysiological-recording-with-spike-detection-and-sorting-in-a-duty-cycled-wireless-optogenetic-headstage/figures/figure_12.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": "I",
+        "caption": "COMPARISON WITH THE STATE OF THE ARTS",
+        "image": "papers/2023-multichannel-electrophysiological-recording-with-spike-detection-and-sorting-in-a-duty-cycled-wireless-optogenetic-headstage/tables/table_01.png",
+        "md_file": "papers/2023-multichannel-electrophysiological-recording-with-spike-detection-and-sorting-in-a-duty-cycled-wireless-optogenetic-headstage/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2023-multichannel-electrophysiological-recording-with-spike-detection-and-sorting-in-a-duty-cycled-wireless-optogenetic-headstage/analysis.md",
+    "paper_md_path": "papers/2023-multichannel-electrophysiological-recording-with-spike-detection-and-sorting-in-a-duty-cycled-wireless-optogenetic-headstage/paper.md",
+    "pdf_path": "papers/2023-multichannel-electrophysiological-recording-with-spike-detection-and-sorting-in-a-duty-cycled-wireless-optogenetic-headstage/paper.pdf"
+  },
+  {
+    "slug": "2023-multimodal-wireless-powered-flexible-system-for-closed-loop-neuromodulation",
+    "title": "Multimodal Wireless-Powered Flexible System for Closed-Loop Neuromodulation",
+    "authors": "Han Jin, Yizhou Jiang, Jianzheng Li, Shouyan Wang, and Yajie Qin",
+    "affiliations": "Academy for Engineering and Technology / School of Information Science and Technology / Institute of Science and Technology for Brain-Inspired Intelligence, Fudan University, Shanghai, China; Shanghai Engineering Research Center of Assistive Devices, Shanghai, China",
+    "publication": "IEEE Sensors Journal",
+    "year": 2023,
+    "doi": "10.1109/JSEN.2023.3284067",
+    "tldr": "- Problem: Conventional drug-addiction neuromodulation relies on open-loop manual tuning without real-time multimodal biomarkers, while existing implantable devices often require bulky batteries, dual coils, or wired head-to-torso connections.\n- Method: Proposes a dual-loop (fast emergency LFP-triggered + slow hourly EEG/NIRS-guided) closed-loop neuromodulation system combining a flexible polyimide implantable tag (0.18-µm CMOS ASIC + NHS3152 NFC SoC + single 13.56-MHz coil) with a wearable EEG/NIRS/NFC-reader headgear.\n- Key circuit: A two-step programmable current-controlled stimulator (6-bit deep-triode inverse-ratio MOS resistor DAC + 10-bit thermometer-coded current mirror + H-bridge output) occupies only 0.027 mm² (160 × 170 µm) and delivers 0–0.6 mA at 10 Hz–8 kHz.\n- Main results: The 20 × 24 × 1.4 mm (672 mm³, 0.25 g) implantable tag achieves 0.93 µVrms input-referred noise (0.5–100 Hz, NEF = 10.2), 42–80 dB gain, 34.41 dB SNDR (5.6 ENOB) when wirelessly powered at 19 mm, and a 64 ms end-to-end closed-loop latency.",
+    "structured_digest": {
+      "problem": "Conventional drug-addiction neuromodulation relies on open-loop manual tuning without real-time multimodal biomarkers, while existing implantable devices often require bulky batteries, dual coils, or wired head-to-torso connections.",
+      "method": "Proposes a dual-loop (fast emergency LFP-triggered + slow hourly EEG/NIRS-guided) closed-loop neuromodulation system combining a flexible polyimide implantable tag (0.18-µm CMOS ASIC + NHS3152 NFC SoC + single 13.56-MHz coil) with a wearable EEG/NIRS/NFC-reader headgear.\n- Key circuit: A two-step programmable current-controlled stimulator (6-bit deep-triode inverse-ratio MOS resistor DAC + 10-bit thermometer-coded current mirror + H-bridge output) occupies only 0.027 mm² (160 × 170 µm) and delivers 0–0.6 mA at 10 Hz–8 kHz.",
+      "result": "The 20 × 24 × 1.4 mm (672 mm³, 0.25 g) implantable tag achieves 0.93 µVrms input-referred noise (0.5–100 Hz, NEF = 10.2), 42–80 dB gain, 34.41 dB SNDR (5.6 ENOB) when wirelessly powered at 19 mm, and a 64 ms end-to-end closed-loop latency.",
+      "significance": "- Proposed a multimodal wireless-powered closed-loop neuromodulation system combining an implantable LFP/stimulation tag with a wearable EEG/NIRS/NFC-reader headgear for drug addiction treatment.\n- Designed a compact (0.027 mm²) two-step programmable current-controlled stimulator (6-bit deep-triode inverse-ratio MOS array with fixed $V_{\\text{bias}}$ + 10-bit thermometer-coded current mirror + H-bridge) achieving 9.32-bit resolution, 0–0.6 mA range, and 10 Hz–8 kHz bandwidth."
+    },
+    "archetype": {
+      "id": "closed_loop",
+      "name": "Bidirectional Closed-Loop & Artifact-Tolerant",
+      "badge": "Artifact-Tolerant",
+      "color": "#6366f1",
+      "description": "Concurrent stimulation and low-noise recording featuring sub-millisecond auto-recovery, input blanking, or phase-cancellation circuitry."
+    },
+    "technology": "0.18 µm 1P5M mixed-signal CMOS",
+    "voltage_compliance": "Not reported",
+    "supply_voltage": "Not reported",
+    "max_current": "0.6 mA",
+    "efficiency": "Not reported",
+    "num_channels": "8",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": null,
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "In-Vivo Biological",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Comparison of conventional neuromodulation and proposed closed-loop neuromodulation.",
+        "image": "papers/2023-multimodal-wireless-powered-flexible-system-for-closed-loop-neuromodulation/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "Application scenario.",
+        "image": "papers/2023-multimodal-wireless-powered-flexible-system-for-closed-loop-neuromodulation/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "System architecture of neuromodulation system.",
+        "image": "papers/2023-multimodal-wireless-powered-flexible-system-for-closed-loop-neuromodulation/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "Two-step programmable CCS.",
+        "image": "papers/2023-multimodal-wireless-powered-flexible-system-for-closed-loop-neuromodulation/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "(a) Voltage-controlled current mode DAC. (b) 6-bit current modeDAC with active feedback.",
+        "image": "papers/2023-multimodal-wireless-powered-flexible-system-for-closed-loop-neuromodulation/figures/figure_05.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Stimulation current generator, including mix-coded currentsources and H-bridge switches matrix.",
+        "image": "papers/2023-multimodal-wireless-powered-flexible-system-for-closed-loop-neuromodulation/figures/figure_06.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "Waveform of the control timing for generating an arbitrarywaveform.",
+        "image": "papers/2023-multimodal-wireless-powered-flexible-system-for-closed-loop-neuromodulation/figures/figure_07.png"
+      },
+      {
+        "figure_number": "10",
+        "caption": "Communication flow between the NFC reader and PICC.",
+        "image": "papers/2023-multimodal-wireless-powered-flexible-system-for-closed-loop-neuromodulation/figures/figure_10.png"
+      },
+      {
+        "figure_number": "8",
+        "caption": "Neural recording channel structure.",
+        "image": "papers/2023-multimodal-wireless-powered-flexible-system-for-closed-loop-neuromodulation/figures/figure_08.png"
+      },
+      {
+        "figure_number": "9",
+        "caption": "Current feedback instrumentation amplifier.",
+        "image": "papers/2023-multimodal-wireless-powered-flexible-system-for-closed-loop-neuromodulation/figures/figure_09.png"
+      },
+      {
+        "figure_number": "11",
+        "caption": "Architecture of the wearable modules.",
+        "image": "papers/2023-multimodal-wireless-powered-flexible-system-for-closed-loop-neuromodulation/figures/figure_11.png"
+      },
+      {
+        "figure_number": "12",
+        "caption": "Images of wearable parts. (a) NFC reader. (b) Simplifiedschematic of the NIRS module. (c) Soft headgear with the proposedsystem.",
+        "image": "papers/2023-multimodal-wireless-powered-flexible-system-for-closed-loop-neuromodulation/figures/figure_12.png"
+      },
+      {
+        "figure_number": "13",
+        "caption": "Implantable and flexible NFC neuromodulator tag.",
+        "image": "papers/2023-multimodal-wireless-powered-flexible-system-for-closed-loop-neuromodulation/figures/figure_13.png"
+      },
+      {
+        "figure_number": "14",
+        "caption": "Microphotograph of the ASIC die, including the digital controlunit (DCU), AFE, ADC, stimulator, oscillator (OSC), bias circuits, andCMFB module.",
+        "image": "papers/2023-multimodal-wireless-powered-flexible-system-for-closed-loop-neuromodulation/figures/figure_14.png"
+      },
+      {
+        "figure_number": "16",
+        "caption": "Measured waveform of the half-duplex OTA NFC communica-tion. Includes the modified Miller OOK downlink and Manchester 10%ASK uplink. (a) OTA test. (b) In vivo test.",
+        "image": "papers/2023-multimodal-wireless-powered-flexible-system-for-closed-loop-neuromodulation/figures/figure_16.png"
+      },
+      {
+        "figure_number": "15",
+        "caption": "Laboratory setups for (a) distance measurement and(b) communication protocol test.",
+        "image": "papers/2023-multimodal-wireless-powered-flexible-system-for-closed-loop-neuromodulation/figures/figure_15.png"
+      },
+      {
+        "figure_number": "17",
+        "caption": "Laboratory setup for wireless power transfer measurement.",
+        "image": "papers/2023-multimodal-wireless-powered-flexible-system-for-closed-loop-neuromodulation/figures/figure_17.png"
+      },
+      {
+        "figure_number": "19",
+        "caption": "Measured linearity of the reference current source. (a) DNLversus input bit code. (b) INL versus input bit code.",
+        "image": "papers/2023-multimodal-wireless-powered-flexible-system-for-closed-loop-neuromodulation/figures/figure_19.png"
+      },
+      {
+        "figure_number": "18",
+        "caption": "Results for the power transfer distance measurement.(a) Variable distance with zero axis offset. (b) Variable axis offset (atdistance = 19 mm).",
+        "image": "papers/2023-multimodal-wireless-powered-flexible-system-for-closed-loop-neuromodulation/figures/figure_18.png"
+      },
+      {
+        "figure_number": "20",
+        "caption": "Setup for biphasic current stimulation measurements withlumped element load.",
+        "image": "papers/2023-multimodal-wireless-powered-flexible-system-for-closed-loop-neuromodulation/figures/figure_20.png"
+      },
+      {
+        "figure_number": "23",
+        "caption": "Electrode voltage based on biphasic current in saline bath.",
+        "image": "papers/2023-multimodal-wireless-powered-flexible-system-for-closed-loop-neuromodulation/figures/figure_23.png"
+      },
+      {
+        "figure_number": "24",
+        "caption": "Complete closed-loop delay measurement setup.",
+        "image": "papers/2023-multimodal-wireless-powered-flexible-system-for-closed-loop-neuromodulation/figures/figure_24.png"
+      },
+      {
+        "figure_number": "21",
+        "caption": "Load voltage based on biphasic currents with differentamplitudes and pulse frequencies. (a) 1 kHz with 57.12/133.28 µA forthe anode and cathode phase. (b) 50 Hz with 47.6/152.32 µA for theanode and cathode phase.",
+        "image": "papers/2023-multimodal-wireless-powered-flexible-system-for-closed-loop-neuromodulation/figures/figure_21.png"
+      },
+      {
+        "figure_number": "25",
+        "caption": "Complete closed-loop delay measurement result.",
+        "image": "papers/2023-multimodal-wireless-powered-flexible-system-for-closed-loop-neuromodulation/figures/figure_25.png"
+      },
+      {
+        "figure_number": "22",
+        "caption": "Biphasic current stimulation measurements. (a) Setup for testin saline bath. (b) Photograph for actual experiment.",
+        "image": "papers/2023-multimodal-wireless-powered-flexible-system-for-closed-loop-neuromodulation/figures/figure_22.png"
+      },
+      {
+        "figure_number": "29",
+        "caption": "Concentration changes of HbO2, Hb, and StO2 in a forearmischemia experiment.",
+        "image": "papers/2023-multimodal-wireless-powered-flexible-system-for-closed-loop-neuromodulation/figures/figure_29.png"
+      },
+      {
+        "figure_number": "26",
+        "caption": "Wireless-powered neural recording. (a) Part of the capturedsine wave. (b) Sine wave spectrum for fs = 200 S/s.",
+        "image": "papers/2023-multimodal-wireless-powered-flexible-system-for-closed-loop-neuromodulation/figures/figure_26.png"
+      },
+      {
+        "figure_number": "27",
+        "caption": "Experimental environment of wearable multimodal recordingtests.",
+        "image": "papers/2023-multimodal-wireless-powered-flexible-system-for-closed-loop-neuromodulation/figures/figure_27.png"
+      },
+      {
+        "figure_number": "28",
+        "caption": "EEG waveform of the eyes open and closed test.",
+        "image": "papers/2023-multimodal-wireless-powered-flexible-system-for-closed-loop-neuromodulation/figures/figure_28.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": "I",
+        "caption": "COMPARISON WITH THE STATE-OF-THE-ART SYSTEMS",
+        "image": "papers/2023-multimodal-wireless-powered-flexible-system-for-closed-loop-neuromodulation/tables/table_01.png",
+        "md_file": "papers/2023-multimodal-wireless-powered-flexible-system-for-closed-loop-neuromodulation/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2023-multimodal-wireless-powered-flexible-system-for-closed-loop-neuromodulation/analysis.md",
+    "paper_md_path": "papers/2023-multimodal-wireless-powered-flexible-system-for-closed-loop-neuromodulation/paper.md",
+    "pdf_path": "papers/2023-multimodal-wireless-powered-flexible-system-for-closed-loop-neuromodulation/paper.pdf"
+  },
+  {
+    "slug": "2023-stand-alone-broad-frequency-range-charge-balancing-system-for-neural-stimulators",
+    "title": "Stand-Alone Broad Frequency Range Charge-Balancing System for Neural Stimulators",
+    "authors": "Jana M. Späth, Konstantina Kolovou Kouri, Lukas Holzapfel, Roland Thewes, Vasiliki Giagka",
+    "affiliations": "1: Fraunhofer Institute for Reliability and Microintegration, Berlin, Germany; 2: Chair of Sensor and Actuator Systems, Technische Universität Berlin, Faculty of EECS, Berlin, Germany; 3: Bioelectronics Section, Dept. of Microelectronics, Delft University of Technology, Delft, The Netherlands",
+    "publication": "2023 IEEE Biomedical Circuits and Systems Conference (BioCAS)",
+    "year": 2023,
+    "doi": "10.1109/BioCAS58349.2023.10388758",
+    "tldr": "- **Problem:** Passive charge balancing (electrode shorting, DC blocking capacitors) and low-frequency (<500 Hz) active charge-balancing (CB) methods fail or are incompatible with kilohertz frequency alternating current (KHFAC, >1–5 kHz) nerve conduction block stimulators due to short interpulse delays and high-frequency edge content.\n- **Method:** A stand-alone, battery-powered (±12 V) add-on CB system using commercial off-the-shelf (COTS) components that continuously senses electrode voltage via a high-impedance voltage follower (LT1354), integrates the offset with an active OpAmp integrator (LT1468, $\\tau_{\\text{int}} = R_{\\text{int}} C_{\\text{int}}$), amplifies it, and injects a corrective DC/low-frequency current via a buffered Howland current source (HCS, LT1468), protected by a window-comparator safety supply and a reed-relay/analog-switch start-up circuit.\n- **Results:** Electrical benchtop measurements on an electrode model ($R_S = 1\\text{ k}\\Omega$, $C_{DL} = 100\\text{ nF}$, $R_F = 1\\text{ M}\\Omega$) demonstrate residual electrode offset voltage $<0.7\\text{ mV}$ for 1 mA (~1 V) biphasic pulses up to 50 kHz and $-11.6\\text{ mV}$ for 5 mA (5 V) biphasic pulses at 20 kHz—both well within the $\\pm 50\\text{ mV}$ safety window—even under 10 % anodic/cathodic pulse amplitude mismatch, and down to 20 Hz with adapted $\\tau_{\\text{int}}$.\n- **Significance:** Provides a stimulator-independent, timing-independent plug-in CB module covering both conventional excitation (tens of Hz) and KHFAC nerve-block frequencies (up to 50 kHz).",
+    "structured_digest": {
+      "problem": "Passive charge balancing (electrode shorting, DC blocking capacitors) and low-frequency (<500 Hz) active charge-balancing (CB) methods fail or are incompatible with kilohertz frequency alternating current (KHFAC, >1–5 kHz) nerve conduction block stimulators due to short interpulse delays and high-frequency edge content.",
+      "method": "A stand-alone, battery-powered (±12 V) add-on CB system using commercial off-the-shelf (COTS) components that continuously senses electrode voltage via a high-impedance voltage follower (LT1354), integrates the offset with an active OpAmp integrator (LT1468, $\\tau_{\\text{int}} = R_{\\text{int}} C_{\\text{int}}$), amplifies it, and injects a corrective DC/low-frequency current via a buffered Howland current source (HCS, LT1468), protected by a window-comparator safety supply and a reed-relay/analog-switch start-up circuit.",
+      "result": "Electrical benchtop measurements on an electrode model ($R_S = 1\\text{ k}\\Omega$, $C_{DL} = 100\\text{ nF}$, $R_F = 1\\text{ M}\\Omega$) demonstrate residual electrode offset voltage $<0.7\\text{ mV}$ for 1 mA (~1 V) biphasic pulses up to 50 kHz and $-11.6\\text{ mV}$ for 5 mA (5 V) biphasic pulses at 20 kHz—both well within the $\\pm 50\\text{ mV}$ safety window—even under 10 % anodic/cathodic pulse amplitude mismatch, and down to 20 Hz with adapted $\\tau_{\\text{int}}$.",
+      "significance": "Provides a stimulator-independent, timing-independent plug-in CB module covering both conventional excitation (tens of Hz) and KHFAC nerve-block frequencies (up to 50 kHz)."
+    },
+    "archetype": {
+      "id": "ccs",
+      "name": "Current-Controlled Stimulator (CCS)",
+      "badge": "Current-Mode",
+      "color": "#3b82f6",
+      "description": "Current-DAC or current-source output stages delivering programmable biphasic/monophasic rectangular current pulses with active or passive charge balancing."
+    },
+    "technology": "Discrete / Board-Level PCB",
+    "voltage_compliance": "Not reported",
+    "supply_voltage": "Not reported",
+    "max_current": "Not reported",
+    "efficiency": "Not reported",
+    "num_channels": "1",
+    "charge_balancing": "Passive Shorting",
+    "residual_charge_after_charge_balancing": "<0.7 mV offset",
+    "residual_dc_current_error_after_charge_balancing": null,
+    "area_per_channel": "Not reported",
+    "standby_power": "Not reported",
+    "validation_model": "Bench Electrical (Dummy Load)",
+    "artifact_tolerance": "N/A (Stimulator Only)",
+    "figures": [
+      {
+        "figure_number": "1",
+        "caption": "Block diagram of the complete proposed CB system. The proposed system uses the integrator output, which provides the electrode offset voltage, to drive a voltage controlled current source (VCCS). The battery managemen...",
+        "image": "papers/2023-stand-alone-broad-frequency-range-charge-balancing-system-for-neural-stimulators/figures/figure_01.png"
+      },
+      {
+        "figure_number": "2",
+        "caption": "a) Balanced and unbalanced currents as a function of time b) Electrode voltage for balanced and unbalanced pulse patterns as a function of time. For this simulation, a 20 % mismatch between the anodic and cathodic pha...",
+        "image": "papers/2023-stand-alone-broad-frequency-range-charge-balancing-system-for-neural-stimulators/figures/figure_02.png"
+      },
+      {
+        "figure_number": "3",
+        "caption": "Schematic of the system’s core circuit consisting of five OpAmps. The electrode model represents one electrode consisting of the spreading resistance RS, the faradaic resistance RF and the double layer capacitance CDL...",
+        "image": "papers/2023-stand-alone-broad-frequency-range-charge-balancing-system-for-neural-stimulators/figures/figure_03.png"
+      },
+      {
+        "figure_number": "4",
+        "caption": "a) Test setup with VCCS allowing for a high degree of flexibility in measurements. b) Schematic of the test setup pointing out the connections between all used instruments.",
+        "image": "papers/2023-stand-alone-broad-frequency-range-charge-balancing-system-for-neural-stimulators/figures/figure_04.png"
+      },
+      {
+        "figure_number": "5",
+        "caption": "a) Stimulator, electrode, and corrective current as a function of time with the corrective current adapting to the offset, so that the current through the electrode, which is the sum of the stimulator and corrective c...",
+        "image": "papers/2023-stand-alone-broad-frequency-range-charge-balancing-system-for-neural-stimulators/figures/figure_05.png"
+      },
+      {
+        "figure_number": "7",
+        "caption": "a) Electrode voltage, b) amplitude of corrective current, and c) corrective current during start-up phase as a function of time for various feedback loop time constants.",
+        "image": "papers/2023-stand-alone-broad-frequency-range-charge-balancing-system-for-neural-stimulators/figures/figure_07.png"
+      },
+      {
+        "figure_number": "6",
+        "caption": "Electrode offset voltage as a function of frequency depending on the amplitude and frequency of the applied pulses.",
+        "image": "papers/2023-stand-alone-broad-frequency-range-charge-balancing-system-for-neural-stimulators/figures/figure_06.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": "I",
+        "caption": "COMPARISON BETWEEN EXISTING SYSTEMS",
+        "image": "papers/2023-stand-alone-broad-frequency-range-charge-balancing-system-for-neural-stimulators/tables/table_01.png",
+        "md_file": "papers/2023-stand-alone-broad-frequency-range-charge-balancing-system-for-neural-stimulators/tables/table_01.md"
+      }
+    ],
+    "analysis_path": "papers/2023-stand-alone-broad-frequency-range-charge-balancing-system-for-neural-stimulators/analysis.md",
+    "paper_md_path": "papers/2023-stand-alone-broad-frequency-range-charge-balancing-system-for-neural-stimulators/paper.md",
+    "pdf_path": "papers/2023-stand-alone-broad-frequency-range-charge-balancing-system-for-neural-stimulators/paper.pdf"
+  },
+  {
     "slug": "2024-17-5-a-24v-mini-coil-magnetic-neural-stimulator-with-closed-loop-deadtime-control-and-zcs-control-achieving-99-76-charge-recovery-efficiency",
     "title": "A 24V Mini-Coil Magnetic Neural Stimulator with Closed-Loop Deadtime Control and ZCS Control Achieving 99.76% Charge Recovery Efficiency",
     "authors": "Yingying Fan, Yuxuan Liu, Gerald Topalli, Roy Lycke, Lan Luan, Chong Xie, and Taiyun Chi (equally credited authors)",
