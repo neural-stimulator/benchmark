@@ -889,7 +889,14 @@
         "image": "papers/2006-a-flexible-high-voltage-biphasic-current-controlled-stimulator/figures/figure_07.png"
       }
     ],
-    "tables": [],
+    "tables": [
+      {
+        "table_number": 1,
+        "caption": "Table I",
+        "image": "papers/2006-a-flexible-high-voltage-biphasic-current-controlled-stimulator/tables/table_i.png",
+        "md_file": "papers/2006-a-flexible-high-voltage-biphasic-current-controlled-stimulator/tables/table_i.md"
+      }
+    ],
     "analysis_path": "papers/2006-a-flexible-high-voltage-biphasic-current-controlled-stimulator/analysis.md",
     "paper_md_path": "papers/2006-a-flexible-high-voltage-biphasic-current-controlled-stimulator/paper.md",
     "pdf_path": "papers/2006-a-flexible-high-voltage-biphasic-current-controlled-stimulator/paper.pdf"
@@ -2770,7 +2777,38 @@
         "image": "papers/2008-a-5-mu-w-channel-spectral-analysis-ic-for-chronic-bidirectional-brain-machine-interfaces/figures/figure_19.png"
       }
     ],
-    "tables": [],
+    "tables": [
+      {
+        "table_number": 1,
+        "caption": "Table 01",
+        "image": "papers/2008-a-5-mu-w-channel-spectral-analysis-ic-for-chronic-bidirectional-brain-machine-interfaces/tables/table_01.png",
+        "md_file": ""
+      },
+      {
+        "table_number": 2,
+        "caption": "Table 02",
+        "image": "papers/2008-a-5-mu-w-channel-spectral-analysis-ic-for-chronic-bidirectional-brain-machine-interfaces/tables/table_02.png",
+        "md_file": ""
+      },
+      {
+        "table_number": 3,
+        "caption": "Table 03",
+        "image": "papers/2008-a-5-mu-w-channel-spectral-analysis-ic-for-chronic-bidirectional-brain-machine-interfaces/tables/table_03.png",
+        "md_file": ""
+      },
+      {
+        "table_number": 4,
+        "caption": "Table 04",
+        "image": "papers/2008-a-5-mu-w-channel-spectral-analysis-ic-for-chronic-bidirectional-brain-machine-interfaces/tables/table_04.png",
+        "md_file": ""
+      },
+      {
+        "table_number": 5,
+        "caption": "Table I",
+        "image": "papers/2008-a-5-mu-w-channel-spectral-analysis-ic-for-chronic-bidirectional-brain-machine-interfaces/tables/table_i.png",
+        "md_file": ""
+      }
+    ],
     "analysis_path": "papers/2008-a-5-mu-w-channel-spectral-analysis-ic-for-chronic-bidirectional-brain-machine-interfaces/analysis.md",
     "paper_md_path": "papers/2008-a-5-mu-w-channel-spectral-analysis-ic-for-chronic-bidirectional-brain-machine-interfaces/paper.md",
     "pdf_path": "papers/2008-a-5-mu-w-channel-spectral-analysis-ic-for-chronic-bidirectional-brain-machine-interfaces/paper.pdf"
@@ -6997,7 +7035,14 @@
         "image": "papers/2010-implantable-stimulator-for-bipolar-stimulation-without-charge-balancing-circuits/figures/figure_05.png"
       }
     ],
-    "tables": [],
+    "tables": [
+      {
+        "table_number": 1,
+        "caption": "Table I",
+        "image": "papers/2010-implantable-stimulator-for-bipolar-stimulation-without-charge-balancing-circuits/tables/table_i.png",
+        "md_file": "papers/2010-implantable-stimulator-for-bipolar-stimulation-without-charge-balancing-circuits/tables/table_i.md"
+      }
+    ],
     "analysis_path": "papers/2010-implantable-stimulator-for-bipolar-stimulation-without-charge-balancing-circuits/analysis.md",
     "paper_md_path": "papers/2010-implantable-stimulator-for-bipolar-stimulation-without-charge-balancing-circuits/paper.md",
     "pdf_path": "papers/2010-implantable-stimulator-for-bipolar-stimulation-without-charge-balancing-circuits/paper.pdf"
@@ -7570,7 +7615,14 @@
         "image": "papers/2011-a-monolithic-programmable-nerve-muscle-stimulator/figures/figure_10.png"
       }
     ],
-    "tables": [],
+    "tables": [
+      {
+        "table_number": 1,
+        "caption": "Table 01",
+        "image": "papers/2011-a-monolithic-programmable-nerve-muscle-stimulator/tables/table_01.png",
+        "md_file": ""
+      }
+    ],
     "analysis_path": "papers/2011-a-monolithic-programmable-nerve-muscle-stimulator/analysis.md",
     "paper_md_path": "papers/2011-a-monolithic-programmable-nerve-muscle-stimulator/paper.md",
     "pdf_path": "papers/2011-a-monolithic-programmable-nerve-muscle-stimulator/paper.pdf"
@@ -8145,7 +8197,14 @@
         "image": "papers/2011-a-stimulator-asic-with-capability-of-neural-recording-during-inter-phase-delay/figures/figure_08.png"
       }
     ],
-    "tables": [],
+    "tables": [
+      {
+        "table_number": 1,
+        "caption": "Table I",
+        "image": "papers/2011-a-stimulator-asic-with-capability-of-neural-recording-during-inter-phase-delay/tables/table_i.png",
+        "md_file": "papers/2011-a-stimulator-asic-with-capability-of-neural-recording-during-inter-phase-delay/tables/table_i.md"
+      }
+    ],
     "analysis_path": "papers/2011-a-stimulator-asic-with-capability-of-neural-recording-during-inter-phase-delay/analysis.md",
     "paper_md_path": "papers/2011-a-stimulator-asic-with-capability-of-neural-recording-during-inter-phase-delay/paper.md",
     "pdf_path": "papers/2011-a-stimulator-asic-with-capability-of-neural-recording-during-inter-phase-delay/paper.pdf"
@@ -8386,7 +8445,20 @@
         "image": "papers/2011-an-implantable-optical-stimulation-delivery-system-for-actuating-an-excitable-biosubstrate/figures/figure_11.png"
       }
     ],
-    "tables": [],
+    "tables": [
+      {
+        "table_number": 1,
+        "caption": "Table I",
+        "image": "papers/2011-an-implantable-optical-stimulation-delivery-system-for-actuating-an-excitable-biosubstrate/tables/table_i.png",
+        "md_file": ""
+      },
+      {
+        "table_number": 2,
+        "caption": "Table Ii",
+        "image": "papers/2011-an-implantable-optical-stimulation-delivery-system-for-actuating-an-excitable-biosubstrate/tables/table_ii.png",
+        "md_file": ""
+      }
+    ],
     "analysis_path": "papers/2011-an-implantable-optical-stimulation-delivery-system-for-actuating-an-excitable-biosubstrate/analysis.md",
     "paper_md_path": "papers/2011-an-implantable-optical-stimulation-delivery-system-for-actuating-an-excitable-biosubstrate/paper.md",
     "pdf_path": "papers/2011-an-implantable-optical-stimulation-delivery-system-for-actuating-an-excitable-biosubstrate/paper.pdf"
@@ -13861,7 +13933,14 @@
         "image": "papers/2014-a-1-6-ns-16-w-30v-gm-c-integrator-for-offset-voltage-monitoring-in-neural-stimulators/figures/figure_06.png"
       }
     ],
-    "tables": [],
+    "tables": [
+      {
+        "table_number": 1,
+        "caption": "Table I",
+        "image": "papers/2014-a-1-6-ns-16-w-30v-gm-c-integrator-for-offset-voltage-monitoring-in-neural-stimulators/tables/table_i.png",
+        "md_file": ""
+      }
+    ],
     "analysis_path": "papers/2014-a-1-6-ns-16-w-30v-gm-c-integrator-for-offset-voltage-monitoring-in-neural-stimulators/analysis.md",
     "paper_md_path": "papers/2014-a-1-6-ns-16-w-30v-gm-c-integrator-for-offset-voltage-monitoring-in-neural-stimulators/paper.md",
     "pdf_path": "papers/2014-a-1-6-ns-16-w-30v-gm-c-integrator-for-offset-voltage-monitoring-in-neural-stimulators/paper.pdf"
@@ -15538,7 +15617,26 @@
         "image": "papers/2014-integrated-circuit-for-neural-recording-and-stimulation/figures/figure_07.png"
       }
     ],
-    "tables": [],
+    "tables": [
+      {
+        "table_number": 1,
+        "caption": "Table I",
+        "image": "papers/2014-integrated-circuit-for-neural-recording-and-stimulation/tables/table_i.png",
+        "md_file": "papers/2014-integrated-circuit-for-neural-recording-and-stimulation/tables/table_i.md"
+      },
+      {
+        "table_number": 2,
+        "caption": "Table Ii",
+        "image": "papers/2014-integrated-circuit-for-neural-recording-and-stimulation/tables/table_ii.png",
+        "md_file": "papers/2014-integrated-circuit-for-neural-recording-and-stimulation/tables/table_ii.md"
+      },
+      {
+        "table_number": 3,
+        "caption": "Table Iii",
+        "image": "papers/2014-integrated-circuit-for-neural-recording-and-stimulation/tables/table_iii.png",
+        "md_file": "papers/2014-integrated-circuit-for-neural-recording-and-stimulation/tables/table_iii.md"
+      }
+    ],
     "analysis_path": "papers/2014-integrated-circuit-for-neural-recording-and-stimulation/analysis.md",
     "paper_md_path": "papers/2014-integrated-circuit-for-neural-recording-and-stimulation/paper.md",
     "pdf_path": "papers/2014-integrated-circuit-for-neural-recording-and-stimulation/paper.pdf"
@@ -15901,7 +15999,14 @@
         "image": "papers/2014-ultra-low-power-neural-stimulator-for-electrode-interfaces/figures/figure_05.png"
       }
     ],
-    "tables": [],
+    "tables": [
+      {
+        "table_number": 1,
+        "caption": "Table I",
+        "image": "papers/2014-ultra-low-power-neural-stimulator-for-electrode-interfaces/tables/table_i.png",
+        "md_file": "papers/2014-ultra-low-power-neural-stimulator-for-electrode-interfaces/tables/table_i.md"
+      }
+    ],
     "analysis_path": "papers/2014-ultra-low-power-neural-stimulator-for-electrode-interfaces/analysis.md",
     "paper_md_path": "papers/2014-ultra-low-power-neural-stimulator-for-electrode-interfaces/paper.md",
     "pdf_path": "papers/2014-ultra-low-power-neural-stimulator-for-electrode-interfaces/paper.pdf"
@@ -16810,7 +16915,14 @@
         "image": "papers/2015-a-high-voltage-energy-efficient-4-electrode-output-stage-for-implantable-neural-stimulator/figures/figure_10.png"
       }
     ],
-    "tables": [],
+    "tables": [
+      {
+        "table_number": 1,
+        "caption": "Table I",
+        "image": "papers/2015-a-high-voltage-energy-efficient-4-electrode-output-stage-for-implantable-neural-stimulator/tables/table_i.png",
+        "md_file": "papers/2015-a-high-voltage-energy-efficient-4-electrode-output-stage-for-implantable-neural-stimulator/tables/table_i.md"
+      }
+    ],
     "analysis_path": "papers/2015-a-high-voltage-energy-efficient-4-electrode-output-stage-for-implantable-neural-stimulator/analysis.md",
     "paper_md_path": "papers/2015-a-high-voltage-energy-efficient-4-electrode-output-stage-for-implantable-neural-stimulator/paper.md",
     "pdf_path": "papers/2015-a-high-voltage-energy-efficient-4-electrode-output-stage-for-implantable-neural-stimulator/paper.pdf"
@@ -17161,7 +17273,20 @@
         "image": "papers/2015-an-implantable-high-voltage-cortical-stimulator-for-post-stroke-rehabilitation-enhancement-with-high-current-driving-capacity/figures/figure_07.png"
       }
     ],
-    "tables": [],
+    "tables": [
+      {
+        "table_number": 1,
+        "caption": "Table I",
+        "image": "papers/2015-an-implantable-high-voltage-cortical-stimulator-for-post-stroke-rehabilitation-enhancement-with-high-current-driving-capacity/tables/table_i.png",
+        "md_file": "papers/2015-an-implantable-high-voltage-cortical-stimulator-for-post-stroke-rehabilitation-enhancement-with-high-current-driving-capacity/tables/table_i.md"
+      },
+      {
+        "table_number": 2,
+        "caption": "Table Ii",
+        "image": "papers/2015-an-implantable-high-voltage-cortical-stimulator-for-post-stroke-rehabilitation-enhancement-with-high-current-driving-capacity/tables/table_ii.png",
+        "md_file": "papers/2015-an-implantable-high-voltage-cortical-stimulator-for-post-stroke-rehabilitation-enhancement-with-high-current-driving-capacity/tables/table_ii.md"
+      }
+    ],
     "analysis_path": "papers/2015-an-implantable-high-voltage-cortical-stimulator-for-post-stroke-rehabilitation-enhancement-with-high-current-driving-capacity/analysis.md",
     "paper_md_path": "papers/2015-an-implantable-high-voltage-cortical-stimulator-for-post-stroke-rehabilitation-enhancement-with-high-current-driving-capacity/paper.md",
     "pdf_path": "papers/2015-an-implantable-high-voltage-cortical-stimulator-for-post-stroke-rehabilitation-enhancement-with-high-current-driving-capacity/paper.pdf"
@@ -17573,7 +17698,14 @@
         "image": "papers/2015-direct-feedback-topology-for-reducing-residual-voltage-in-functional-electrical-stimulation/figures/figure_04.png"
       }
     ],
-    "tables": [],
+    "tables": [
+      {
+        "table_number": 1,
+        "caption": "Table 01",
+        "image": "papers/2015-direct-feedback-topology-for-reducing-residual-voltage-in-functional-electrical-stimulation/tables/table_01.png",
+        "md_file": ""
+      }
+    ],
     "analysis_path": "papers/2015-direct-feedback-topology-for-reducing-residual-voltage-in-functional-electrical-stimulation/analysis.md",
     "paper_md_path": "papers/2015-direct-feedback-topology-for-reducing-residual-voltage-in-functional-electrical-stimulation/paper.md",
     "pdf_path": "papers/2015-direct-feedback-topology-for-reducing-residual-voltage-in-functional-electrical-stimulation/paper.pdf"
@@ -21005,7 +21137,44 @@
         "image": "papers/2016-the-principle-of-the-micro-electronic-neural-bridge-and-a-prototype-system-design/figures/figure_11.png"
       }
     ],
-    "tables": [],
+    "tables": [
+      {
+        "table_number": 1,
+        "caption": "Table 01",
+        "image": "papers/2016-the-principle-of-the-micro-electronic-neural-bridge-and-a-prototype-system-design/tables/table_01.png",
+        "md_file": ""
+      },
+      {
+        "table_number": 2,
+        "caption": "Table 02",
+        "image": "papers/2016-the-principle-of-the-micro-electronic-neural-bridge-and-a-prototype-system-design/tables/table_02.png",
+        "md_file": ""
+      },
+      {
+        "table_number": 3,
+        "caption": "Table 03",
+        "image": "papers/2016-the-principle-of-the-micro-electronic-neural-bridge-and-a-prototype-system-design/tables/table_03.png",
+        "md_file": ""
+      },
+      {
+        "table_number": 4,
+        "caption": "Table 04",
+        "image": "papers/2016-the-principle-of-the-micro-electronic-neural-bridge-and-a-prototype-system-design/tables/table_04.png",
+        "md_file": ""
+      },
+      {
+        "table_number": 5,
+        "caption": "Table 05",
+        "image": "papers/2016-the-principle-of-the-micro-electronic-neural-bridge-and-a-prototype-system-design/tables/table_05.png",
+        "md_file": ""
+      },
+      {
+        "table_number": 6,
+        "caption": "Table 06",
+        "image": "papers/2016-the-principle-of-the-micro-electronic-neural-bridge-and-a-prototype-system-design/tables/table_06.png",
+        "md_file": ""
+      }
+    ],
     "analysis_path": "papers/2016-the-principle-of-the-micro-electronic-neural-bridge-and-a-prototype-system-design/analysis.md",
     "paper_md_path": "papers/2016-the-principle-of-the-micro-electronic-neural-bridge-and-a-prototype-system-design/paper.md",
     "pdf_path": "papers/2016-the-principle-of-the-micro-electronic-neural-bridge-and-a-prototype-system-design/paper.pdf"
@@ -22120,8 +22289,56 @@
     "standby_power": "Not reported",
     "validation_model": "In-Vitro Saline / MEA",
     "artifact_tolerance": "N/A (Stimulator Only)",
-    "figures": [],
-    "tables": [],
+    "figures": [
+      {
+        "figure_number": 1,
+        "caption": "Fig. 1",
+        "image": "papers/2017-a-true-full-duplex-32-channel-0-135cm3-neural-interface/figures/figure_01.png"
+      },
+      {
+        "figure_number": 2,
+        "caption": "Fig. 2",
+        "image": "papers/2017-a-true-full-duplex-32-channel-0-135cm3-neural-interface/figures/figure_02.png"
+      },
+      {
+        "figure_number": 3,
+        "caption": "Fig. 3",
+        "image": "papers/2017-a-true-full-duplex-32-channel-0-135cm3-neural-interface/figures/figure_03.png"
+      },
+      {
+        "figure_number": 4,
+        "caption": "Fig. 4",
+        "image": "papers/2017-a-true-full-duplex-32-channel-0-135cm3-neural-interface/figures/figure_04.png"
+      },
+      {
+        "figure_number": 5,
+        "caption": "Fig. 5",
+        "image": "papers/2017-a-true-full-duplex-32-channel-0-135cm3-neural-interface/figures/figure_05.png"
+      },
+      {
+        "figure_number": 6,
+        "caption": "Fig. 6",
+        "image": "papers/2017-a-true-full-duplex-32-channel-0-135cm3-neural-interface/figures/figure_06.png"
+      },
+      {
+        "figure_number": 7,
+        "caption": "Fig. 7",
+        "image": "papers/2017-a-true-full-duplex-32-channel-0-135cm3-neural-interface/figures/figure_07.png"
+      },
+      {
+        "figure_number": 8,
+        "caption": "Fig. 8",
+        "image": "papers/2017-a-true-full-duplex-32-channel-0-135cm3-neural-interface/figures/figure_08.png"
+      }
+    ],
+    "tables": [
+      {
+        "table_number": 1,
+        "caption": "Table 01",
+        "image": "papers/2017-a-true-full-duplex-32-channel-0-135cm3-neural-interface/tables/table_01.png",
+        "md_file": ""
+      }
+    ],
     "analysis_path": "papers/2017-a-true-full-duplex-32-channel-0-135cm3-neural-interface/analysis.md",
     "paper_md_path": "papers/2017-a-true-full-duplex-32-channel-0-135cm3-neural-interface/paper.md",
     "pdf_path": "papers/2017-a-true-full-duplex-32-channel-0-135cm3-neural-interface/paper.pdf"
@@ -24763,7 +24980,14 @@
         "image": "papers/2018-a-charge-balanced-neural-stimulator-with-3-3-v-to-49-v-supply-compliance-and-arbitrary-programmable-current-pulse-shapes/figures/figure_07.png"
       }
     ],
-    "tables": [],
+    "tables": [
+      {
+        "table_number": 1,
+        "caption": "Table 01",
+        "image": "papers/2018-a-charge-balanced-neural-stimulator-with-3-3-v-to-49-v-supply-compliance-and-arbitrary-programmable-current-pulse-shapes/tables/table_01.png",
+        "md_file": ""
+      }
+    ],
     "analysis_path": "papers/2018-a-charge-balanced-neural-stimulator-with-3-3-v-to-49-v-supply-compliance-and-arbitrary-programmable-current-pulse-shapes/analysis.md",
     "paper_md_path": "papers/2018-a-charge-balanced-neural-stimulator-with-3-3-v-to-49-v-supply-compliance-and-arbitrary-programmable-current-pulse-shapes/paper.md",
     "pdf_path": "papers/2018-a-charge-balanced-neural-stimulator-with-3-3-v-to-49-v-supply-compliance-and-arbitrary-programmable-current-pulse-shapes/paper.pdf"
@@ -25628,7 +25852,14 @@
         "image": "papers/2018-active-charge-balancer-with-6-6-to-40-v-quad-rail-power-supply-compliance-for-neural-stimulators/figures/figure_08.png"
       }
     ],
-    "tables": [],
+    "tables": [
+      {
+        "table_number": 1,
+        "caption": "Table 01",
+        "image": "papers/2018-active-charge-balancer-with-6-6-to-40-v-quad-rail-power-supply-compliance-for-neural-stimulators/tables/table_01.png",
+        "md_file": "papers/2018-active-charge-balancer-with-6-6-to-40-v-quad-rail-power-supply-compliance-for-neural-stimulators/tables/table_01.md"
+      }
+    ],
     "analysis_path": "papers/2018-active-charge-balancer-with-6-6-to-40-v-quad-rail-power-supply-compliance-for-neural-stimulators/analysis.md",
     "paper_md_path": "papers/2018-active-charge-balancer-with-6-6-to-40-v-quad-rail-power-supply-compliance-for-neural-stimulators/paper.md",
     "pdf_path": "papers/2018-active-charge-balancer-with-6-6-to-40-v-quad-rail-power-supply-compliance-for-neural-stimulators/paper.pdf"
@@ -25787,7 +26018,26 @@
         "image": "papers/2018-an-exponential-current-generation-circuit-using-the-taylor-series-approximation-for-neural-stimulators/figures/figure_04.png"
       }
     ],
-    "tables": [],
+    "tables": [
+      {
+        "table_number": 1,
+        "caption": "Table 01",
+        "image": "papers/2018-an-exponential-current-generation-circuit-using-the-taylor-series-approximation-for-neural-stimulators/tables/table_01.png",
+        "md_file": ""
+      },
+      {
+        "table_number": 2,
+        "caption": "Table 02",
+        "image": "papers/2018-an-exponential-current-generation-circuit-using-the-taylor-series-approximation-for-neural-stimulators/tables/table_02.png",
+        "md_file": ""
+      },
+      {
+        "table_number": 3,
+        "caption": "Table 03",
+        "image": "papers/2018-an-exponential-current-generation-circuit-using-the-taylor-series-approximation-for-neural-stimulators/tables/table_03.png",
+        "md_file": ""
+      }
+    ],
     "analysis_path": "papers/2018-an-exponential-current-generation-circuit-using-the-taylor-series-approximation-for-neural-stimulators/analysis.md",
     "paper_md_path": "papers/2018-an-exponential-current-generation-circuit-using-the-taylor-series-approximation-for-neural-stimulators/paper.md",
     "pdf_path": "papers/2018-an-exponential-current-generation-circuit-using-the-taylor-series-approximation-for-neural-stimulators/paper.pdf"
@@ -26665,7 +26915,14 @@
         "image": "papers/2018-toward-an-energy-efficient-high-voltage-compliant-visual-intracortical-multichannel-stimulator/figures/figure_26.png"
       }
     ],
-    "tables": [],
+    "tables": [
+      {
+        "table_number": 1,
+        "caption": "Table I",
+        "image": "papers/2018-toward-an-energy-efficient-high-voltage-compliant-visual-intracortical-multichannel-stimulator/tables/table_i.png",
+        "md_file": "papers/2018-toward-an-energy-efficient-high-voltage-compliant-visual-intracortical-multichannel-stimulator/tables/table_i.md"
+      }
+    ],
     "analysis_path": "papers/2018-toward-an-energy-efficient-high-voltage-compliant-visual-intracortical-multichannel-stimulator/analysis.md",
     "paper_md_path": "papers/2018-toward-an-energy-efficient-high-voltage-compliant-visual-intracortical-multichannel-stimulator/paper.md",
     "pdf_path": "papers/2018-toward-an-energy-efficient-high-voltage-compliant-visual-intracortical-multichannel-stimulator/paper.pdf"
@@ -28560,7 +28817,14 @@
         "image": "papers/2019-an-ultra-high-frequency-8-channel-neurostimulator-circuit-with-text-68-peak-power-efficiency/figures/figure_14.png"
       }
     ],
-    "tables": [],
+    "tables": [
+      {
+        "table_number": 1,
+        "caption": "Table I",
+        "image": "papers/2019-an-ultra-high-frequency-8-channel-neurostimulator-circuit-with-text-68-peak-power-efficiency/tables/table_i.png",
+        "md_file": "papers/2019-an-ultra-high-frequency-8-channel-neurostimulator-circuit-with-text-68-peak-power-efficiency/tables/table_i.md"
+      }
+    ],
     "analysis_path": "papers/2019-an-ultra-high-frequency-8-channel-neurostimulator-circuit-with-text-68-peak-power-efficiency/analysis.md",
     "paper_md_path": "papers/2019-an-ultra-high-frequency-8-channel-neurostimulator-circuit-with-text-68-peak-power-efficiency/paper.md",
     "pdf_path": "papers/2019-an-ultra-high-frequency-8-channel-neurostimulator-circuit-with-text-68-peak-power-efficiency/paper.pdf"
@@ -29042,7 +29306,14 @@
         "image": "papers/2019-design-of-a-biphasic-current-matching-neural-stimulator/figures/figure_12.png"
       }
     ],
-    "tables": [],
+    "tables": [
+      {
+        "table_number": 1,
+        "caption": "Table I",
+        "image": "papers/2019-design-of-a-biphasic-current-matching-neural-stimulator/tables/table_i.png",
+        "md_file": "papers/2019-design-of-a-biphasic-current-matching-neural-stimulator/tables/table_i.md"
+      }
+    ],
     "analysis_path": "papers/2019-design-of-a-biphasic-current-matching-neural-stimulator/analysis.md",
     "paper_md_path": "papers/2019-design-of-a-biphasic-current-matching-neural-stimulator/paper.md",
     "pdf_path": "papers/2019-design-of-a-biphasic-current-matching-neural-stimulator/paper.pdf"
@@ -29348,7 +29619,32 @@
         "image": "papers/2019-the-microbead-a-0-009-mm3-implantable-wireless-neural-stimulator/figures/figure_14.png"
       }
     ],
-    "tables": [],
+    "tables": [
+      {
+        "table_number": 1,
+        "caption": "Table I",
+        "image": "papers/2019-the-microbead-a-0-009-mm3-implantable-wireless-neural-stimulator/tables/table_i.png",
+        "md_file": "papers/2019-the-microbead-a-0-009-mm3-implantable-wireless-neural-stimulator/tables/table_i.md"
+      },
+      {
+        "table_number": 2,
+        "caption": "Table Ii",
+        "image": "papers/2019-the-microbead-a-0-009-mm3-implantable-wireless-neural-stimulator/tables/table_ii.png",
+        "md_file": "papers/2019-the-microbead-a-0-009-mm3-implantable-wireless-neural-stimulator/tables/table_ii.md"
+      },
+      {
+        "table_number": 3,
+        "caption": "Table Iii",
+        "image": "papers/2019-the-microbead-a-0-009-mm3-implantable-wireless-neural-stimulator/tables/table_iii.png",
+        "md_file": "papers/2019-the-microbead-a-0-009-mm3-implantable-wireless-neural-stimulator/tables/table_iii.md"
+      },
+      {
+        "table_number": 4,
+        "caption": "Table Iv",
+        "image": "papers/2019-the-microbead-a-0-009-mm3-implantable-wireless-neural-stimulator/tables/table_iv.png",
+        "md_file": "papers/2019-the-microbead-a-0-009-mm3-implantable-wireless-neural-stimulator/tables/table_iv.md"
+      }
+    ],
     "analysis_path": "papers/2019-the-microbead-a-0-009-mm3-implantable-wireless-neural-stimulator/analysis.md",
     "paper_md_path": "papers/2019-the-microbead-a-0-009-mm3-implantable-wireless-neural-stimulator/paper.md",
     "pdf_path": "papers/2019-the-microbead-a-0-009-mm3-implantable-wireless-neural-stimulator/paper.pdf"
@@ -29756,7 +30052,32 @@
         "image": "papers/2020-an-energy-efficient-optically-enhanced-highly-linear-implantable-wirelessly-powered-bidirectional-optogenetic-neuro-stimulator/figures/figure_21.png"
       }
     ],
-    "tables": [],
+    "tables": [
+      {
+        "table_number": 1,
+        "caption": "Table I",
+        "image": "papers/2020-an-energy-efficient-optically-enhanced-highly-linear-implantable-wirelessly-powered-bidirectional-optogenetic-neuro-stimulator/tables/table_i.png",
+        "md_file": "papers/2020-an-energy-efficient-optically-enhanced-highly-linear-implantable-wirelessly-powered-bidirectional-optogenetic-neuro-stimulator/tables/table_i.md"
+      },
+      {
+        "table_number": 2,
+        "caption": "Table Ii",
+        "image": "papers/2020-an-energy-efficient-optically-enhanced-highly-linear-implantable-wirelessly-powered-bidirectional-optogenetic-neuro-stimulator/tables/table_ii.png",
+        "md_file": "papers/2020-an-energy-efficient-optically-enhanced-highly-linear-implantable-wirelessly-powered-bidirectional-optogenetic-neuro-stimulator/tables/table_ii.md"
+      },
+      {
+        "table_number": 3,
+        "caption": "Table Iii",
+        "image": "papers/2020-an-energy-efficient-optically-enhanced-highly-linear-implantable-wirelessly-powered-bidirectional-optogenetic-neuro-stimulator/tables/table_iii.png",
+        "md_file": "papers/2020-an-energy-efficient-optically-enhanced-highly-linear-implantable-wirelessly-powered-bidirectional-optogenetic-neuro-stimulator/tables/table_iii.md"
+      },
+      {
+        "table_number": 4,
+        "caption": "Table Iv",
+        "image": "papers/2020-an-energy-efficient-optically-enhanced-highly-linear-implantable-wirelessly-powered-bidirectional-optogenetic-neuro-stimulator/tables/table_iv.png",
+        "md_file": "papers/2020-an-energy-efficient-optically-enhanced-highly-linear-implantable-wirelessly-powered-bidirectional-optogenetic-neuro-stimulator/tables/table_iv.md"
+      }
+    ],
     "analysis_path": "papers/2020-an-energy-efficient-optically-enhanced-highly-linear-implantable-wirelessly-powered-bidirectional-optogenetic-neuro-stimulator/analysis.md",
     "paper_md_path": "papers/2020-an-energy-efficient-optically-enhanced-highly-linear-implantable-wirelessly-powered-bidirectional-optogenetic-neuro-stimulator/paper.md",
     "pdf_path": "papers/2020-an-energy-efficient-optically-enhanced-highly-linear-implantable-wirelessly-powered-bidirectional-optogenetic-neuro-stimulator/paper.pdf"
@@ -30446,7 +30767,26 @@
         "image": "papers/2020-magni-a-magnetoelectrically-powered-and-controlled-wireless-neurostimulating-implant/figures/figure_28.png"
       }
     ],
-    "tables": [],
+    "tables": [
+      {
+        "table_number": 1,
+        "caption": "Table I",
+        "image": "papers/2020-magni-a-magnetoelectrically-powered-and-controlled-wireless-neurostimulating-implant/tables/table_i.png",
+        "md_file": "papers/2020-magni-a-magnetoelectrically-powered-and-controlled-wireless-neurostimulating-implant/tables/table_i.md"
+      },
+      {
+        "table_number": 2,
+        "caption": "Table Ii",
+        "image": "papers/2020-magni-a-magnetoelectrically-powered-and-controlled-wireless-neurostimulating-implant/tables/table_ii.png",
+        "md_file": "papers/2020-magni-a-magnetoelectrically-powered-and-controlled-wireless-neurostimulating-implant/tables/table_ii.md"
+      },
+      {
+        "table_number": 3,
+        "caption": "Table Iii",
+        "image": "papers/2020-magni-a-magnetoelectrically-powered-and-controlled-wireless-neurostimulating-implant/tables/table_iii.png",
+        "md_file": "papers/2020-magni-a-magnetoelectrically-powered-and-controlled-wireless-neurostimulating-implant/tables/table_iii.md"
+      }
+    ],
     "analysis_path": "papers/2020-magni-a-magnetoelectrically-powered-and-controlled-wireless-neurostimulating-implant/analysis.md",
     "paper_md_path": "papers/2020-magni-a-magnetoelectrically-powered-and-controlled-wireless-neurostimulating-implant/paper.md",
     "pdf_path": "papers/2020-magni-a-magnetoelectrically-powered-and-controlled-wireless-neurostimulating-implant/paper.pdf"
@@ -30978,7 +31318,14 @@
         "image": "papers/2021-33-7-a-frequency-splitting-based-wireless-power-and-data-transfer-ic-for-neural-prostheses-with-simultaneous-115mw-power-and-2-5mb-s-forward-data-deliv/figures/figure_07.png"
       }
     ],
-    "tables": [],
+    "tables": [
+      {
+        "table_number": 1,
+        "caption": "Table I",
+        "image": "papers/2021-33-7-a-frequency-splitting-based-wireless-power-and-data-transfer-ic-for-neural-prostheses-with-simultaneous-115mw-power-and-2-5mb-s-forward-data-deliv/tables/table_i.png",
+        "md_file": "papers/2021-33-7-a-frequency-splitting-based-wireless-power-and-data-transfer-ic-for-neural-prostheses-with-simultaneous-115mw-power-and-2-5mb-s-forward-data-deliv/tables/table_i.md"
+      }
+    ],
     "analysis_path": "papers/2021-33-7-a-frequency-splitting-based-wireless-power-and-data-transfer-ic-for-neural-prostheses-with-simultaneous-115mw-power-and-2-5mb-s-forward-data-deliv/analysis.md",
     "paper_md_path": "papers/2021-33-7-a-frequency-splitting-based-wireless-power-and-data-transfer-ic-for-neural-prostheses-with-simultaneous-115mw-power-and-2-5mb-s-forward-data-deliv/paper.md",
     "pdf_path": "papers/2021-33-7-a-frequency-splitting-based-wireless-power-and-data-transfer-ic-for-neural-prostheses-with-simultaneous-115mw-power-and-2-5mb-s-forward-data-deliv/paper.pdf"
@@ -31213,7 +31560,14 @@
         "image": "papers/2021-a-40v-voltage-compliance-12-75ma-maximum-current-multipolar-neural-stimulator-using-time-based-charge-balancing-technique-achieving-2mv-precision/figures/figure_06.png"
       }
     ],
-    "tables": [],
+    "tables": [
+      {
+        "table_number": 1,
+        "caption": "Table I",
+        "image": "papers/2021-a-40v-voltage-compliance-12-75ma-maximum-current-multipolar-neural-stimulator-using-time-based-charge-balancing-technique-achieving-2mv-precision/tables/table_i.png",
+        "md_file": "papers/2021-a-40v-voltage-compliance-12-75ma-maximum-current-multipolar-neural-stimulator-using-time-based-charge-balancing-technique-achieving-2mv-precision/tables/table_i.md"
+      }
+    ],
     "analysis_path": "papers/2021-a-40v-voltage-compliance-12-75ma-maximum-current-multipolar-neural-stimulator-using-time-based-charge-balancing-technique-achieving-2mv-precision/analysis.md",
     "paper_md_path": "papers/2021-a-40v-voltage-compliance-12-75ma-maximum-current-multipolar-neural-stimulator-using-time-based-charge-balancing-technique-achieving-2mv-precision/paper.md",
     "pdf_path": "papers/2021-a-40v-voltage-compliance-12-75ma-maximum-current-multipolar-neural-stimulator-using-time-based-charge-balancing-technique-achieving-2mv-precision/paper.pdf"
@@ -31285,7 +31639,14 @@
         "image": "papers/2021-a-46-channel-vector-stimulator-with-50mv-worst-case-common-mode-artifact-for-low-latency-adaptive-closed-loop-neuromodulation/figures/figure_06.png"
       }
     ],
-    "tables": [],
+    "tables": [
+      {
+        "table_number": 1,
+        "caption": "Table I",
+        "image": "papers/2021-a-46-channel-vector-stimulator-with-50mv-worst-case-common-mode-artifact-for-low-latency-adaptive-closed-loop-neuromodulation/tables/table_i.png",
+        "md_file": "papers/2021-a-46-channel-vector-stimulator-with-50mv-worst-case-common-mode-artifact-for-low-latency-adaptive-closed-loop-neuromodulation/tables/table_i.md"
+      }
+    ],
     "analysis_path": "papers/2021-a-46-channel-vector-stimulator-with-50mv-worst-case-common-mode-artifact-for-low-latency-adaptive-closed-loop-neuromodulation/analysis.md",
     "paper_md_path": "papers/2021-a-46-channel-vector-stimulator-with-50mv-worst-case-common-mode-artifact-for-low-latency-adaptive-closed-loop-neuromodulation/paper.md",
     "pdf_path": "papers/2021-a-46-channel-vector-stimulator-with-50mv-worst-case-common-mode-artifact-for-low-latency-adaptive-closed-loop-neuromodulation/paper.pdf"
@@ -32066,7 +32427,38 @@
         "image": "papers/2021-a-dual-mode-multifunctional-pulsed-radio-frequency-stimulator-for-trigeminal-neuralgia-relief-and-its-animal-model/figures/figure_22.png"
       }
     ],
-    "tables": [],
+    "tables": [
+      {
+        "table_number": 1,
+        "caption": "Table I",
+        "image": "papers/2021-a-dual-mode-multifunctional-pulsed-radio-frequency-stimulator-for-trigeminal-neuralgia-relief-and-its-animal-model/tables/table_i.png",
+        "md_file": "papers/2021-a-dual-mode-multifunctional-pulsed-radio-frequency-stimulator-for-trigeminal-neuralgia-relief-and-its-animal-model/tables/table_i.md"
+      },
+      {
+        "table_number": 2,
+        "caption": "Table Ii",
+        "image": "papers/2021-a-dual-mode-multifunctional-pulsed-radio-frequency-stimulator-for-trigeminal-neuralgia-relief-and-its-animal-model/tables/table_ii.png",
+        "md_file": "papers/2021-a-dual-mode-multifunctional-pulsed-radio-frequency-stimulator-for-trigeminal-neuralgia-relief-and-its-animal-model/tables/table_ii.md"
+      },
+      {
+        "table_number": 3,
+        "caption": "Table Iii",
+        "image": "papers/2021-a-dual-mode-multifunctional-pulsed-radio-frequency-stimulator-for-trigeminal-neuralgia-relief-and-its-animal-model/tables/table_iii.png",
+        "md_file": "papers/2021-a-dual-mode-multifunctional-pulsed-radio-frequency-stimulator-for-trigeminal-neuralgia-relief-and-its-animal-model/tables/table_iii.md"
+      },
+      {
+        "table_number": 4,
+        "caption": "Table Iv",
+        "image": "papers/2021-a-dual-mode-multifunctional-pulsed-radio-frequency-stimulator-for-trigeminal-neuralgia-relief-and-its-animal-model/tables/table_iv.png",
+        "md_file": "papers/2021-a-dual-mode-multifunctional-pulsed-radio-frequency-stimulator-for-trigeminal-neuralgia-relief-and-its-animal-model/tables/table_iv.md"
+      },
+      {
+        "table_number": 5,
+        "caption": "Table V",
+        "image": "papers/2021-a-dual-mode-multifunctional-pulsed-radio-frequency-stimulator-for-trigeminal-neuralgia-relief-and-its-animal-model/tables/table_v.png",
+        "md_file": "papers/2021-a-dual-mode-multifunctional-pulsed-radio-frequency-stimulator-for-trigeminal-neuralgia-relief-and-its-animal-model/tables/table_v.md"
+      }
+    ],
     "analysis_path": "papers/2021-a-dual-mode-multifunctional-pulsed-radio-frequency-stimulator-for-trigeminal-neuralgia-relief-and-its-animal-model/analysis.md",
     "paper_md_path": "papers/2021-a-dual-mode-multifunctional-pulsed-radio-frequency-stimulator-for-trigeminal-neuralgia-relief-and-its-animal-model/paper.md",
     "pdf_path": "papers/2021-a-dual-mode-multifunctional-pulsed-radio-frequency-stimulator-for-trigeminal-neuralgia-relief-and-its-animal-model/paper.pdf"
@@ -32173,7 +32565,14 @@
         "image": "papers/2021-a-multi-channel-stimulator-with-high-resolution-time-to-current-conversion-for-vagal-cardiac-neuromodulation/figures/figure_13.png"
       }
     ],
-    "tables": [],
+    "tables": [
+      {
+        "table_number": 1,
+        "caption": "Table I",
+        "image": "papers/2021-a-multi-channel-stimulator-with-high-resolution-time-to-current-conversion-for-vagal-cardiac-neuromodulation/tables/table_i.png",
+        "md_file": "papers/2021-a-multi-channel-stimulator-with-high-resolution-time-to-current-conversion-for-vagal-cardiac-neuromodulation/tables/table_i.md"
+      }
+    ],
     "analysis_path": "papers/2021-a-multi-channel-stimulator-with-high-resolution-time-to-current-conversion-for-vagal-cardiac-neuromodulation/analysis.md",
     "paper_md_path": "papers/2021-a-multi-channel-stimulator-with-high-resolution-time-to-current-conversion-for-vagal-cardiac-neuromodulation/paper.md",
     "pdf_path": "papers/2021-a-multi-channel-stimulator-with-high-resolution-time-to-current-conversion-for-vagal-cardiac-neuromodulation/paper.pdf"
@@ -32978,7 +33377,20 @@
         "image": "papers/2021-a-wearable-ultrasonic-neurostimulator-part-ii-a-2d-cmut-phased-array-system-with-a-flip-chip-bonded-asic/figures/figure_26.png"
       }
     ],
-    "tables": [],
+    "tables": [
+      {
+        "table_number": 1,
+        "caption": "Table I",
+        "image": "papers/2021-a-wearable-ultrasonic-neurostimulator-part-ii-a-2d-cmut-phased-array-system-with-a-flip-chip-bonded-asic/tables/table_i.png",
+        "md_file": "papers/2021-a-wearable-ultrasonic-neurostimulator-part-ii-a-2d-cmut-phased-array-system-with-a-flip-chip-bonded-asic/tables/table_i.md"
+      },
+      {
+        "table_number": 2,
+        "caption": "Table Ii",
+        "image": "papers/2021-a-wearable-ultrasonic-neurostimulator-part-ii-a-2d-cmut-phased-array-system-with-a-flip-chip-bonded-asic/tables/table_ii.png",
+        "md_file": "papers/2021-a-wearable-ultrasonic-neurostimulator-part-ii-a-2d-cmut-phased-array-system-with-a-flip-chip-bonded-asic/tables/table_ii.md"
+      }
+    ],
     "analysis_path": "papers/2021-a-wearable-ultrasonic-neurostimulator-part-ii-a-2d-cmut-phased-array-system-with-a-flip-chip-bonded-asic/analysis.md",
     "paper_md_path": "papers/2021-a-wearable-ultrasonic-neurostimulator-part-ii-a-2d-cmut-phased-array-system-with-a-flip-chip-bonded-asic/paper.md",
     "pdf_path": "papers/2021-a-wearable-ultrasonic-neurostimulator-part-ii-a-2d-cmut-phased-array-system-with-a-flip-chip-bonded-asic/paper.pdf"
@@ -33616,7 +34028,20 @@
         "image": "papers/2021-an-implantable-bipolar-active-charge-balancing-circuit-with-six-adjustment-current-levels-for-facial-paralysis-patients/figures/figure_12.png"
       }
     ],
-    "tables": [],
+    "tables": [
+      {
+        "table_number": 1,
+        "caption": "Table 01",
+        "image": "papers/2021-an-implantable-bipolar-active-charge-balancing-circuit-with-six-adjustment-current-levels-for-facial-paralysis-patients/tables/table_01.png",
+        "md_file": ""
+      },
+      {
+        "table_number": 2,
+        "caption": "Table 02",
+        "image": "papers/2021-an-implantable-bipolar-active-charge-balancing-circuit-with-six-adjustment-current-levels-for-facial-paralysis-patients/tables/table_02.png",
+        "md_file": ""
+      }
+    ],
     "analysis_path": "papers/2021-an-implantable-bipolar-active-charge-balancing-circuit-with-six-adjustment-current-levels-for-facial-paralysis-patients/analysis.md",
     "paper_md_path": "papers/2021-an-implantable-bipolar-active-charge-balancing-circuit-with-six-adjustment-current-levels-for-facial-paralysis-patients/paper.md",
     "pdf_path": "papers/2021-an-implantable-bipolar-active-charge-balancing-circuit-with-six-adjustment-current-levels-for-facial-paralysis-patients/paper.pdf"
@@ -33767,7 +34192,14 @@
         "image": "papers/2021-design-of-an-exponential-current-generator-for-neural-stimulation/figures/figure_04.png"
       }
     ],
-    "tables": [],
+    "tables": [
+      {
+        "table_number": 1,
+        "caption": "Table I",
+        "image": "papers/2021-design-of-an-exponential-current-generator-for-neural-stimulation/tables/table_i.png",
+        "md_file": "papers/2021-design-of-an-exponential-current-generator-for-neural-stimulation/tables/table_i.md"
+      }
+    ],
     "analysis_path": "papers/2021-design-of-an-exponential-current-generator-for-neural-stimulation/analysis.md",
     "paper_md_path": "papers/2021-design-of-an-exponential-current-generator-for-neural-stimulation/paper.md",
     "pdf_path": "papers/2021-design-of-an-exponential-current-generator-for-neural-stimulation/paper.pdf"
@@ -34233,7 +34665,14 @@
         "image": "papers/2021-multisite-bio-stimulating-implants-magnetoelectrically-powered-and-individually-programmed-by-a-single-transmitter/figures/figure_06.png"
       }
     ],
-    "tables": [],
+    "tables": [
+      {
+        "table_number": 1,
+        "caption": "Table I",
+        "image": "papers/2021-multisite-bio-stimulating-implants-magnetoelectrically-powered-and-individually-programmed-by-a-single-transmitter/tables/table_i.png",
+        "md_file": "papers/2021-multisite-bio-stimulating-implants-magnetoelectrically-powered-and-individually-programmed-by-a-single-transmitter/tables/table_i.md"
+      }
+    ],
     "analysis_path": "papers/2021-multisite-bio-stimulating-implants-magnetoelectrically-powered-and-individually-programmed-by-a-single-transmitter/analysis.md",
     "paper_md_path": "papers/2021-multisite-bio-stimulating-implants-magnetoelectrically-powered-and-individually-programmed-by-a-single-transmitter/paper.md",
     "pdf_path": "papers/2021-multisite-bio-stimulating-implants-magnetoelectrically-powered-and-individually-programmed-by-a-single-transmitter/paper.pdf"
@@ -35188,7 +35627,20 @@
         "image": "papers/2022-a-fully-implantable-opto-electro-closed-loop-neural-interface-for-motor-neuron-disease-studies/figures/figure_15.png"
       }
     ],
-    "tables": [],
+    "tables": [
+      {
+        "table_number": 1,
+        "caption": "Table I",
+        "image": "papers/2022-a-fully-implantable-opto-electro-closed-loop-neural-interface-for-motor-neuron-disease-studies/tables/table_i.png",
+        "md_file": "papers/2022-a-fully-implantable-opto-electro-closed-loop-neural-interface-for-motor-neuron-disease-studies/tables/table_i.md"
+      },
+      {
+        "table_number": 2,
+        "caption": "Table Ii",
+        "image": "papers/2022-a-fully-implantable-opto-electro-closed-loop-neural-interface-for-motor-neuron-disease-studies/tables/table_ii.png",
+        "md_file": "papers/2022-a-fully-implantable-opto-electro-closed-loop-neural-interface-for-motor-neuron-disease-studies/tables/table_ii.md"
+      }
+    ],
     "analysis_path": "papers/2022-a-fully-implantable-opto-electro-closed-loop-neural-interface-for-motor-neuron-disease-studies/analysis.md",
     "paper_md_path": "papers/2022-a-fully-implantable-opto-electro-closed-loop-neural-interface-for-motor-neuron-disease-studies/paper.md",
     "pdf_path": "papers/2022-a-fully-implantable-opto-electro-closed-loop-neural-interface-for-motor-neuron-disease-studies/paper.pdf"
@@ -36152,7 +36604,26 @@
         "image": "papers/2022-an-implantable-optogenetic-neuro-stimulator-soc-with-extended-optical-pulse-width-enabled-by-supply-variation-immune-cycled-light-toggling-stimulation/figures/figure_14.png"
       }
     ],
-    "tables": [],
+    "tables": [
+      {
+        "table_number": 1,
+        "caption": "Table I",
+        "image": "papers/2022-an-implantable-optogenetic-neuro-stimulator-soc-with-extended-optical-pulse-width-enabled-by-supply-variation-immune-cycled-light-toggling-stimulation/tables/table_i.png",
+        "md_file": "papers/2022-an-implantable-optogenetic-neuro-stimulator-soc-with-extended-optical-pulse-width-enabled-by-supply-variation-immune-cycled-light-toggling-stimulation/tables/table_i.md"
+      },
+      {
+        "table_number": 2,
+        "caption": "Table Ii",
+        "image": "papers/2022-an-implantable-optogenetic-neuro-stimulator-soc-with-extended-optical-pulse-width-enabled-by-supply-variation-immune-cycled-light-toggling-stimulation/tables/table_ii.png",
+        "md_file": "papers/2022-an-implantable-optogenetic-neuro-stimulator-soc-with-extended-optical-pulse-width-enabled-by-supply-variation-immune-cycled-light-toggling-stimulation/tables/table_ii.md"
+      },
+      {
+        "table_number": 3,
+        "caption": "Table Iii",
+        "image": "papers/2022-an-implantable-optogenetic-neuro-stimulator-soc-with-extended-optical-pulse-width-enabled-by-supply-variation-immune-cycled-light-toggling-stimulation/tables/table_iii.png",
+        "md_file": "papers/2022-an-implantable-optogenetic-neuro-stimulator-soc-with-extended-optical-pulse-width-enabled-by-supply-variation-immune-cycled-light-toggling-stimulation/tables/table_iii.md"
+      }
+    ],
     "analysis_path": "papers/2022-an-implantable-optogenetic-neuro-stimulator-soc-with-extended-optical-pulse-width-enabled-by-supply-variation-immune-cycled-light-toggling-stimulation/analysis.md",
     "paper_md_path": "papers/2022-an-implantable-optogenetic-neuro-stimulator-soc-with-extended-optical-pulse-width-enabled-by-supply-variation-immune-cycled-light-toggling-stimulation/paper.md",
     "pdf_path": "papers/2022-an-implantable-optogenetic-neuro-stimulator-soc-with-extended-optical-pulse-width-enabled-by-supply-variation-immune-cycled-light-toggling-stimulation/paper.pdf"
@@ -36674,7 +37145,14 @@
         "image": "papers/2022-soc-for-retinal-ganglion-cell-stimulation-with-integrated-sinusoidal-kilohertz-frequency-waveform-generation/figures/figure_07.png"
       }
     ],
-    "tables": [],
+    "tables": [
+      {
+        "table_number": 1,
+        "caption": "Table 01",
+        "image": "papers/2022-soc-for-retinal-ganglion-cell-stimulation-with-integrated-sinusoidal-kilohertz-frequency-waveform-generation/tables/table_01.png",
+        "md_file": "papers/2022-soc-for-retinal-ganglion-cell-stimulation-with-integrated-sinusoidal-kilohertz-frequency-waveform-generation/tables/table_01.md"
+      }
+    ],
     "analysis_path": "papers/2022-soc-for-retinal-ganglion-cell-stimulation-with-integrated-sinusoidal-kilohertz-frequency-waveform-generation/analysis.md",
     "paper_md_path": "papers/2022-soc-for-retinal-ganglion-cell-stimulation-with-integrated-sinusoidal-kilohertz-frequency-waveform-generation/paper.md",
     "pdf_path": "papers/2022-soc-for-retinal-ganglion-cell-stimulation-with-integrated-sinusoidal-kilohertz-frequency-waveform-generation/paper.pdf"
@@ -37098,7 +37576,14 @@
         "image": "papers/2023-a-4-channel-neural-stimulation-ic-design-with-charge-balancing-and-multiple-current-output-modes/figures/figure_23.png"
       }
     ],
-    "tables": [],
+    "tables": [
+      {
+        "table_number": 1,
+        "caption": "Table I",
+        "image": "papers/2023-a-4-channel-neural-stimulation-ic-design-with-charge-balancing-and-multiple-current-output-modes/tables/table_i.png",
+        "md_file": "papers/2023-a-4-channel-neural-stimulation-ic-design-with-charge-balancing-and-multiple-current-output-modes/tables/table_i.md"
+      }
+    ],
     "analysis_path": "papers/2023-a-4-channel-neural-stimulation-ic-design-with-charge-balancing-and-multiple-current-output-modes/analysis.md",
     "paper_md_path": "papers/2023-a-4-channel-neural-stimulation-ic-design-with-charge-balancing-and-multiple-current-output-modes/paper.md",
     "pdf_path": "papers/2023-a-4-channel-neural-stimulation-ic-design-with-charge-balancing-and-multiple-current-output-modes/paper.pdf"
@@ -37170,7 +37655,14 @@
         "image": "papers/2023-a-9v-tolerant-71-4-efficiency-stacked-switched-capacitor-stimulation-system-with-level-adaptive-switching-control-and-rapid-stimulus-synchronized-charge-b/figures/figure_06.png"
       }
     ],
-    "tables": [],
+    "tables": [
+      {
+        "table_number": 1,
+        "caption": "Table I",
+        "image": "papers/2023-a-9v-tolerant-71-4-efficiency-stacked-switched-capacitor-stimulation-system-with-level-adaptive-switching-control-and-rapid-stimulus-synchronized-charge-b/tables/table_i.png",
+        "md_file": "papers/2023-a-9v-tolerant-71-4-efficiency-stacked-switched-capacitor-stimulation-system-with-level-adaptive-switching-control-and-rapid-stimulus-synchronized-charge-b/tables/table_i.md"
+      }
+    ],
     "analysis_path": "papers/2023-a-9v-tolerant-71-4-efficiency-stacked-switched-capacitor-stimulation-system-with-level-adaptive-switching-control-and-rapid-stimulus-synchronized-charge-b/analysis.md",
     "paper_md_path": "papers/2023-a-9v-tolerant-71-4-efficiency-stacked-switched-capacitor-stimulation-system-with-level-adaptive-switching-control-and-rapid-stimulus-synchronized-charge-b/paper.md",
     "pdf_path": "papers/2023-a-9v-tolerant-71-4-efficiency-stacked-switched-capacitor-stimulation-system-with-level-adaptive-switching-control-and-rapid-stimulus-synchronized-charge-b/paper.pdf"
@@ -37437,7 +37929,26 @@
         "image": "papers/2023-a-low-noise-neural-recording-frontend-ic-with-power-management-for-closed-loop-brain-machine-interface-application/figures/figure_21.png"
       }
     ],
-    "tables": [],
+    "tables": [
+      {
+        "table_number": 1,
+        "caption": "Table I",
+        "image": "papers/2023-a-low-noise-neural-recording-frontend-ic-with-power-management-for-closed-loop-brain-machine-interface-application/tables/table_i.png",
+        "md_file": "papers/2023-a-low-noise-neural-recording-frontend-ic-with-power-management-for-closed-loop-brain-machine-interface-application/tables/table_i.md"
+      },
+      {
+        "table_number": 2,
+        "caption": "Table Ii",
+        "image": "papers/2023-a-low-noise-neural-recording-frontend-ic-with-power-management-for-closed-loop-brain-machine-interface-application/tables/table_ii.png",
+        "md_file": "papers/2023-a-low-noise-neural-recording-frontend-ic-with-power-management-for-closed-loop-brain-machine-interface-application/tables/table_ii.md"
+      },
+      {
+        "table_number": 3,
+        "caption": "Table Iii",
+        "image": "papers/2023-a-low-noise-neural-recording-frontend-ic-with-power-management-for-closed-loop-brain-machine-interface-application/tables/table_iii.png",
+        "md_file": "papers/2023-a-low-noise-neural-recording-frontend-ic-with-power-management-for-closed-loop-brain-machine-interface-application/tables/table_iii.md"
+      }
+    ],
     "analysis_path": "papers/2023-a-low-noise-neural-recording-frontend-ic-with-power-management-for-closed-loop-brain-machine-interface-application/analysis.md",
     "paper_md_path": "papers/2023-a-low-noise-neural-recording-frontend-ic-with-power-management-for-closed-loop-brain-machine-interface-application/paper.md",
     "pdf_path": "papers/2023-a-low-noise-neural-recording-frontend-ic-with-power-management-for-closed-loop-brain-machine-interface-application/paper.pdf"
@@ -37494,7 +38005,14 @@
         "image": "papers/2023-a-neural-stimulator-ic-with-dynamic-voltage-scaling-supply-and-energy-recycling-for-cochlear-implant-in-standard-180nm-cmos-process/figures/figure_03.png"
       }
     ],
-    "tables": [],
+    "tables": [
+      {
+        "table_number": 1,
+        "caption": "Table 01",
+        "image": "papers/2023-a-neural-stimulator-ic-with-dynamic-voltage-scaling-supply-and-energy-recycling-for-cochlear-implant-in-standard-180nm-cmos-process/tables/table_01.png",
+        "md_file": ""
+      }
+    ],
     "analysis_path": "papers/2023-a-neural-stimulator-ic-with-dynamic-voltage-scaling-supply-and-energy-recycling-for-cochlear-implant-in-standard-180nm-cmos-process/analysis.md",
     "paper_md_path": "papers/2023-a-neural-stimulator-ic-with-dynamic-voltage-scaling-supply-and-energy-recycling-for-cochlear-implant-in-standard-180nm-cmos-process/paper.md",
     "pdf_path": "papers/2023-a-neural-stimulator-ic-with-dynamic-voltage-scaling-supply-and-energy-recycling-for-cochlear-implant-in-standard-180nm-cmos-process/paper.pdf"
@@ -37534,7 +38052,48 @@
     "standby_power": "Not reported",
     "validation_model": "Bench Electrical (Dummy Load)",
     "artifact_tolerance": "N/A (Stimulator Only)",
-    "figures": [],
+    "figures": [
+      {
+        "figure_number": 1,
+        "caption": "Fig. 1",
+        "image": "papers/2023-a-neural-stimulator-with-11-4-v-voltage-compliance-realized-in-a-0-18-mu-mathrm-m-3-3-v-cmos-technology/figures/figure_01.png"
+      },
+      {
+        "figure_number": 2,
+        "caption": "Fig. 2",
+        "image": "papers/2023-a-neural-stimulator-with-11-4-v-voltage-compliance-realized-in-a-0-18-mu-mathrm-m-3-3-v-cmos-technology/figures/figure_02.png"
+      },
+      {
+        "figure_number": 3,
+        "caption": "Fig. 3",
+        "image": "papers/2023-a-neural-stimulator-with-11-4-v-voltage-compliance-realized-in-a-0-18-mu-mathrm-m-3-3-v-cmos-technology/figures/figure_03.png"
+      },
+      {
+        "figure_number": 4,
+        "caption": "Fig. 4",
+        "image": "papers/2023-a-neural-stimulator-with-11-4-v-voltage-compliance-realized-in-a-0-18-mu-mathrm-m-3-3-v-cmos-technology/figures/figure_04.png"
+      },
+      {
+        "figure_number": 5,
+        "caption": "Fig. 5",
+        "image": "papers/2023-a-neural-stimulator-with-11-4-v-voltage-compliance-realized-in-a-0-18-mu-mathrm-m-3-3-v-cmos-technology/figures/figure_05.png"
+      },
+      {
+        "figure_number": 6,
+        "caption": "Fig. 6",
+        "image": "papers/2023-a-neural-stimulator-with-11-4-v-voltage-compliance-realized-in-a-0-18-mu-mathrm-m-3-3-v-cmos-technology/figures/figure_06.png"
+      },
+      {
+        "figure_number": 7,
+        "caption": "Fig. 7",
+        "image": "papers/2023-a-neural-stimulator-with-11-4-v-voltage-compliance-realized-in-a-0-18-mu-mathrm-m-3-3-v-cmos-technology/figures/figure_07.png"
+      },
+      {
+        "figure_number": 8,
+        "caption": "Fig. 8",
+        "image": "papers/2023-a-neural-stimulator-with-11-4-v-voltage-compliance-realized-in-a-0-18-mu-mathrm-m-3-3-v-cmos-technology/figures/figure_08.png"
+      }
+    ],
     "tables": [
       {
         "table_number": "I",
@@ -38972,7 +39531,14 @@
         "image": "papers/2023-fascicle-selective-bidirectional-peripheral-nerve-interface-ic-with-173db-fom-noise-shaping-sar-adcs-and-1-38pj-b-frequency-multiplying-c/figures/figure_32.png"
       }
     ],
-    "tables": [],
+    "tables": [
+      {
+        "table_number": 1,
+        "caption": "Table 01",
+        "image": "papers/2023-fascicle-selective-bidirectional-peripheral-nerve-interface-ic-with-173db-fom-noise-shaping-sar-adcs-and-1-38pj-b-frequency-multiplying-c/tables/table_01.png",
+        "md_file": ""
+      }
+    ],
     "analysis_path": "papers/2023-fascicle-selective-bidirectional-peripheral-nerve-interface-ic-with-173db-fom-noise-shaping-sar-adcs-and-1-38pj-b-frequency-multiplying-c/analysis.md",
     "paper_md_path": "papers/2023-fascicle-selective-bidirectional-peripheral-nerve-interface-ic-with-173db-fom-noise-shaping-sar-adcs-and-1-38pj-b-frequency-multiplying-c/paper.md",
     "pdf_path": "papers/2023-fascicle-selective-bidirectional-peripheral-nerve-interface-ic-with-173db-fom-noise-shaping-sar-adcs-and-1-38pj-b-frequency-multiplying-c/paper.pdf"
@@ -39019,7 +39585,14 @@
         "image": "papers/2023-fascicle-selective-bidirectional-peripheral-nerve-interface-ic-with-173db-fom-noise-shaping-sar-adcs-and-1-38pj-b-frequency-multiplying-current-ripple-radi/figures/figure_32.png"
       }
     ],
-    "tables": [],
+    "tables": [
+      {
+        "table_number": 1,
+        "caption": "Table 01",
+        "image": "papers/2023-fascicle-selective-bidirectional-peripheral-nerve-interface-ic-with-173db-fom-noise-shaping-sar-adcs-and-1-38pj-b-frequency-multiplying-current-ripple-radi/tables/table_01.png",
+        "md_file": ""
+      }
+    ],
     "analysis_path": "papers/2023-fascicle-selective-bidirectional-peripheral-nerve-interface-ic-with-173db-fom-noise-shaping-sar-adcs-and-1-38pj-b-frequency-multiplying-current-ripple-radi/analysis.md",
     "paper_md_path": "papers/2023-fascicle-selective-bidirectional-peripheral-nerve-interface-ic-with-173db-fom-noise-shaping-sar-adcs-and-1-38pj-b-frequency-multiplying-current-ripple-radi/paper.md",
     "pdf_path": "papers/2023-fascicle-selective-bidirectional-peripheral-nerve-interface-ic-with-173db-fom-noise-shaping-sar-adcs-and-1-38pj-b-frequency-multiplying-current-ripple-radi/paper.pdf"
@@ -40176,7 +40749,14 @@
         "image": "papers/2024-a-3-mv-precision-dual-mode-controlled-fast-charge-balancing-for-implantable-biphasic-neural-stimulators/figures/figure_20.png"
       }
     ],
-    "tables": [],
+    "tables": [
+      {
+        "table_number": 1,
+        "caption": "Table I",
+        "image": "papers/2024-a-3-mv-precision-dual-mode-controlled-fast-charge-balancing-for-implantable-biphasic-neural-stimulators/tables/table_i.png",
+        "md_file": "papers/2024-a-3-mv-precision-dual-mode-controlled-fast-charge-balancing-for-implantable-biphasic-neural-stimulators/tables/table_i.md"
+      }
+    ],
     "analysis_path": "papers/2024-a-3-mv-precision-dual-mode-controlled-fast-charge-balancing-for-implantable-biphasic-neural-stimulators/analysis.md",
     "paper_md_path": "papers/2024-a-3-mv-precision-dual-mode-controlled-fast-charge-balancing-for-implantable-biphasic-neural-stimulators/paper.md",
     "pdf_path": "papers/2024-a-3-mv-precision-dual-mode-controlled-fast-charge-balancing-for-implantable-biphasic-neural-stimulators/paper.pdf"
@@ -40278,7 +40858,14 @@
         "image": "papers/2024-a-5-3-uw-80-8-db-sndr-lna-embedded-ef-ciff-third-order-noise-shaping-sar-adc-for-closed-loop-neural-recording/figures/figure_12.png"
       }
     ],
-    "tables": [],
+    "tables": [
+      {
+        "table_number": 1,
+        "caption": "Table 01",
+        "image": "papers/2024-a-5-3-uw-80-8-db-sndr-lna-embedded-ef-ciff-third-order-noise-shaping-sar-adc-for-closed-loop-neural-recording/tables/table_01.png",
+        "md_file": "papers/2024-a-5-3-uw-80-8-db-sndr-lna-embedded-ef-ciff-third-order-noise-shaping-sar-adc-for-closed-loop-neural-recording/tables/table_01.md"
+      }
+    ],
     "analysis_path": "papers/2024-a-5-3-uw-80-8-db-sndr-lna-embedded-ef-ciff-third-order-noise-shaping-sar-adc-for-closed-loop-neural-recording/analysis.md",
     "paper_md_path": "papers/2024-a-5-3-uw-80-8-db-sndr-lna-embedded-ef-ciff-third-order-noise-shaping-sar-adc-for-closed-loop-neural-recording/paper.md",
     "pdf_path": "papers/2024-a-5-3-uw-80-8-db-sndr-lna-embedded-ef-ciff-third-order-noise-shaping-sar-adc-for-closed-loop-neural-recording/paper.pdf"
@@ -40753,7 +41340,20 @@
         "image": "papers/2024-a-cmos-bd-bci-neural-recorder-with-two-step-time-domain-quantizer-and-multipolar-stimulator-with-dual-mode-charge-balancing/figures/figure_24.png"
       }
     ],
-    "tables": [],
+    "tables": [
+      {
+        "table_number": 1,
+        "caption": "Table I",
+        "image": "papers/2024-a-cmos-bd-bci-neural-recorder-with-two-step-time-domain-quantizer-and-multipolar-stimulator-with-dual-mode-charge-balancing/tables/table_i.png",
+        "md_file": "papers/2024-a-cmos-bd-bci-neural-recorder-with-two-step-time-domain-quantizer-and-multipolar-stimulator-with-dual-mode-charge-balancing/tables/table_i.md"
+      },
+      {
+        "table_number": 2,
+        "caption": "Table Ii",
+        "image": "papers/2024-a-cmos-bd-bci-neural-recorder-with-two-step-time-domain-quantizer-and-multipolar-stimulator-with-dual-mode-charge-balancing/tables/table_ii.png",
+        "md_file": "papers/2024-a-cmos-bd-bci-neural-recorder-with-two-step-time-domain-quantizer-and-multipolar-stimulator-with-dual-mode-charge-balancing/tables/table_ii.md"
+      }
+    ],
     "analysis_path": "papers/2024-a-cmos-bd-bci-neural-recorder-with-two-step-time-domain-quantizer-and-multipolar-stimulator-with-dual-mode-charge-balancing/analysis.md",
     "paper_md_path": "papers/2024-a-cmos-bd-bci-neural-recorder-with-two-step-time-domain-quantizer-and-multipolar-stimulator-with-dual-mode-charge-balancing/paper.md",
     "pdf_path": "papers/2024-a-cmos-bd-bci-neural-recorder-with-two-step-time-domain-quantizer-and-multipolar-stimulator-with-dual-mode-charge-balancing/paper.pdf"
@@ -41023,7 +41623,20 @@
         "image": "papers/2024-a-current-source-free-constant-current-wireless-adiabatic-neural-stimulator-achieving-a-5-5-27-7x-improved-rf-to-electrode-stimulation-efficiency-factor/figures/figure_07.png"
       }
     ],
-    "tables": [],
+    "tables": [
+      {
+        "table_number": 1,
+        "caption": "Table I",
+        "image": "papers/2024-a-current-source-free-constant-current-wireless-adiabatic-neural-stimulator-achieving-a-5-5-27-7x-improved-rf-to-electrode-stimulation-efficiency-factor/tables/table_i.png",
+        "md_file": "papers/2024-a-current-source-free-constant-current-wireless-adiabatic-neural-stimulator-achieving-a-5-5-27-7x-improved-rf-to-electrode-stimulation-efficiency-factor/tables/table_i.md"
+      },
+      {
+        "table_number": 2,
+        "caption": "Table I Tableonly",
+        "image": "papers/2024-a-current-source-free-constant-current-wireless-adiabatic-neural-stimulator-achieving-a-5-5-27-7x-improved-rf-to-electrode-stimulation-efficiency-factor/tables/table_i_tableonly.png",
+        "md_file": ""
+      }
+    ],
     "analysis_path": "papers/2024-a-current-source-free-constant-current-wireless-adiabatic-neural-stimulator-achieving-a-5-5-27-7x-improved-rf-to-electrode-stimulation-efficiency-factor/analysis.md",
     "paper_md_path": "papers/2024-a-current-source-free-constant-current-wireless-adiabatic-neural-stimulator-achieving-a-5-5-27-7x-improved-rf-to-electrode-stimulation-efficiency-factor/paper.md",
     "pdf_path": "papers/2024-a-current-source-free-constant-current-wireless-adiabatic-neural-stimulator-achieving-a-5-5-27-7x-improved-rf-to-electrode-stimulation-efficiency-factor/paper.pdf"
@@ -41244,7 +41857,14 @@
         "image": "papers/2024-a-high-precision-wide-dynamic-range-closed-loop-neuromodulation-ic-with-rapid-stimulation-artifact-recovery/figures/figure_18.png"
       }
     ],
-    "tables": [],
+    "tables": [
+      {
+        "table_number": 1,
+        "caption": "Table I",
+        "image": "papers/2024-a-high-precision-wide-dynamic-range-closed-loop-neuromodulation-ic-with-rapid-stimulation-artifact-recovery/tables/table_i.png",
+        "md_file": "papers/2024-a-high-precision-wide-dynamic-range-closed-loop-neuromodulation-ic-with-rapid-stimulation-artifact-recovery/tables/table_i.md"
+      }
+    ],
     "analysis_path": "papers/2024-a-high-precision-wide-dynamic-range-closed-loop-neuromodulation-ic-with-rapid-stimulation-artifact-recovery/analysis.md",
     "paper_md_path": "papers/2024-a-high-precision-wide-dynamic-range-closed-loop-neuromodulation-ic-with-rapid-stimulation-artifact-recovery/paper.md",
     "pdf_path": "papers/2024-a-high-precision-wide-dynamic-range-closed-loop-neuromodulation-ic-with-rapid-stimulation-artifact-recovery/paper.pdf"
@@ -41515,7 +42135,20 @@
         "image": "papers/2024-a-highly-scalable-poisson-coded-retinal-optogenetic-stimulator-with-fully-analog-ed-based-adaptive-spike-detection-and-closed-loop-calibration/figures/figure_29.png"
       }
     ],
-    "tables": [],
+    "tables": [
+      {
+        "table_number": 1,
+        "caption": "Table I",
+        "image": "papers/2024-a-highly-scalable-poisson-coded-retinal-optogenetic-stimulator-with-fully-analog-ed-based-adaptive-spike-detection-and-closed-loop-calibration/tables/table_i.png",
+        "md_file": "papers/2024-a-highly-scalable-poisson-coded-retinal-optogenetic-stimulator-with-fully-analog-ed-based-adaptive-spike-detection-and-closed-loop-calibration/tables/table_i.md"
+      },
+      {
+        "table_number": 2,
+        "caption": "Table Ii",
+        "image": "papers/2024-a-highly-scalable-poisson-coded-retinal-optogenetic-stimulator-with-fully-analog-ed-based-adaptive-spike-detection-and-closed-loop-calibration/tables/table_ii.png",
+        "md_file": "papers/2024-a-highly-scalable-poisson-coded-retinal-optogenetic-stimulator-with-fully-analog-ed-based-adaptive-spike-detection-and-closed-loop-calibration/tables/table_ii.md"
+      }
+    ],
     "analysis_path": "papers/2024-a-highly-scalable-poisson-coded-retinal-optogenetic-stimulator-with-fully-analog-ed-based-adaptive-spike-detection-and-closed-loop-calibration/analysis.md",
     "paper_md_path": "papers/2024-a-highly-scalable-poisson-coded-retinal-optogenetic-stimulator-with-fully-analog-ed-based-adaptive-spike-detection-and-closed-loop-calibration/paper.md",
     "pdf_path": "papers/2024-a-highly-scalable-poisson-coded-retinal-optogenetic-stimulator-with-fully-analog-ed-based-adaptive-spike-detection-and-closed-loop-calibration/paper.pdf"
@@ -41686,7 +42319,14 @@
         "image": "papers/2024-a-stimulation-artifacts-removal-technique-employing-vco-and-phase-detector-for-simultaneous-neural-stimulation-and-recording/figures/figure_09.png"
       }
     ],
-    "tables": [],
+    "tables": [
+      {
+        "table_number": 1,
+        "caption": "Table 01",
+        "image": "papers/2024-a-stimulation-artifacts-removal-technique-employing-vco-and-phase-detector-for-simultaneous-neural-stimulation-and-recording/tables/table_01.png",
+        "md_file": "papers/2024-a-stimulation-artifacts-removal-technique-employing-vco-and-phase-detector-for-simultaneous-neural-stimulation-and-recording/tables/table_01.md"
+      }
+    ],
     "analysis_path": "papers/2024-a-stimulation-artifacts-removal-technique-employing-vco-and-phase-detector-for-simultaneous-neural-stimulation-and-recording/analysis.md",
     "paper_md_path": "papers/2024-a-stimulation-artifacts-removal-technique-employing-vco-and-phase-detector-for-simultaneous-neural-stimulation-and-recording/paper.md",
     "pdf_path": "papers/2024-a-stimulation-artifacts-removal-technique-employing-vco-and-phase-detector-for-simultaneous-neural-stimulation-and-recording/paper.pdf"
@@ -42022,7 +42662,20 @@
         "image": "papers/2024-a-wearable-high-voltage-functional-electrical-stimulator-with-sub-20-ns-switching-time-for-stimulation-with-reduced-pain/figures/figure_06.png"
       }
     ],
-    "tables": [],
+    "tables": [
+      {
+        "table_number": 1,
+        "caption": "Table 01",
+        "image": "papers/2024-a-wearable-high-voltage-functional-electrical-stimulator-with-sub-20-ns-switching-time-for-stimulation-with-reduced-pain/tables/table_01.png",
+        "md_file": "papers/2024-a-wearable-high-voltage-functional-electrical-stimulator-with-sub-20-ns-switching-time-for-stimulation-with-reduced-pain/tables/table_01.md"
+      },
+      {
+        "table_number": 2,
+        "caption": "Table 02",
+        "image": "papers/2024-a-wearable-high-voltage-functional-electrical-stimulator-with-sub-20-ns-switching-time-for-stimulation-with-reduced-pain/tables/table_02.png",
+        "md_file": "papers/2024-a-wearable-high-voltage-functional-electrical-stimulator-with-sub-20-ns-switching-time-for-stimulation-with-reduced-pain/tables/table_02.md"
+      }
+    ],
     "analysis_path": "papers/2024-a-wearable-high-voltage-functional-electrical-stimulator-with-sub-20-ns-switching-time-for-stimulation-with-reduced-pain/analysis.md",
     "paper_md_path": "papers/2024-a-wearable-high-voltage-functional-electrical-stimulator-with-sub-20-ns-switching-time-for-stimulation-with-reduced-pain/paper.md",
     "pdf_path": "papers/2024-a-wearable-high-voltage-functional-electrical-stimulator-with-sub-20-ns-switching-time-for-stimulation-with-reduced-pain/paper.pdf"
@@ -42159,7 +42812,14 @@
         "image": "papers/2024-a-wide-dynamic-range-dc-coupled-time-based-neural-recording-ic-with-optimized-cco-frequency/figures/figure_19.png"
       }
     ],
-    "tables": [],
+    "tables": [
+      {
+        "table_number": 1,
+        "caption": "Table 01",
+        "image": "papers/2024-a-wide-dynamic-range-dc-coupled-time-based-neural-recording-ic-with-optimized-cco-frequency/tables/table_01.png",
+        "md_file": "papers/2024-a-wide-dynamic-range-dc-coupled-time-based-neural-recording-ic-with-optimized-cco-frequency/tables/table_01.md"
+      }
+    ],
     "analysis_path": "papers/2024-a-wide-dynamic-range-dc-coupled-time-based-neural-recording-ic-with-optimized-cco-frequency/analysis.md",
     "paper_md_path": "papers/2024-a-wide-dynamic-range-dc-coupled-time-based-neural-recording-ic-with-optimized-cco-frequency/paper.md",
     "pdf_path": "papers/2024-a-wide-dynamic-range-dc-coupled-time-based-neural-recording-ic-with-optimized-cco-frequency/paper.pdf"
@@ -43169,7 +43829,38 @@
         "image": "papers/2024-challenges-and-trends-of-implantable-functional-electrical-neural-stimulators-system-architecture-and-parameters/figures/figure_35.png"
       }
     ],
-    "tables": [],
+    "tables": [
+      {
+        "table_number": 1,
+        "caption": "Table 01",
+        "image": "papers/2024-challenges-and-trends-of-implantable-functional-electrical-neural-stimulators-system-architecture-and-parameters/tables/table_01.png",
+        "md_file": "papers/2024-challenges-and-trends-of-implantable-functional-electrical-neural-stimulators-system-architecture-and-parameters/tables/table_01.md"
+      },
+      {
+        "table_number": 2,
+        "caption": "Table 02",
+        "image": "papers/2024-challenges-and-trends-of-implantable-functional-electrical-neural-stimulators-system-architecture-and-parameters/tables/table_02.png",
+        "md_file": "papers/2024-challenges-and-trends-of-implantable-functional-electrical-neural-stimulators-system-architecture-and-parameters/tables/table_02.md"
+      },
+      {
+        "table_number": 3,
+        "caption": "Table 03",
+        "image": "papers/2024-challenges-and-trends-of-implantable-functional-electrical-neural-stimulators-system-architecture-and-parameters/tables/table_03.png",
+        "md_file": "papers/2024-challenges-and-trends-of-implantable-functional-electrical-neural-stimulators-system-architecture-and-parameters/tables/table_03.md"
+      },
+      {
+        "table_number": 4,
+        "caption": "Table 04",
+        "image": "papers/2024-challenges-and-trends-of-implantable-functional-electrical-neural-stimulators-system-architecture-and-parameters/tables/table_04.png",
+        "md_file": "papers/2024-challenges-and-trends-of-implantable-functional-electrical-neural-stimulators-system-architecture-and-parameters/tables/table_04.md"
+      },
+      {
+        "table_number": 5,
+        "caption": "Table 05",
+        "image": "papers/2024-challenges-and-trends-of-implantable-functional-electrical-neural-stimulators-system-architecture-and-parameters/tables/table_05.png",
+        "md_file": "papers/2024-challenges-and-trends-of-implantable-functional-electrical-neural-stimulators-system-architecture-and-parameters/tables/table_05.md"
+      }
+    ],
     "analysis_path": "papers/2024-challenges-and-trends-of-implantable-functional-electrical-neural-stimulators-system-architecture-and-parameters/analysis.md",
     "paper_md_path": "papers/2024-challenges-and-trends-of-implantable-functional-electrical-neural-stimulators-system-architecture-and-parameters/paper.md",
     "pdf_path": "papers/2024-challenges-and-trends-of-implantable-functional-electrical-neural-stimulators-system-architecture-and-parameters/paper.pdf"
@@ -43472,7 +44163,14 @@
         "image": "papers/2024-intelligent-neural-interfaces-an-emerging-era-in-neurotechnology/figures/figure_05.png"
       }
     ],
-    "tables": [],
+    "tables": [
+      {
+        "table_number": 1,
+        "caption": "Table 01",
+        "image": "papers/2024-intelligent-neural-interfaces-an-emerging-era-in-neurotechnology/tables/table_01.png",
+        "md_file": "papers/2024-intelligent-neural-interfaces-an-emerging-era-in-neurotechnology/tables/table_01.md"
+      }
+    ],
     "analysis_path": "papers/2024-intelligent-neural-interfaces-an-emerging-era-in-neurotechnology/analysis.md",
     "paper_md_path": "papers/2024-intelligent-neural-interfaces-an-emerging-era-in-neurotechnology/paper.md",
     "pdf_path": "papers/2024-intelligent-neural-interfaces-an-emerging-era-in-neurotechnology/paper.pdf"
@@ -43668,7 +44366,14 @@
         "image": "papers/2024-transistor-breakdown-detection-circuit-design-based-on-cmos-bcd-process-for-high-voltage-output-stage-of-neural-stimulators/figures/figure_17.png"
       }
     ],
-    "tables": [],
+    "tables": [
+      {
+        "table_number": 1,
+        "caption": "Table 01",
+        "image": "papers/2024-transistor-breakdown-detection-circuit-design-based-on-cmos-bcd-process-for-high-voltage-output-stage-of-neural-stimulators/tables/table_01.png",
+        "md_file": "papers/2024-transistor-breakdown-detection-circuit-design-based-on-cmos-bcd-process-for-high-voltage-output-stage-of-neural-stimulators/tables/table_01.md"
+      }
+    ],
     "analysis_path": "papers/2024-transistor-breakdown-detection-circuit-design-based-on-cmos-bcd-process-for-high-voltage-output-stage-of-neural-stimulators/analysis.md",
     "paper_md_path": "papers/2024-transistor-breakdown-detection-circuit-design-based-on-cmos-bcd-process-for-high-voltage-output-stage-of-neural-stimulators/paper.md",
     "pdf_path": "papers/2024-transistor-breakdown-detection-circuit-design-based-on-cmos-bcd-process-for-high-voltage-output-stage-of-neural-stimulators/paper.pdf"
@@ -44690,7 +45395,14 @@
         "image": "papers/2025-a-comparative-study-of-alzheimer-detection-techniques-using-machine-learning-and-deep-learning/figures/figure_03.png"
       }
     ],
-    "tables": [],
+    "tables": [
+      {
+        "table_number": 1,
+        "caption": "Table 01",
+        "image": "papers/2025-a-comparative-study-of-alzheimer-detection-techniques-using-machine-learning-and-deep-learning/tables/table_01.png",
+        "md_file": "papers/2025-a-comparative-study-of-alzheimer-detection-techniques-using-machine-learning-and-deep-learning/tables/table_01.md"
+      }
+    ],
     "analysis_path": "papers/2025-a-comparative-study-of-alzheimer-detection-techniques-using-machine-learning-and-deep-learning/analysis.md",
     "paper_md_path": "papers/2025-a-comparative-study-of-alzheimer-detection-techniques-using-machine-learning-and-deep-learning/paper.md",
     "pdf_path": "papers/2025-a-comparative-study-of-alzheimer-detection-techniques-using-machine-learning-and-deep-learning/paper.pdf"
@@ -45690,7 +46402,38 @@
         "image": "papers/2025-ai-driven-device-fingerprinting-using-on-chip-monitoring-sensors-a-novel-time-series-based-approach/figures/figure_10.png"
       }
     ],
-    "tables": [],
+    "tables": [
+      {
+        "table_number": 1,
+        "caption": "Table 01",
+        "image": "papers/2025-ai-driven-device-fingerprinting-using-on-chip-monitoring-sensors-a-novel-time-series-based-approach/tables/table_01.png",
+        "md_file": "papers/2025-ai-driven-device-fingerprinting-using-on-chip-monitoring-sensors-a-novel-time-series-based-approach/tables/table_01.md"
+      },
+      {
+        "table_number": 2,
+        "caption": "Table 02",
+        "image": "papers/2025-ai-driven-device-fingerprinting-using-on-chip-monitoring-sensors-a-novel-time-series-based-approach/tables/table_02.png",
+        "md_file": "papers/2025-ai-driven-device-fingerprinting-using-on-chip-monitoring-sensors-a-novel-time-series-based-approach/tables/table_02.md"
+      },
+      {
+        "table_number": 3,
+        "caption": "Table 03",
+        "image": "papers/2025-ai-driven-device-fingerprinting-using-on-chip-monitoring-sensors-a-novel-time-series-based-approach/tables/table_03.png",
+        "md_file": "papers/2025-ai-driven-device-fingerprinting-using-on-chip-monitoring-sensors-a-novel-time-series-based-approach/tables/table_03.md"
+      },
+      {
+        "table_number": 4,
+        "caption": "Table 04",
+        "image": "papers/2025-ai-driven-device-fingerprinting-using-on-chip-monitoring-sensors-a-novel-time-series-based-approach/tables/table_04.png",
+        "md_file": "papers/2025-ai-driven-device-fingerprinting-using-on-chip-monitoring-sensors-a-novel-time-series-based-approach/tables/table_04.md"
+      },
+      {
+        "table_number": 5,
+        "caption": "Table 05",
+        "image": "papers/2025-ai-driven-device-fingerprinting-using-on-chip-monitoring-sensors-a-novel-time-series-based-approach/tables/table_05.png",
+        "md_file": "papers/2025-ai-driven-device-fingerprinting-using-on-chip-monitoring-sensors-a-novel-time-series-based-approach/tables/table_05.md"
+      }
+    ],
     "analysis_path": "papers/2025-ai-driven-device-fingerprinting-using-on-chip-monitoring-sensors-a-novel-time-series-based-approach/analysis.md",
     "paper_md_path": "papers/2025-ai-driven-device-fingerprinting-using-on-chip-monitoring-sensors-a-novel-time-series-based-approach/paper.md",
     "pdf_path": "papers/2025-ai-driven-device-fingerprinting-using-on-chip-monitoring-sensors-a-novel-time-series-based-approach/paper.pdf"
@@ -46148,7 +46891,26 @@
         "image": "papers/2025-biomimetic-spiking-neural-network-based-on-monolayer-2-d-synapse-with-short-term-plasticity-for-auditory-brainstem-processing/figures/figure_12.png"
       }
     ],
-    "tables": [],
+    "tables": [
+      {
+        "table_number": 1,
+        "caption": "Table 01",
+        "image": "papers/2025-biomimetic-spiking-neural-network-based-on-monolayer-2-d-synapse-with-short-term-plasticity-for-auditory-brainstem-processing/tables/table_01.png",
+        "md_file": "papers/2025-biomimetic-spiking-neural-network-based-on-monolayer-2-d-synapse-with-short-term-plasticity-for-auditory-brainstem-processing/tables/table_01.md"
+      },
+      {
+        "table_number": 2,
+        "caption": "Table 02",
+        "image": "papers/2025-biomimetic-spiking-neural-network-based-on-monolayer-2-d-synapse-with-short-term-plasticity-for-auditory-brainstem-processing/tables/table_02.png",
+        "md_file": "papers/2025-biomimetic-spiking-neural-network-based-on-monolayer-2-d-synapse-with-short-term-plasticity-for-auditory-brainstem-processing/tables/table_02.md"
+      },
+      {
+        "table_number": 3,
+        "caption": "Table 03",
+        "image": "papers/2025-biomimetic-spiking-neural-network-based-on-monolayer-2-d-synapse-with-short-term-plasticity-for-auditory-brainstem-processing/tables/table_03.png",
+        "md_file": "papers/2025-biomimetic-spiking-neural-network-based-on-monolayer-2-d-synapse-with-short-term-plasticity-for-auditory-brainstem-processing/tables/table_03.md"
+      }
+    ],
     "analysis_path": "papers/2025-biomimetic-spiking-neural-network-based-on-monolayer-2-d-synapse-with-short-term-plasticity-for-auditory-brainstem-processing/analysis.md",
     "paper_md_path": "papers/2025-biomimetic-spiking-neural-network-based-on-monolayer-2-d-synapse-with-short-term-plasticity-for-auditory-brainstem-processing/paper.md",
     "pdf_path": "papers/2025-biomimetic-spiking-neural-network-based-on-monolayer-2-d-synapse-with-short-term-plasticity-for-auditory-brainstem-processing/paper.pdf"
@@ -46240,7 +47002,26 @@
         "image": "papers/2025-brainforest-neuromorphic-multiplier-less-bit-serial-weight-memory-optimized-1024-tree-brain-state-classification-processor/figures/figure_10.png"
       }
     ],
-    "tables": [],
+    "tables": [
+      {
+        "table_number": 1,
+        "caption": "Table 01",
+        "image": "papers/2025-brainforest-neuromorphic-multiplier-less-bit-serial-weight-memory-optimized-1024-tree-brain-state-classification-processor/tables/table_01.png",
+        "md_file": "papers/2025-brainforest-neuromorphic-multiplier-less-bit-serial-weight-memory-optimized-1024-tree-brain-state-classification-processor/tables/table_01.md"
+      },
+      {
+        "table_number": 2,
+        "caption": "Table 02",
+        "image": "papers/2025-brainforest-neuromorphic-multiplier-less-bit-serial-weight-memory-optimized-1024-tree-brain-state-classification-processor/tables/table_02.png",
+        "md_file": "papers/2025-brainforest-neuromorphic-multiplier-less-bit-serial-weight-memory-optimized-1024-tree-brain-state-classification-processor/tables/table_02.md"
+      },
+      {
+        "table_number": 3,
+        "caption": "Table 03",
+        "image": "papers/2025-brainforest-neuromorphic-multiplier-less-bit-serial-weight-memory-optimized-1024-tree-brain-state-classification-processor/tables/table_03.png",
+        "md_file": "papers/2025-brainforest-neuromorphic-multiplier-less-bit-serial-weight-memory-optimized-1024-tree-brain-state-classification-processor/tables/table_03.md"
+      }
+    ],
     "analysis_path": "papers/2025-brainforest-neuromorphic-multiplier-less-bit-serial-weight-memory-optimized-1024-tree-brain-state-classification-processor/analysis.md",
     "paper_md_path": "papers/2025-brainforest-neuromorphic-multiplier-less-bit-serial-weight-memory-optimized-1024-tree-brain-state-classification-processor/paper.md",
     "pdf_path": "papers/2025-brainforest-neuromorphic-multiplier-less-bit-serial-weight-memory-optimized-1024-tree-brain-state-classification-processor/paper.pdf"
@@ -49423,7 +50204,20 @@
         "image": "papers/2026-a-neuromodulation-system-with-real-time-neural-signals-recovery-overlapped-temporally-and-spectrally-with-stimulation-artifacts/figures/figure_13.png"
       }
     ],
-    "tables": [],
+    "tables": [
+      {
+        "table_number": 1,
+        "caption": "Table I",
+        "image": "papers/2026-a-neuromodulation-system-with-real-time-neural-signals-recovery-overlapped-temporally-and-spectrally-with-stimulation-artifacts/tables/table_i.png",
+        "md_file": "papers/2026-a-neuromodulation-system-with-real-time-neural-signals-recovery-overlapped-temporally-and-spectrally-with-stimulation-artifacts/tables/table_i.md"
+      },
+      {
+        "table_number": 2,
+        "caption": "Table Ii",
+        "image": "papers/2026-a-neuromodulation-system-with-real-time-neural-signals-recovery-overlapped-temporally-and-spectrally-with-stimulation-artifacts/tables/table_ii.png",
+        "md_file": "papers/2026-a-neuromodulation-system-with-real-time-neural-signals-recovery-overlapped-temporally-and-spectrally-with-stimulation-artifacts/tables/table_ii.md"
+      }
+    ],
     "analysis_path": "papers/2026-a-neuromodulation-system-with-real-time-neural-signals-recovery-overlapped-temporally-and-spectrally-with-stimulation-artifacts/analysis.md",
     "paper_md_path": "papers/2026-a-neuromodulation-system-with-real-time-neural-signals-recovery-overlapped-temporally-and-spectrally-with-stimulation-artifacts/paper.md",
     "pdf_path": "papers/2026-a-neuromodulation-system-with-real-time-neural-signals-recovery-overlapped-temporally-and-spectrally-with-stimulation-artifacts/paper.pdf"
